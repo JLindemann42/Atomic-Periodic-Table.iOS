@@ -86,9 +86,12 @@ public enum EquationBalancer {
 
             // The whole term first, then each word in it, for prose that is not Latin lower case.
             let candidates = [cleaned] + cleaned.split { $0 == " " || $0 == ":" }.map(String.init)
-            let parsed = candidates.lazy.compactMap { candidate in
-                ChemistryMath.elementCounts(candidate, isKnown: isKnown).map { Species(formula: candidate, counts: $0) }
-            }.first
+            var parsed: Species?
+            for candidate in candidates {
+                guard let counts = ChemistryMath.elementCounts(candidate, isKnown: isKnown) else { continue }
+                parsed = Species(formula: candidate, counts: counts)
+                break
+            }
             guard let parsed else {
                 if species.isEmpty { continue }
                 return nil
