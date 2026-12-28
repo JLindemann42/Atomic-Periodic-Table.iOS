@@ -89,6 +89,7 @@ private struct ZoomableTable: View {
 
     @State private var zoom: CGFloat = 1
     @GestureState private var pinch: CGFloat = 1
+    @State private var origin = TableOrigin()
 
     private var tile: CGFloat {
         Self.baseTile * min(max(zoom * pinch, Self.zoomRange.lowerBound), Self.zoomRange.upperBound)
@@ -102,21 +103,33 @@ private struct ZoomableTable: View {
                         NavigationLink(value: Route.element(element.key)) {
                             ElementTile(element: element, mode: mode, temperature: temperature, size: tile)
                         }
-                        .buttonStyle(.plain)
-                        .offset(origin(of: cell))
+                        .buttonStyle(TileButtonStyle())
+                        .offset(place(of: cell))
                     }
                 }
                 placeholder("57–71", at: PeriodicTableLayout.lanthanoidPlaceholder, .lanthanoid)
                 placeholder("89–103", at: PeriodicTableLayout.actinoidPlaceholder, .actinoid)
-                headers
             }
             .frame(
-                width: Self.header + tile * CGFloat(PeriodicTableLayout.columns),
-                height: Self.header + tile * CGFloat(PeriodicTableLayout.rows),
+                width: tile * CGFloat(PeriodicTableLayout.columns), height: tile * CGFloat(PeriodicTableLayout.rows),
                 alignment: .topLeading
             )
+            .onGeometryChange(for: CGPoint.self) { $0.frame(in: .global).origin } action: { origin.point = $0 }
+            .padding(.trailing, 8)
         }
         .defaultScrollAnchor(.topLeading)
+        .background(Color(.systemGroupedBackground))
+        // The numbers are bars of their own, so they share the navigation bar's layer and its blur.
+        .leadingBar {
+            NumberStrip(axis: .vertical, count: PeriodicTableLayout.periods, tile: tile, origin: origin)
+                .frame(width: Self.header)
+        }
+        .topBar {
+            NumberStrip(axis: .horizontal, count: PeriodicTableLayout.columns, tile: tile, origin: origin)
+                .frame(height: Self.header)
+                .padding(.leading, Self.header)
+        }
+        .evenBlurUnderBars()
         // Hydrogen is at the left in every language.
         .environment(\.layoutDirection, .leftToRight)
         .simultaneousGesture(
@@ -128,44 +141,67 @@ private struct ZoomableTable: View {
         )
     }
 
-    private func origin(of cell: PeriodicTableLayout.Cell) -> CGSize {
-        CGSize(width: Self.header + tile * CGFloat(cell.column), height: Self.header + tile * CGFloat(cell.row))
-    }
-
-    /// The numbers of the periods and groups stay at the edges while the table scrolls beneath them.
-    @ViewBuilder private var headers: some View {
-        VStack(spacing: 0) {
-            ForEach(1...PeriodicTableLayout.periods, id: \.self) { number($0).frame(width: Self.header, height: tile) }
-        }
-        .background(Color(.systemBackground))
-        .offset(y: Self.header)
-        .visualEffect { content, space in content.offset(x: max(0, -space.frame(in: .scrollView).minX)) }
-        HStack(spacing: 0) {
-            ForEach(1...PeriodicTableLayout.columns, id: \.self) { number($0).frame(width: tile, height: Self.header) }
-        }
-        .background(Color(.systemBackground))
-        .offset(x: Self.header)
-        .visualEffect { content, space in content.offset(y: max(0, -space.frame(in: .scrollView).minY)) }
-        Color(.systemBackground)
-            .frame(width: Self.header, height: Self.header)
-            .visualEffect { content, space in
-                let frame = space.frame(in: .scrollView)
-                return content.offset(x: max(0, -frame.minX), y: max(0, -frame.minY))
-            }
-    }
-
-    private func number(_ value: Int) -> some View {
-        Text(verbatim: "\(value)").font(.caption).foregroundStyle(.secondary).accessibilityHidden(true)
+    private func place(of cell: PeriodicTableLayout.Cell) -> CGSize {
+        CGSize(width: tile * CGFloat(cell.column), height: tile * CGFloat(cell.row))
     }
 
     private func placeholder(_ range: String, at cell: PeriodicTableLayout.Cell, _ category: ElementCategory) -> some View {
         Text(verbatim: range)
-            .font(.system(size: tile * 0.17))
+            .font(.system(size: tile * 0.17, weight: .medium, design: .rounded))
+            .foregroundStyle(.secondary)
             .frame(width: tile * 0.92, height: tile * 0.92)
-            .background(Color.tile(category).opacity(0.5), in: .rect(cornerRadius: tile * 0.14))
+            .tileSurface(.tile(category).opacity(0.5), cornerRadius: tile * 0.2)
             .frame(width: tile, height: tile)
-            .offset(origin(of: cell))
+            .offset(place(of: cell))
             .accessibilityHidden(true)
+    }
+}
+
+/// Where the table's corner is on the screen. An object, so that scrolling redraws the numbers and not the tiles.
+@MainActor @Observable
+private final class TableOrigin {
+    var point = CGPoint.zero
+}
+
+/// The numbers of the groups or the periods, which follow the table along one axis and stay put along the other.
+private struct NumberStrip: View {
+    let axis: Axis
+    let count: Int
+    let tile: CGFloat
+    let origin: TableOrigin
+
+    var body: some View {
+        GeometryReader { space in
+            let place = space.frame(in: .global).origin
+            let isHorizontal = axis == .horizontal
+            let layout = isHorizontal ? AnyLayout(HStackLayout(spacing: 0)) : AnyLayout(VStackLayout(spacing: 0))
+            layout {
+                ForEach(1...count, id: \.self) { number in
+                    Text(verbatim: "\(number)")
+                        .font(.system(.caption, design: .rounded, weight: .semibold))
+                        .foregroundStyle(.secondary)
+                        .frame(
+                            width: isHorizontal ? tile : space.size.width,
+                            height: isHorizontal ? space.size.height : tile
+                        )
+                }
+            }
+            .offset(
+                x: isHorizontal ? origin.point.x - place.x : 0, y: isHorizontal ? 0 : origin.point.y - place.y
+            )
+        }
+        .clipped()
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
+    }
+}
+
+/// A tile gives a little under the finger, as icons on the Home Screen do.
+private struct TileButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .scaleEffect(configuration.isPressed ? 0.92 : 1)
+            .animation(.snappy(duration: 0.2), value: configuration.isPressed)
     }
 }
 
@@ -189,20 +225,22 @@ private struct ElementTile: View {
         // Sized with the tile and not with Dynamic Type: zooming is how this text is made larger.
         VStack(spacing: 0) {
             Text(verbatim: "\(element.number)")
-                .font(.system(size: size * 0.14))
+                .font(.system(size: size * 0.14, weight: .medium, design: .rounded))
+                .foregroundStyle(.secondary)
                 .frame(maxWidth: .infinity, alignment: .trailing)
-            Text(element.symbol).font(.system(size: size * 0.32, weight: .medium))
+            Text(element.symbol).font(.system(size: size * 0.33, weight: .semibold, design: .rounded))
             Text(value)
-                .font(.system(size: size * 0.13))
+                .font(.system(size: size * 0.13, weight: .medium))
+                .foregroundStyle(.secondary)
                 .lineLimit(2)
                 .minimumScaleFactor(0.6)
                 .multilineTextAlignment(.center)
                 .frame(maxHeight: .infinity)
         }
-        .padding(size * 0.06)
+        .padding(size * 0.08)
         .foregroundStyle(scale == nil ? Color.primary : .black)
         .frame(width: size * 0.92, height: size * 0.92)
-        .background(background, in: .rect(cornerRadius: size * 0.14))
+        .tileSurface(background, cornerRadius: size * 0.2)
         .frame(width: size, height: size)
         .contentShape(.rect)
         .accessibilityElement(children: .ignore)

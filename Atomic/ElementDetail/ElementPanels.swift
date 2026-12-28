@@ -49,7 +49,7 @@ private struct EmissionDetails: View {
     var body: some View {
         List {
             VStack {
-                RemoteImage(address: RemoteImage.emissionLines(of: element)).frame(maxWidth: .infinity).frame(height: 120)
+                EmissionLines(element: element).frame(height: 120)
                 HStack {
                     ForEach([400, 500, 600, 700], id: \.self) { nanometres in
                         Text(verbatim: "\(nanometres) nm").frame(maxWidth: .infinity)
@@ -109,25 +109,69 @@ private struct IonizationList: View {
 }
 
 /// A picture from the Atomic site.
-struct RemoteImage: View {
+private struct RemoteImage<Picture: View>: View {
     let address: String
-
-    static func photo(of element: Element) -> String {
-        "https://jlindemann.se/atomic/element_images/\(element.englishName).jpg"
-    }
-
-    static func emissionLines(of element: Element) -> String {
-        "https://www.jlindemann.se/atomic/emission_lines/\(element.symbol).gif"
-    }
+    @ViewBuilder let picture: (Image) -> Picture
 
     var body: some View {
         AsyncImage(url: URL(string: address)) { phase in
             switch phase {
-            case .success(let image): image.resizable().scaledToFit()
+            case .success(let image): picture(image)
             case .failure: Label(L("no_image"), systemImage: "photo").foregroundStyle(.secondary)
             default: ProgressView()
             }
         }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
         .accessibilityHidden(true)
+    }
+}
+
+/// The element's picture, from edge to edge of whatever frame it gets. The pictures are of all shapes: one that nearly
+/// fits loses a little at its edges, and any other is shown whole, over a blurred copy of itself.
+struct ElementPhoto: View {
+    let element: Element
+    /// The picture's width by its height.
+    @State private var shape: CGFloat?
+
+    var body: some View {
+        RemoteImage(address: "https://jlindemann.se/atomic/element_images/\(element.englishName).jpg") { image in
+            GeometryReader { space in
+                let frame = space.size.width / max(space.size.height, 1)
+                let kept = shape.map { min($0 / frame, frame / $0) } ?? 1
+                ZStack {
+                    image.resizable()
+                        .scaledToFill()
+                        .frame(width: space.size.width, height: space.size.height)
+                        .blur(radius: 24, opaque: true)
+                    image.resizable()
+                        .aspectRatio(contentMode: kept > 0.8 ? .fill : .fit)
+                        .frame(width: space.size.width, height: space.size.height)
+                }
+                .clipped()
+            }
+            .background {
+                image.resizable()
+                    .scaledToFit()
+                    .onGeometryChange(for: CGFloat.self) {
+                        $0.size.width / max($0.size.height, 1)
+                    } action: {
+                        shape = $0
+                    }
+                    .hidden()
+            }
+            // What is clipped away would still take taps.
+            .allowsHitTesting(false)
+        }
+    }
+}
+
+/// The emission spectrum. Only the lines' places along it mean something, so it can be stretched to its frame.
+struct EmissionLines: View {
+    let element: Element
+
+    var body: some View {
+        RemoteImage(address: "https://www.jlindemann.se/atomic/emission_lines/\(element.symbol).gif") { image in
+            image.resizable().clipShape(.rect(cornerRadius: 10))
+        }
     }
 }

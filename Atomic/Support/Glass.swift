@@ -14,6 +14,29 @@ extension View {
         }
     }
 
+    /// Glass behind a capsule that holds several controls.
+    @ViewBuilder func glassSurface() -> some View {
+        if #available(iOS 26.0, *) {
+            glassEffect(.regular, in: .capsule)
+        } else {
+            background(.regularMaterial, in: .capsule)
+        }
+    }
+
+    /// A strip along the leading side, which the content scrolls beneath.
+    @ViewBuilder func leadingBar<Bar: View>(@ViewBuilder _ bar: () -> Bar) -> some View {
+        if #available(iOS 26.0, *) {
+            safeAreaBar(edge: .leading, spacing: 0, content: bar)
+        } else {
+            safeAreaInset(edge: .leading, spacing: 0) { bar().background(.bar) }
+        }
+    }
+
+    /// Blurs what is beneath the bars evenly, for bars whose text has nothing behind it.
+    @ViewBuilder func evenBlurUnderBars() -> some View {
+        if #available(iOS 26.0, *) { scrollEdgeEffectStyle(.hard, for: [.top, .leading]) } else { self }
+    }
+
     /// A bar under the navigation bar, which the content scrolls beneath.
     @ViewBuilder func topBar<Bar: View>(@ViewBuilder _ bar: () -> Bar) -> some View {
         if #available(iOS 26.0, *) {

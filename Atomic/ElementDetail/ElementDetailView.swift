@@ -160,8 +160,10 @@ private struct ElementPage: View {
     }
 
     /// Something for each element, side by side.
-    private func sideBySide<Content: View>(@ViewBuilder _ content: @escaping (Element) -> Content) -> some View {
-        HStack(alignment: .top, spacing: 12) {
+    private func sideBySide<Content: View>(
+        spacing: CGFloat = 12, @ViewBuilder _ content: @escaping (Element) -> Content
+    ) -> some View {
+        HStack(alignment: .top, spacing: spacing) {
             ForEach(elements) { content($0).frame(maxWidth: .infinity) }
         }
     }
@@ -170,7 +172,7 @@ private struct ElementPage: View {
 
     @ViewBuilder private var header: some View {
         Section {
-            sideBySide { picture(of: $0) }
+            sideBySide(spacing: 2) { picture(of: $0) }
                 .frame(height: isComparing ? 160 : 240)
                 .overlay {
                     if !isComparing {
@@ -183,6 +185,7 @@ private struct ElementPage: View {
                     }
                 }
                 .listRowInsets(EdgeInsets())
+                .listRowSeparator(.hidden)
             if !isComparing { FavouriteBar(element: elements[0]).listRowInsets(EdgeInsets()) }
         }
     }
@@ -195,7 +198,7 @@ private struct ElementPage: View {
                 .background(Color.tile(ElementCategory(number: element.number)))
                 .accessibilityHidden(true)
         } else {
-            RemoteImage(address: RemoteImage.photo(of: element)).frame(maxWidth: .infinity, maxHeight: .infinity)
+            ElementPhoto(element: element)
         }
     }
 
@@ -237,7 +240,7 @@ private struct ElementPage: View {
                 row(opening: { .emission($0) }) {
                     VStack(alignment: .leading) {
                         Text(label("emission_spectrum_colon"))
-                        sideBySide { RemoteImage(address: RemoteImage.emissionLines(of: $0)).frame(height: 60) }
+                        sideBySide { EmissionLines(element: $0).frame(height: 48) }
                     }
                 }
             }

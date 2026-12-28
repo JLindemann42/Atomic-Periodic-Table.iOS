@@ -24,17 +24,25 @@ extension UIColor {
 extension Color {
     init(rgb: UInt32) { self.init(uiColor: UIColor(rgb: rgb)) }
 
-    private static func tile(_ traits: UITraitCollection) -> UIColor {
-        UIColor(rgb: traits.userInterfaceStyle == .dark ? 0x404659 : 0xD9E2FF)
-    }
+    /// An element's tile when it shows no group or scale: the colour of iOS's own cards.
+    static let elementTile = Color(uiColor: .secondarySystemGroupedBackground)
 
-    /// An element's tile when it shows no group or scale.
-    static let elementTile = Color(uiColor: UIColor { tile($0) })
-
-    /// A group's colour on a tile, mixed with the tile's own so that the text stays readable. Android's shares.
+    /// A group's colour on a tile, mixed with a plain tile's so that the text stays readable. Android's shares.
     static func tile(_ category: ElementCategory) -> Color {
         Color(uiColor: UIColor { traits in
-            tile(traits).mixed(with: UIColor(rgb: category.colour), share: traits.userInterfaceStyle == .dark ? 0.45 : 0.55)
+            UIColor.secondarySystemGroupedBackground.resolvedColor(with: traits).mixed(
+                with: UIColor(rgb: category.colour), share: traits.userInterfaceStyle == .dark ? 0.45 : 0.55
+            )
         })
+    }
+}
+
+extension View {
+    /// The surface of an element's tile, large in the table and small in a list.
+    func tileSurface(_ colour: Color, cornerRadius: CGFloat) -> some View {
+        background(colour.gradient, in: .rect(cornerRadius: cornerRadius))
+            .overlay {
+                RoundedRectangle(cornerRadius: cornerRadius).strokeBorder(Color.primary.opacity(0.08), lineWidth: 0.5)
+            }
     }
 }

@@ -19,6 +19,9 @@ final class MainScreenTests: ScreenTestCase {
         tap(button(startingWith: "Electronegativity"))
         expect("Gold, 2.54")
         keepScreenshot("home-electronegativity")
+        tap(app.buttons["Display Mode"])
+        tap(button(startingWith: "Element Groups"))
+        keepScreenshot("home-groups")
 
         tap(app.buttons["Ask Atomic"])
         expect("not in the iOS app yet")
@@ -99,6 +102,8 @@ final class MainScreenTests: ScreenTestCase {
         launch()
         tap(app.buttons["Hydrogen"])
         expect("Atomic Mass")
+        // The picture is from the web.
+        Thread.sleep(forTimeInterval: 2)
         keepScreenshot("element-free")
         let shells = button(startingWith: "Electron Shell")
         scroll(to: shells)

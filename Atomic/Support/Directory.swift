@@ -86,24 +86,34 @@ struct DirectoryList<Item: DirectoryItem>: View {
         // Before the bar, whose own scroll view would get the clearance too.
         .floatingButtons { AskAtomicButton() }
         .topBar {
-            HStack(spacing: 0) {
-                ChipBar {
-                    ForEach(mostUsed) { item in
-                        NavigationLink(value: item.route) { Text(L(item.entry.chipKey)) }.glassButton()
-                    }
+            ChipBar {
+                ForEach(mostUsed) { item in
+                    NavigationLink(value: item.route) { Text(L(item.entry.chipKey)) }.buttonStyle(ChipStyle())
                 }
-                .clipped()
-                Button {
-                    withAnimation { editMode = editMode == .active ? .inactive : .active }
-                } label: {
-                    Image(systemName: editMode == .active ? "checkmark" : "pencil").frame(width: 20, height: 20)
-                }
-                .glassButton(isProminent: editMode == .active)
-                .buttonBorderShape(.circle)
-                .accessibilityLabel(L("ios_reorder"))
-                .padding(.horizontal)
+            } accessory: {
+                editButton
             }
+            .padding(.horizontal)
+            .padding(.vertical, 8)
         }
+    }
+
+    private var editButton: some View {
+        let isEditing = editMode == .active
+        return Button {
+            withAnimation { editMode = isEditing ? .inactive : .active }
+        } label: {
+            Image(systemName: isEditing ? "checkmark" : "pencil")
+                .fontWeight(.semibold)
+                .contentTransition(.symbolEffect(.replace))
+                .foregroundStyle(isEditing ? Color.white : Color.accentColor)
+                .frame(width: 36, height: 36)
+                .background(isEditing ? Color.accentColor : Color.accentColor.opacity(0.15), in: .circle)
+                .contentShape(.circle)
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(L("ios_reorder"))
+        .padding(.trailing, 6)
     }
 
     private func row(_ item: Item) -> some View {

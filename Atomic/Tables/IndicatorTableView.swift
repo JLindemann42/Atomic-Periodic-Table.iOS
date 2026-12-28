@@ -17,13 +17,17 @@ struct IndicatorTableView: View {
                 .environment(\.layoutDirection, .leftToRight)
                 .padding(.vertical, 8)
             } footer: {
+                // The footer is set in like text; the bar is as wide as the card above it.
                 ChipBar {
                     ForEach(Reference.shared.indicators, id: \.self) { option in
                         Button(name(of: option)) { withAnimation { indicator = option } }
-                            .glassButton(isProminent: option == indicator)
+                            .buttonStyle(ChipStyle(isSelected: option == indicator))
                             .accessibilityAddTraits(option == indicator ? .isSelected : [])
                     }
                 }
+                .textCase(nil)
+                .padding(.horizontal, -16)
+                .padding(.top, 8)
             }
         }
     }

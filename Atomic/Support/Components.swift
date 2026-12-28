@@ -45,9 +45,9 @@ struct SymbolBadge: View {
 
     var body: some View {
         Text(element.symbol)
-            .font(.headline)
+            .font(.system(.headline, design: .rounded))
             .frame(width: 44, height: 44)
-            .background(Color.tile(ElementCategory(number: element.number)), in: .rect(cornerRadius: 10))
+            .tileSurface(.tile(ElementCategory(number: element.number)), cornerRadius: 11)
             .accessibilityHidden(true)
     }
 }
@@ -74,26 +74,61 @@ struct CategoryFilter: View {
             ForEach(options) { option in
                 let isSelected = selection == option.id
                 Button(option.title) { selection = isSelected ? nil : option.id }
-                    .glassButton(isProminent: isSelected)
+                    .buttonStyle(ChipStyle(isSelected: isSelected))
                     .accessibilityAddTraits(isSelected ? .isSelected : [])
             }
         }
+        .padding(.horizontal)
+        .padding(.vertical, 8)
     }
 }
 
-/// A row of glass chips that scrolls sideways.
-struct ChipBar<Chips: View>: View {
+/// One capsule of glass with chips that scroll sideways in it and, at its end, a button that stays.
+struct ChipBar<Chips: View, Accessory: View>: View {
     @ViewBuilder let chips: () -> Chips
+    @ViewBuilder let accessory: () -> Accessory
+
+    private static var fade: CGFloat { 20 }
 
     var body: some View {
-        ScrollView(.horizontal, showsIndicators: false) {
-            GlassGroup { HStack(content: chips) }
-                .buttonBorderShape(.capsule)
-                .padding(.horizontal)
-                .padding(.vertical, 8)
+        HStack(spacing: 0) {
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 4, content: chips).padding(.leading, 6).padding(.trailing, Self.fade)
+            }
+            .mask {
+                // The chips fade out at the end, which says that there are more.
+                HStack(spacing: 0) {
+                    Rectangle()
+                    LinearGradient(colors: [.black, .clear], startPoint: .leading, endPoint: .trailing)
+                        .flipsForRightToLeftLayoutDirection(true)
+                        .frame(width: Self.fade)
+                }
+            }
+            accessory()
         }
-        // Glass has a shadow, which the scroll view would cut off.
-        .scrollClipDisabled()
+        .frame(height: 48)
+        .clipShape(.capsule)
+        .glassSurface()
+    }
+}
+
+extension ChipBar where Accessory == EmptyView {
+    init(@ViewBuilder chips: @escaping () -> Chips) { self.init(chips: chips, accessory: { EmptyView() }) }
+}
+
+struct ChipStyle: ButtonStyle {
+    var isSelected = false
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(.subheadline.weight(.medium))
+            .lineLimit(1)
+            .padding(.horizontal, 14)
+            .frame(height: 36)
+            .foregroundStyle(isSelected ? Color.white : Color.primary)
+            .background(isSelected ? AnyShapeStyle(Color.accentColor) : AnyShapeStyle(.quaternary), in: .capsule)
+            .contentShape(.capsule)
+            .opacity(configuration.isPressed ? 0.6 : 1)
     }
 }
 
