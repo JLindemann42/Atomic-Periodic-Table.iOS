@@ -125,7 +125,7 @@ struct ChipStyle: ButtonStyle {
             .lineLimit(1)
             .padding(.horizontal, 14)
             .frame(height: 36)
-            .foregroundStyle(isSelected ? Color.white : Color.primary)
+            .foregroundStyle(isSelected ? Color.onAccent : Color.primary)
             .background(isSelected ? AnyShapeStyle(Color.accentColor) : AnyShapeStyle(.quaternary), in: .capsule)
             .contentShape(.capsule)
             .opacity(configuration.isPressed ? 0.6 : 1)

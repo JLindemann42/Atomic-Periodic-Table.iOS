@@ -65,7 +65,7 @@ private struct EntryCover: View {
 struct DoneMark: View {
     var body: some View {
         Icon("ic_check", size: 16, relativeTo: .caption)
-            .foregroundStyle(.white)
+            .foregroundStyle(Color.onAccent)
             .padding(4)
             .background(Color.accentColor, in: .circle)
             .accessibilityHidden(false)

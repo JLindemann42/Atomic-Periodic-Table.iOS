@@ -184,7 +184,7 @@ private struct ContentsPanel: View {
                     Text(index + 1, format: .number)
                         .font(.subheadline.bold())
                         .frame(width: 30, height: 30)
-                        .foregroundStyle(isCurrent ? Color.white : .primary)
+                        .foregroundStyle(isCurrent ? Color.onAccent : .primary)
                         .background(isCurrent ? AnyShapeStyle(Color.accentColor) : AnyShapeStyle(.quaternary), in: .circle)
                     Text(entry.sections[index].title)
                         .fontWeight(isCurrent ? .bold : .regular)

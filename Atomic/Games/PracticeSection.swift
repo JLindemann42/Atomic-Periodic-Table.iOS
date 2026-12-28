@@ -116,7 +116,7 @@ struct PracticeSection: View {
         return VStack(spacing: 10) {
             GameTile(
                 title: L(player.progress.played[next.key] == nil ? "learn_tile_next_game" : "learn_tile_play_again"),
-                detail: L(next.titleKey)
+                detail: label(next.titleKey)
             ) { play(.category(next), needsProPlus: next.needsProPlus) }
             Button {
                 let unlocked = GameCatalog.unlocked(level: player.progress.level, tier: entitlements.tier)
@@ -227,7 +227,7 @@ private struct BonusTrackView: View {
                     }
                 }
                 .frame(width: 26, height: 26)
-                .foregroundStyle(isReached ? Color.white : .primary)
+                .foregroundStyle(isReached ? Color.onAccent : .primary)
                 .background(isReached ? AnyShapeStyle(Color.accentColor) : AnyShapeStyle(.quaternary), in: .circle)
             }
         }
@@ -310,7 +310,7 @@ private struct LevelBoxCard: View {
                 if category != box.categories.first { Divider() }
                 Button { play(.category(category), category.needsProPlus) } label: {
                     HStack {
-                        Text(L(category.titleKey)).multilineTextAlignment(.leading)
+                        Text(label(category.titleKey)).multilineTextAlignment(.leading)
                         Spacer()
                         if category.needsProPlus { ProPlusBadge() }
                         Icon("ic_continue", size: 20).foregroundStyle(Color.accentColor)

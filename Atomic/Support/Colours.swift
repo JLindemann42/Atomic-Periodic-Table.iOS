@@ -24,6 +24,9 @@ extension UIColor {
 extension Color {
     init(rgb: UInt32) { self.init(uiColor: UIColor(rgb: rgb)) }
 
+    /// Text on the accent colour, which is dark in light mode and light in the dark.
+    static let onAccent = Color(uiColor: .systemBackground)
+
     /// An element's tile when it shows no group or scale: the colour of iOS's own cards.
     static let elementTile = Color(uiColor: .secondarySystemGroupedBackground)
 

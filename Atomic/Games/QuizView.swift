@@ -66,7 +66,7 @@ struct QuizView: View {
             }
         }
         ToolbarItem(placement: .principal) {
-            Text(kind.isExam ? L("exam_test_title") : category.map { L($0.titleKey) } ?? "").font(.headline)
+            Text(kind.isExam ? L("exam_test_title") : category.map { label($0.titleKey) } ?? "").font(.headline)
         }
         ToolbarItem(placement: .topBarTrailing) {
             HStack(spacing: 5) {
@@ -130,7 +130,8 @@ struct QuizView: View {
                 )
         }
         .buttonStyle(.plain)
-        .disabled(outcome != nil)
+        // Not `disabled`, which would fade the answer that is to be seen.
+        .allowsHitTesting(outcome == nil)
         .accessibilityIdentifier("answer")
     }
 

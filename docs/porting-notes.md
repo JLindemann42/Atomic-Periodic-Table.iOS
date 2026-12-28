@@ -26,10 +26,21 @@ Everything stands where Android has it, drawn with iOS's own components:
 | Hover menu, bottom sheets | `panel(title:)`, a sheet with two heights |
 | Search button that opens a field; category chips | `tableSearch`, `CategoryFilter` |
 | Most used chips, pencil, drag to reorder | `DirectoryList` |
+| Learn: All, Flashcards, Guides, Articles as chips; Practice's games; the reader with its contents | `LearnView`, `PracticeSection`, `EntryView` |
 | Element page: compare, Wikipedia and isotopes above; arrows on the picture; favourite bar under it | `ElementDetailView` |
 
 Glass that is not part of a bar, menu or sheet goes through `Glass.swift`, which has the look for iOS 17 and 18 too.
 On an iPad the tabs are iPadOS's bar at the top, where Android has a rail at the side.
+
+## Learn
+
+The layout and rules are those of Android's redesigned Learn, which was not committed when this was written. What it
+adds to Android's texts is therefore in `ios-strings.json`, and its gift icon in `tools/port/drawable`. Both can go once
+Android has them and the scripts have been run with `--sync`.
+
+The guides and articles are posts on the homepage. `WordPressPosts` turns them into blocks and drops everything that
+could run or load something. The drawings in them are SVG, which `EntryBlocks` shows in a web view that has scripts off
+and a policy that forbids loading anything.
 
 ## Differences
 
@@ -47,12 +58,16 @@ On an iPad the tabs are iPadOS's bar at the top, where Android has a rail at the
   side.
 - **D10. Sorting by electronegativity** in the search sorts by it, highest first. On Android it keeps the order.
 
+- **D11. Negative numbers in the games** keep their minus sign. Android replaces every hyphen in an answer with a space.
+- **D12. Questions a guide suggests for Ask Atomic** are a plain list until there is an Ask Atomic to send them to.
+- **D13. Account.** There is no signing in, so what is owned on other platforms is shown as not synced.
+
 ## Before a release
 
 - `Atomic/Assets.xcassets/AppIcon` is the Windows app's 512-pixel icon enlarged. It needs a 1024-pixel original.
-- The PRO page and some descriptions are Android's texts and mention things that are not here yet, such as the nuclide
-  table.
 - Purchases: `Entitlements` always says free.
+- Sign-in and sync need an iOS app in Atomic's Firebase project, and Sign in with Apple beside Google's.
+- The introduction's pictures are screenshots of this app, and go out of date with it.
 - The licence is GPLv3, copied from Android. Its terms are widely held to conflict with the App Store's, so either
   every copyright holder has to agree to an exception, translators included, or the licence has to change.
 - `EquationBalancer.span`, which finds an equation inside a sentence, is not ported. Only Ask Atomic uses it.

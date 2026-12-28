@@ -140,5 +140,8 @@
   },
   "learn_next_bonus_pro_plus": {
     "en": "Level %1$ld: +5%% XP (PRO+)"
+  },
+  "flashcards_unlimited_lives": {
+    "en": "Unlimited lives in Flashcards:"
   }
 }

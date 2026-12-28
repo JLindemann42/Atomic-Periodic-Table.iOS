@@ -38,7 +38,7 @@ gh workflow run screenshots.yml
 | Folder | What it holds |
 | --- | --- |
 | `Atomic/` | The app: screens, assets and texts |
-| `AtomicCore/` | A Swift package with everything that is not a screen: element data, reference tables, chemistry |
+| `AtomicCore/` | A Swift package with everything that is not a screen: element data, reference tables, chemistry, guides, games |
 | `AtomicUITests/` | Opens every screen and takes screenshots |
 | `shared/` | The Atomic-Shared-Data submodule |
 | `tools/port/` | Node scripts that generate texts, reference tables and formula pictures from the Android repository |
@@ -48,16 +48,16 @@ gh workflow run screenshots.yml
 
 | Done | Not yet |
 | --- | --- |
-| Periodic table: zoom, search, display modes, random element | Learn: flashcards, guides, achievements |
-| Element pages, isotopes, notes, hazards, favourite bar, comparing two elements | Crystal structure in 3D |
-| Tables: isotopes, pH indicators, electrochemical series, formulas, ionization, solubility, Poisson's ratio, constants, geology, alloys | Tables: nuclides, emission spectra |
-| Tools: molar mass, unit converter, equation balancer, ideal gas, dictionary, favourites | Ask Atomic |
-| The order and the most used of the tables and tools | Accounts, sync and purchases |
-| Settings: theme, favourite bar, temperature unit, offline mode, cache | The order of the element page's sections |
-| Android's texts in 14 languages | Statistics |
-| | Widgets |
+| Periodic table: zoom, search, display modes, random element | Ask Atomic |
+| Element pages: isotopes, notes, hazards, favourite bar, order of the sections, comparing two elements | Crystal structure in 3D |
+| Every table | Signing in and sync |
+| Tools: molar mass, unit converter, equation balancer, ideal gas, dictionary, favourites | Purchases |
+| Learn: guides, articles, progress, flashcards, exams | The study coach, which asks again what was answered wrong |
+| Account: statistics and achievements, kept on the device | Widgets and reminders |
+| Settings, and the introduction | |
+| Android's texts in 14 languages | |
 
-Learn, the account and Ask Atomic have their places on the screen, where the app says that they are not here yet.
+Ask Atomic has its place on the screen, where the app says that it is not here yet.
 What needs PRO on Android is locked here too, but there is no store yet. A debug build can change the tier in
 Settings.
 
@@ -66,6 +66,7 @@ Settings.
 ```sh
 node tools/port/models.mjs --sync    # reference tables and formula pictures
 node tools/port/strings.mjs --sync   # texts, for every key the Swift code names
+node tools/port/icons.mjs --sync     # icons, for every "ic_…" the Swift code names
 ```
 
 The scripts read the Android repository next to this one, at the commit in `tools/port/android-ref`. `--sync` moves

@@ -35,7 +35,7 @@ final class LearnScreenTests: ScreenTestCase {
         openLearn()
         expect("Your guides")
         tap(button(startingWith: "Physics"))
-        expect("Beginner")
+        expect("Intermediate")
         Thread.sleep(forTimeInterval: 3)
         keepScreenshot("learn-physics-dark")
         app.swipeUp()
@@ -58,15 +58,21 @@ final class LearnScreenTests: ScreenTestCase {
         tap(guide)
         XCTAssertTrue(app.buttons["Contents"].waitForExistence(timeout: 10))
         Thread.sleep(forTimeInterval: 4)
-        for page in 1...12 {
+        for page in 1...6 {
             keepScreenshot("guide-\(page)")
             app.swipeUp()
         }
         tap(app.buttons["Contents"])
         expect("1")
         keepScreenshot("guide-contents")
-        app.cells.element(boundBy: 1).tap()
-        keepScreenshot("guide-section-2")
+        app.cells.element(boundBy: 3).tap()
+        keepScreenshot("guide-section-4")
+        let drawing = app.buttons.matching(NSPredicate(format: "label CONTAINS 'neon' OR label CONTAINS 'Neon'")).firstMatch
+        scroll(to: drawing)
+        drawing.tap()
+        Thread.sleep(forTimeInterval: 2)
+        keepScreenshot("guide-drawing")
+        tap(app.buttons["OK"])
         goBack()
         tap(app.buttons["Clear search"])
         app.swipeUp()

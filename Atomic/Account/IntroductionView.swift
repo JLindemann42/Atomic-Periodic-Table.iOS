@@ -37,8 +37,13 @@ struct IntroductionView: View {
             ProView().tag(Self.last)
         }
         .tabViewStyle(.page(indexDisplayMode: .never))
-        .background(Color(uiColor: .systemGroupedBackground))
+        // The pages end below the status bar, and the first ones' sky goes on behind it.
+        .background { sky.ignoresSafeArea() }
         .safeAreaInset(edge: .bottom, spacing: 0) { buttons }
+    }
+
+    private var sky: Color {
+        page < Self.last ? Color(rgb: Self.pages[page].sky[0]) : Color(uiColor: .systemGroupedBackground)
     }
 
     private func view(of page: Page) -> some View {
@@ -49,14 +54,14 @@ struct IntroductionView: View {
                     Image(page.picture)
                         .resizable()
                         .scaledToFit()
-                        .clipShape(.rect(cornerRadius: 36))
+                        .frame(width: 290)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .clipShape(.rect(cornerRadius: 40))
                         .shadow(color: .black.opacity(0.25), radius: 20, y: 8)
-                        .frame(maxWidth: 270)
-                        .padding(.top, 84)
+                        .padding(.top, 36)
                         .accessibilityHidden(true)
                 }
                 .clipped()
-                .ignoresSafeArea(edges: .top)
             VStack(alignment: .leading, spacing: 10) {
                 HStack(spacing: 12) {
                     Image("Logo").resizable().scaledToFit().frame(width: 40, height: 40).accessibilityHidden(true)
@@ -67,6 +72,7 @@ struct IntroductionView: View {
             .fixedSize(horizontal: false, vertical: true)
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(24)
+            .background(Color(uiColor: .systemGroupedBackground))
         }
     }
 

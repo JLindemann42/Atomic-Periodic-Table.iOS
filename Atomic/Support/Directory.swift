@@ -109,7 +109,7 @@ struct DirectoryList<Item: DirectoryItem>: View {
             withAnimation { editMode = isEditing ? .inactive : .active }
         } label: {
             Icon(isEditing ? "ic_check_2" : "ic_edit", size: 20)
-                .foregroundStyle(isEditing ? Color.white : Color.accentColor)
+                .foregroundStyle(isEditing ? Color.onAccent : Color.accentColor)
                 .frame(width: 36, height: 36)
                 .background(isEditing ? Color.accentColor : Color.accentColor.opacity(0.15), in: .circle)
                 .contentShape(.circle)

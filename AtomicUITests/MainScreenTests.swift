@@ -33,6 +33,14 @@ final class MainScreenTests: ScreenTestCase {
         tap(app.buttons["Display Mode"])
         tap(app.buttons["Random Element"])
         XCTAssertTrue(app.buttons["Isotopes"].waitForExistence(timeout: 10))
+        goBack()
+        tap(app.buttons["Account"])
+        app.swipeUp()
+        app.swipeUp()
+        expect("Element of Surprise!")
+        let surprise = element(containing: "Element of Surprise!")
+        XCTAssertEqual(surprise.value as? String, "1/1")
+        keepScreenshot("account-surprise")
     }
 
     func testMainScreens() {
@@ -126,7 +134,7 @@ final class MainScreenTests: ScreenTestCase {
         expect("Offline Mode")
         keepScreenshot("settings")
         for (row, content) in [
-            ("Favorite Bar", "Show Density"), ("Detail Card Order", "Overview"), ("Table Units", "Kelvin"), ("Report Issue", "Submit issue"),
+            ("Favorite Bar", "Show Density"), ("Detail Card Order", "Temperatures"), ("Table Units", "Kelvin"), ("Report Issue", "Submit issue"),
             ("Licenses", "GNU"), ("Credits", "Giancarlo"), ("Information", "Current Version"),
         ] {
             let row = button(startingWith: row)

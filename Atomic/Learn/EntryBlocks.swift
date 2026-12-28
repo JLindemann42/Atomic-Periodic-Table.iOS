@@ -116,24 +116,46 @@ private struct InlinePicture: View {
 private struct DrawingView: View {
     let drawing: SVGDrawing
     let caption: String?
+    @State private var isEnlarged = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            SVGView(markup: drawing.markup)
-                .aspectRatio(1 / (drawing.ratio ?? 0.6), contentMode: .fit)
-                .padding(12)
-                .background(.white, in: .rect(cornerRadius: 14))
-                .accessibilityElement()
-                .accessibilityLabel(drawing.label ?? caption ?? "")
-                .accessibilityAddTraits(.isImage)
+            Button { isEnlarged = true } label: {
+                SVGView(markup: drawing.markup)
+                    .aspectRatio(1 / (drawing.ratio ?? 0.6), contentMode: .fit)
+                    .padding(6)
+                    .background(.white, in: .rect(cornerRadius: 14))
+                    .contentShape(.rect)
+            }
+            .buttonStyle(.plain)
+            .accessibilityElement()
+            .accessibilityLabel(drawing.label ?? caption ?? "")
+            .accessibilityAddTraits([.isImage, .isButton])
             Caption(text: caption)
         }
+        .fullScreenCover(isPresented: $isEnlarged) { enlarged }
+    }
+
+    /// The drawing over the whole screen, twice the width of a phone and to be moved and pinched. Its own text is
+    /// too small to read between the lines of the page.
+    private var enlarged: some View {
+        NavigationStack {
+            SVGView(markup: drawing.markup, zoom: 2)
+                .background(.white)
+                .ignoresSafeArea(edges: .bottom)
+                .toolbar {
+                    ToolbarItem(placement: .topBarTrailing) { Button(L("ok")) { isEnlarged = false } }
+                }
+        }
+        .preferredColorScheme(.light)
     }
 }
 
 /// Draws SVG with WebKit. The markup has been through `SVGDrawing`, and nothing in the page may run or load.
 private struct SVGView: UIViewRepresentable {
     let markup: String
+    /// How many times the view's width the drawing is. Above one it can be moved and pinched.
+    var zoom = 1
 
     func makeUIView(context: Context) -> WKWebView {
         let configuration = WKWebViewConfiguration()
@@ -142,14 +164,16 @@ private struct SVGView: UIViewRepresentable {
         view.isOpaque = false
         view.backgroundColor = .clear
         view.scrollView.backgroundColor = .clear
-        view.scrollView.isScrollEnabled = false
+        view.scrollView.isScrollEnabled = zoom > 1
         view.scrollView.contentInsetAdjustmentBehavior = .never
-        view.isUserInteractionEnabled = false
+        view.isUserInteractionEnabled = zoom > 1
+        // Otherwise the drawing fills its view, whose shape is the drawing's.
+        let size = zoom > 1 ? "width: \(zoom * 100)vw !important; height: auto !important; margin-top: 12vh" : ""
         view.loadHTMLString("""
             <!DOCTYPE html><html><head>
-            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=6">
             <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
-            <style>html, body { margin: 0; height: 100%; font-family: -apple-system, sans-serif } svg { display: block }</style>
+            <style>html, body { margin: 0; height: 100%; font-family: -apple-system, sans-serif } svg { display: block; \(size) }</style>
             </head><body>\(markup)</body></html>
             """, baseURL: nil)
         return view
@@ -309,7 +333,7 @@ private struct QuizCard: View {
                 Text(letter)
                     .font(.subheadline.bold())
                     .frame(width: 28, height: 28)
-                    .foregroundStyle(isChosen ? Color.white : .primary)
+                    .foregroundStyle(isChosen ? Color.onAccent : .primary)
                     .background(isChosen ? AnyShapeStyle(colour) : AnyShapeStyle(.quaternary), in: .circle)
                 RichTextView(quiz.options[index]).multilineTextAlignment(.leading)
                 Spacer(minLength: 0)

@@ -188,7 +188,7 @@ private struct FlashcardsCard: View {
                             Text(progress.level, format: .number).font(.title2.bold())
                         }
                         .frame(width: 56, height: 56)
-                        .foregroundStyle(.white)
+                        .foregroundStyle(Color.onAccent)
                         .background(Color.accentColor, in: .rect(cornerRadius: 16))
                         VStack(alignment: .leading, spacing: 3) {
                             HStack {
@@ -209,7 +209,7 @@ private struct FlashcardsCard: View {
             HStack(spacing: 10) {
                 GameTile(
                     title: L(progress.played[next.key] == nil ? "learn_tile_next_game" : "learn_tile_play_again"),
-                    detail: L(next.titleKey)
+                    detail: label(next.titleKey)
                 ) { play(.category(next)) }
                 Button { shuffle() } label: {
                     VStack(spacing: 4) {
