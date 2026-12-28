@@ -67,6 +67,7 @@ private struct ChatView: View {
             .background(Color(platform: .systemGroupedBackground))
         }
         .labelStyle(.iconOnly)
+        .onAppear { chat.openIfRestored() }
         #if os(macOS)
         .buttonStyle(.borderless)
         #endif
@@ -211,17 +212,13 @@ private struct ChatInput: View {
             Text(L("ai_beta_badge")).badge(isStrong: true)
             Spacer(minLength: 0)
             if let (left, limit) = chat.messagesLeft {
-                Text(L("ai_limit_reset_badge", midnight)).badge()
+                Text(L("ai_limit_reset_badge", ChatStore.midnight)).badge()
                 Text(verbatim: "\(left)/\(limit)").badge().accessibilityIdentifier("chat-allowance")
             } else {
                 Text(L("ai_limit_unlimited")).badge()
             }
         }
         .padding(.trailing, 4)
-    }
-
-    private var midnight: String {
-        Calendar.current.startOfDay(for: .now).formatted(date: .omitted, time: .shortened)
     }
 
     private func send() {

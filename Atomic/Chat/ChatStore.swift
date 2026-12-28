@@ -54,6 +54,7 @@ final class ChatStore {
     @ObservationIgnored private let entitlements: Entitlements
     @ObservationIgnored private let player: Player
     @ObservationIgnored private let assistant: Assistant
+    @ObservationIgnored private var hasOpened = false
     @ObservationIgnored private var hasReadHistory = false
     @ObservationIgnored private var answered = Date.distantPast
 
@@ -61,6 +62,9 @@ final class ChatStore {
 
     /// Conversations are kept with PRO, as on Android.
     var keepsHistory: Bool { entitlements.hasPro }
+
+    /// When the messages come back, as the clock writes it here.
+    static var midnight: String { Calendar.current.startOfDay(for: .now).formatted(date: .omitted, time: .shortened) }
 
     /// What is left today of how many, or nil for no limit.
     var messagesLeft: (left: Int, limit: Int)? {
@@ -81,6 +85,7 @@ final class ChatStore {
     /// - Parameter question: asked at once, for a question that a screen suggests.
     func open(from place: ChatPlace = ChatPlace(), asking question: String? = nil) {
         isShown = true
+        hasOpened = true
         Task {
             await readHistory()
             if messages.isEmpty { await greet() }
@@ -89,6 +94,11 @@ final class ChatStore {
                let fitting = try? await assistant.open(screen: place.screen, element: place.element) { suggestions = fitting }
             if let question { await send(question) }
         }
+    }
+
+    /// iPadOS shows the column again after a restart, without anybody having opened it here.
+    func openIfRestored() {
+        if !hasOpened { open() }
     }
 
     /// Makes way for a screen that is opened from the chat.
@@ -114,13 +124,14 @@ final class ChatStore {
     func send(_ text: String) async {
         let question = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !question.isEmpty, !isAnswering else { return }
-        if messages.last?.isAsking == true { session.messages[messages.count - 1].pick = question }
+        let asking = messages.last?.isAsking == true ? messages.count - 1 : nil
         session.messages.append(ChatMessage(question, isFromUser: true))
         let tier = entitlements.tier
         guard allowance.left(tier) != 0 else {
             refuse()
             return
         }
+        if let asking { session.messages[asking].pick = question }
         isAnswering = true
         defer { isAnswering = false }
         do {
@@ -155,9 +166,8 @@ final class ChatStore {
     }
 
     private func refuse() {
-        let midnight = Calendar.current.startOfDay(for: .now.addingTimeInterval(26 * 3600))
         let text = L("ai_rate_limit_reached", messagesLeft?.limit ?? 0) + "\n"
-            + L("ai_rate_limit_resets", midnight.formatted(date: .omitted, time: .shortened))
+            + L("ai_rate_limit_resets", Self.midnight)
         session.messages.append(
             ChatMessage(text, isFromUser: false, actions: [ChatAction(label: L("get_pro"), target: "ProPage")])
         )

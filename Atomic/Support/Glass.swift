@@ -56,6 +56,7 @@ extension View {
     }
 
     /// Buttons over the screen's lower trailing corner. What scrolls can be scrolled clear of them.
+    /// - Parameter isInRow: true where the content is all on screen, so that they have to keep below it.
     func floatingButtons<Buttons: View>(
         clearance: CGFloat = 72, isInRow: Bool = false, @ViewBuilder _ buttons: @escaping () -> Buttons
     ) -> some View {
@@ -63,7 +64,11 @@ extension View {
             ? AnyLayout(HStackLayout(spacing: 12)) : AnyLayout(VStackLayout(alignment: .trailing, spacing: 12))
         return contentMargins(.bottom, clearance, for: .scrollContent)
             .overlay(alignment: .bottomTrailing) {
-                GlassGroup { layout { buttons() } }.padding(16)
+                GlassGroup { layout { buttons() } }
+                    .padding(.horizontal, isInRow ? 24 : 16)
+                    .padding(.bottom, isInRow ? 8 : 16)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing)
+                    .ignoresSafeArea(.container, edges: isInRow ? .bottom : [])
             }
     }
 

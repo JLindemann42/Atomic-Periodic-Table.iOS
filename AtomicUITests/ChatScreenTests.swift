@@ -9,31 +9,52 @@ final class ChatScreenTests: ScreenTestCase {
         expect("chemistry buddy")
     }
 
-    func testAnswers() {
+    func testElementAnswer() {
         launch(settings: ["debug_tier": "pro+"])
         openChat()
         keepScreenshot("chat-greeting")
         ask("Tell me about gold")
         expect("Transition Metals")
         keepScreenshot("chat-element")
-        // From its question down, so the picture may be below.
-        for (name, question) in Self.pictures {
+        tap(app.buttons.matching(identifier: "chat-tile").firstMatch)
+        expect("Overview")
+    }
+
+    func testDrawings() {
+        keepPictures([
+            ("shells", "electron shells of carbon"), ("crystal", "What is the crystal structure of iron?"),
+            ("hazard", "is sodium flammable?"), ("emission", "What is the emission spectrum of hydrogen?"),
+        ])
+    }
+
+    func testCharts() {
+        keepPictures([
+            ("poisson", "What is the Poisson's ratio of iron?"), ("ionization", "ionization energies of sodium"),
+            ("isotopes", "How many isotopes does carbon have?"),
+        ])
+    }
+
+    func testWideCharts() {
+        keepPictures([
+            ("abundance", "How abundant is iron?"), ("trend", "how does melting point change down group 1"),
+            ("heat-map", "How does electronegativity vary across the periodic table?"),
+        ])
+    }
+
+    private func keepPictures(_ questions: [(name: String, question: String)]) {
+        launch(settings: ["debug_tier": "pro+"])
+        openChat()
+        for (name, question) in questions {
+            tap(app.buttons["New chat"].firstMatch)
+            expect("chemistry buddy")
             ask(question)
-            let card = app.descendants(matching: .any).matching(identifier: "chat-card").element(boundBy: 0)
+            let card = app.descendants(matching: .any).matching(identifier: "chat-card").firstMatch
             XCTAssertTrue(card.waitForExistence(timeout: 20), question)
-            Thread.sleep(forTimeInterval: 2)
+            app.swipeUp(velocity: .slow)
+            Thread.sleep(forTimeInterval: 1)
             keepScreenshot("chat-\(name)")
         }
     }
-
-    private static let pictures = [
-        "shells": "electron shells of carbon", "crystal": "What is the crystal structure of iron?",
-        "hazard": "is sodium flammable?", "poisson": "What is the Poisson's ratio of iron?",
-        "ionization": "ionization energies of sodium", "isotopes": "How many isotopes does carbon have?",
-        "abundance": "How abundant is iron?", "trend": "how does melting point change down group 1",
-        "heat-map": "How does electronegativity vary across the periodic table?",
-        "emission": "What is the emission spectrum of hydrogen?",
-    ]
 
     func testQuiz() {
         launch(settings: ["debug_tier": "pro+"])
@@ -71,7 +92,7 @@ final class ChatScreenTests: ScreenTestCase {
     }
 
     func testHistoryAndActions() {
-        launch(settings: ["debug_tier": "pro"])
+        launch(settings: ["debug_tier": "pro+"])
         tap(app.buttons["ask-atomic"].firstMatch)
         tap(app.buttons["New chat"].firstMatch)
         expect("chemistry buddy")
