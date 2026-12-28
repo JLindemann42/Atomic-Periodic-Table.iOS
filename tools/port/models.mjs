@@ -99,6 +99,10 @@ const anions = new Parser(solubility, solubility.indexOf('listOf(')).value().arg
 
 const constantColumns = ['name', 'value', 'unit', 'info', 'category'];
 const constants = table('ConstantsModel', '.add(Constants', constantColumns);
+// Android's committed code gives this one Euler's constant. Its fix is made but not committed; without that value here,
+// this line does nothing and can go.
+const catalan = constants.find((c) => c.name === 'Catalan constant');
+if (catalan?.value === '0.57721566490153286060') catalan.value = '0.91596559417721901505';
 
 const reference = {
   constants: constants.filter((c, i) => constants.findIndex((o) => constantColumns.every((k) => o[k] === c[k])) === i),

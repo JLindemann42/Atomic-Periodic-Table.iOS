@@ -46,8 +46,9 @@ final class MainScreenTests: ScreenTestCase {
         tap(app.buttons["Account"])
         expect("not in the iOS app yet")
         goBack()
+        XCTAssertFalse(app.tabBars.buttons.element(boundBy: Tab.pro.rawValue).isSelected)
         tap(app.buttons["brand"])
-        expect("PRO cannot be bought")
+        XCTAssertTrue(app.tabBars.buttons.element(boundBy: Tab.pro.rawValue).isSelected)
     }
 
     func testSearchAndElementPage() {
@@ -65,7 +66,7 @@ final class MainScreenTests: ScreenTestCase {
             app.swipeUp()
         }
         tap(app.buttons["Isotopes"].firstMatch)
-        expect("Fe-56")
+        expect("Fe-45")
         keepScreenshot("element-isotopes")
         closePanel()
 

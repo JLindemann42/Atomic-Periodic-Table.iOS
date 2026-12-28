@@ -12,12 +12,12 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  # Two simulators side by side, because opening everything on one takes twice as long.
+  # Three simulators side by side, because opening everything on one takes three times as long.
   simulator:
     strategy:
       fail-fast: false
       matrix:
-        tests: [MainScreenTests, ReferenceScreenTests]
+        tests: [MainScreenTests, TableScreenTests, PanelAndToolTests]
     runs-on: macos-26
     timeout-minutes: 30
     steps:

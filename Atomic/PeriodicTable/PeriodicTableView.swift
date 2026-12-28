@@ -48,7 +48,9 @@ private struct DisplayModePanel: View {
                 if isLocked { model.tab = .pro } else { modeID = mode.id }
                 dismiss()
             } label: {
-                LabeledContent(label(mode.labelKey)) {
+                HStack {
+                    Text(label(mode.labelKey))
+                    Spacer()
                     if isLocked {
                         Image(systemName: "lock.fill").accessibilityLabel(L("get_pro_short"))
                     } else if mode == chosen {

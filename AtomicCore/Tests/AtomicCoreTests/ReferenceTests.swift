@@ -15,6 +15,11 @@ final class ReferenceTests: XCTestCase {
         XCTAssertEqual(reference.alloys.count, 15)
     }
 
+    func testCatalanIsNotEuler() throws {
+        let catalan = try XCTUnwrap(reference.constants.first { $0.name == "Catalan constant" })
+        XCTAssertTrue(catalan.value.hasPrefix("0.9159655941"), catalan.value)
+    }
+
     func testElementsExist() throws {
         let table = try SharedData.english.get()
         for electrode in reference.series {

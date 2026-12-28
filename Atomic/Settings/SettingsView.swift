@@ -49,7 +49,11 @@ struct SettingsView: View {
                     LabeledContent {
                         Text(Int64(cacheSize).formatted(.byteCount(style: .file)))
                     } label: {
-                        Label(label("clear_cache_title"), systemImage: "trash")
+                        Label {
+                            Text(label("clear_cache_title"))
+                        } icon: {
+                            Image(systemName: "trash").foregroundStyle(Color.accentColor)
+                        }
                     }
                 }
                 .foregroundStyle(.primary)
@@ -82,7 +86,8 @@ struct SettingsView: View {
                 Text(L(textKey)).font(.caption).foregroundStyle(.secondary)
             }
         } icon: {
-            Image(systemName: icon)
+            // Said outright, because buttons and links would colour it like their text.
+            Image(systemName: icon).foregroundStyle(Color.accentColor)
         }
     }
 

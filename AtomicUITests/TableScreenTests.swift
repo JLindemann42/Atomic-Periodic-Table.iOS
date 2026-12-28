@@ -1,0 +1,48 @@
+import XCTest
+
+/// The tables, their search and their order.
+@MainActor
+final class TableScreenTests: ScreenTestCase {
+    func testTables() {
+        launch(settings: ["debug_tier": "pro"])
+        openTab(.tables)
+        expect("Isotopes")
+        keepScreenshot("tables")
+        let tables = [
+            ("isotopes_title", "Hydrogen"), ("table_ph", "Bromothymol Blue"), ("table_electrochemical", "Lithium"),
+            ("table_equations", "Density"), ("table_ionization", "Hydrogen"), ("table_solubility", "SO₄²⁻"),
+            ("table_poisson", "Andesite"), ("constants_tite", "Pi (π)"), ("table_geology", "Plagioclase"),
+            ("table_alloy", "Stainless steel"),
+        ]
+        for (key, content) in tables {
+            openEntry(key)
+            expect(content)
+            keepScreenshot("table-\(key)")
+            goBack()
+        }
+    }
+
+    func testSearchInATable() {
+        launch()
+        openTab(.tables)
+        openEntry("table_equations")
+        tap(app.navigationBars.buttons.matching(NSPredicate(format: "label CONTAINS 'earch'")).firstMatch)
+        let field = app.searchFields.firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 10))
+        field.typeText("Density")
+        expect("Density")
+        keepScreenshot("table-search")
+    }
+
+    func testOrderAndLockedTable() {
+        launch()
+        openTab(.tables)
+        tap(app.buttons["Change Order"])
+        keepScreenshot("tables-order")
+        app.buttons["Change Order"].tap()
+        openEntry("table_poisson")
+        expect("PRO cannot be bought")
+        goBack()
+        XCTAssertTrue(app.buttons["Poisson's ratio"].firstMatch.exists || element(containing: "Poisson").exists)
+    }
+}
