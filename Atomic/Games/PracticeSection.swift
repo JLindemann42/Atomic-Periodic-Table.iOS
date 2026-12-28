@@ -45,10 +45,35 @@ struct PracticeSection: View {
     @Environment(Entitlements.self) private var entitlements
     @Environment(GameLauncher.self) private var games
     @Environment(AppModel.self) private var model
+    @Environment(\.pageWidth) private var width
     @AppStorage(SettingsKey.announcedBonus) private var announcedBonus = 0
     @State private var newBonus: Int?
 
     var body: some View {
+        if width.hasTwoParts {
+            // How the user is doing stays beside the games.
+            HStack(alignment: .top, spacing: 20) {
+                VStack(alignment: .leading, spacing: 16) {
+                    status
+                    nextGame
+                    if !entitlements.hasProPlus { proPlusCard }
+                }
+                .frame(width: min(width.points * 0.42, 400))
+                VStack(alignment: .leading, spacing: 16) {
+                    gamesHeading
+                    boxes
+                }
+            }
+        } else {
+            status
+            gamesHeading
+            nextGame
+            boxes
+            if !entitlements.hasProPlus { proPlusCard }
+        }
+    }
+
+    private var status: some View {
         // Every second, for the time left until there are more lives.
         TimelineView(.periodic(from: .now, by: 1)) { time in
             VStack(alignment: .leading, spacing: 16) {
@@ -66,19 +91,19 @@ struct PracticeSection: View {
             }
             .onChange(of: time.date) { player.update { $0.refillLives(entitlements.tier) } }
         }
-        gamesHeading
-        nextGame
+    }
+
+    private var boxes: some View {
         ForEach(GameCatalog.boxes) { box in
             LevelBoxCard(box: box, play: play)
             if let exam = GameCatalog.exam(after: box) { ExamCard(exam: exam) { play(.exam(exam), needsProPlus: true) } }
         }
-        if !entitlements.hasProPlus { proPlusCard }
     }
 
     private var canPlay: Bool { player.progress.canPlay(entitlements.tier) }
 
     private func play(_ kind: GameSession.Kind, needsProPlus: Bool) {
-        if needsProPlus && !entitlements.hasProPlus { model.tab = .pro } else if canPlay { games.kind = kind }
+        if needsProPlus && !entitlements.hasProPlus { model.showPro() } else if canPlay { games.kind = kind }
     }
 
     private func outOfLives(at now: Date) -> String {
@@ -136,7 +161,7 @@ struct PracticeSection: View {
         VStack(alignment: .leading, spacing: 10) {
             Text(L("unlock_all_flashcards")).font(.title3.bold())
             Text(L("upgrade_pro_plus_description")).font(.subheadline)
-            Button(L("upgrade_to_pro_plus")) { model.tab = .pro }
+            Button(L("upgrade_to_pro_plus")) { model.showPro() }
                 .buttonStyle(.borderedProminent)
                 .buttonBorderShape(.capsule)
                 .frame(maxWidth: .infinity, alignment: .trailing)

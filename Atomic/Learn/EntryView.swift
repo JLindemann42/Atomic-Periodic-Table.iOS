@@ -1,4 +1,5 @@
 import AtomicCore
+import ImageIO
 import SwiftUI
 
 /// Where the reader is on the page. Apart from the page, so that scrolling redraws only what shows it.
@@ -48,10 +49,13 @@ private struct EntryPage: View {
     @Environment(\.dismiss) private var dismiss
     @State private var place = ReadingPlace()
     @State private var isShowingContents = false
+    @Environment(\.pageWidth) private var width
 
     private static let page = "page"
 
     private var hasContents: Bool { entry.isGuide && entry.sections.count > 1 }
+
+    private var hasContentsBeside: Bool { hasContents && width.hasSide }
 
     var body: some View {
         ScrollViewReader { scroll in
@@ -88,6 +92,14 @@ private struct EntryPage: View {
             }
             .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { place.visible = $0 }
             .topBar { ReadingBar(place: place) }
+            .safeAreaInset(edge: .leading, spacing: 0) {
+                if hasContentsBeside {
+                    ContentsColumn(entry: entry, place: place) { index in
+                        withAnimation { scroll.scrollTo(index, anchor: .top) }
+                    }
+                }
+            }
+            .background(Color(platform: .systemBackground))
             .task { await open(scroll) }
             .sheet(isPresented: $isShowingContents) {
                 ContentsPanel(entry: entry, current: place.section) { index in
@@ -106,7 +118,7 @@ private struct EntryPage: View {
         .navigationTitle(entry.topic.map { L("learn_reader_title", $0, entry.kindTitle) } ?? entry.kindTitle)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            if hasContents {
+            if hasContents && !hasContentsBeside {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button { isShowingContents = true } label: { Label(L("learn_contents"), image: "ic_toc") }
                 }
@@ -180,20 +192,62 @@ private struct ContentsPanel: View {
                 dismiss()
                 choose(index)
             } label: {
-                HStack(spacing: 12) {
-                    Text(index + 1, format: .number)
-                        .font(.subheadline.bold())
-                        .frame(width: 30, height: 30)
-                        .foregroundStyle(isCurrent ? Color.onAccent : .primary)
-                        .background(isCurrent ? AnyShapeStyle(Color.accentColor) : AnyShapeStyle(.quaternary), in: .circle)
-                    Text(entry.sections[index].title)
-                        .fontWeight(isCurrent ? .bold : .regular)
-                        .foregroundStyle(isCurrent ? Color.accentColor : .primary)
-                }
+                ContentsRow(number: index + 1, title: entry.sections[index].title, isCurrent: isCurrent)
             }
             .accessibilityAddTraits(isCurrent ? .isSelected : [])
         }
         .panel(title: L("learn_contents"))
+    }
+}
+
+/// The same beside the page, where there is room for it.
+private struct ContentsColumn: View {
+    let entry: LearnEntry
+    let place: ReadingPlace
+    let choose: (Int) -> Void
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(L("learn_contents")).font(.headline).padding(.bottom, 6).accessibilityAddTraits(.isHeader)
+                ForEach(entry.sections.indices, id: \.self) { index in
+                    let isCurrent = index == place.section
+                    Button { choose(index) } label: {
+                        ContentsRow(number: index + 1, title: entry.sections[index].title, isCurrent: isCurrent)
+                            .font(.subheadline)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .padding(8)
+                            .background(isCurrent ? Color.accentColor.opacity(0.12) : .clear, in: .rect(cornerRadius: 12))
+                            .contentShape(.rect)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityAddTraits(isCurrent ? .isSelected : [])
+                }
+            }
+            .padding(16)
+        }
+        .frame(width: 280)
+        .background(Color(platform: .systemGroupedBackground).ignoresSafeArea())
+    }
+}
+
+private struct ContentsRow: View {
+    let number: Int
+    let title: String
+    let isCurrent: Bool
+
+    var body: some View {
+        HStack(spacing: 12) {
+            Text(number, format: .number)
+                .font(.subheadline.bold())
+                .frame(width: 30, height: 30)
+                .foregroundStyle(isCurrent ? Color.onAccent : .primary)
+                .background(isCurrent ? AnyShapeStyle(Color.accentColor) : AnyShapeStyle(.quaternary), in: .circle)
+            Text(title)
+                .fontWeight(isCurrent ? .bold : .regular)
+                .foregroundStyle(isCurrent ? Color.accentColor : .primary)
+                .multilineTextAlignment(.leading)
+        }
     }
 }
 
@@ -220,15 +274,15 @@ private struct EntryHeader: View {
 private struct EntryHero: View {
     let url: URL
     let isCover: Bool
-    @State private var picture: UIImage?
+    @State private var picture: CGImage?
     @State private var hasFailed = false
 
     var body: some View {
         if !hasFailed {
             Color.clear
-                .aspectRatio(picture.map { $0.size.width / $0.size.height } ?? 16 / 9, contentMode: .fit)
+                .aspectRatio(picture.map { CGFloat($0.width) / CGFloat($0.height) } ?? 16 / 9, contentMode: .fit)
                 .overlay {
-                    if let picture { Image(uiImage: picture).resizable().transition(.opacity) } else { ProgressView() }
+                    if let picture { Image(decorative: picture, scale: 1).resizable().transition(.opacity) } else { ProgressView() }
                 }
                 .clipShape(.rect(cornerRadius: 14))
                 .accessibilityHidden(true)
@@ -242,10 +296,16 @@ private struct EntryHero: View {
         }
     }
 
-    private nonisolated static func load(_ url: URL, isCover: Bool) async -> UIImage? {
-        guard let (data, _) = try? await URLSession.shared.data(from: url), let image = UIImage(data: data) else { return nil }
-        guard isCover, let whole = image.cgImage else { return image }
-        return panel(of: whole).map { UIImage(cgImage: $0) } ?? image
+    private nonisolated static func load(_ url: URL, isCover: Bool) async -> CGImage? {
+        // A thumbnail, because those are turned the way the photo was taken.
+        let options = [
+            kCGImageSourceCreateThumbnailFromImageAlways: true, kCGImageSourceCreateThumbnailWithTransform: true,
+            kCGImageSourceThumbnailMaxPixelSize: 1600,
+        ] as [CFString: Any] as CFDictionary
+        guard let (data, _) = try? await URLSession.shared.data(from: url),
+              let source = CGImageSourceCreateWithData(data as CFData, nil),
+              let image = CGImageSourceCreateThumbnailAtIndex(source, 0, options) else { return nil }
+        return isCover ? panel(of: image) ?? image : image
     }
 
     /// The illustration on a cover. Finding it takes the picture's pixels.

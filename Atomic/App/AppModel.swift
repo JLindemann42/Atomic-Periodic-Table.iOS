@@ -13,6 +13,18 @@ final class AppModel {
 
     private(set) var state = State.loading
     var tab = MainTab.home
+    #if os(macOS)
+    var place = MacPlace.home
+    /// A screen that a menu asks for, until the window has opened it.
+    var request: Route?
+    #endif
+
+    func showPro() {
+        tab = .pro
+        #if os(macOS)
+        place = .pro
+        #endif
+    }
 
     func load() async {
         if case .ready = state { return }

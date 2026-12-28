@@ -1,3 +1,4 @@
+#if os(iOS)
 import XCTest
 
 /// The tables, their search and their order.
@@ -62,3 +63,4 @@ final class TableScreenTests: ScreenTestCase {
         XCTAssertTrue(app.buttons["Poisson's ratio"].firstMatch.exists || element(containing: "Poisson").exists)
     }
 }
+#endif

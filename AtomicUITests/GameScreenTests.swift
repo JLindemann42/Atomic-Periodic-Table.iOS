@@ -1,3 +1,4 @@
+#if os(iOS)
 import XCTest
 
 /// The flashcards, and the introduction.
@@ -74,3 +75,4 @@ final class GameScreenTests: ScreenTestCase {
         keepScreenshot("introduction-4")
     }
 }
+#endif

@@ -117,6 +117,7 @@ private struct DrawingView: View {
     let drawing: SVGDrawing
     let caption: String?
     @State private var isEnlarged = false
+    @Environment(\.pageWidth) private var width
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
@@ -139,36 +140,48 @@ private struct DrawingView: View {
     /// The drawing over the whole screen, twice the width of a phone and to be moved and pinched. Its own text is
     /// too small to read between the lines of the page.
     private var enlarged: some View {
-        NavigationStack {
-            SVGView(markup: drawing.markup, zoom: 2)
+        SheetPage {
+        } title: {
+        } trailing: {
+            Button(L("ok")) { isEnlarged = false }.keyboardShortcut(.defaultAction)
+        } content: {
+            SVGView(markup: drawing.markup, zoom: width.hasTwoParts ? 1 : 2, isMovable: true)
                 .background(.white)
                 .ignoresSafeArea(edges: .bottom)
-                .toolbar {
-                    ToolbarItem(placement: .topBarTrailing) { Button(L("ok")) { isEnlarged = false } }
-                }
         }
         .preferredColorScheme(.light)
     }
 }
 
 /// Draws SVG with WebKit. The markup has been through `SVGDrawing`, and nothing in the page may run or load.
-private struct SVGView: UIViewRepresentable {
+private struct SVGView {
     let markup: String
-    /// How many times the view's width the drawing is. Above one it can be moved and pinched.
+    /// How many times the view's width the drawing is.
     var zoom = 1
+    /// True for a drawing on a page of its own, which can be moved and pinched. Otherwise the page around it scrolls.
+    var isMovable = false
 
-    func makeUIView(context: Context) -> WKWebView {
+    @MainActor private func makeView() -> WKWebView {
         let configuration = WKWebViewConfiguration()
         configuration.defaultWebpagePreferences.allowsContentJavaScript = false
+        #if os(macOS)
+        let view = StillWebView(frame: .zero, configuration: configuration)
+        view.isMovable = isMovable
+        view.allowsMagnification = isMovable
+        view.setValue(false, forKey: "drawsBackground")
+        #else
         let view = WKWebView(frame: .zero, configuration: configuration)
         view.isOpaque = false
         view.backgroundColor = .clear
         view.scrollView.backgroundColor = .clear
-        view.scrollView.isScrollEnabled = zoom > 1
+        view.scrollView.isScrollEnabled = isMovable
         view.scrollView.contentInsetAdjustmentBehavior = .never
-        view.isUserInteractionEnabled = zoom > 1
+        view.isUserInteractionEnabled = isMovable
+        #endif
         // Otherwise the drawing fills its view, whose shape is the drawing's.
-        let size = zoom > 1 ? "width: \(zoom * 100)vw !important; height: auto !important; margin-top: 12vh" : ""
+        let size = !isMovable ? ""
+            : zoom > 1 ? "width: \(zoom * 100)vw !important; height: auto !important; margin-top: 12vh"
+            : "width: 100vw !important; height: 100vh !important"
         view.loadHTMLString("""
             <!DOCTYPE html><html><head>
             <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=6">
@@ -178,9 +191,26 @@ private struct SVGView: UIViewRepresentable {
             """, baseURL: nil)
         return view
     }
+}
 
+#if os(macOS)
+/// Lets clicks and scrolling through to the page it is on, unless it is to be moved itself.
+private final class StillWebView: WKWebView {
+    var isMovable = false
+
+    override func hitTest(_ point: NSPoint) -> NSView? { isMovable ? super.hitTest(point) : nil }
+}
+
+extension SVGView: NSViewRepresentable {
+    func makeNSView(context: Context) -> WKWebView { makeView() }
+    func updateNSView(_ view: WKWebView, context: Context) {}
+}
+#else
+extension SVGView: UIViewRepresentable {
+    func makeUIView(context: Context) -> WKWebView { makeView() }
     func updateUIView(_ view: WKWebView, context: Context) {}
 }
+#endif
 
 private struct TableBlock: View {
     let rows: [[RichText]]
@@ -202,7 +232,7 @@ private struct TableBlock: View {
             }
             .padding(14)
         }
-        .background(Color(uiColor: .secondarySystemBackground), in: .rect(cornerRadius: 14))
+        .background(Color(platform: .secondarySystemBackground), in: .rect(cornerRadius: 14))
     }
 }
 
@@ -232,7 +262,7 @@ private struct OrbitalsView: View {
                 }
             }
         }
-        .learnCard(Color(uiColor: .secondarySystemBackground))
+        .learnCard(Color(platform: .secondarySystemBackground))
         .accessibilityElement(children: .combine)
     }
 
@@ -284,7 +314,7 @@ private struct CheckCard: View {
                     .buttonBorderShape(.capsule)
                 }
             }
-            .learnCard(Color(uiColor: .secondarySystemBackground))
+            .learnCard(Color(platform: .secondarySystemBackground))
         }
     }
 }
@@ -316,7 +346,7 @@ private struct QuizCard: View {
                     .disabled(chosen == nil || isChecked)
             }
         }
-        .learnCard(Color(uiColor: .secondarySystemBackground))
+        .learnCard(Color(platform: .secondarySystemBackground))
     }
 
     private func option(_ index: Int) -> some View {

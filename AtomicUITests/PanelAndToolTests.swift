@@ -1,3 +1,4 @@
+#if os(iOS)
 import XCTest
 
 /// What slides up over the tables, and the tools.
@@ -69,3 +70,4 @@ final class PanelAndToolTests: ScreenTestCase {
         field.typeText(text)
     }
 }
+#endif

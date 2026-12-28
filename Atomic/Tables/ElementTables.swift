@@ -14,16 +14,13 @@ private struct ElementList<Detail: View>: View {
 
     var body: some View {
         let found = elements.filter { matches(query, $0.name, $0.symbol, "\($0.number)") }
-        List(found) { element in
-            Button { shown = panel(element) } label: {
-                HStack(spacing: 12) {
-                    SymbolBadge(element: element)
-                    detail(element)
-                }
-                .contentShape(.rect)
+        RowList(found, id: \.key) { element in
+            hasPanel(element) ? .action { shown = panel(element) } : .none
+        } row: { element in
+            HStack(spacing: 12) {
+                SymbolBadge(element: element)
+                detail(element)
             }
-            .buttonStyle(.plain)
-            .disabled(!hasPanel(element))
         }
         .emptySearch(found.isEmpty)
         .tableSearch(text: $query, prompt: prompt)
@@ -40,7 +37,7 @@ struct IsotopeTableView: View {
                 elements: order.sorted(table.elements), panel: { .isotopes($0) }, hasPanel: { !$0.isotopes.isEmpty },
                 prompt: L("iso_search_hint")
             ) { element in
-                LabeledContent(element.name, value: "\(element.number)")
+                TableRow(title: element.name, value: "\(element.number)")
             }
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
@@ -64,12 +61,7 @@ struct IonizationTableView: View {
                 elements: table.elements, panel: { .ionization($0) }, hasPanel: { !$0.ionizationEnergies.isEmpty },
                 prompt: L("search")
             ) { element in
-                LabeledContent {
-                    Text(L("view_all"))
-                } label: {
-                    Text(element.name)
-                    Text(element.ionizationEnergies.first ?? "---")
-                }
+                TableRow(title: element.name, subtitle: element.ionizationEnergies.first ?? "---", value: L("view_all"))
             }
         }
     }
@@ -102,15 +94,12 @@ struct ElectrochemicalTableView: View {
             let rows = Reference.shared.series.filter {
                 matches(query, $0.symbol, $0.element, table.element(key: $0.element)?.name ?? "")
             }
-            List(rows, id: \.self) { electrode in
-                NavigationLink(value: Route.element(electrode.element)) {
-                    LabeledContent {
-                        Text(verbatim: "\(electrode.voltage > 0 ? "+" : "")\(electrode.voltage) V").monospacedDigit()
-                    } label: {
-                        Text(electrode.symbol + ElementFormat.superscripted("^\(electrode.charge)")).font(.headline)
-                        Text(table.element(key: electrode.element)?.name ?? electrode.element)
-                    }
-                }
+            RowList(rows, id: \.self) { .route(.element($0.element)) } row: { electrode in
+                TableRow(
+                    title: electrode.symbol + ElementFormat.superscripted("^\(electrode.charge)"),
+                    subtitle: table.element(key: electrode.element)?.name ?? electrode.element,
+                    value: "\(electrode.voltage > 0 ? "+" : "")\(electrode.voltage) V"
+                )
             }
             .emptySearch(rows.isEmpty)
             .tableSearch(text: $query, prompt: L("electrochemical_series_search"))

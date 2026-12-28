@@ -95,6 +95,8 @@ struct ChipBar<Chips: View, Accessory: View>: View {
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 4, content: chips).padding(.leading, 6).padding(.trailing, Self.fade)
             }
+            // A page of text keeps its margins to itself.
+            .contentMargins(.horizontal, 0, for: .scrollContent)
             .mask {
                 // The chips fade out at the end, which says that there are more.
                 HStack(spacing: 0) {
@@ -164,17 +166,28 @@ extension View {
 private struct TableSearch: ViewModifier {
     @Binding var text: String
     let prompt: String
+    @Environment(\.pageWidth) private var width
     @State private var isSearching = false
 
     func body(content: Content) -> some View {
+        #if os(macOS)
+        content.searchable(text: $text, prompt: prompt).autocorrectionDisabled()
+        #else
+        // A wide bar has room for the field itself.
         content
-            .searchable(text: $text, isPresented: $isSearching, placement: .navigationBarDrawer, prompt: prompt)
+            .searchable(
+                text: $text, isPresented: $isSearching, placement: width.hasTwoParts ? .automatic : .navigationBarDrawer,
+                prompt: prompt
+            )
             .autocorrectionDisabled()
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
-                    Button { isSearching = true } label: { Label(prompt, image: "ic_search") }
+                if !width.hasTwoParts {
+                    ToolbarItem(placement: .topBarTrailing) {
+                        Button { isSearching = true } label: { Label(prompt, image: "ic_search") }
+                    }
                 }
             }
+        #endif
     }
 }
 

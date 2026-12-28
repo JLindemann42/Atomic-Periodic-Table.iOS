@@ -40,7 +40,7 @@ struct ProView: View {
     ]
 
     var body: some View {
-        List {
+        GroupedList {
             Section {
                 Text(L("pro_title")).font(.largeTitle.bold()).listRowSeparator(.hidden)
                 Text(L("pro_descr"))

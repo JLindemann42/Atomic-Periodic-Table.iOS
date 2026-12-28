@@ -62,9 +62,8 @@ enum LearnTint: UInt32, CaseIterable {
     case mint = 0x7FE0C0, blue = 0x86B8F0, red = 0xEA9184, green = 0x74DC9C, violet = 0xA3A8EE, peach = 0xF4A58A
 
     var colour: Color {
-        Color(uiColor: UIColor { traits in
-            UIColor.secondarySystemGroupedBackground.resolvedColor(with: traits)
-                .mixed(with: UIColor(rgb: rawValue), share: self == .peach ? 0.38 : 0.32)
+        Color(platform: .onCard { card, _ in
+            card.mixed(with: PlatformColor(rgb: rawValue), share: self == .peach ? 0.38 : 0.32)
         })
     }
 
@@ -76,7 +75,7 @@ enum LearnTint: UInt32, CaseIterable {
 
 extension View {
     /// One of Learn's cards.
-    func learnCard(_ colour: Color = Color(uiColor: .secondarySystemGroupedBackground), padding: CGFloat = 16) -> some View {
+    func learnCard(_ colour: Color = Color(platform: .secondarySystemGroupedBackground), padding: CGFloat = 16) -> some View {
         self.padding(padding)
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(colour, in: .rect(cornerRadius: 20))

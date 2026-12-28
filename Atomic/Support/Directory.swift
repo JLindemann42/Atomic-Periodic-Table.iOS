@@ -27,7 +27,7 @@ protocol DirectoryItem: CaseIterable, Identifiable, Hashable, RawRepresentable<S
 }
 
 /// The user's order and how often each item has been opened, kept as text: "alloys,isotopes" and "isotopes=3,alloys=1".
-private enum DirectoryStore {
+enum DirectoryStore {
     static func orderKey<Item: DirectoryItem>(_: Item.Type) -> String { "\(Item.directory).order" }
     static func usesKey<Item: DirectoryItem>(_: Item.Type) -> String { "\(Item.directory).uses" }
 
@@ -35,6 +35,12 @@ private enum DirectoryStore {
     static func ordered<Item: DirectoryItem>(_ saved: String) -> [Item] {
         let known = saved.split(separator: ",").compactMap { Item(rawValue: String($0)) }
         return known + Item.allCases.filter { !known.contains($0) }
+    }
+
+    static func moved<Item: DirectoryItem>(_ items: [Item], _ from: IndexSet, _ to: Int) -> String {
+        var moved = items
+        moved.move(fromOffsets: from, toOffset: to)
+        return moved.map(\.rawValue).joined(separator: ",")
     }
 
     static func uses(_ saved: String) -> [String: Int] {
@@ -51,12 +57,14 @@ private enum DirectoryStore {
     }
 }
 
+#if os(iOS)
 /// A tab's list, as Android has it: chips for the most used, a button to change the order, and the items.
 struct DirectoryList<Item: DirectoryItem>: View {
     @Environment(Entitlements.self) private var entitlements
     @AppStorage private var order: String
     @AppStorage private var uses: String
     @State private var editMode = EditMode.inactive
+    @Environment(\.pageWidth) private var width
 
     init() {
         _order = AppStorage(wrappedValue: "", DirectoryStore.orderKey(Item.self))
@@ -77,14 +85,14 @@ struct DirectoryList<Item: DirectoryItem>: View {
     }
 
     var body: some View {
-        List {
-            ForEach(items) { row($0) }.onMove { from, to in
-                var moved = items
-                moved.move(fromOffsets: from, toOffset: to)
-                order = moved.map(\.rawValue).joined(separator: ",")
+        Group {
+            // Only a list can be put in another order.
+            if width.columns > 1, editMode != .active {
+                RowList(items, id: \.self) { .route($0.route) } row: { described($0) }
+            } else {
+                list
             }
         }
-        .environment(\.editMode, $editMode)
         // The chips are close above the list, which needs no more room there.
         .contentMargins(.top, 8, for: .scrollContent)
         // Before the bar, whose own scroll view would get the clearance too.
@@ -103,6 +111,16 @@ struct DirectoryList<Item: DirectoryItem>: View {
         }
     }
 
+    private var list: some View {
+        List {
+            ForEach(items) { item in
+                NavigationLink(value: item.route) { described(item) }
+            }
+            .onMove { from, to in order = DirectoryStore.moved(items, from, to) }
+        }
+        .environment(\.editMode, $editMode)
+    }
+
     private var editButton: some View {
         let isEditing = editMode == .active
         return Button {
@@ -119,27 +137,27 @@ struct DirectoryList<Item: DirectoryItem>: View {
         .padding(.trailing, 6)
     }
 
-    private func row(_ item: Item) -> some View {
-        NavigationLink(value: item.route) {
-            Label {
-                VStack(alignment: .leading, spacing: 2) {
-                    HStack {
-                        Text(label(item.entry.titleKey)).font(.headline)
-                        if item.isPro && !entitlements.hasPro {
-                            Label { Text(L("get_pro_short")) } icon: { Icon("ic_lock", size: 14, relativeTo: .caption) }
-                                .font(.caption)
-                                .foregroundStyle(.secondary)
-                        }
+    private func described(_ item: Item) -> some View {
+        Label {
+            VStack(alignment: .leading, spacing: 2) {
+                HStack {
+                    Text(label(item.entry.titleKey)).font(.headline)
+                    if item.isPro && !entitlements.hasPro {
+                        Label { Text(L("get_pro_short")) } icon: { Icon("ic_lock", size: 14, relativeTo: .caption) }
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
                     }
-                    Text(L(item.entry.textKey)).font(.subheadline).foregroundStyle(.secondary)
                 }
-            } icon: {
-                Icon(item.entry.icon).foregroundStyle(Color.accentColor)
+                Text(L(item.entry.textKey)).font(.subheadline).foregroundStyle(.secondary)
             }
+            .multilineTextAlignment(.leading)
+        } icon: {
+            Icon(item.entry.icon).foregroundStyle(Color.accentColor)
         }
         .accessibilityIdentifier(item.entry.titleKey)
     }
 }
+#endif
 
 /// Counts one use each time its item is opened, but not when somebody comes back to it from a screen above.
 private struct UseCounter<Item: DirectoryItem>: ViewModifier {

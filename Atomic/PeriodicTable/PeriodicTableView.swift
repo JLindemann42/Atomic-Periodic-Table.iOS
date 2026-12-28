@@ -9,6 +9,7 @@ struct PeriodicTableView: View {
     @AppStorage(SettingsKey.displayMode) private var modeID = TableDisplayMode.name.id
     @AppStorage(SettingsKey.temperatureUnit) private var temperature = TemperatureUnit.kelvin
     @State private var isChoosingMode = false
+    @Environment(\.pageWidth) private var width
 
     private var mode: TableDisplayMode {
         TableDisplayMode.all.first { $0.id == modeID && (!$0.isPro || entitlements.hasPro) } ?? .name
@@ -16,7 +17,7 @@ struct PeriodicTableView: View {
 
     var body: some View {
         ZoomableTable(table: table, mode: mode, temperature: temperature)
-            .floatingButtons(clearance: 144) {
+            .floatingButtons(clearance: width.hasTwoParts ? 0 : 144, isInRow: width.hasTwoParts) {
                 Button { isChoosingMode = true } label: {
                     Icon("ic_filter", size: 28)
                 }
@@ -45,7 +46,7 @@ private struct DisplayModePanel: View {
         List(TableDisplayMode.all) { mode in
             let isLocked = mode.isPro && !entitlements.hasPro
             Button {
-                if isLocked { model.tab = .pro } else { modeID = mode.id }
+                if isLocked { model.showPro() } else { modeID = mode.id }
                 dismiss()
             } label: {
                 HStack {
@@ -81,7 +82,7 @@ private struct DisplayModePanel: View {
     }
 }
 
-/// The 18 columns, scrolling both ways, with pinch to zoom.
+/// The 18 columns, scrolling both ways, with pinch to zoom. A wide window shows all of them at once.
 private struct ZoomableTable: View {
     let table: ElementTable
     let mode: TableDisplayMode
@@ -90,13 +91,32 @@ private struct ZoomableTable: View {
     private static let zoomRange: ClosedRange<CGFloat> = 0.4...2
     private static let baseTile: CGFloat = 76
     private static let header: CGFloat = 24
+    /// Smaller than this the names cannot be read, and the table scrolls sideways instead.
+    private static let smallestTile: CGFloat = 52
+    /// The gap above the transition metals, which has room for one element in full.
+    private static let gap = (column: 2, columns: 10, rows: 3)
 
     @State private var zoom: CGFloat = 1
     @GestureState private var pinch: CGFloat = 1
     @State private var origin = TableOrigin()
+    @State private var focus = TableFocus()
+    @State private var space = CGSize.zero
 
     private var tile: CGFloat {
-        Self.baseTile * min(max(zoom * pinch, Self.zoomRange.lowerBound), Self.zoomRange.upperBound)
+        (fittingTile ?? tallTile) * min(max(zoom * pinch, Self.zoomRange.lowerBound), Self.zoomRange.upperBound)
+    }
+
+    /// The size at which the whole table is on screen, unless most of the screen would be left empty.
+    private var fittingTile: CGFloat? {
+        let byWidth = (space.width - Self.header - 16) / CGFloat(PeriodicTableLayout.columns)
+        let byHeight = (space.height - Self.header - 8) / CGFloat(PeriodicTableLayout.rows)
+        guard byWidth >= Self.smallestTile, byWidth >= byHeight * 0.6 else { return nil }
+        return max(min(byWidth, byHeight), Self.smallestTile)
+    }
+
+    /// Where the table scrolls sideways, its rows use the height of a tall screen.
+    private var tallTile: CGFloat {
+        min(max((space.height - Self.header - 8) / CGFloat(PeriodicTableLayout.rows), Self.baseTile), 96)
     }
 
     var body: some View {
@@ -108,11 +128,18 @@ private struct ZoomableTable: View {
                             ElementTile(element: element, mode: mode, temperature: temperature, size: tile)
                         }
                         .buttonStyle(TileButtonStyle())
+                        .onHover { if $0 { focus.key = element.key } }
                         .offset(place(of: cell))
                     }
                 }
                 placeholder("57–71", at: PeriodicTableLayout.lanthanoidPlaceholder, .lanthanoid)
                 placeholder("89–103", at: PeriodicTableLayout.actinoidPlaceholder, .actinoid)
+                if fittingTile != nil {
+                    TableSpotlight(table: table, focus: focus, tile: tile)
+                        .padding(tile * 0.14)
+                        .frame(width: tile * CGFloat(Self.gap.columns), height: tile * CGFloat(Self.gap.rows))
+                        .offset(x: tile * CGFloat(Self.gap.column))
+                }
             }
             .frame(
                 width: tile * CGFloat(PeriodicTableLayout.columns), height: tile * CGFloat(PeriodicTableLayout.rows),
@@ -120,12 +147,15 @@ private struct ZoomableTable: View {
             )
             .onGeometryChange(for: CGPoint.self) { $0.frame(in: .global).origin } action: { origin.point = $0 }
             .padding(.trailing, 8)
+            .frame(minWidth: fittingTile == nil ? nil : space.width - Self.header)
         }
         .defaultScrollAnchor(.topLeading)
-        .background(Color(.systemGroupedBackground))
+        .background(Color(platform: .systemGroupedBackground))
         // The groups' numbers and the navigation bar lie on one sheet of blur, so neither brings its own.
         .withoutEdgeEffect([.top, .leading])
+        #if os(iOS)
         .toolbarBackground(.hidden, for: .navigationBar)
+        #endif
         .safeAreaInset(edge: .leading, spacing: 0) {
             NumberStrip(axis: .vertical, count: PeriodicTableLayout.periods, tile: tile, origin: origin)
                 .frame(width: Self.header)
@@ -137,6 +167,7 @@ private struct ZoomableTable: View {
                 .padding(.leading, Self.header)
                 .background { TableBarBackground(axis: .horizontal, origin: origin) }
         }
+        .onGeometryChange(for: CGSize.self) { $0.size } action: { space = $0 }
         // Hydrogen is at the left in every language.
         .environment(\.layoutDirection, .leftToRight)
         .simultaneousGesture(
@@ -161,6 +192,65 @@ private struct ZoomableTable: View {
             .frame(width: tile, height: tile)
             .offset(place(of: cell))
             .accessibilityHidden(true)
+    }
+}
+
+/// The element under the pointer, or the last one that was. An object, so that only the spotlight is redrawn.
+@MainActor @Observable
+private final class TableFocus {
+    var key: String?
+}
+
+/// One element in the table's gap: the one pointed at, or else the one that was opened last.
+private struct TableSpotlight: View {
+    let table: ElementTable
+    let focus: TableFocus
+    let tile: CGFloat
+    @AppStorage(SettingsKey.lastElement) private var last = "hydrogen"
+    @AppStorage(SettingsKey.favouriteBar) private var favourites = FavouriteField.standard
+    @AppStorage(SettingsKey.temperatureUnit) private var temperature = TemperatureUnit.kelvin
+
+    var body: some View {
+        if let element = table.element(key: focus.key ?? last) ?? table.elements.first {
+            NavigationLink(value: Route.element(element.key)) { card(element) }
+                .buttonStyle(TileButtonStyle())
+                .accessibilityIdentifier("spotlight")
+        }
+    }
+
+    private func card(_ element: Element) -> some View {
+        let colour = Color.tile(ElementCategory(number: element.number))
+        return HStack(spacing: tile * 0.3) {
+            VStack(spacing: 0) {
+                Text(verbatim: "\(element.number)").font(.system(size: tile * 0.24, weight: .medium, design: .rounded)).opacity(0.75)
+                Text(element.symbol).font(.system(size: tile * 0.85, weight: .semibold, design: .rounded))
+            }
+            .frame(width: tile * 1.9, height: tile * 1.9)
+            .tileSurface(colour, cornerRadius: tile * 0.36)
+            VStack(alignment: .leading, spacing: tile * 0.09) {
+                Text(element.name).font(.system(size: tile * 0.42, weight: .bold))
+                if let group = element[.group] {
+                    Text(group).font(.system(size: tile * 0.23, weight: .medium)).foregroundStyle(.secondary)
+                }
+                HStack(alignment: .top, spacing: tile * 0.35) {
+                    ForEach(FavouriteField.shown(in: favourites).prefix(3)) { field in
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text(field.value(of: element, in: temperature) ?? "---").font(.system(size: tile * 0.23, weight: .semibold))
+                            Text(label(field.titleKey)).font(.system(size: tile * 0.18)).foregroundStyle(.secondary)
+                        }
+                    }
+                }
+                .padding(.top, tile * 0.08)
+            }
+            .lineLimit(1)
+            .minimumScaleFactor(0.6)
+            Spacer(minLength: 0)
+        }
+        .padding(tile * 0.36)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .tileSurface(.elementTile, cornerRadius: tile * 0.4)
+        .contentShape(.rect)
+        .accessibilityElement(children: .combine)
     }
 }
 
@@ -221,12 +311,21 @@ private struct TableBarBackground: View {
     }
 }
 
-/// A tile gives a little under the finger, as icons on the Home Screen do.
+/// A tile gives a little under the finger, as icons on the Home Screen do, and rises a little under a pointer.
 private struct TileButtonStyle: ButtonStyle {
-    func makeBody(configuration: Configuration) -> some View {
-        configuration.label
-            .scaleEffect(configuration.isPressed ? 0.92 : 1)
-            .animation(.snappy(duration: 0.2), value: configuration.isPressed)
+    func makeBody(configuration: Configuration) -> some View { Tile(configuration: configuration) }
+
+    private struct Tile: View {
+        let configuration: Configuration
+        @State private var isPointedAt = false
+
+        var body: some View {
+            let scale = configuration.isPressed ? 0.92 : isPointedAt ? 1.06 : 1
+            configuration.label
+                .scaleEffect(scale)
+                .animation(.snappy(duration: 0.2), value: scale)
+                .onHover { isPointedAt = $0 }
+        }
     }
 }
 

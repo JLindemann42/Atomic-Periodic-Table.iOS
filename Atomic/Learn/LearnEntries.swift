@@ -20,12 +20,15 @@ struct CoverGrid: View {
     }
 }
 
-/// The first row of covers, or the first two where a row has two.
+/// The first row of covers, or the first two rows where a row has two.
 struct CoverShelf: View {
     let entries: [LearnEntry]
-    @Environment(\.horizontalSizeClass) private var sizeClass
+    @Environment(\.pageWidth) private var width
 
-    var body: some View { CoverGrid(entries: Array(entries.prefix(sizeClass == .compact ? 4 : 3))) }
+    var body: some View {
+        // As many as `CoverGrid` has in a row, less the page's margins.
+        CoverGrid(entries: Array(entries.prefix((672..<1152).contains(width.points) ? 3 : 4)))
+    }
 }
 
 private struct EntryCover: View {

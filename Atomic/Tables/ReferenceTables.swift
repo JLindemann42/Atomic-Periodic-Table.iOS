@@ -42,18 +42,14 @@ private struct FilteredList<Item: Hashable, Row: View, Detail: View>: View {
 
     var body: some View {
         let shown = self.shown
-        List(shown, id: \.self) { item in
-            if detail == nil {
-                row(item)
-            } else {
-                Button { selection = Selection(id: item) } label: { row(item).contentShape(.rect) }.buttonStyle(.plain)
-            }
-        }
+        RowList(shown, id: \.self) { item in
+            detail == nil ? .none : .action { selection = Selection(id: item) }
+        } row: { row($0) }
         .emptySearch(shown.isEmpty)
         .tableSearch(text: $query, prompt: L(promptKey))
         .topBar { if !filters.isEmpty { CategoryFilter(options: filters, selection: $category) } }
         .sheet(item: $selection) { selected in
-            if let detail { List { detail(selected.id) }.panel(title: text(selected.id)) }
+            if let detail { GroupedList { detail(selected.id) }.panel(title: text(selected.id)) }
         }
     }
 }
@@ -85,13 +81,12 @@ struct ConstantTableView: View {
             promptKey: "constants_search",
             text: { $0.name }
         ) { constant in
-            LabeledContent {
-                if constant.unit != "-" { Text(ElementFormat.superscripted(constant.unit)) }
-            } label: {
-                Text(constant.name)
-                Text(ElementFormat.superscripted(constant.value)).textSelection(.enabled)
-                if constant.info != "-" { Text(constant.info) }
-            }
+            TableRow(
+                title: constant.name, subtitle: ElementFormat.superscripted(constant.value),
+                note: constant.info == "-" ? nil : constant.info,
+                value: constant.unit == "-" ? nil : ElementFormat.superscripted(constant.unit)
+            )
+            .textSelection(.enabled)
         }
     }
 }
@@ -139,12 +134,7 @@ struct PoissonTableView: View {
             promptKey: "poi_search_hint",
             text: { $0.name }
         ) { material in
-            LabeledContent {
-                Text(name(of: material.type))
-            } label: {
-                Text(material.name)
-                Text(range(of: material))
-            }
+            TableRow(title: material.name, subtitle: range(of: material), value: name(of: material.type))
         } detail: { material in
             VStack(alignment: .leading, spacing: 12) {
                 Text(range(of: material)).font(.title2.bold())
@@ -189,12 +179,7 @@ struct PoissonTableView: View {
 struct GeologyTableView: View {
     var body: some View {
         FilteredList(items: Reference.shared.geology, promptKey: "geo_search_hint", text: { $0.name }) { rock in
-            LabeledContent {
-                Text(rock.type)
-            } label: {
-                Text(rock.name)
-                Text(rock.group)
-            }
+            TableRow(title: rock.name, subtitle: rock.group, value: rock.type)
         } detail: { rock in
             Group {
                 ValueRow(titleKey: "type_label", value: rock.type)
@@ -221,12 +206,7 @@ struct AlloyTableView: View {
                 promptKey: "search",
                 text: { $0.name }
             ) { alloy in
-                LabeledContent {
-                    Text(name(of: alloy.base, in: table))
-                } label: {
-                    Text(alloy.name)
-                    Text(alloy.composition)
-                }
+                TableRow(title: alloy.name, subtitle: alloy.composition, value: name(of: alloy.base, in: table))
             } detail: { alloy in
                 ValueRow(titleKey: "base_label", value: name(of: alloy.base, in: table))
                 Text(alloy.composition)

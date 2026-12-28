@@ -1,3 +1,4 @@
+#if os(iOS)
 import XCTest
 
 /// Learn and its reader. The guides come from the homepage, so these need a connection.
@@ -79,3 +80,4 @@ final class LearnScreenTests: ScreenTestCase {
         keepScreenshot("learn-after-reading")
     }
 }
+#endif

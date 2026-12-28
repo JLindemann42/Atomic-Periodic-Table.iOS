@@ -18,13 +18,13 @@ struct AccountView: View {
     }
 
     var body: some View {
-        List {
+        GroupedList {
             Section {
                 VStack(spacing: 12) {
                     Icon("ic_account", size: 64)
                         .foregroundStyle(Color.accentColor)
                         .padding(20)
-                        .background(Color(uiColor: .secondarySystemGroupedBackground), in: .circle)
+                        .background(Color(platform: .secondarySystemGroupedBackground), in: .circle)
                     Text(L("user_title")).font(.title.bold())
                     Label { Text(L("ios_sync_unavailable")) } icon: { Icon("ic_cloud_sync") }
                         .font(.subheadline)

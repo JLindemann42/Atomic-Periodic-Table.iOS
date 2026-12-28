@@ -30,10 +30,10 @@ enum Tool: String, DirectoryItem {
     @MainActor @ViewBuilder var screen: some View {
         Group {
             switch self {
-            case .calculator: MolarMassView()
-            case .units: UnitConverterView()
-            case .balancer: BalancerView()
-            case .idealGas: IdealGasView()
+            case .calculator: MolarMassView().textPage()
+            case .units: UnitConverterView().textPage()
+            case .balancer: BalancerView().textPage()
+            case .idealGas: IdealGasView().textPage()
             case .dictionary: DictionaryView()
             }
         }
@@ -43,9 +43,11 @@ enum Tool: String, DirectoryItem {
     }
 }
 
+#if os(iOS)
 struct ToolsView: View {
     var body: some View { DirectoryList<Tool>() }
 }
+#endif
 
 extension View {
     /// For a formula: capitals mean something in one, so the keyboard must leave them alone.

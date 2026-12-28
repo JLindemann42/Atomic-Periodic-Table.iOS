@@ -5,18 +5,22 @@ import SwiftUI
 struct AllSection: View {
     let show: (LearnSectionTab, LearnShelf?) -> Void
     @Environment(LearnStore.self) private var store
+    @Environment(\.pageWidth) private var width
 
     private var subject: LearnSubject? { store.content.currentSubject(store.reading) }
 
     var body: some View {
         SubjectBand(hasHeadline: true, selection: .none) { show(.guides, $0.map(LearnShelf.subject)) }
         ContentStatus(isEmpty: store.content.entries.isEmpty)
-        if let entry = store.reading.inProgress(in: store.content)
-            ?? subject.flatMap({ store.content.shelf($0, count: 1, store.reading).first }) {
-            TodayCard(entry: entry)
+        if width.hasTwoParts {
+            HStack(alignment: .top, spacing: 16) {
+                VStack(spacing: 16) { reading }
+                FlashcardsCard { show(.practice, nil) }
+            }
+        } else {
+            reading
+            FlashcardsCard { show(.practice, nil) }
         }
-        if !store.content.guides.isEmpty { GuideProgressCard { show(.guides, .subject($0)) } }
-        FlashcardsCard { show(.practice, nil) }
         if let subject {
             let part = store.content.progress(of: subject, store.reading)
             ShelfHeading(title: subject.title, detail: L("learn_level_read", part.finished, part.total)) {
@@ -40,6 +44,14 @@ struct AllSection: View {
             .padding(.horizontal, 16)
             .background(LearnTint.peach.colour, in: .rect(cornerRadius: 20))
         }
+    }
+
+    @ViewBuilder private var reading: some View {
+        if let entry = store.reading.inProgress(in: store.content)
+            ?? subject.flatMap({ store.content.shelf($0, count: 1, store.reading).first }) {
+            TodayCard(entry: entry)
+        }
+        if !store.content.guides.isEmpty { GuideProgressCard { show(.guides, .subject($0)) } }
     }
 
     private var topics: some View {

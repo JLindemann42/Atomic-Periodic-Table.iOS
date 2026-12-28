@@ -32,7 +32,7 @@ private struct ShellDetails: View {
     let element: Element
 
     var body: some View {
-        List {
+        GroupedList {
             ShellDiagram(symbol: element.symbol, shells: element.shells).frame(maxWidth: .infinity).frame(height: 280)
             ValueRow(titleKey: "electron_shell_colon", value: element[.shells])
             ValueRow(
@@ -47,7 +47,7 @@ private struct EmissionDetails: View {
     let element: Element
 
     var body: some View {
-        List {
+        GroupedList {
             VStack {
                 EmissionLines(element: element).frame(height: 120)
                 HStack {
@@ -68,15 +68,17 @@ private struct IsotopeList: View {
     let element: Element
 
     var body: some View {
-        List(element.isotopes) { isotope in
-            Section {
-                ValueRow(titleKey: "neutrons", value: isotope.neutrons)
-                ValueRow(titleKey: "atomic_mass", value: isotope.mass.map { "\($0) u" })
-                ValueRow(titleKey: "iso_half_life_colon", value: isotope.halfLife)
-                ValueRow(titleKey: "game_isotope_decay", value: decayText(isotope.decay))
-            } header: {
-                // Headers are in capitals by default, and "HE-4" is no symbol.
-                Text(isotope.name).textCase(nil)
+        GroupedList {
+            ForEach(element.isotopes) { isotope in
+                Section {
+                    ValueRow(titleKey: "neutrons", value: isotope.neutrons)
+                    ValueRow(titleKey: "atomic_mass", value: isotope.mass.map { "\($0) u" })
+                    ValueRow(titleKey: "iso_half_life_colon", value: isotope.halfLife)
+                    ValueRow(titleKey: "game_isotope_decay", value: decayText(isotope.decay))
+                } header: {
+                    // Headers are in capitals by default, and "HE-4" is no symbol.
+                    Text(isotope.name).textCase(nil)
+                }
             }
         }
     }
@@ -102,8 +104,10 @@ private struct IonizationList: View {
     let element: Element
 
     var body: some View {
-        List(Array(element.ionizationEnergies.enumerated()), id: \.offset) { index, energy in
-            LabeledContent("\(index + 1)", value: energy)
+        GroupedList {
+            ForEach(Array(element.ionizationEnergies.enumerated()), id: \.offset) { index, energy in
+                LabeledContent("\(index + 1)", value: energy)
+            }
         }
     }
 }

@@ -4,6 +4,7 @@ options:
   bundleIdPrefix: com.jlindemann
   deploymentTarget:
     iOS: "17.0"
+    macOS: "14.0"
   developmentLanguage: en
   # The other languages come from Atomic/Resources/Localizable.xcstrings: XcodeGen reads them from the catalog.
 packages:
@@ -17,7 +18,8 @@ settings:
 targets:
   Atomic:
     type: application
-    platform: iOS
+    platform: auto
+    supportedDestinations: [iOS, macOS]
     sources:
       - path: Atomic
       # A folder reference, so that the app reads the submodule's files as they are.
@@ -32,8 +34,11 @@ targets:
         TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Atomic
-        INFOPLIST_KEY_UILaunchScreen_Generation: YES
-        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        "INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]": YES
+        "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphone*]": YES
+        # The Mac App Store asks for the sandbox. The app only needs to fetch pictures and guides.
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Atomic/Mac.entitlements
+        "ENABLE_HARDENED_RUNTIME[sdk=macosx*]": YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
@@ -43,7 +48,8 @@ targets:
   # Only the Screenshots workflow runs these.
   AtomicUITests:
     type: bundle.ui-testing
-    platform: iOS
+    platform: auto
+    supportedDestinations: [iOS, macOS]
     sources: [AtomicUITests]
     dependencies:
       - target: Atomic

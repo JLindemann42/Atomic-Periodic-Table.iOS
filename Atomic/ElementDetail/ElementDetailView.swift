@@ -34,7 +34,10 @@ struct ElementDetailView: View {
             }
         }
         .navigationBarTitleDisplayMode(.inline)
-        .onChange(of: key, initial: true) { Usage.count(.elements) }
+        .onChange(of: key, initial: true) {
+            Usage.count(.elements)
+            UserDefaults.standard.set(key, forKey: SettingsKey.lastElement)
+        }
     }
 
     private func buttons(for element: Element) -> some ToolbarContent {
@@ -107,18 +110,37 @@ private struct ElementPage: View {
 
     @AppStorage(SettingsKey.offline) private var isOffline = false
     @AppStorage(SettingsKey.cardOrder) private var cardOrder = ""
+    @Environment(\.pageWidth) private var width
     @Environment(\.push) private var push
 
     private var isComparing: Bool { elements.count > 1 }
 
     var body: some View {
-        List {
-            header
-            overview
-            ForEach(ElementCard.ordered(cardOrder)) { section(for: $0) }
-            Section {
-                Button { push(.report) } label: { Label { Text(L("submit_data_issue")) } icon: { Icon("ic_bug") } }
+        if width.hasTwoParts && !isComparing {
+            // The picture and the overview stay beside the cards.
+            HStack(spacing: 0) {
+                GroupedList {
+                    header
+                    overview
+                }
+                .frame(width: min(max(width.points * 0.36, 340), 460))
+                GroupedList { cards }
             }
+            .background(Color(platform: .systemGroupedBackground))
+        } else {
+            GroupedList {
+                header
+                overview
+                cards
+            }
+            .textPage()
+        }
+    }
+
+    @ViewBuilder private var cards: some View {
+        ForEach(ElementCard.ordered(cardOrder)) { section(for: $0) }
+        Section {
+            Button { push(.report) } label: { Label { Text(L("submit_data_issue")) } icon: { Icon("ic_bug") } }
         }
     }
 

@@ -8,8 +8,8 @@ struct QuizView: View {
 
     /// What leaving halfway costs.
     private static let leavingCost = 5
-    /// How long the answer is shown before the next question.
-    private static let pause = Duration.seconds(2)
+    /// How long the right answer is marked before the effect covers it. Android starts the effect at once.
+    private static let marking = Duration.milliseconds(600)
 
     private struct Outcome {
         let picked: String?
@@ -20,10 +20,15 @@ struct QuizView: View {
     @Environment(Player.self) private var player
     @Environment(Entitlements.self) private var entitlements
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.accessibilityReduceMotion) private var reducesMotion
     @State private var game: GameSession?
     @State private var index = 0
     @State private var started = Date.now
     @State private var outcome: Outcome?
+    /// True while the effect and what the answer gave are over the question.
+    @State private var isCelebrating = false
+    /// How far the answers have turned, in degrees, as they come in.
+    @State private var turn = 0.0
     @State private var hasNoQuestions = false
     @State private var isLeaving = false
     @State private var isOver = false
@@ -33,14 +38,24 @@ struct QuizView: View {
             if let game, isOver {
                 ResultsView(game: game) { dismiss() }
             } else {
-                NavigationStack {
+                SheetPage {
+                    leaveButton
+                } title: {
+                    Text(kind.isExam ? L("exam_test_title") : category.map { label($0.titleKey) } ?? "").font(.headline)
+                } trailing: {
+                    lives
+                } content: {
                     Group {
                         if let game { question(game) } else { ProgressView(L("quiz_loading")) }
                     }
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    .background(Color(uiColor: .systemGroupedBackground))
-                    .navigationBarTitleDisplayMode(.inline)
-                    .toolbar { bar }
+                    .background(Color(platform: .systemGroupedBackground))
+                }
+                .overlay {
+                    if let game, let outcome, isCelebrating {
+                        if !reducesMotion { AnswerEffect(isCorrect: outcome.isCorrect).ignoresSafeArea() }
+                        verdict(outcome, game.difficulty)
+                    }
                 }
             }
         }
@@ -58,25 +73,22 @@ struct QuizView: View {
         .alert(L("quiz_no_questions"), isPresented: $hasNoQuestions) { Button(L("ok")) { dismiss() } }
     }
 
-    @ToolbarContentBuilder private var bar: some ToolbarContent {
-        ToolbarItem(placement: .topBarLeading) {
-            // Nothing has been played while the questions are still being made, so leaving costs nothing.
-            Button { if game == nil { dismiss() } else { isLeaving = true } } label: {
-                Label(L("leave_game_confirm"), image: "ic_close")
-            }
+    private var leaveButton: some View {
+        // Nothing has been played while the questions are still being made, so leaving costs nothing.
+        Button { if game == nil { dismiss() } else { isLeaving = true } } label: {
+            Label(L("leave_game_confirm"), image: "ic_close")
         }
-        ToolbarItem(placement: .principal) {
-            Text(kind.isExam ? L("exam_test_title") : category.map { label($0.titleKey) } ?? "").font(.headline)
+        .keyboardShortcut(.cancelAction)
+    }
+
+    private var lives: some View {
+        HStack(spacing: 5) {
+            Image(systemName: "heart.fill").foregroundStyle(.red)
+            Text(player.progress.lives(entitlements.tier).map { $0.formatted() } ?? "∞").bold()
         }
-        ToolbarItem(placement: .topBarTrailing) {
-            HStack(spacing: 5) {
-                Image(systemName: "heart.fill").foregroundStyle(.red)
-                Text(player.progress.lives(entitlements.tier).map { $0.formatted() } ?? "∞").bold()
-            }
-            .padding(.horizontal, 6)
-            .fixedSize()
-            .accessibilityElement(children: .combine)
-        }
+        .padding(.horizontal, 6)
+        .fixedSize()
+        .accessibilityElement(children: .combine)
     }
 
     private var category: GameCategory? { if case .category(let category) = kind { category } else { nil } }
@@ -100,8 +112,9 @@ struct QuizView: View {
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: 2), spacing: 12) {
                     ForEach(question.options, id: \.self) { answer($0, to: question) }
                 }
-                if let outcome { verdict(outcome, question, game.difficulty) }
+                .rotation3DEffect(.degrees(turn), axis: (0, 1, 0))
             }
+            .opacity(isCelebrating ? 0 : 1)
             .padding(20)
             .frame(maxWidth: 640)
             .frame(maxWidth: .infinity)
@@ -125,7 +138,7 @@ struct QuizView: View {
                 .frame(maxWidth: .infinity, minHeight: 96)
                 .foregroundStyle(isRight || isWrong ? Color.white : .primary)
                 .background(
-                    isRight ? Color.green : isWrong ? .red : Color(uiColor: .secondarySystemGroupedBackground),
+                    isRight ? Color.green : isWrong ? .red : Color(platform: .secondarySystemGroupedBackground),
                     in: .rect(cornerRadius: 18)
                 )
         }
@@ -135,14 +148,22 @@ struct QuizView: View {
         .accessibilityIdentifier("answer")
     }
 
-    private func verdict(_ outcome: Outcome, _ question: QuizQuestion, _ difficulty: GameDifficulty) -> some View {
-        VStack(spacing: 4) {
-            Text(L(outcome.isCorrect ? "correct" : outcome.picked == nil ? "time_up" : "wrong")).font(.title2.bold())
+    /// What the answer gave, on a card in the middle of the effect.
+    private func verdict(_ outcome: Outcome, _ difficulty: GameDifficulty) -> some View {
+        VStack(spacing: 10) {
+            Text(L(outcome.isCorrect ? "correct" : outcome.picked == nil ? "time_up" : "wrong")).font(.title.bold())
             Text(outcome.isCorrect ? L("result_xp_gained", outcome.xp) : plural("lives_lost_result", difficulty.livesLost))
+                .font(.headline)
+                .foregroundStyle(Color.accentColor)
         }
-        .foregroundStyle(outcome.isCorrect ? Color.green : .red)
-        .frame(maxWidth: .infinity)
-        .learnCard()
+        .padding(32)
+        .frame(maxWidth: 420)
+        .background(Color(platform: .secondarySystemGroupedBackground), in: .rect(cornerRadius: 28))
+        .shadow(color: .black.opacity(0.2), radius: 16, y: 6)
+        .padding(24)
+        .accessibilityElement(children: .combine)
+        // The game can be left while this is shown.
+        .allowsHitTesting(false)
         .transition(.scale(scale: 0.9).combined(with: .opacity))
     }
 
@@ -175,14 +196,22 @@ struct QuizView: View {
         self.game = game
         withAnimation(.snappy) { outcome = Outcome(picked: option, isCorrect: option == question.answer, xp: xp) }
         Task {
-            try? await Task.sleep(for: Self.pause)
+            try? await Task.sleep(for: Self.marking)
+            guard !isOver else { return }
+            withAnimation(.easeInOut(duration: 0.2)) { isCelebrating = true }
+            try? await Task.sleep(for: .seconds(AnswerEffect.duration))
             guard !isOver else { return }
             if game.isFinished || !player.progress.canPlay(entitlements.tier) {
                 finish()
             } else {
                 started = .now
                 outcome = nil
+                isCelebrating = false
                 index += 1
+                if !reducesMotion {
+                    turn = -90
+                    withAnimation(.easeOut(duration: 0.3)) { turn = 0 }
+                }
             }
         }
     }
@@ -206,8 +235,13 @@ private struct ResultsView: View {
     private var questionXP: Int { game.answers.filter(\.isCorrect).reduce(0) { $0 + game.xp(for: $1.question) } }
 
     var body: some View {
-        NavigationStack {
-            List {
+        SheetPage {
+        } title: {
+            Text(L(game.kind.isExam ? "exam_results" : "game_results")).font(.headline)
+        } trailing: {
+            Button(L("ok"), action: close).keyboardShortcut(.defaultAction)
+        } content: {
+            GroupedList {
                 Section {
                     VStack(spacing: 6) {
                         Text(L("score_summary", game.correctCount, game.questions.count)).font(.largeTitle.bold())
@@ -223,13 +257,7 @@ private struct ResultsView: View {
                 }
                 ForEach(game.answers) { entry(of: $0) }
             }
-            .navigationTitle(L(game.kind.isExam ? "exam_results" : "game_results"))
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
-                    Button(L("ok"), action: close)
-                }
-            }
+            .textPage()
         }
     }
 

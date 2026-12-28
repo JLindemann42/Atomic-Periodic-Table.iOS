@@ -38,21 +38,19 @@ struct ElementSearchView: View {
 
     var body: some View {
         let results = order.sorted(table.search(query))
-        List(results) { element in
-            NavigationLink(value: Route.element(element.key)) {
-                HStack(spacing: 12) {
-                    SymbolBadge(element: element)
-                    VStack(alignment: .leading) {
-                        Text(element.name)
-                        Text(caption(of: element)).font(.caption).foregroundStyle(.secondary)
-                    }
+        RowList(results, id: \.key) { .route(.element($0.key)) } row: { element in
+            HStack(spacing: 12) {
+                SymbolBadge(element: element)
+                VStack(alignment: .leading) {
+                    Text(element.name)
+                    Text(caption(of: element)).font(.caption).foregroundStyle(.secondary)
                 }
             }
         }
         .listStyle(.plain)
         .emptySearch(results.isEmpty)
         .searchable(
-            text: $query, isPresented: $isSearching, placement: .navigationBarDrawer(displayMode: .always),
+            text: $query, isPresented: $isSearching, placement: .belowTitle,
             prompt: L("search_elements")
         )
         // A search is one that was typed for, however many letters it took.

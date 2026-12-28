@@ -43,7 +43,9 @@ struct CardOrderView: View {
                 setting = cards.map(\.rawValue).joined(separator: ",")
             }
         }
+        #if os(iOS)
         .environment(\.editMode, .constant(.active))
+        #endif
         .navigationTitle(L("settings_order_title"))
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {

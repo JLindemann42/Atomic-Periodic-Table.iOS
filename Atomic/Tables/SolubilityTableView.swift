@@ -31,7 +31,7 @@ struct SolubilityTableView: View {
             }
         }
         .sheet(isPresented: $isHelpShown) {
-            List { Text(L("solubility_info_c")) }.panel(title: L("solubility_info_t"))
+            GroupedList { Text(L("solubility_info_c")) }.panel(title: L("solubility_info_t"))
         }
     }
 

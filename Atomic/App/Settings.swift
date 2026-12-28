@@ -10,6 +10,8 @@ enum SettingsKey {
     static let cardOrder = "card_order"
     static let favouriteBar = "favourite_bar"
     static let announcedBonus = "announced_bonus"
+    /// The element that was opened last, by its key.
+    static let lastElement = "last_element"
     static let introductionShown = "introduction_shown"
 
     static func note(_ elementKey: String) -> String { "note.\(elementKey)" }

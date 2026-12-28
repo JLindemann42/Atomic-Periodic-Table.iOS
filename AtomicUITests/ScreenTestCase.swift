@@ -25,10 +25,18 @@ class ScreenTestCase: XCTestCase {
         app.launch()
     }
 
+    private func screenshot() -> XCUIScreenshot {
+        #if os(macOS)
+        app.windows.firstMatch.screenshot()
+        #else
+        app.screenshot()
+        #endif
+    }
+
     func keepScreenshot(_ name: String) {
         // Lets pushes and pictures finish.
         Thread.sleep(forTimeInterval: 1)
-        let attachment = XCTAttachment(screenshot: app.screenshot())
+        let attachment = XCTAttachment(screenshot: screenshot())
         attachment.name = name
         attachment.lifetime = .keepAlways
         add(attachment)
@@ -48,15 +56,32 @@ class ScreenTestCase: XCTestCase {
 
     /// Lists only create the rows that are near the screen, so one further down has to be scrolled to.
     func scroll(to element: XCUIElement, line: UInt = #line) {
-        for _ in 0..<12 where !(element.exists && element.isHittable) { app.swipeUp() }
+        for _ in 0..<12 where !(element.exists && element.isHittable) { scrollDown() }
         XCTAssertTrue(element.exists && element.isHittable, "Not found by scrolling", line: line)
+    }
+
+    func scrollDown() {
+        #if os(macOS)
+        app.windows.firstMatch.scroll(byDeltaX: 0, deltaY: -400)
+        #else
+        app.swipeUp()
+        #endif
     }
 
     func tap(_ element: XCUIElement, line: UInt = #line) {
         XCTAssertTrue(element.waitForExistence(timeout: 20), "Not there to tap", line: line)
-        element.tap()
+        press(element)
     }
 
+    func press(_ element: XCUIElement) {
+        #if os(macOS)
+        element.click()
+        #else
+        element.tap()
+        #endif
+    }
+
+    #if os(iOS)
     func openEntry(_ titleKey: String, line: UInt = #line) {
         let entry = app.descendants(matching: .any).matching(identifier: titleKey).firstMatch
         _ = entry.waitForExistence(timeout: 10)
@@ -75,4 +100,5 @@ class ScreenTestCase: XCTestCase {
         start.press(forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 0, dy: 600)))
         Thread.sleep(forTimeInterval: 1)
     }
+    #endif
 }

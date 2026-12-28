@@ -29,6 +29,8 @@ struct LearnView: View {
     @State private var query = ""
     @State private var games = GameLauncher()
 
+    private static let widest: CGFloat = 1240
+
     private var isSearching: Bool { tab != .practice && !query.allSatisfy(\.isWhitespace) }
 
     var body: some View {
@@ -48,10 +50,12 @@ struct LearnView: View {
             }
             .padding(.horizontal)
             .padding(.vertical, 8)
+            .frame(maxWidth: Self.widest)
+            .frame(maxWidth: .infinity)
         }
         // Each section starts at its top.
         .id([AnyHashable(tab), AnyHashable(shelf)])
-        .background(Color(uiColor: .systemGroupedBackground))
+        .background(Color(platform: .systemGroupedBackground))
         .scrollDismissesKeyboard(.immediately)
         .refreshable { await store.load(isForced: true) }
         .floatingButtons { AskAtomicButton() }
@@ -65,6 +69,8 @@ struct LearnView: View {
             }
             .padding(.horizontal)
             .padding(.vertical, 8)
+            .frame(maxWidth: Self.widest)
+            .frame(maxWidth: .infinity)
         }
         .task { await store.load() }
         .environment(games)
@@ -107,7 +113,7 @@ private struct SearchBox: View {
         }
         .padding(.horizontal, 14)
         .frame(minHeight: 44)
-        .background(Color(uiColor: .secondarySystemGroupedBackground), in: .capsule)
+        .background(Color(platform: .secondarySystemGroupedBackground), in: .capsule)
     }
 }
 
@@ -166,7 +172,7 @@ struct SubjectBand: View {
     let selection: Selection
     let choose: (LearnSubject?) -> Void
     @Environment(LearnStore.self) private var store
-    @Environment(\.horizontalSizeClass) private var sizeClass
+    @Environment(\.pageWidth) private var width
 
     private var headline: String {
         switch store.content.progress(store.reading).journey {
@@ -183,7 +189,7 @@ struct SubjectBand: View {
         VStack(alignment: .leading, spacing: 14) {
             if hasHeadline { Text(headline).font(.title2.bold()).fixedSize(horizontal: false, vertical: true) }
             LazyVGrid(
-                columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: sizeClass == .compact ? 2 : 3),
+                columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: width.hasSide ? 6 : width.columns > 1 ? 3 : 2),
                 spacing: 10
             ) {
                 tile(L("learn_everything"), store.content.progress(store.reading), selection == .everything) { choose(nil) }
@@ -208,9 +214,9 @@ struct SubjectBand: View {
             }
             .padding(12)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .foregroundStyle(isSelected ? Color(uiColor: .systemBackground) : .primary)
+            .foregroundStyle(isSelected ? Color(platform: .systemBackground) : .primary)
             .background(
-                isSelected ? Color.primary : Color(uiColor: .secondarySystemGroupedBackground), in: .rect(cornerRadius: 14)
+                isSelected ? Color.primary : Color(platform: .secondarySystemGroupedBackground), in: .rect(cornerRadius: 14)
             )
         }
         .buttonStyle(.plain)

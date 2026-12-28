@@ -1,11 +1,12 @@
-# Opens every screen of the app in an iPhone simulator and keeps the screenshots. Started by hand, because it takes
+# Opens every screen of the app on an iPhone, an iPad and a Mac and keeps the screenshots. Started by hand, because it takes
 # longer than the tests that run on every push:
 #
 #   gh workflow run screenshots.yml
 #
-# Or only some of the tests, each entry on a simulator of its own:
+# Or only some of the tests, each entry on a machine of its own. They run on an iPhone unless "iPad:" or "Mac:" is
+# written before them:
 #
-#   gh workflow run screenshots.yml -f tests='["MainScreenTests/testHome"]'
+#   gh workflow run screenshots.yml -f tests='["MainScreenTests/testHome", "Mac:WideScreenTests"]'
 name: Screenshots
 
 on:
@@ -13,14 +14,14 @@ on:
     inputs:
       tests:
         description: The tests to run, as a JSON list
-        default: '["MainScreenTests", "TableScreenTests", "PanelAndToolTests", "LearnScreenTests", "GameScreenTests"]'
+        default: '["MainScreenTests", "TableScreenTests", "PanelAndToolTests", "LearnScreenTests", "GameScreenTests", "iPad:WideScreenTests", "Mac:WideScreenTests"]'
 
 concurrency:
   group: screenshots-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  # Simulators side by side, one per class, because opening everything on one takes that many times as long.
+  # Side by side, one machine per class, because opening everything on one takes that many times as long.
   simulator:
     strategy:
       fail-fast: false
@@ -35,21 +36,30 @@ jobs:
       - run: brew install xcodegen
       - run: xcodegen generate
 
-      # Any iPhone will do if there is no iPhone 17: the names change with each Xcode.
-      - name: Choose a simulator
+      # Any iPhone or iPad will do if there is none by that name: the names change with each Xcode.
+      - name: Choose a device
+        env:
+          ENTRY: ${{ matrix.tests }}
         run: |
-          udid=$(xcrun simctl list devices available -j \
-            | jq -r '[.devices | to_entries[] | select(.key | contains("iOS")) | .value[] | select(.name | startswith("iPhone"))] | (map(select(.name == "iPhone 17")) | last) // last | .udid')
-          test -n "$udid" && test "$udid" != null
-          xcrun simctl list devices | grep "$udid"
-          xcrun simctl boot "$udid"
-          echo "SIMULATOR=$udid" >> "$GITHUB_ENV"
+          case "$ENTRY" in
+            Mac:*) echo "DESTINATION=platform=macOS" >> "$GITHUB_ENV" ;;
+            *)
+              kind=iPhone; name="iPhone 17"
+              case "$ENTRY" in iPad:*) kind=iPad; name="iPad Pro 11-inch" ;; esac
+              udid=$(xcrun simctl list devices available -j | jq -r --arg kind "$kind" --arg name "$name" \
+                '[.devices | to_entries[] | select(.key | contains("iOS")) | .value[] | select(.name | startswith($kind))] | ((map(select(.name == $name)) | last) // (map(select(.name | startswith($name))) | last) // last) | .udid')
+              test -n "$udid" && test "$udid" != null
+              xcrun simctl list devices | grep "$udid"
+              xcrun simctl boot "$udid"
+              echo "DESTINATION=id=$udid" >> "$GITHUB_ENV" ;;
+          esac
+          echo "TESTS=${ENTRY#*:}" >> "$GITHUB_ENV"
 
       - name: Open every screen
         run: >
           xcodebuild test -project Atomic.xcodeproj -scheme Atomic
-          -only-testing "AtomicUITests/${{ matrix.tests }}"
-          -destination "id=$SIMULATOR" -resultBundlePath Screens.xcresult
+          -only-testing "AtomicUITests/$TESTS"
+          -destination "$DESTINATION" -resultBundlePath Screens.xcresult
 
       - name: Take the screenshots out of the result
         if: always()

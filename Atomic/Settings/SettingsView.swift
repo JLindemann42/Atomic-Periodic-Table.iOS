@@ -9,8 +9,17 @@ struct SettingsView: View {
     @AppStorage(SettingsKey.offline) private var isOffline = false
     @State private var cacheSize = URLCache.shared.currentDiskUsage
 
+    /// The system keeps each app's language in its own settings.
+    private static var languageSettings: String {
+        #if os(macOS)
+        "x-apple.systempreferences:com.apple.Localization-Settings.extension"
+        #else
+        UIApplication.openSettingsURLString
+        #endif
+    }
+
     var body: some View {
-        Form {
+        GroupedList {
             Section {
                 HStack {
                     site("Instagram", "ic_instagram_outline", "https://www.instagram.com/jlindemanndev")
@@ -32,9 +41,8 @@ struct SettingsView: View {
                 link(.favouriteBar, "favorite_bar", "personalise_favorite_bar", "ic_star")
                 link(.cardOrder, "detail_card_order", "customize_detail_card_order", "ic_alphab")
                 link(.units, "table_units", "customize_units_table", "ic_unit")
-                // iOS keeps each app's language in the Settings app.
                 Button {
-                    if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+                    if let url = URL(string: Self.languageSettings) { openURL(url) }
                 } label: {
                     described("language_title", "language_content", "ic_language")
                 }

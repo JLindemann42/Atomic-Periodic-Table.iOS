@@ -1,0 +1,215 @@
+import XCTest
+
+/// The screens that are laid out differently where there is room, on an iPad on its side and in the Mac's window.
+@MainActor
+final class WideScreenTests: ScreenTestCase {
+    #if os(iOS)
+    private let device = "ipad"
+    #else
+    private let device = "mac"
+    #endif
+
+    private func start(_ settings: [String: String] = [:]) {
+        #if os(iOS)
+        XCUIDevice.shared.orientation = .landscapeLeft
+        #endif
+        launch(settings: settings)
+    }
+
+    private func keep(_ name: String) { keepScreenshot("\(device)-\(name)") }
+
+    /// A tab on an iPad, whose names are the same as the sidebar's on a Mac.
+    private func open(_ tab: String, _ sidebarID: String) {
+        #if os(iOS)
+        tap(app.buttons[tab].firstMatch)
+        #else
+        tap(app.descendants(matching: .any).matching(identifier: sidebarID).firstMatch)
+        #endif
+    }
+
+    /// A table or a tool: one press on a Mac, and through its tab on an iPad.
+    private func openEntry(_ id: String) {
+        #if os(iOS)
+        openEntry(id)
+        #else
+        let row = app.descendants(matching: .any).matching(identifier: id).firstMatch
+        XCTAssertTrue(row.waitForExistence(timeout: 10))
+        for _ in 0..<6 where !row.isHittable { app.outlines.firstMatch.scroll(byDeltaX: 0, deltaY: -150) }
+        row.click()
+        #endif
+    }
+
+    private func leaveEntry() {
+        #if os(iOS)
+        goBack()
+        #endif
+    }
+
+    private func write(_ text: String) {
+        let field = app.textFields.firstMatch
+        tap(field)
+        field.typeText(text)
+    }
+
+    func testHomeAndElement() {
+        start(["last_element": "gold"])
+        XCTAssertTrue(button(startingWith: "Oganesson").waitForExistence(timeout: 20))
+        // The whole table is on screen, and one element is in its gap.
+        XCTAssertTrue(button(startingWith: "Hydrogen").isHittable)
+        XCTAssertTrue(button(startingWith: "Lawrencium").isHittable)
+        XCTAssertTrue(app.descendants(matching: .any)["spotlight"].firstMatch.exists)
+        keep("home")
+        tap(app.buttons["Display Mode"].firstMatch)
+        expect("Random Element")
+        keep("display-mode")
+        tap(button(startingWith: "Element Groups"))
+        keep("home-groups")
+        tap(button(startingWith: "Iron"))
+        expect("Overview")
+        expect("Temperatures")
+        Thread.sleep(forTimeInterval: 4)
+        keep("element")
+        scrollDown()
+        keep("element-scrolled")
+        tap(app.buttons["Isotopes"].firstMatch)
+        expect("Fe-")
+        keep("isotopes")
+    }
+
+    func testDark() {
+        start(["theme": "dark"])
+        XCTAssertTrue(button(startingWith: "Hydrogen").waitForExistence(timeout: 20))
+        keep("home-dark")
+        tap(button(startingWith: "Copper"))
+        expect("Temperatures")
+        Thread.sleep(forTimeInterval: 4)
+        keep("element-dark")
+    }
+
+    func testTablesAndTools() {
+        start(["debug_tier": "pro"])
+        #if os(iOS)
+        open("Tables", "")
+        expect("Isotopes")
+        keep("tables")
+        #endif
+        for (key, content) in [
+            ("isotopes_title", "Hydrogen"), ("table_ph", "Bromothymol Blue"), ("table_equations", "Density"),
+            ("table_nuclide", ""), ("table_alloy", "Stainless steel"),
+        ] {
+            openEntry(key)
+            if content.isEmpty { Thread.sleep(forTimeInterval: 3) } else { expect(content) }
+            keep("table-\(key)")
+            leaveEntry()
+        }
+        #if os(iOS)
+        open("Tools", "")
+        keep("tools")
+        #endif
+        openEntry("calculator_title")
+        write("H2SO4\n")
+        expect("98.0")
+        keep("tool-molar-mass")
+        leaveEntry()
+        openEntry("dictionary")
+        expect("Density")
+        keep("dictionary")
+    }
+
+    func testLearn() {
+        start()
+        open("Learn", "learn")
+        expect("Your guides")
+        Thread.sleep(forTimeInterval: 4)
+        keep("learn")
+        scrollDown()
+        keep("learn-2")
+        tap(app.textFields["Search guides and articles"].firstMatch)
+        app.textFields["Search guides and articles"].firstMatch.typeText("electron configuration\n")
+        tap(button(startingWith: "Electron"))
+        expect("Contents")
+        Thread.sleep(forTimeInterval: 4)
+        keep("reader")
+        scrollDown()
+        keep("reader-2")
+    }
+
+    func testGame() {
+        start(["debug_xp": "80"])
+        open("Learn", "learn")
+        tap(app.buttons["Flashcards"].firstMatch)
+        expect("Total XP")
+        keep("flashcards")
+        tap(button(startingWith: "Next game"))
+        XCTAssertTrue(app.staticTexts["1/8"].waitForExistence(timeout: 15))
+        keep("quiz")
+        press(app.buttons.matching(identifier: "answer").firstMatch)
+        keep("quiz-answer")
+        XCTAssertTrue(app.staticTexts["2/8"].waitForExistence(timeout: 10))
+        keep("quiz-2")
+    }
+
+    func testOtherPages() {
+        start()
+        open("Get PRO", "pro")
+        expect("PRO cannot be bought")
+        keep("pro")
+        open("Home", "home")
+        tap(app.buttons["Account"].firstMatch)
+        expect("Usage Statistics")
+        keep("account")
+        #if os(iOS)
+        goBack()
+        tap(app.buttons["Settings"].firstMatch)
+        expect("Themes")
+        keep("settings")
+        #else
+        app.typeKey(",", modifierFlags: .command)
+        expect("Themes")
+        keep("settings")
+        #endif
+    }
+
+    func testIntroduction() {
+        start(["introduction_shown": "0"])
+        expect("Welcome to Atomic")
+        keep("introduction-1")
+        press(app.buttons["Next"].firstMatch)
+        keep("introduction-2")
+    }
+
+    #if os(iOS)
+    func testUpright() {
+        launch()
+        XCUIDevice.shared.orientation = .portrait
+        XCTAssertTrue(button(startingWith: "Hydrogen").waitForExistence(timeout: 20))
+        keep("upright-home")
+        tap(button(startingWith: "Carbon"))
+        expect("Overview")
+        Thread.sleep(forTimeInterval: 3)
+        keep("upright-element")
+        goBack()
+        open("Learn", "")
+        expect("Your guides")
+        Thread.sleep(forTimeInterval: 3)
+        keep("upright-learn")
+    }
+    #else
+    /// The menus act on the window.
+    func testMenus() {
+        start()
+        XCTAssertTrue(button(startingWith: "Hydrogen").waitForExistence(timeout: 20))
+        app.typeKey("f", modifierFlags: .command)
+        let field = app.searchFields.firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 10))
+        field.click()
+        field.typeText("gold")
+        expect("Gold")
+        keep("search")
+        app.typeKey("2", modifierFlags: .command)
+        expect("Your guides")
+        app.typeKey("r", modifierFlags: .command)
+        XCTAssertTrue(app.buttons["Isotopes"].firstMatch.waitForExistence(timeout: 10))
+    }
+    #endif
+}

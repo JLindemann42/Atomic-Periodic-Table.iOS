@@ -39,7 +39,7 @@ enum ReferenceTable: String, DirectoryItem {
         ProGate(isPro: isPro) {
             switch self {
             case .isotopes: IsotopeTableView()
-            case .indicators: IndicatorTableView()
+            case .indicators: IndicatorTableView().textPage()
             case .electrochemical: ElectrochemicalTableView()
             case .equations: EquationTableView()
             case .ionization: IonizationTableView()
@@ -58,6 +58,8 @@ enum ReferenceTable: String, DirectoryItem {
     }
 }
 
+#if os(iOS)
 struct TablesView: View {
     var body: some View { DirectoryList<ReferenceTable>() }
 }
+#endif

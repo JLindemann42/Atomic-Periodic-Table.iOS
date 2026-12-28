@@ -6,6 +6,7 @@ enum MainTab: Hashable {
     case home, tables, tools, learn, pro
 }
 
+#if os(iOS)
 struct RootView: View {
     @Environment(AppModel.self) private var model
     @Environment(Entitlements.self) private var entitlements
@@ -28,7 +29,7 @@ struct RootView: View {
             }
                 .tabItem { Label(L("learn_title"), image: "ic_learn") }
                 .tag(MainTab.learn)
-            TabStack { ProView().floatingButtons { AskAtomicButton() }.mainScreen(title: L("pro_title")) }
+            TabStack { ProView().textPage().floatingButtons { AskAtomicButton() }.mainScreen(title: L("pro_title")) }
                 .tabItem { Label(entitlements.hasPro ? L("get_pro_short") : L("get_pro"), image: "ic_star") }
                 .tag(MainTab.pro)
         }
@@ -37,6 +38,8 @@ struct RootView: View {
         }
     }
 }
+
+#endif
 
 /// Stands where Android has something that this app lacks.
 struct NotPortedView: View {

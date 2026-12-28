@@ -56,7 +56,7 @@ struct ReportView: View {
 
 struct LicencesView: View {
     var body: some View {
-        List {
+        GroupedList {
             Section(L("app_name")) {
                 Link("GNU GPL v3", destination: URL(string: "https://www.gnu.org/licenses/gpl-3.0.html")!)
             }
@@ -68,7 +68,7 @@ struct LicencesView: View {
 
 struct CreditsView: View {
     var body: some View {
-        List {
+        GroupedList {
             person("credits_giancarlo", "credits_giancarlo_info", "https://x.com/ungiancarlo")
             person("credits_electro_boy", "credits_electro_boy_info", "https://github.com/ElectroBoy10")
         }
@@ -92,7 +92,7 @@ struct AboutView: View {
     }
 
     var body: some View {
-        List {
+        GroupedList {
             VStack(spacing: 8) {
                 Image("Logo").resizable().scaledToFit().frame(height: 96).accessibilityHidden(true)
                 Text(L("about_app_name")).font(.title2.bold())

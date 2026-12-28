@@ -1,4 +1,5 @@
-# The core's tests, and a build of the app. The two jobs share nothing, so they run side by side.
+# The core's tests, and a build of the app for iPhone and iPad and for the Mac. The jobs share nothing, so they run
+# side by side.
 name: Tests
 
 on:
@@ -25,6 +26,10 @@ jobs:
         run: swift test --package-path AtomicCore --parallel
 
   app:
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [iOS Simulator, macOS]
     runs-on: macos-26
     timeout-minutes: 30
     steps:
@@ -37,5 +42,5 @@ jobs:
       - name: Build the app
         run: >
           xcodebuild build-for-testing -project Atomic.xcodeproj -scheme Atomic
-          -destination 'generic/platform=iOS Simulator'
+          -destination 'generic/platform=${{ matrix.platform }}'
           CODE_SIGNING_ALLOWED=NO

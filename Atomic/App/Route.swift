@@ -14,17 +14,33 @@ enum Route: Hashable {
 
 /// A tab's navigation stack.
 struct TabStack<Content: View>: View {
+    /// True for the stack in the Mac's window, which opens what the menus ask for.
+    var answersMenu = false
     @State private var path: [Route] = []
+    @Environment(AppModel.self) private var model
     @ViewBuilder let content: () -> Content
 
     var body: some View {
         NavigationStack(path: $path) {
             content().navigationDestination(for: Route.self) { route in
+                #if os(macOS)
+                screen(route)
+                #else
                 // Android's bottom bar belongs to the main screens only.
                 screen(route).toolbar(.hidden, for: .tabBar)
+                #endif
             }
         }
         .environment(\.push) { path.append($0) }
+        .readingPageWidth()
+        .formStyle(.grouped)
+        #if os(macOS)
+        .onChange(of: model.request) { _, route in
+            guard answersMenu, let route else { return }
+            model.request = nil
+            if path.last != route { path.append(route) }
+        }
+        #endif
     }
 
     @ViewBuilder private func screen(_ route: Route) -> some View {
@@ -33,17 +49,17 @@ struct TabStack<Content: View>: View {
         case .table(let table): table.screen
         case .tool(let tool): tool.screen
         case .search: WithElements { ElementSearchView(table: $0) }
-        case .account: AccountView()
+        case .account: AccountView().textPage()
         case .entry(let id): EntryView(id: id)
-        case .settings: SettingsView()
-        case .pro: ProView().navigationTitle(L("pro_title")).navigationBarTitleDisplayMode(.inline)
-        case .favouriteBar: FavouriteBarSettingsView()
-        case .cardOrder: CardOrderView()
-        case .units: UnitSettingsView()
-        case .report: ReportView()
-        case .licences: LicencesView()
-        case .credits: CreditsView()
-        case .about: AboutView()
+        case .settings: SettingsView().textPage()
+        case .pro: ProView().textPage().navigationTitle(L("pro_title")).navigationBarTitleDisplayMode(.inline)
+        case .favouriteBar: FavouriteBarSettingsView().textPage()
+        case .cardOrder: CardOrderView().textPage()
+        case .units: UnitSettingsView().textPage()
+        case .report: ReportView().textPage()
+        case .licences: LicencesView().textPage()
+        case .credits: CreditsView().textPage()
+        case .about: AboutView().textPage()
         }
     }
 }

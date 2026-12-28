@@ -1,3 +1,4 @@
+#if os(iOS)
 import XCTest
 
 /// The table, the element page, settings and the main screens.
@@ -24,7 +25,7 @@ final class MainScreenTests: ScreenTestCase {
         keepScreenshot("home-groups")
 
         tap(app.buttons["Ask Atomic"])
-        expect("not in the iOS app yet")
+        expect("not in this app yet")
         keepScreenshot("ask-atomic")
     }
 
@@ -167,3 +168,4 @@ final class MainScreenTests: ScreenTestCase {
         keepScreenshot("ur-tables")
     }
 }
+#endif

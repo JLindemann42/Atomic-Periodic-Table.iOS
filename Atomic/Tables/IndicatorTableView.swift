@@ -6,7 +6,7 @@ struct IndicatorTableView: View {
     @State private var indicator = Reference.shared.indicators[0]
 
     var body: some View {
-        List {
+        GroupedList {
             Section {
                 VStack(spacing: 16) {
                     scale

@@ -4,6 +4,8 @@ import SwiftUI
 struct IntroductionView: View {
     let finish: () -> Void
     @State private var page = 0
+    /// True when the picture goes beside the text.
+    @State private var isWide = false
 
     private struct Page {
         let picture: String
@@ -32,22 +34,36 @@ struct IntroductionView: View {
     private static let last = pages.count
 
     var body: some View {
-        TabView(selection: $page) {
-            ForEach(Self.pages.indices, id: \.self) { view(of: Self.pages[$0]).tag($0) }
-            ProView().tag(Self.last)
-        }
-        .tabViewStyle(.page(indexDisplayMode: .never))
+        pages
+        .onGeometryChange(for: Bool.self) { $0.size.width > max($0.size.height, 700) } action: { isWide = $0 }
         // The pages end below the status bar, and the first ones' sky goes on behind it.
         .background { sky.ignoresSafeArea() }
         .safeAreaInset(edge: .bottom, spacing: 0) { buttons }
     }
 
+    @ViewBuilder private var pages: some View {
+        #if os(macOS)
+        Group {
+            if page < Self.last { view(of: Self.pages[page]) } else { ProView() }
+        }
+        .id(page)
+        .transition(.opacity)
+        #else
+        TabView(selection: $page) {
+            ForEach(Self.pages.indices, id: \.self) { view(of: Self.pages[$0]).tag($0) }
+            ProView().tag(Self.last)
+        }
+        .tabViewStyle(.page(indexDisplayMode: .never))
+        #endif
+    }
+
     private var sky: Color {
-        page < Self.last ? Color(rgb: Self.pages[page].sky[0]) : Color(uiColor: .systemGroupedBackground)
+        page < Self.last ? Color(rgb: Self.pages[page].sky[0]) : Color(platform: .systemGroupedBackground)
     }
 
     private func view(of page: Page) -> some View {
-        VStack(spacing: 0) {
+        let layout = isWide ? AnyLayout(HStackLayout(spacing: 0)) : AnyLayout(VStackLayout(spacing: 0))
+        return layout {
             LinearGradient(colors: page.sky.map { Color(rgb: $0) }, startPoint: .top, endPoint: .bottom)
                 .overlay(alignment: .top) {
                     // The screen runs out of the picture at the bottom.
@@ -70,9 +86,9 @@ struct IntroductionView: View {
                 Text(L(page.textKey)).foregroundStyle(.secondary)
             }
             .fixedSize(horizontal: false, vertical: true)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(24)
-            .background(Color(uiColor: .systemGroupedBackground))
+            .frame(maxWidth: .infinity, maxHeight: isWide ? .infinity : nil, alignment: .leading)
+            .padding(isWide ? 48 : 24)
+            .background(Color(platform: .systemGroupedBackground))
         }
     }
 
@@ -105,6 +121,6 @@ struct IntroductionView: View {
         }
         .padding(.horizontal, 24)
         .padding(.vertical, 12)
-        .background(Color(uiColor: .systemGroupedBackground))
+        .background(Color(platform: .systemGroupedBackground))
     }
 }

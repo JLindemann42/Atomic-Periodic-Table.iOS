@@ -12,9 +12,10 @@ extension View {
     }
 }
 
-private struct MainBar: ToolbarContent {
+struct MainBar: ToolbarContent {
     var body: some ToolbarContent {
-        if #available(iOS 26.0, *) {
+        #if os(iOS)
+        if #available(iOS 26.0, macOS 26.0, *) {
             // The logo is no button, so it gets no glass behind it.
             ToolbarItem(placement: .topBarLeading) { Brand() }.sharedBackgroundVisibility(.hidden)
         } else {
@@ -22,15 +23,20 @@ private struct MainBar: ToolbarContent {
         }
         // Takes the title's place, which would repeat the selected tab's name.
         ToolbarItem(placement: .principal) { Color.clear.frame(width: 1, height: 1).accessibilityHidden(true) }
+        #endif
         ToolbarItemGroup(placement: .topBarTrailing) {
             NavigationLink(value: Route.search) { Label(L("search"), image: "ic_search") }
             NavigationLink(value: Route.account) { Label(L("account"), image: "ic_account") }
+            #if os(macOS)
+            SettingsLink { Label(L("settings"), image: "ic_settings") }
+            #else
             NavigationLink(value: Route.settings) { Label(L("settings"), image: "ic_settings") }
+            #endif
         }
     }
 }
 
-private struct Brand: View {
+struct Brand: View {
     @Environment(AppModel.self) private var model
     @Environment(Entitlements.self) private var entitlements
 
@@ -43,7 +49,7 @@ private struct Brand: View {
     }
 
     var body: some View {
-        Button { model.tab = .pro } label: {
+        Button { model.showPro() } label: {
             HStack(spacing: 8) {
                 Image("Logo").resizable().scaledToFit().frame(width: 32, height: 32)
                 VStack(alignment: .leading, spacing: 1) {
@@ -51,8 +57,8 @@ private struct Brand: View {
                     Text(tier)
                         .font(.caption2.bold())
                         .padding(.horizontal, 6)
-                        .foregroundStyle(entitlements.hasPro ? Color(.systemBackground) : .primary)
-                        .background(entitlements.hasPro ? Color.accentColor : Color(.systemGray4), in: .capsule)
+                        .foregroundStyle(entitlements.hasPro ? Color(platform: .systemBackground) : .primary)
+                        .background(entitlements.hasPro ? Color.accentColor : Color(platform: .systemGray4), in: .capsule)
                 }
             }
             .fixedSize()
@@ -65,9 +71,19 @@ private struct Brand: View {
 struct AskAtomicButton: View {
     /// Only the picture, as on the element page.
     var isCompact = false
+    /// On a Mac it has one place, at the end of the sidebar, and floats over nothing.
+    var isInSidebar = false
     @State private var isShown = false
 
     var body: some View {
+        #if os(macOS)
+        if isInSidebar { button.frame(maxWidth: .infinity) }
+        #else
+        button
+        #endif
+    }
+
+    private var button: some View {
         Button { isShown = true } label: {
             if isCompact {
                 Icon("ic_ai_mascot", size: 28)
@@ -80,9 +96,13 @@ struct AskAtomicButton: View {
         .controlSize(.large)
         .accessibilityLabel(L("ask_atomic"))
         .sheet(isPresented: $isShown) {
+            #if os(macOS)
+            NotPortedView(title: L("ask_atomic"), icon: "ic_ai_mascot").panel(title: L("ask_atomic"))
+            #else
             NotPortedView(title: L("ask_atomic"), icon: "ic_ai_mascot")
                 .presentationDetents([.medium])
                 .presentationDragIndicator(.visible)
+            #endif
         }
     }
 }
