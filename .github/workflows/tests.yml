@@ -33,8 +33,9 @@ jobs:
           submodules: true
       - run: brew install xcodegen
       - run: xcodegen generate
+      # For testing, so that the UI tests keep compiling; screenshots.yml runs them.
       - name: Build the app
         run: >
-          xcodebuild build -project Atomic.xcodeproj -scheme Atomic
+          xcodebuild build-for-testing -project Atomic.xcodeproj -scheme Atomic
           -destination 'generic/platform=iOS Simulator'
           CODE_SIGNING_ALLOWED=NO

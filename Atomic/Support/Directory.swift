@@ -35,6 +35,7 @@ struct DirectoryRow: View {
                 Image(systemName: entry.icon)
             }
         }
+        .accessibilityIdentifier(entry.titleKey)
     }
 }
 

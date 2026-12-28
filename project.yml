@@ -40,6 +40,17 @@ targets:
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+  # Only the Screenshots workflow runs these.
+  AtomicUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [AtomicUITests]
+    dependencies:
+      - target: Atomic
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jlindemann.science.uitests
+        GENERATE_INFOPLIST_FILE: YES
 schemes:
   Atomic:
     build:
@@ -47,3 +58,6 @@ schemes:
         Atomic: all
     run:
       config: Debug
+    test:
+      config: Debug
+      targets: [AtomicUITests]

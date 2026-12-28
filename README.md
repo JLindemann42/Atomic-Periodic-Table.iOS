@@ -27,12 +27,19 @@ The core has no screens and needs no simulator:
 swift test --package-path AtomicCore
 ```
 
+The UI tests open every screen in a simulator and keep a screenshot of each. On GitHub they run when started by hand:
+
+```sh
+gh workflow run screenshots.yml
+```
+
 ## Layout
 
 | Folder | What it holds |
 | --- | --- |
 | `Atomic/` | The app: screens, assets and texts |
 | `AtomicCore/` | A Swift package with everything that is not a screen: element data, reference tables, chemistry |
+| `AtomicUITests/` | Opens every screen and takes screenshots |
 | `shared/` | The Atomic-Shared-Data submodule |
 | `tools/port/` | Node scripts that generate texts, reference tables and formula pictures from the Android repository |
 | `docs/porting-notes.md` | How the port differs from Android |
