@@ -9,8 +9,16 @@ extension View {
         navigationTitle(title)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { MainBar() }
-            // On an iPad the tabs are where a title would be, and it would get a row of its own below them.
-            .toolbar(removing: isPad ? .title : nil)
+            .withoutTitleOnPad()
+    }
+
+    /// On an iPad the tabs are where a title would be, and it would get a row of its own below them.
+    @ViewBuilder fileprivate func withoutTitleOnPad() -> some View {
+        #if os(iOS)
+        if #available(iOS 18.0, *), isPad { toolbar(removing: .title) } else { self }
+        #else
+        self
+        #endif
     }
 }
 
