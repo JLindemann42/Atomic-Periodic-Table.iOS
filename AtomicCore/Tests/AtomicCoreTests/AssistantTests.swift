@@ -1,0 +1,118 @@
+import XCTest
+@testable import AtomicCore
+
+final class AssistantTests: XCTestCase {
+    private struct Expected: Decodable {
+        let question, language, text: String
+        let card: ChatCard?
+    }
+
+    private func assistant(_ language: String = "en", memory: AssistantMemory = AssistantMemory()) -> Assistant {
+        Assistant(language: language, memory: memory) { path in
+            try? String(decoding: SharedData.file(path), as: UTF8.self)
+        }
+    }
+
+    private let everything = Assistant.Plan(tier: .proPlus, bonus: 0)
+
+    /// The engine has to say here what it says in Node, where it was compared with the web version.
+    func testAnswersAsTheWebVersion() async throws {
+        let file = URL(fileURLWithPath: #filePath).deletingLastPathComponent().appendingPathComponent("ask-atomic-answers.json")
+        let expected = try JSONDecoder().decode([Expected].self, from: Data(contentsOf: file))
+        XCTAssertGreaterThan(expected.count, 5)
+        let assistant = assistant()
+        for answer in expected {
+            try await assistant.reset()
+            let reply = try await assistant.ask(answer.question, plan: everything)
+            XCTAssertEqual(reply.text, answer.text, answer.question)
+            XCTAssertEqual(reply.language, answer.language, answer.question)
+            XCTAssertEqual(reply.card, answer.card, answer.question)
+        }
+    }
+
+    func testUnderstandsTheApostropheOfAppleKeyboards() async throws {
+        let assistant = assistant()
+        let straight = try await assistant.ask("What is the Poisson's ratio of iron?", plan: everything)
+        try await assistant.reset()
+        let curly = try await assistant.ask("What is the Poisson’s ratio of iron?", plan: everything)
+        XCTAssertNil(curly.declined)
+        XCTAssertEqual(curly.text, straight.text)
+    }
+
+    func testQuizIsPlayedToItsEnd() async throws {
+        let assistant = assistant()
+        var reply = try await assistant.ask("quiz me on noble gases", plan: everything)
+        let total = try XCTUnwrap(reply.quiz).total
+        for done in 0..<total {
+            let quiz = try XCTUnwrap(reply.quiz)
+            XCTAssertEqual(quiz.done, done)
+            XCTAssertTrue(quiz.options.contains(try XCTUnwrap(quiz.answer)))
+            reply = try await assistant.ask(quiz.options[0], plan: everything)
+            XCTAssertEqual(reply.quiz?.isRight, quiz.options[0] == quiz.answer)
+        }
+        XCTAssertNil(reply.quiz?.question)
+        XCTAssertEqual(reply.quiz?.done, total)
+    }
+
+    func testOpensWithQuestionsAndGreeting() async throws {
+        let assistant = assistant()
+        let suggestions = try await assistant.open(screen: "ph", element: nil)
+        XCTAssertFalse(suggestions.isEmpty)
+        let greeting = try await assistant.greeting()
+        XCTAssertFalse(greeting.isEmpty)
+    }
+
+    func testMemoryGoesOn() async throws {
+        let first = try await assistant().ask("Tell me about gold", plan: everything)
+        XCTAssertEqual(first.memory.interests["gold"], 1)
+        let second = try await assistant(memory: first.memory).ask("Tell me about gold", plan: everything)
+        XCTAssertEqual(second.memory.interests["gold"], 2)
+    }
+}
+
+final class ChatTests: XCTestCase {
+    func testTextHasHeadingsListsAndBold() {
+        let text = ChatText("### Facts\n\n• **Mass**: 4 u\n2) second\n💡 Tip\nplain *leaning* and `code`")
+        XCTAssertEqual(text.lines.map(\.kind), [.heading, .gap, .bullet, .numbered("2"), .tip, .paragraph])
+        XCTAssertEqual(text.lines[2].text.plain, "Mass: 4 u")
+        XCTAssertEqual(text.lines[2].text.runs.map(\.style.bold), [true, false])
+        XCTAssertEqual(text.lines[5].text.runs.filter(\.style.italic).map(\.text), ["leaning"])
+        XCTAssertEqual(text.lines[5].text.runs.filter(\.style.code).map(\.text), ["code"])
+    }
+
+    func testProductsAreNotItalic() {
+        XCTAssertEqual(ChatText("2*3*4 = 24").plain, "2*3*4 = 24")
+    }
+
+    func testSessionIsNamedByItsFirstQuestion() {
+        var session = ChatSession(messages: [ChatMessage("Hello!", isFromUser: false)])
+        XCTAssertNil(session.title)
+        session.messages.append(ChatMessage(String(repeating: "a", count: 41), isFromUser: true))
+        XCTAssertEqual(session.title, String(repeating: "a", count: 37) + "...")
+    }
+
+    func testSessionSurvivesStorage() throws {
+        let heatMap = """
+        {"kind": "HeatMap", "title": "Density", "chart": {"min": "1", "max": "2", "cells": [
+          {"key": "gold", "symbol": "Au", "row": 6, "column": 11, "share": 1, "label": "2"},
+          {"key": "oganesson", "symbol": "Og", "row": 7, "column": 18, "share": null, "label": ""}]}}
+        """
+        var message = ChatMessage("Answer", isFromUser: false, actions: [ChatAction(label: "Open", target: "Ion", args: ["key": "gold"])])
+        message.card = try JSONDecoder().decode(ChatCard.self, from: Data(heatMap.utf8))
+        let session = ChatSession(date: Date(timeIntervalSince1970: 1), language: "sv", messages: [message])
+        XCTAssertEqual(try JSONDecoder().decode(ChatSession.self, from: JSONEncoder().encode(session)), session)
+    }
+
+    func testAllowanceComesBackAtMidnight() throws {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = try XCTUnwrap(TimeZone(identifier: "Europe/Stockholm"))
+        // Half an hour before midnight in Stockholm.
+        let evening = Date(timeIntervalSince1970: 1_767_220_200)
+        var allowance = MessageAllowance()
+        for _ in 0..<20 { allowance.count(at: evening, calendar: calendar) }
+        XCTAssertEqual(allowance.left(.free, at: evening, calendar: calendar), 0)
+        XCTAssertEqual(allowance.left(.pro, at: evening, calendar: calendar), 44)
+        XCTAssertNil(allowance.left(.proPlus, at: evening, calendar: calendar))
+        XCTAssertEqual(allowance.left(.free, at: evening.addingTimeInterval(3600), calendar: calendar), 16)
+    }
+}

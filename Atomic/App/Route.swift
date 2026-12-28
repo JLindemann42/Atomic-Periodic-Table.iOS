@@ -14,8 +14,8 @@ enum Route: Hashable {
 
 /// A tab's navigation stack.
 struct TabStack<Content: View>: View {
-    /// True for the stack in the Mac's window, which opens what the menus ask for.
-    var answersMenu = false
+    /// Whether this is the stack on the screen, which opens what the chat and the Mac's menus ask for.
+    var isInFront = false
     @State private var path: [Route] = []
     @Environment(AppModel.self) private var model
     @ViewBuilder let content: () -> Content
@@ -34,20 +34,18 @@ struct TabStack<Content: View>: View {
         .environment(\.push) { path.append($0) }
         .readingPageWidth()
         .formStyle(.grouped)
-        #if os(macOS)
         .onChange(of: model.request) { _, route in
-            guard answersMenu, let route else { return }
+            guard isInFront, let route else { return }
             model.request = nil
             if path.last != route { path.append(route) }
         }
-        #endif
     }
 
     @ViewBuilder private func screen(_ route: Route) -> some View {
         switch route {
         case .element(let key): ElementDetailView(key: key)
-        case .table(let table): table.screen
-        case .tool(let tool): tool.screen
+        case .table(let table): table.screen.askAtomic(from: table.chatScreen)
+        case .tool(let tool): tool.screen.askAtomic(from: tool.chatScreen)
         case .search: WithElements { ElementSearchView(table: $0) }
         case .account: AccountView().textPage()
         case .entry(let id): EntryView(id: id)

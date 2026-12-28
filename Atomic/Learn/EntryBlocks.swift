@@ -36,6 +36,32 @@ struct RichTextView: View {
     var body: some View { Text(text.attributed(size: size)).fixedSize(horizontal: false, vertical: true) }
 }
 
+/// A guide's questions for Ask Atomic, which opens with the answer.
+private struct AskBlock: View {
+    let questions: [String]
+    @Environment(ChatStore.self) private var chat
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            ForEach(questions, id: \.self) { question in
+                Button { chat.open(asking: question) } label: {
+                    HStack(spacing: 10) {
+                        Icon("ic_ai_mascot", size: 22)
+                        Text(question).multilineTextAlignment(.leading)
+                        Spacer(minLength: 0)
+                    }
+                    .font(.callout.weight(.medium))
+                    .foregroundStyle(Color.accentColor)
+                    .padding(12)
+                    .background(Color.accentColor.opacity(0.1), in: .rect(cornerRadius: 14))
+                    .contentShape(.rect(cornerRadius: 14))
+                }
+                .buttonStyle(.plain)
+            }
+        }
+    }
+}
+
 /// What a section of a guide or an article is made of.
 struct EntryBlocks: View {
     let blocks: [LearnBlock]
@@ -66,8 +92,7 @@ struct EntryBlocks: View {
                 )
             case .quiz(let quiz):
                 QuizCard(quiz: quiz, number: (quizzes.firstIndex(of: index) ?? 0) + 1, count: quizzes.count)
-            // Questions for Ask Atomic, which this app does not have yet.
-            case .ask(let questions): list(questions.map { RichText($0) }, false)
+            case .ask(let questions): AskBlock(questions: questions)
             }
         }
     }

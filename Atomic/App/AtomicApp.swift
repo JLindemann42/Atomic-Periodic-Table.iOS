@@ -3,10 +3,19 @@ import SwiftUI
 @main @MainActor
 struct AtomicApp: App {
     @State private var model = AppModel()
-    @State private var entitlements = Entitlements()
-    @State private var player = Player()
+    @State private var entitlements: Entitlements
+    @State private var player: Player
     @State private var learn = LearnStore()
+    @State private var chat: ChatStore
     @AppStorage(SettingsKey.theme) private var theme = Theme.system
+
+    init() {
+        let entitlements = Entitlements()
+        let player = Player()
+        _entitlements = State(initialValue: entitlements)
+        _player = State(initialValue: player)
+        _chat = State(initialValue: ChatStore(entitlements: entitlements, player: player))
+    }
 
     var body: some Scene {
         #if os(macOS)
@@ -29,6 +38,7 @@ struct AtomicApp: App {
             .environment(entitlements)
             .environment(player)
             .environment(learn)
+            .environment(chat)
             .preferredColorScheme(theme.colorScheme)
             .task { await model.load() }
     }

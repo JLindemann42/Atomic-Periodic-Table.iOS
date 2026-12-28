@@ -1,8 +1,8 @@
 // swift-tools-version: 5.9
 import PackageDescription
 
-// Everything that is not a screen: element data, reference tables, chemistry. It imports Foundation
-// only, so `swift test` runs it without a simulator.
+// Everything that is not a screen: element data, reference tables, chemistry, Ask Atomic. It imports Foundation and
+// JavaScriptCore only, so `swift test` runs it without a simulator.
 let package = Package(
     name: "AtomicCore",
     platforms: [.iOS(.v17), .macOS(.v14)],

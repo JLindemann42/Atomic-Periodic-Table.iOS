@@ -89,22 +89,26 @@ struct Brand: View {
 }
 
 struct AskAtomicButton: View {
-    /// Only the picture, as on the element page.
+    /// Only the picture, as over an element, a table or a tool.
     var isCompact = false
     /// On a Mac it has one place, at the end of the sidebar, and floats over nothing.
     var isInSidebar = false
-    @State private var isShown = false
+    var place = ChatPlace()
+    @Environment(ChatStore.self) private var chat
 
     var body: some View {
         #if os(macOS)
         if isInSidebar { button.frame(maxWidth: .infinity) }
         #else
-        button
+        // Beside the chat there is nothing left to open.
+        if !chat.isShown || chat.coversApp { button }
         #endif
     }
 
     private var button: some View {
-        Button { isShown = true } label: {
+        Button {
+            if isInSidebar, chat.isShown { chat.isShown = false } else { chat.open(from: place) }
+        } label: {
             if isCompact {
                 Icon("ic_ai_mascot", size: 28)
             } else {
@@ -115,14 +119,12 @@ struct AskAtomicButton: View {
         .buttonBorderShape(isCompact ? .circle : .capsule)
         .controlSize(.large)
         .accessibilityLabel(L("ask_atomic"))
-        .sheet(isPresented: $isShown) {
-            #if os(macOS)
-            NotPortedView(title: L("ask_atomic"), icon: "ic_ai_mascot").panel(title: L("ask_atomic"))
-            #else
-            NotPortedView(title: L("ask_atomic"), icon: "ic_ai_mascot")
-                .presentationDetents([.medium])
-                .presentationDragIndicator(.visible)
-            #endif
-        }
+    }
+}
+
+extension View {
+    /// The chat's button on a table or a tool, whose own questions it then suggests.
+    func askAtomic(from screen: String) -> some View {
+        floatingButtons { AskAtomicButton(isCompact: true, place: ChatPlace(screen: screen)) }
     }
 }

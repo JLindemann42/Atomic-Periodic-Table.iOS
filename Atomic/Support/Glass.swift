@@ -23,6 +23,15 @@ extension View {
         }
     }
 
+    /// The same behind a box, for controls in more than one row.
+    @ViewBuilder func glassSurface(cornerRadius: CGFloat) -> some View {
+        if #available(iOS 26.0, macOS 26.0, *) {
+            glassEffect(.regular, in: .rect(cornerRadius: cornerRadius))
+        } else {
+            background(.regularMaterial, in: .rect(cornerRadius: cornerRadius))
+        }
+    }
+
     /// Takes away the system's own blur along these edges, for a screen that brings its own.
     @ViewBuilder func withoutEdgeEffect(_ edges: Edge.Set) -> some View {
         if #available(iOS 26.0, macOS 26.0, *) { scrollEdgeEffectHidden(true, for: edges) } else { self }

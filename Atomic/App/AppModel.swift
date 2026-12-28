@@ -15,14 +15,23 @@ final class AppModel {
     var tab = MainTab.home
     #if os(macOS)
     var place = MacPlace.home
-    /// A screen that a menu asks for, until the window has opened it.
-    var request: Route?
     #endif
+    /// A screen that the chat or a menu asks for, until the stack in front has opened it.
+    var request: Route?
+    /// The equation that the balancer is to open with.
+    var equation: String?
 
     func showPro() {
         tab = .pro
         #if os(macOS)
         place = .pro
+        #endif
+    }
+
+    func showLearn() {
+        tab = .learn
+        #if os(macOS)
+        place = .learn
         #endif
     }
 
@@ -45,7 +54,7 @@ final class AppModel {
     }
 
     /// The language iOS shows the app in, by the shared files' names: "pt-BR" is "pt", "zh-Hans" is "zh".
-    private static var dataLanguage: String {
+    static var dataLanguage: String {
         let shown = Bundle.main.preferredLocalizations.first ?? "en"
         return shown.split(separator: "-").first.map(String.init) ?? "en"
     }

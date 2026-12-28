@@ -14,6 +14,23 @@ struct UnitSettingsView: View {
     }
 }
 
+enum Mail {
+    /// Opens a message in the user's own mail app, where they can read it and send it or not.
+    static func toDeveloper(subject: String, body: String) -> URL? {
+        var mail = URLComponents()
+        mail.scheme = "mailto"
+        mail.path = "jlindemann.dev@gmail.com"
+        mail.queryItems = [URLQueryItem(name: "subject", value: subject), URLQueryItem(name: "body", value: body)]
+        return mail.url
+    }
+}
+
+enum AppInfo {
+    static var version: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "---"
+    }
+}
+
 /// Writes an e-mail to the developer, which the user sends from their own mail app.
 struct ReportView: View {
     private enum Kind: String, CaseIterable, Identifiable {
@@ -26,15 +43,7 @@ struct ReportView: View {
     @State private var text = ""
     @Environment(\.openURL) private var openURL
 
-    private var mail: URL? {
-        var mail = URLComponents()
-        mail.scheme = "mailto"
-        mail.path = "jlindemann.dev@gmail.com"
-        mail.queryItems = [
-            URLQueryItem(name: "subject", value: "\(L(kind.rawValue)) \(title)"), URLQueryItem(name: "body", value: text),
-        ]
-        return mail.url
-    }
+    private var mail: URL? { Mail.toDeveloper(subject: "\(L(kind.rawValue)) \(title)", body: text) }
 
     var body: some View {
         Form {
@@ -87,9 +96,7 @@ struct CreditsView: View {
 }
 
 struct AboutView: View {
-    private var version: String {
-        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "---"
-    }
+    private var version: String { AppInfo.version }
 
     var body: some View {
         GroupedList {

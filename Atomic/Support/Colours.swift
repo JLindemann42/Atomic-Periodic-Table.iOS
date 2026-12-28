@@ -23,6 +23,10 @@ extension PlatformColor {
 extension Color {
     init(rgb: UInt32) { self.init(platform: PlatformColor(rgb: rgb)) }
 
+    static func adaptive(light: UInt32, dark: UInt32) -> Color {
+        Color(platform: .onCard { _, isDark in PlatformColor(rgb: isDark ? dark : light) })
+    }
+
     /// Text on the accent colour, which is dark in light mode and light in the dark.
     static let onAccent = Color(platform: .systemBackground)
 

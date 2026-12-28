@@ -18,8 +18,9 @@ struct MacRootView: View {
         NavigationSplitView {
             MacSidebar().navigationSplitViewColumnWidth(min: 210, ideal: 240, max: 320)
         } detail: {
-            TabStack(answersMenu: true) { screen.toolbar { MainBar() } }.id(model.place)
+            TabStack(isInFront: true) { screen.toolbar { MainBar() } }.id(model.place)
         }
+        .askAtomicPanel()
         .fullScreenCover(isPresented: Binding { !isIntroduced } set: { isIntroduced = !$0 }) {
             IntroductionView { isIntroduced = true }
         }

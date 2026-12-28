@@ -26,7 +26,7 @@ struct ElementDetailView: View {
                 .id([key, otherKey])
                 .navigationTitle([element.name, other?.name].compactMap { $0 }.joined(separator: " – "))
                 .toolbar { if other == nil { buttons(for: element) } }
-                .modifier(FloatingButton(isComparing: other != nil) { otherKey = nil })
+                .modifier(FloatingButton(isComparing: other != nil, element: key) { otherKey = nil })
                 .sheet(item: $panel) { $0.content }
                 .sheet(isPresented: $isChoosingOther) {
                     ComparisonPicker(elements: table.elements.filter { $0.key != key }) { otherKey = $0.key }
@@ -62,6 +62,8 @@ struct ElementDetailView: View {
 /// Ask Atomic at the corner, or the way out of a comparison.
 private struct FloatingButton: ViewModifier {
     let isComparing: Bool
+    /// The element shown, by its key.
+    let element: String
     let exit: () -> Void
 
     func body(content: Content) -> some View {
@@ -72,7 +74,7 @@ private struct FloatingButton: ViewModifier {
                     .buttonBorderShape(.capsule)
                     .controlSize(.large)
             } else {
-                AskAtomicButton(isCompact: true)
+                AskAtomicButton(isCompact: true, place: ChatPlace(element: element))
             }
         }
     }
@@ -276,7 +278,7 @@ private struct ElementPage: View {
                 row(opening: { .emission($0) }) {
                     VStack(alignment: .leading) {
                         Text(label("emission_spectrum_colon"))
-                        sideBySide { EmissionLines(element: $0).frame(height: 48) }
+                        sideBySide { EmissionLines(symbol: $0.symbol).frame(height: 48) }
                     }
                 }
             }

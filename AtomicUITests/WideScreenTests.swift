@@ -178,6 +178,23 @@ final class WideScreenTests: ScreenTestCase {
         keep("introduction-2")
     }
 
+    /// Beside the app, which stays in use.
+    func testChat() {
+        start(["debug_tier": "pro+"])
+        XCTAssertTrue(button(startingWith: "Hydrogen").waitForExistence(timeout: 20))
+        tap(app.buttons["Ask Atomic"].firstMatch)
+        expect("chemistry buddy")
+        keep("chat")
+        ask("How does electronegativity vary across the periodic table?")
+        expect("99 elements")
+        Thread.sleep(forTimeInterval: 2)
+        keep("chat-heat-map")
+        ask("Tell me about gold")
+        tap(app.descendants(matching: .any).matching(identifier: "chat-tile").firstMatch)
+        expect("Overview")
+        keep("chat-element")
+    }
+
     #if os(iOS)
     func testUpright() {
         launch()

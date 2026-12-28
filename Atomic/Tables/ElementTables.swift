@@ -79,7 +79,7 @@ struct EmissionTableView: View {
             ) { element in
                 VStack(alignment: .leading, spacing: 6) {
                     Text(element.name)
-                    EmissionLines(element: element).frame(height: 24)
+                    EmissionLines(symbol: element.symbol).frame(height: 24)
                 }
             }
         }

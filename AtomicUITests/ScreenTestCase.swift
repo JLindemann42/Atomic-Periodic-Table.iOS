@@ -89,6 +89,14 @@ class ScreenTestCase: XCTestCase {
         #endif
     }
 
+    /// Writes a question to Ask Atomic, which has to be open, and sends it.
+    func ask(_ question: String, line: UInt = #line) {
+        let field = app.descendants(matching: .any).matching(identifier: "chat-field").firstMatch
+        tap(field, line: line)
+        field.typeText(question)
+        tap(app.descendants(matching: .any).matching(identifier: "chat-send").firstMatch, line: line)
+    }
+
     #if os(iOS)
     func openEntry(_ titleKey: String, line: UInt = #line) {
         let entry = app.descendants(matching: .any).matching(identifier: titleKey).firstMatch

@@ -58,7 +58,7 @@ struct LearnView: View {
         .background(Color(platform: .systemGroupedBackground))
         .scrollDismissesKeyboard(.immediately)
         .refreshable { await store.load(isForced: true) }
-        .floatingButtons { AskAtomicButton() }
+        .floatingButtons { AskAtomicButton(place: ChatPlace(screen: "games")) }
         .topBar {
             ChipBar {
                 ForEach(LearnSectionTab.allCases) { option in

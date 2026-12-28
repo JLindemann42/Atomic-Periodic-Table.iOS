@@ -1,0 +1,219 @@
+import AtomicCore
+import Foundation
+import Observation
+
+/// Where the chat is opened from, which decides what it suggests and which element "it" is.
+struct ChatPlace: Equatable {
+    /// By the shared data's name for it.
+    var screen: String?
+    /// By its key.
+    var element: String?
+}
+
+extension ReferenceTable {
+    var chatScreen: String {
+        switch self {
+        case .isotopes: "nuclides"
+        case .indicators: "ph"
+        case .electrochemical: "electrode"
+        case .ionization: "ions"
+        case .equations, .solubility, .poisson, .nuclides, .constants, .geology, .emission, .alloys: rawValue
+        }
+    }
+}
+
+extension Tool {
+    var chatScreen: String {
+        switch self {
+        case .calculator: "molar_mass"
+        case .units: "unit_converter"
+        case .idealGas: "ideal_gas"
+        case .balancer, .dictionary: rawValue
+        }
+    }
+}
+
+/// Ask Atomic's conversation, the ones before it, and how much is left of the day's messages.
+@MainActor @Observable
+final class ChatStore {
+    private static let memoryKey = "chat.memory"
+    private static let allowanceKey = "chat.allowance"
+    /// A new question takes the place of the one before it, so a second tap could answer it unseen.
+    private static let tapGuard: TimeInterval = 0.6
+
+    var isShown = false
+    /// Whether the chat is over the app, as on a phone, and not beside it.
+    @ObservationIgnored var coversApp = false
+    private(set) var session = ChatSession()
+    /// The kept conversations, newest first.
+    private(set) var history: [ChatSession] = []
+    private(set) var suggestions: [String] = []
+    private(set) var isAnswering = false
+    private(set) var allowance: MessageAllowance = Saved.read(ChatStore.allowanceKey) ?? MessageAllowance()
+
+    @ObservationIgnored private let entitlements: Entitlements
+    @ObservationIgnored private let player: Player
+    @ObservationIgnored private let assistant: Assistant
+    @ObservationIgnored private var hasReadHistory = false
+    @ObservationIgnored private var answered = Date.distantPast
+
+    var messages: [ChatMessage] { session.messages }
+
+    /// Conversations are kept with PRO, as on Android.
+    var keepsHistory: Bool { entitlements.hasPro }
+
+    /// What is left today of how many, or nil for no limit.
+    var messagesLeft: (left: Int, limit: Int)? {
+        guard let limit = MessageAllowance.limit(entitlements.tier), let left = allowance.left(entitlements.tier) else { return nil }
+        return (left, limit)
+    }
+
+    init(entitlements: Entitlements, player: Player) {
+        self.entitlements = entitlements
+        self.player = player
+        assistant = Assistant(language: AppModel.dataLanguage, memory: Saved.read(Self.memoryKey) ?? AssistantMemory()) { path in
+            Bundle.main.resourceURL.flatMap { try? String(contentsOf: $0.appendingPathComponent(path), encoding: .utf8) }
+        }
+    }
+
+    // MARK: Opening
+
+    /// - Parameter question: asked at once, for a question that a screen suggests.
+    func open(from place: ChatPlace = ChatPlace(), asking question: String? = nil) {
+        isShown = true
+        Task {
+            await readHistory()
+            if messages.isEmpty { await greet() }
+            // The questions belong to where the chat is opened, unless a quiz waits for an answer.
+            if messages.last?.isAsking != true,
+               let fitting = try? await assistant.open(screen: place.screen, element: place.element) { suggestions = fitting }
+            if let question { await send(question) }
+        }
+    }
+
+    /// Makes way for a screen that is opened from the chat.
+    func leave() {
+        if coversApp { isShown = false }
+    }
+
+    private func greet() async {
+        guard let greeting = try? await assistant.greeting(), messages.isEmpty else { return }
+        session.messages.append(ChatMessage(greeting, isFromUser: false))
+    }
+
+    func startNew() async {
+        guard !isAnswering else { return }
+        session = ChatSession()
+        try? await assistant.reset()
+        await greet()
+        suggestions = (try? await assistant.suggestions()) ?? []
+    }
+
+    // MARK: Asking
+
+    func send(_ text: String) async {
+        let question = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !question.isEmpty, !isAnswering else { return }
+        if messages.last?.isAsking == true { session.messages[messages.count - 1].pick = question }
+        session.messages.append(ChatMessage(question, isFromUser: true))
+        let tier = entitlements.tier
+        guard allowance.left(tier) != 0 else {
+            refuse()
+            return
+        }
+        isAnswering = true
+        defer { isAnswering = false }
+        do {
+            let bonus = XPBonus.percent(xp: player.progress.xp, tier: tier)
+            let reply = try await assistant.ask(question, plan: Assistant.Plan(tier: tier, bonus: bonus))
+            if MessageAllowance.limit(tier) != nil {
+                allowance.count()
+                Saved.write(allowance, Self.allowanceKey)
+            }
+            Saved.write(reply.memory, Self.memoryKey)
+            if reply.gainedXP > 0 { player.update { $0.addXP(reply.gainedXP) } }
+            var message = ChatMessage(reply)
+            if let reason = reply.declined {
+                let args = ["q": question, "lang": reply.language, "reason": reason]
+                message.actions.append(ChatAction(label: L("ai_send_question"), target: "ReportQuestion", args: args))
+            }
+            session.messages.append(message)
+            session.language = reply.language
+            suggestions = reply.suggestions
+            answered = .now
+        } catch {
+            // Costs no message.
+            session.messages.append(ChatMessage(L("ai_no_data_right_now"), isFromUser: false))
+        }
+        keep()
+    }
+
+    /// An answer to the quiz question on the screen.
+    func pick(_ option: String) async {
+        guard Date.now.timeIntervalSince(answered) > Self.tapGuard else { return }
+        await send(option)
+    }
+
+    private func refuse() {
+        let midnight = Calendar.current.startOfDay(for: .now.addingTimeInterval(26 * 3600))
+        let text = L("ai_rate_limit_reached", messagesLeft?.limit ?? 0) + "\n"
+            + L("ai_rate_limit_resets", midnight.formatted(date: .omitted, time: .shortened))
+        session.messages.append(
+            ChatMessage(text, isFromUser: false, actions: [ChatAction(label: L("get_pro"), target: "ProPage")])
+        )
+    }
+
+    // MARK: History
+
+    /// The last conversation goes on when the app is opened again.
+    private func readHistory() async {
+        guard !hasReadHistory else { return }
+        hasReadHistory = true
+        guard keepsHistory else { return }
+        history = await Task.detached(priority: .userInitiated) { ChatFiles.read() }.value
+        if messages.isEmpty, let latest = history.first { await resume(latest) }
+    }
+
+    func resume(_ earlier: ChatSession) async {
+        guard !isAnswering else { return }
+        session = earlier
+        // What the quiz was about is not kept, so its question can no longer be answered.
+        if messages.last?.isAsking == true { session.messages[messages.count - 1].pick = "" }
+        try? await assistant.reset(language: earlier.language)
+        suggestions = (try? await assistant.suggestions()) ?? []
+    }
+
+    func delete(_ earlier: ChatSession) async {
+        history.removeAll { $0.id == earlier.id }
+        ChatFiles.delete(earlier.id)
+        if session.id == earlier.id { await startNew() }
+    }
+
+    private func keep() {
+        guard keepsHistory else { return }
+        session.date = .now
+        history.removeAll { $0.id == session.id }
+        history.insert(session, at: 0)
+        ChatFiles.write(session)
+    }
+}
+
+/// The conversations on this device, each in a file of its own.
+private enum ChatFiles {
+    private static let folder = URL.applicationSupportDirectory.appending(path: "Chats", directoryHint: .isDirectory)
+
+    private static func file(_ id: UUID) -> URL { folder.appending(path: "\(id.uuidString).json") }
+
+    static func read() -> [ChatSession] {
+        let files = (try? FileManager.default.contentsOfDirectory(at: folder, includingPropertiesForKeys: nil)) ?? []
+        return files.compactMap { try? JSONDecoder().decode(ChatSession.self, from: Data(contentsOf: $0)) }
+            .sorted { $0.date > $1.date }
+    }
+
+    static func write(_ session: ChatSession) {
+        try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        try? JSONEncoder().encode(session).write(to: file(session.id), options: .atomic)
+    }
+
+    static func delete(_ id: UUID) { try? FileManager.default.removeItem(at: file(id)) }
+}

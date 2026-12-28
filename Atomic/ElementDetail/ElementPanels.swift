@@ -49,7 +49,7 @@ private struct EmissionDetails: View {
     var body: some View {
         GroupedList {
             VStack {
-                EmissionLines(element: element).frame(height: 120)
+                EmissionLines(symbol: element.symbol).frame(height: 120)
                 HStack {
                     ForEach([400, 500, 600, 700], id: \.self) { nanometres in
                         Text(verbatim: "\(nanometres) nm").frame(maxWidth: .infinity)
@@ -171,10 +171,10 @@ struct ElementPhoto: View {
 
 /// The emission spectrum. Only the lines' places along it mean something, so it can be stretched to its frame.
 struct EmissionLines: View {
-    let element: Element
+    let symbol: String
 
     var body: some View {
-        RemoteImage(address: "https://www.jlindemann.se/atomic/emission_lines/\(element.symbol).gif") { image in
+        RemoteImage(address: "https://www.jlindemann.se/atomic/emission_lines/\(symbol).gif") { image in
             image.resizable().clipShape(.rect(cornerRadius: 10))
         }
     }

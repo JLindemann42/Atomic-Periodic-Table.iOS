@@ -13,20 +13,6 @@
     "ur": "ہوم",
     "zh-Hans": "主页"
   },
-  "ios_not_ported": {
-    "en": "This part of Atomic is not in this app yet.",
-    "af": "Hierdie deel van Atomic is nog nie in hierdie app nie.",
-    "de": "Dieser Teil von Atomic ist noch nicht in dieser App enthalten.",
-    "es": "Esta parte de Atomic aún no está en esta app.",
-    "fil": "Wala pa sa app na ito ang bahaging ito ng Atomic.",
-    "fr": "Cette partie d’Atomic n’est pas encore dans cette app.",
-    "hi": "Atomic का यह हिस्सा अभी इस ऐप में नहीं है।",
-    "it": "Questa parte di Atomic non è ancora in questa app.",
-    "pt-BR": "Esta parte do Atomic ainda não está neste app.",
-    "sv": "Den här delen av Atomic finns inte i den här appen än.",
-    "ur": "Atomic کا یہ حصہ ابھی اس ایپ میں نہیں ہے۔",
-    "zh-Hans": "此版本 Atomic 尚未提供此部分。"
-  },
   "ios_purchases_unavailable": {
     "en": "PRO cannot be bought in this app yet.",
     "af": "PRO kan nog nie in hierdie app gekoop word nie.",
@@ -143,5 +129,89 @@
   },
   "flashcards_unlimited_lives": {
     "en": "Unlimited lives in Flashcards:"
+  },
+  "ai_chat_history_title": {
+    "en": "Chat history",
+    "af": "Kletsgeskiedenis",
+    "de": "Chatverlauf",
+    "es": "Historial de chats",
+    "fil": "Kasaysayan ng chat",
+    "fr": "Historique des discussions",
+    "hi": "चैट इतिहास",
+    "it": "Cronologia chat",
+    "pt-BR": "Histórico de chats",
+    "sv": "Chatthistorik",
+    "ur": "چیٹ کی تاریخ",
+    "zh-Hans": "聊天记录"
+  },
+  "ai_chat_history_none": {
+    "en": "No chats yet.",
+    "af": "Nog geen kletse nie.",
+    "de": "Noch keine Chats.",
+    "es": "Aún no hay chats.",
+    "fil": "Wala pang chat.",
+    "fr": "Aucune discussion pour l’instant.",
+    "hi": "अभी तक कोई चैट नहीं।",
+    "it": "Ancora nessuna chat.",
+    "pt-BR": "Ainda não há chats.",
+    "sv": "Inga chattar än.",
+    "ur": "ابھی تک کوئی چیٹ نہیں۔",
+    "zh-Hans": "还没有对话。"
+  },
+  "ai_new_chat": {
+    "en": "New chat",
+    "af": "Nuwe klets",
+    "de": "Neuer Chat",
+    "es": "Nuevo chat",
+    "fil": "Bagong chat",
+    "fr": "Nouvelle discussion",
+    "hi": "नई चैट",
+    "it": "Nuova chat",
+    "pt-BR": "Novo chat",
+    "sv": "Ny chatt",
+    "ur": "نئی چیٹ",
+    "zh-Hans": "新对话"
+  },
+  "ios_close": {
+    "en": "Close",
+    "af": "Maak toe",
+    "de": "Schließen",
+    "es": "Cerrar",
+    "fil": "Isara",
+    "fr": "Fermer",
+    "hi": "बंद करें",
+    "it": "Chiudi",
+    "pt-BR": "Fechar",
+    "sv": "Stäng",
+    "ur": "بند کریں",
+    "zh-Hans": "关闭"
+  },
+  "ios_other": {
+    "en": "Other",
+    "af": "Ander",
+    "de": "Andere",
+    "es": "Otros",
+    "fil": "Iba pa",
+    "fr": "Autres",
+    "hi": "अन्य",
+    "it": "Altri",
+    "pt-BR": "Outros",
+    "sv": "Övriga",
+    "ur": "دیگر",
+    "zh-Hans": "其他"
+  },
+  "ios_delete": {
+    "en": "Delete",
+    "af": "Vee uit",
+    "de": "Löschen",
+    "es": "Eliminar",
+    "fil": "Burahin",
+    "fr": "Supprimer",
+    "hi": "हटाएँ",
+    "it": "Elimina",
+    "pt-BR": "Excluir",
+    "sv": "Radera",
+    "ur": "حذف کریں",
+    "zh-Hans": "删除"
   }
 }

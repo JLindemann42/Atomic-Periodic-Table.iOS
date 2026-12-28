@@ -3,6 +3,7 @@ import SwiftUI
 
 struct BalancerView: View {
     @State private var equation = ""
+    @Environment(AppModel.self) private var model
 
     private static let examples = [
         "Fe + O2 -> Fe2O3", "C3H8 + O2 -> CO2 + H2O", "Al + HCl -> AlCl3 + H2",
@@ -43,6 +44,12 @@ struct BalancerView: View {
                     Text(L("balancer_tool_note"))
                 }
             }
+        }
+        // What the chat has just balanced, also when this screen is the one it is over.
+        .onChange(of: model.equation, initial: true) {
+            guard let asked = model.equation else { return }
+            equation = asked
+            model.equation = nil
         }
     }
 
