@@ -9,7 +9,7 @@ reads the same element data from
 
 ## Building
 
-Needs a Mac with Xcode 16 or later, for iOS 17 and up.
+Needs a Mac with Xcode 26 or later. The app runs on iOS 17 and up, and has Liquid Glass from iOS 26.
 
 ```sh
 git submodule update --init
@@ -48,15 +48,16 @@ gh workflow run screenshots.yml
 
 | Done | Not yet |
 | --- | --- |
-| Periodic table: zoom, search, display modes | Favourite bar and comparing elements |
-| Element pages, isotopes, notes, hazards | Crystal structure in 3D |
+| Periodic table: zoom, search, display modes, random element | Learn: flashcards, guides, achievements |
+| Element pages, isotopes, notes, hazards, favourite bar, comparing two elements | Crystal structure in 3D |
 | Tables: isotopes, pH indicators, electrochemical series, formulas, ionization, solubility, Poisson's ratio, constants, geology, alloys | Tables: nuclides, emission spectra |
-| Tools: molar mass, unit converter, equation balancer, ideal gas, dictionary | Saved calculations |
-| Settings: theme, temperature unit, offline mode | Ask Atomic |
-| Android's texts in 14 languages | Flashcards, guides, achievements |
-| | Accounts, sync and purchases |
+| Tools: molar mass, unit converter, equation balancer, ideal gas, dictionary, favourites | Ask Atomic |
+| The order and the most used of the tables and tools | Accounts, sync and purchases |
+| Settings: theme, favourite bar, temperature unit, offline mode, cache | The order of the element page's sections |
+| Android's texts in 14 languages | Statistics |
 | | Widgets |
 
+Learn, the account and Ask Atomic have their places on the screen, where the app says that they are not here yet.
 What needs PRO on Android is locked here too, but there is no store yet. A debug build can change the tier in
 Settings.
 

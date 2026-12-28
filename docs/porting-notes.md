@@ -14,6 +14,23 @@ Android is the reference. Where this app does something else, it is listed here 
 - **Missing translations.** Android looks in the language, then its parent, then English. iOS does not, so the
   generated catalog holds the text that Android would have found.
 
+## Layout
+
+Everything stands where Android has it, drawn with iOS's own components:
+
+| Android | Here |
+| --- | --- |
+| Bottom bar: Home, Tables, Tools, Learn, Get PRO | `TabView`, which floats as glass on iOS 26. Hidden on pushed screens, as Android's is |
+| Top bar: logo and tier, search, account, settings | `mainScreen(title:)` |
+| Filter and Ask Atomic buttons over the lower corner | `floatingButtons` |
+| Hover menu, bottom sheets | `panel(title:)`, a sheet with two heights |
+| Search button that opens a field; category chips | `tableSearch`, `CategoryFilter` |
+| Most used chips, pencil, drag to reorder | `DirectoryList` |
+| Element page: compare, Wikipedia and isotopes above; arrows on the picture; favourite bar under it | `ElementDetailView` |
+
+Glass that is not part of a bar, menu or sheet goes through `Glass.swift`, which has the look for iOS 17 and 18 too.
+On an iPad the tabs are iPadOS's bar at the top, where Android has a rail at the side.
+
 ## Differences
 
 - **D1. Numbers too large.** A formula or equation whose counts overflow is refused. On Android they wrap.
@@ -22,14 +39,19 @@ Android is the reference. Where this app does something else, it is listed here 
 - **D4. Ionization energies.** All that the data has are listed. Android has a count per element in its code, which
   disagrees with the data for 15 elements.
 - **D5. Constants.** Android lists one constant twice; here it is once.
-- **D6. Previous and next.** Buttons on the element page step through the table without adding to the back stack.
+- **D6. Previous and next.** The arrows on the element page step through the table without adding to the back stack.
 - **D7. Speed of sound.** All the phases that were measured are shown, marked (s), (l) and (g).
+- **D8. Unit formulas.** Written with signs, "1 Meter = 0.001 Kilometer". Android's sentences say to divide where the
+  value is multiplied, for Fahrenheit to Celsius and for every unit but temperature.
+- **D9. Comparing.** Each property shows both elements' values under its name. Android puts two whole pages side by
+  side.
+- **D10. Sorting by electronegativity** in the search sorts by it, highest first. On Android it keeps the order.
 
 ## Before a release
 
 - `Atomic/Assets.xcassets/AppIcon` is the Windows app's 512-pixel icon enlarged. It needs a 1024-pixel original.
-- The PRO page and some descriptions are Android's texts and mention things that are not here yet: the nuclide table
-  and saved calculations.
+- The PRO page and some descriptions are Android's texts and mention things that are not here yet, such as the nuclide
+  table.
 - Purchases: `Entitlements` always says free.
 - The licence is GPLv3, copied from Android. Its terms are widely held to conflict with the App Store's, so either
   every copyright holder has to agree to an exception, translators included, or the licence has to change.
