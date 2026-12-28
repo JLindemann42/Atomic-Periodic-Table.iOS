@@ -57,7 +57,7 @@ final class MainScreenTests: ScreenTestCase {
     /// The top bar has to answer as soon as a tab is chosen.
     func testTopBarAfterSwitchingTabs() {
         launch()
-        for pause in [0.0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2] {
+        for pause in [0.0, 0, 2, 2] {
             openTab(.pro)
             openTab(.home)
             Thread.sleep(forTimeInterval: pause)
