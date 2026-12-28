@@ -106,9 +106,7 @@ struct DirectoryList<Item: DirectoryItem>: View {
         return Button {
             withAnimation { editMode = isEditing ? .inactive : .active }
         } label: {
-            Image(systemName: isEditing ? "checkmark" : "pencil")
-                .fontWeight(.semibold)
-                .contentTransition(.symbolEffect(.replace))
+            Icon(isEditing ? "ic_check_2" : "ic_edit", size: 20)
                 .foregroundStyle(isEditing ? Color.white : Color.accentColor)
                 .frame(width: 36, height: 36)
                 .background(isEditing ? Color.accentColor : Color.accentColor.opacity(0.15), in: .circle)
@@ -126,13 +124,15 @@ struct DirectoryList<Item: DirectoryItem>: View {
                     HStack {
                         Text(label(item.entry.titleKey)).font(.headline)
                         if item.isPro && !entitlements.hasPro {
-                            Label(L("get_pro_short"), systemImage: "lock.fill").font(.caption).foregroundStyle(.secondary)
+                            Label { Text(L("get_pro_short")) } icon: { Icon("ic_lock", size: 14, relativeTo: .caption) }
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
                         }
                     }
                     Text(L(item.entry.textKey)).font(.subheadline).foregroundStyle(.secondary)
                 }
             } icon: {
-                Image(systemName: item.entry.icon)
+                Icon(item.entry.icon).foregroundStyle(Color.accentColor)
             }
         }
         .accessibilityIdentifier(item.entry.titleKey)

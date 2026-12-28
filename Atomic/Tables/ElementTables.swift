@@ -49,7 +49,7 @@ struct IsotopeTableView: View {
                             ForEach([ElementOrder.alphabetical, .number]) { Text(label($0.titleKey)).tag($0) }
                         }
                     } label: {
-                        Label(L("ios_reorder"), systemImage: "arrow.up.arrow.down")
+                        Label(L("ios_reorder"), image: "ic_sort")
                     }
                 }
             }
@@ -69,6 +69,25 @@ struct IonizationTableView: View {
                 } label: {
                     Text(element.name)
                     Text(element.ionizationEnergies.first ?? "---")
+                }
+            }
+        }
+    }
+}
+
+struct EmissionTableView: View {
+    /// The site has spectra up to californium.
+    private static let last = 98
+
+    var body: some View {
+        WithElements { table in
+            ElementList(
+                elements: table.elements.filter { $0.number <= Self.last }, panel: { .emission($0) }, hasPanel: { _ in true },
+                prompt: L("search")
+            ) { element in
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(element.name)
+                    EmissionLines(element: element).frame(height: 24)
                 }
             }
         }

@@ -11,11 +11,11 @@ enum Tool: String, DirectoryItem {
 
     var entry: DirectoryEntry {
         switch self {
-        case .calculator: DirectoryEntry("calculator_title", "calculator_text", "cal", "scalemass")
-        case .units: DirectoryEntry("unit_title", "unit_description", "uni", "ruler")
-        case .balancer: DirectoryEntry("balancer_tool_title", "balancer_tool_text", "bal", "equal.circle")
-        case .idealGas: DirectoryEntry("ideal_gas_calculator_title", "ideal_gas_text", "gas", "gauge.with.dots.needle.50percent")
-        case .dictionary: DirectoryEntry("dictionary", "dictionary_text", "dic", "character.book.closed")
+        case .calculator: DirectoryEntry("calculator_title", "calculator_text", "cal", "ic_calculator")
+        case .units: DirectoryEntry("unit_title", "unit_description", "uni", "ic_unit")
+        case .balancer: DirectoryEntry("balancer_tool_title", "balancer_tool_text", "bal", "ic_sync")
+        case .idealGas: DirectoryEntry("ideal_gas_calculator_title", "ideal_gas_text", "gas", "ic_vaporization")
+        case .dictionary: DirectoryEntry("dictionary", "dictionary_text", "dic", "ic_dictionary")
         }
     }
 

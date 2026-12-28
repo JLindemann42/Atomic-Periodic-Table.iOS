@@ -19,7 +19,7 @@ struct ValueRow: View {
     var body: some View {
         if isPro && !entitlements.hasPro {
             NavigationLink(value: Route.pro) {
-                LabeledContent(label(titleKey)) { Label(L("get_pro_short"), systemImage: "lock.fill") }
+                LabeledContent(label(titleKey)) { Label { Text(L("get_pro_short")) } icon: { Icon("ic_lock", size: 18) } }
             }
         } else if values.count == 1 {
             LabeledContent(label(titleKey)) { text(values[0]).multilineTextAlignment(.trailing) }
@@ -137,7 +137,7 @@ struct WikipediaLink: View {
 
     var body: some View {
         if let url = address.flatMap(URL.init(string:)) {
-            Link(destination: url) { Label("Wikipedia", systemImage: "book") }
+            Link(destination: url) { Label { Text(verbatim: "Wikipedia") } icon: { Icon("ic_wikipedia_logo") } }
         }
     }
 }
@@ -172,7 +172,7 @@ private struct TableSearch: ViewModifier {
             .autocorrectionDisabled()
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
-                    Button(prompt, systemImage: "magnifyingglass") { isSearching = true }
+                    Button { isSearching = true } label: { Label(prompt, image: "ic_search") }
                 }
             }
     }

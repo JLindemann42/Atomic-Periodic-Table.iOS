@@ -23,9 +23,9 @@ private struct MainBar: ToolbarContent {
         // Takes the title's place, which would repeat the selected tab's name.
         ToolbarItem(placement: .principal) { Color.clear.frame(width: 1, height: 1).accessibilityHidden(true) }
         ToolbarItemGroup(placement: .topBarTrailing) {
-            NavigationLink(value: Route.search) { Label(L("search"), systemImage: "magnifyingglass") }
-            NavigationLink(value: Route.account) { Label(L("account"), systemImage: "person.crop.circle") }
-            NavigationLink(value: Route.settings) { Label(L("settings"), systemImage: "gearshape") }
+            NavigationLink(value: Route.search) { Label(L("search"), image: "ic_search") }
+            NavigationLink(value: Route.account) { Label(L("account"), image: "ic_account") }
+            NavigationLink(value: Route.settings) { Label(L("settings"), image: "ic_settings") }
         }
     }
 }
@@ -70,9 +70,9 @@ struct AskAtomicButton: View {
     var body: some View {
         Button { isShown = true } label: {
             if isCompact {
-                Image(systemName: "sparkles").frame(width: 28, height: 28)
+                Icon("ic_ai_mascot", size: 28)
             } else {
-                Label(L("ask_atomic"), systemImage: "sparkles")
+                Label { Text(L("ask_atomic")) } icon: { Icon("ic_ai_mascot") }
             }
         }
         .glassButton()
@@ -80,7 +80,7 @@ struct AskAtomicButton: View {
         .controlSize(.large)
         .accessibilityLabel(L("ask_atomic"))
         .sheet(isPresented: $isShown) {
-            NotPortedView(title: L("ask_atomic"), icon: "sparkles")
+            NotPortedView(title: L("ask_atomic"), icon: "ic_ai_mascot")
                 .presentationDetents([.medium])
                 .presentationDragIndicator(.visible)
         }

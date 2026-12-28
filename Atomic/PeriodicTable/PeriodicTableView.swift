@@ -18,7 +18,7 @@ struct PeriodicTableView: View {
         ZoomableTable(table: table, mode: mode, temperature: temperature)
             .floatingButtons(clearance: 144) {
                 Button { isChoosingMode = true } label: {
-                    Image(systemName: "line.3.horizontal.decrease").frame(width: 28, height: 28)
+                    Icon("ic_filter", size: 28)
                 }
                 .glassButton()
                 .buttonBorderShape(.circle)
@@ -52,7 +52,7 @@ private struct DisplayModePanel: View {
                     Text(label(mode.labelKey))
                     Spacer()
                     if isLocked {
-                        Image(systemName: "lock.fill").accessibilityLabel(L("get_pro_short"))
+                        Icon("ic_lock", size: 20).accessibilityHidden(false).accessibilityLabel(L("get_pro_short"))
                     } else if mode == chosen {
                         Image(systemName: "checkmark").foregroundStyle(Color.accentColor)
                     }
@@ -66,7 +66,7 @@ private struct DisplayModePanel: View {
                 dismiss()
                 if let element = table.elements.randomElement() { push(.element(element.key)) }
             } label: {
-                Label(L("random_element"), systemImage: "shuffle").frame(maxWidth: .infinity)
+                Label { Text(L("random_element")) } icon: { Icon("ic_random") }.frame(maxWidth: .infinity)
             }
             .glassButton(isProminent: true)
             .buttonBorderShape(.capsule)

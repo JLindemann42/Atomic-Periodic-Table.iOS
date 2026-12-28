@@ -7,6 +7,7 @@ enum SettingsKey {
     static let offline = "offline_mode"
     static let searchOrder = "search_order"
     static let isotopeOrder = "isotope_order"
+    static let cardOrder = "card_order"
     static let favouriteBar = "favourite_bar"
 
     static func note(_ elementKey: String) -> String { "note.\(elementKey)" }

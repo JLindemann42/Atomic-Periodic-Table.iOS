@@ -54,5 +54,19 @@
     "sv": "Ändra ordning",
     "ur": "ترتیب بدلیں",
     "zh-Hans": "更改顺序"
+  },
+  "ios_reset": {
+    "en": "Reset",
+    "af": "Stel terug",
+    "de": "Zurücksetzen",
+    "es": "Restablecer",
+    "fil": "I-reset",
+    "fr": "Réinitialiser",
+    "hi": "रीसेट करें",
+    "it": "Ripristina",
+    "pt-BR": "Redefinir",
+    "sv": "Återställ",
+    "ur": "ری سیٹ کریں",
+    "zh-Hans": "重置"
   }
 }

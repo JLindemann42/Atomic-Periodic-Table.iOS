@@ -38,14 +38,18 @@ struct ElementDetailView: View {
 
     private func buttons(for element: Element) -> some ToolbarContent {
         ToolbarItemGroup(placement: .topBarTrailing) {
-            Button(L("select_element_to_compare"), systemImage: "rectangle.split.2x1") {
+            Button {
                 if entitlements.hasProPlus { isChoosingOther = true } else { push(.pro) }
+            } label: {
+                Label(L("select_element_to_compare"), image: "ic_compare")
             }
-            Button("Wikipedia", systemImage: "book") {
+            Button {
                 if let url = element[.wikipedia].flatMap(URL.init(string:)) { openURL(url) }
+            } label: {
+                Label("Wikipedia", image: "ic_wikipedia_logo")
             }
             .disabled(element[.wikipedia] == nil)
-            Button(L("isotopes_title"), systemImage: "atom") { panel = .isotopes(element) }
+            Button { panel = .isotopes(element) } label: { Label(L("isotopes_title"), image: "ic_isotopes") }
                 .disabled(element.isotopes.isEmpty)
         }
     }
@@ -101,6 +105,7 @@ private struct ElementPage: View {
     let show: (ElementPanel) -> Void
 
     @AppStorage(SettingsKey.offline) private var isOffline = false
+    @AppStorage(SettingsKey.cardOrder) private var cardOrder = ""
     @Environment(\.push) private var push
 
     private var isComparing: Bool { elements.count > 1 }
@@ -109,22 +114,9 @@ private struct ElementPage: View {
         List {
             header
             overview
-            properties
-            temperatures
-            atomic
-            electromagnetic
-            thermodynamic
-            nuclear
-            mechanical
-            abundance
-            grid
-            HazardSection(hazards: elements.map { Hazard($0) })
-            Section(label("other_title")) {
-                row("cas_number", .casNumber)
-                row("eg_number", .egNumber)
-            }
+            ForEach(ElementCard.ordered(cardOrder)) { section(for: $0) }
             Section {
-                Button { push(.report) } label: { Label(L("submit_data_issue"), systemImage: "ladybug") }
+                Button { push(.report) } label: { Label { Text(L("submit_data_issue")) } icon: { Icon("ic_bug") } }
             }
         }
     }
@@ -169,6 +161,27 @@ private struct ElementPage: View {
     }
 
     // MARK: Sections
+
+    @ViewBuilder private func section(for card: ElementCard) -> some View {
+        switch card {
+        case .properties: properties
+        case .temperatures: temperatures
+        case .atomic: atomic
+        case .electromagnetic: electromagnetic
+        case .thermodynamic: thermodynamic
+        case .nuclear: nuclear
+        case .hardness: hardness
+        case .additional: additional
+        case .abundance: abundance
+        case .grid: grid
+        case .hazard: HazardSection(hazards: elements.map { Hazard($0) })
+        case .others:
+            Section(label(card.titleKey)) {
+                row("cas_number", .casNumber)
+                row("eg_number", .egNumber)
+            }
+        }
+    }
 
     @ViewBuilder private var header: some View {
         Section {
@@ -317,12 +330,15 @@ private struct ElementPage: View {
         }
     }
 
-    @ViewBuilder private var mechanical: some View {
+    private var hardness: some View {
         Section(label("hardness_properties")) {
             row("mohs_hardness", .mohs, isPro: true)
             row("vickers_hardness", .vickers, isPro: true)
             row("brinell_hardness", .brinell, isPro: true)
         }
+    }
+
+    private var additional: some View {
         Section(label("element_more_title")) {
             row("element_speed_sound", isPro: true) { speedOfSound(in: $0) }
             row("poissons_ratio", .poissonRatio, isPro: true)
@@ -377,7 +393,7 @@ private struct NoteField: View {
         Label {
             TextField(title, text: $note, axis: .vertical)
         } icon: {
-            Image(systemName: "square.and.pencil")
+            Icon("ic_edit")
         }
     }
 }

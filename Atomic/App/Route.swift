@@ -7,7 +7,7 @@ enum Route: Hashable {
     case table(ReferenceTable)
     case tool(Tool)
     case search, account, settings, pro
-    case favouriteBar, units, report, licences, credits, about
+    case favouriteBar, cardOrder, units, report, licences, credits, about
 }
 
 /// A tab's navigation stack.
@@ -38,6 +38,7 @@ struct TabStack<Content: View>: View {
         case .settings: SettingsView()
         case .pro: ProView().navigationTitle(L("pro_title")).navigationBarTitleDisplayMode(.inline)
         case .favouriteBar: FavouriteBarSettingsView()
+        case .cardOrder: CardOrderView()
         case .units: UnitSettingsView()
         case .report: ReportView()
         case .licences: LicencesView()

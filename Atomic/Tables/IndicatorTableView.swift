@@ -8,10 +8,13 @@ struct IndicatorTableView: View {
     var body: some View {
         List {
             Section {
-                HStack(alignment: .top, spacing: 4) {
-                    zone("activity_ph_acid", indicator.acidColor, "< \(indicator.acid)")
-                    zone("activity_ph_neutral", indicator.neutralColor, indicator.neutral)
-                    zone("activity_ph_alkaline", indicator.alkaliColor, "> \(indicator.alkali)")
+                VStack(spacing: 16) {
+                    scale
+                    HStack(alignment: .top, spacing: 4) {
+                        zone("activity_ph_acid", "[H⁺] > [OH⁻]", "pH < \(indicator.acid)")
+                        zone("activity_ph_neutral", "[H⁺] = [OH⁻]", "pH = \(indicator.neutral)")
+                        zone("activity_ph_alkaline", "[H⁺] < [OH⁻]", "pH > \(indicator.alkali)")
+                    }
                 }
                 // The scale runs from acid to alkaline in every language.
                 .environment(\.layoutDirection, .leftToRight)
@@ -32,15 +35,34 @@ struct IndicatorTableView: View {
         }
     }
 
-    private func zone(_ titleKey: String, _ colour: String, _ range: String) -> some View {
-        VStack(spacing: 8) {
-            RoundedRectangle(cornerRadius: 12)
-                .fill(Self.colours[colour] ?? .clear)
-                .frame(height: 96)
-                .accessibilityLabel(colour)
-            Text(label(titleKey)).font(.headline)
-            Text("pH \(range)").font(.subheadline).foregroundStyle(.secondary)
+    private var scale: some View {
+        VStack(spacing: 4) {
+            LinearGradient(stops: Self.gradients[indicator.id] ?? [], startPoint: .leading, endPoint: .trailing)
+                .frame(height: 48)
+                .clipShape(.rect(cornerRadius: 12))
+                .accessibilityElement()
+                .accessibilityLabel("\(indicator.acidColor), \(indicator.neutralColor), \(indicator.alkaliColor)")
+            HStack(spacing: 0) {
+                ForEach(0..<8) { step in
+                    if step > 0 { Spacer(minLength: 0) }
+                    Text(verbatim: "\(step * 2)")
+                }
+            }
+            .font(.caption.monospacedDigit())
+            .foregroundStyle(.secondary)
+            .accessibilityHidden(true)
         }
+    }
+
+    private func zone(_ titleKey: String, _ ions: String, _ range: String) -> some View {
+        VStack(spacing: 4) {
+            Text(label(titleKey)).font(.title3.bold())
+            Text(verbatim: ions)
+            Text(verbatim: range).foregroundStyle(Color.accentColor)
+        }
+        .font(.footnote)
+        .lineLimit(1)
+        .minimumScaleFactor(0.7)
         .frame(maxWidth: .infinity)
     }
 
@@ -54,10 +76,16 @@ struct IndicatorTableView: View {
         }
     }
 
-    /// Android's colours. "colorless" is a grey, because white would not show.
-    private static let colours: [String: Color] = [
-        "red": Color(rgb: 0xF32B1C), "orange": Color(rgb: 0xFF5722), "yellow": Color(rgb: 0xFFEB3B),
-        "green": Color(rgb: 0x388E3C), "blue": Color(rgb: 0x0D47A1), "purple": Color(rgb: 0x6027C5),
-        "pink": Color(rgb: 0xF6528A), "colorless": Color(rgb: 0xCFCFCF),
+    /// The colours along the scale from pH 0 to 14, the same as on Windows and the web. Neither has phenolphthalein:
+    /// Android's two colours for it, grey for no colour, change over the range where it turns.
+    private static let gradients: [String: [Gradient.Stop]] = [
+        "bromothymol_blue": stops((0xFFE600, 0), (0x9EB22C, 0.43), (0x88BD44, 0.5), (0x0177A0, 0.75), (0x0032E7, 1)),
+        "methyl_orange": stops((0xF63136, 0), (0xFFFF31, 0.35), (0xFFFF31, 1)),
+        "congo_red": stops((0x002AC1, 0), (0x672FDA, 0.2), (0xFF0000, 0.4), (0xFF0000, 1)),
+        "phenolphthalein": stops((0xCFCFCF, 0), (0xCFCFCF, 8.3 / 14), (0xF6528A, 10.0 / 14), (0xF6528A, 1)),
     ]
+
+    private static func stops(_ stops: (UInt32, CGFloat)...) -> [Gradient.Stop] {
+        stops.map { Gradient.Stop(color: Color(rgb: $0.0), location: $0.1) }
+    }
 }

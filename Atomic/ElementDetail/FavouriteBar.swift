@@ -100,7 +100,7 @@ struct FavouriteBar: View {
                 .font(.subheadline)
                 .padding(.leading)
             }
-            Button { push(.favouriteBar) } label: { Image(systemName: "pencil") }
+            Button { push(.favouriteBar) } label: { Icon("ic_edit", size: 20) }
                 .buttonStyle(.borderless)
                 .accessibilityLabel(L("personalise_favorite_bar"))
                 .padding(.trailing)

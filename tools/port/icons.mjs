@@ -1,0 +1,57 @@
+// Generates Atomic/Assets.xcassets/Icons from Android's drawings: every "ic_…" the Swift sources name. They are
+// template images, so they take the colour of the text around them.
+//
+//   node tools/port/icons.mjs [--sync]
+import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { readMany, ref, root, text } from './android.mjs';
+
+const attribute = (tag, name) => new RegExp(`android:${name}="([^"]*)"`).exec(tag)?.[1];
+
+/** One of Android's vector drawings as SVG. Its colours are dropped, less those that say "do not paint". */
+export function toSVG(xml, name) {
+  if (/<(group|clip-path|aapt:attr)\b/.test(xml)) throw new Error(`${name}: has more than plain paths`);
+  const root = /<vector\b[^>]*>/.exec(xml)[0];
+  const paints = (colour) => colour && !/transparent|^#00[0-9a-f]{6}$/i.test(colour);
+  const paths = [...xml.matchAll(/<path\b[^>]*>/g)].map(([tag]) => {
+    const stroke = paints(attribute(tag, 'strokeColor'));
+    const fill = paints(attribute(tag, 'fillColor'));
+    if (!stroke && !fill) return '';
+    const parts = [`d="${attribute(tag, 'pathData')}"`, `fill="${fill ? '#000' : 'none'}"`];
+    if (attribute(tag, 'fillType') === 'evenOdd') parts.push('fill-rule="evenodd"');
+    if (stroke) {
+      parts.push('stroke="#000"', `stroke-width="${attribute(tag, 'strokeWidth') ?? 1}"`);
+      for (const side of ['Cap', 'Join']) {
+        const value = attribute(tag, `strokeLine${side}`);
+        if (value) parts.push(`stroke-line${side.toLowerCase()}="${value}"`);
+      }
+    }
+    return `  <path ${parts.join(' ')}/>\n`;
+  });
+  const [width, height] = ['viewportWidth', 'viewportHeight'].map((side) => attribute(root, side));
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 ${width} ${height}">\n${paths.join('')}</svg>\n`;
+}
+
+const used = new Set();
+for (const file of readdirSync(join(root, 'Atomic'), { recursive: true })) {
+  if (!file.endsWith('.swift')) continue;
+  for (const m of readFileSync(join(root, 'Atomic', file), 'utf8').matchAll(/"(ic_[a-z0-9_]+)"/g)) used.add(m[1]);
+}
+
+const names = [...used].sort();
+const files = readMany(names.map((name) => `app/src/main/res/drawable/${name}.xml`));
+const folder = join(root, 'Atomic/Assets.xcassets/Icons');
+rmSync(folder, { recursive: true, force: true });
+mkdirSync(folder, { recursive: true });
+const contents = (value) => JSON.stringify({ ...value, info: { author: 'xcode', version: 1 } }, null, 2) + '\n';
+writeFileSync(join(folder, 'Contents.json'), contents({}));
+names.forEach((name, i) => {
+  const set = join(folder, `${name}.imageset`);
+  mkdirSync(set);
+  writeFileSync(join(set, `${name}.svg`), toSVG(text(files[i]), name));
+  writeFileSync(join(set, 'Contents.json'), contents({
+    images: [{ filename: `${name}.svg`, idiom: 'universal' }],
+    properties: { 'preserves-vector-representation': true, 'template-rendering-intent': 'template' },
+  }));
+});
+console.log(`from Android ${ref.slice(0, 7)}: ${names.length} icons`);

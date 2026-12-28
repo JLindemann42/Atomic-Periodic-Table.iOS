@@ -46,7 +46,7 @@ struct ReportView: View {
                 TextField(L("description"), text: $text, axis: .vertical).lineLimit(5...)
             }
             Section {
-                Button(L("submit_send"), systemImage: "paperplane") { if let mail { openURL(mail) } }
+                Button { if let mail { openURL(mail) } } label: { Label { Text(L("submit_send")) } icon: { Icon("ic_send") } }
                     .disabled(title.isEmpty && text.isEmpty)
             }
         }

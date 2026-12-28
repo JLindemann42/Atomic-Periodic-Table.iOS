@@ -13,11 +13,10 @@ struct SettingsView: View {
         Form {
             Section {
                 HStack {
-                    site("Instagram", "https://www.instagram.com/jlindemanndev")
-                    site("Facebook", "https://www.facebook.com/jlindemanndev")
-                    site("Bluesky", "https://bsky.app/profile/jlindemanndev.bsky.social")
-                    Spacer()
-                    site(L("blog"), "https://www.jlindemann.se/homepage")
+                    site("Instagram", "ic_instagram_outline", "https://www.instagram.com/jlindemanndev")
+                    site("Facebook", "ic_facebook_outline", "https://www.facebook.com/jlindemanndev")
+                    site("Bluesky", "ic_bluesky", "https://bsky.app/profile/jlindemanndev.bsky.social")
+                    site(L("blog"), "ic_blog", "https://www.jlindemann.se/homepage")
                 }
                 .font(.subheadline)
                 .lineLimit(1)
@@ -28,20 +27,21 @@ struct SettingsView: View {
                 Picker(selection: $theme) {
                     ForEach(Theme.allCases) { Text(label($0.titleKey)).tag($0) }
                 } label: {
-                    Label(label("themes"), systemImage: "paintpalette")
+                    Label { Text(label("themes")) } icon: { Icon("ic_themes") }
                 }
-                link(.favouriteBar, "favorite_bar", "personalise_favorite_bar", "star")
-                link(.units, "table_units", "customize_units_table", "ruler")
+                link(.favouriteBar, "favorite_bar", "personalise_favorite_bar", "ic_star")
+                link(.cardOrder, "detail_card_order", "customize_detail_card_order", "ic_alphab")
+                link(.units, "table_units", "customize_units_table", "ic_unit")
                 // iOS keeps each app's language in the Settings app.
                 Button {
                     if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
                 } label: {
-                    described("language_title", "language_content", "globe")
+                    described("language_title", "language_content", "ic_language")
                 }
                 .foregroundStyle(.primary)
             }
             Section(label("other_settings")) {
-                Toggle(isOn: $isOffline) { described("offline_mode", "offline_mode_desc", "icloud.slash") }
+                Toggle(isOn: $isOffline) { described("offline_mode", "offline_mode_desc", "ic_data") }
                 Button {
                     URLCache.shared.removeAllCachedResponses()
                     cacheSize = URLCache.shared.currentDiskUsage
@@ -52,18 +52,18 @@ struct SettingsView: View {
                         Label {
                             Text(label("clear_cache_title"))
                         } icon: {
-                            Image(systemName: "trash").foregroundStyle(Color.accentColor)
+                            Icon("ic_close").foregroundStyle(Color.accentColor)
                         }
                     }
                 }
                 .foregroundStyle(.primary)
-                link(.report, "submit_title", "submit_text", "ladybug")
-                link(.licences, "licenses_title", "licenses_text", "doc.text")
-                link(.credits, "credits_title", "credits_text", "person.2")
-                link(.about, "info_title", "info_text", "info.circle")
-                web("git_title", "git_text", "chevron.left.forwardslash.chevron.right",
+                link(.report, "submit_title", "submit_text", "ic_bug")
+                link(.licences, "licenses_title", "licenses_text", "ic_toc")
+                link(.credits, "credits_title", "credits_text", "ic_credits")
+                link(.about, "info_title", "info_text", "ic_info")
+                web("git_title", "git_text", "ic_github",
                     "https://github.com/JLindemann42/Atomic-Periodic-Table.Android")
-                web("win_title", "win_text", "desktopcomputer", "https://apps.microsoft.com/detail/9NBT1TCW2CNT")
+                web("win_title", "win_text", "ic_windows", "https://apps.microsoft.com/detail/9NBT1TCW2CNT")
             }
             #if DEBUG
             Section("Debug") {
@@ -77,7 +77,15 @@ struct SettingsView: View {
         .navigationTitle(label("settings"))
     }
 
-    private func site(_ name: String, _ address: String) -> some View { Link(name, destination: URL(string: address)!) }
+    private func site(_ name: String, _ icon: String, _ address: String) -> some View {
+        Link(destination: URL(string: address)!) {
+            VStack(spacing: 4) {
+                Icon(icon)
+                Text(name).font(.caption)
+            }
+            .frame(maxWidth: .infinity)
+        }
+    }
 
     private func described(_ titleKey: String, _ textKey: String, _ icon: String) -> some View {
         Label {
@@ -87,7 +95,7 @@ struct SettingsView: View {
             }
         } icon: {
             // Said outright, because buttons and links would colour it like their text.
-            Image(systemName: icon).foregroundStyle(Color.accentColor)
+            Icon(icon).foregroundStyle(Color.accentColor)
         }
     }
 
@@ -100,7 +108,7 @@ struct SettingsView: View {
             HStack {
                 described(titleKey, textKey, icon)
                 Spacer()
-                Image(systemName: "arrow.up.right").font(.footnote.bold()).foregroundStyle(.tertiary)
+                Icon("ic_open", size: 18).foregroundStyle(.tertiary)
             }
         }
         .foregroundStyle(.primary)

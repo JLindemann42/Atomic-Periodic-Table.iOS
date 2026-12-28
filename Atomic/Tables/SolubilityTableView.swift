@@ -27,7 +27,7 @@ struct SolubilityTableView: View {
         .defaultScrollAnchor(.topLeading)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
-                Button(L("solubility_info_t"), systemImage: "info.circle") { isHelpShown = true }
+                Button { isHelpShown = true } label: { Label(L("solubility_info_t"), image: "ic_info") }
             }
         }
         .sheet(isPresented: $isHelpShown) {

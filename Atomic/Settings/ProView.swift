@@ -48,10 +48,10 @@ struct ProView: View {
                 .font(.headline)
             }
             Section(label("pro_features_title")) {
-                feature("pro_additional_data", "get_pro_element_text", "list.bullet.rectangle")
-                feature("pro_additional_tables", "pro_additional_tables_descr", "tablecells")
-                feature("pro_better_calculator", "pro_better_calculator_descr", "scalemass")
-                feature("pro_additional_visualisations", "pro_additional_visualisations_descr", "square.grid.3x3")
+                feature("pro_additional_data", "get_pro_element_text", "ic_data")
+                feature("pro_additional_tables", "pro_additional_tables_descr", "ic_menu")
+                feature("pro_better_calculator", "pro_better_calculator_descr", "ic_calculator")
+                feature("pro_additional_visualisations", "pro_additional_visualisations_descr", "ic_grid")
             }
             Section(label("more_information")) {
                 Grid(alignment: .leading, horizontalSpacing: 12, verticalSpacing: 12) {
@@ -87,7 +87,7 @@ struct ProView: View {
                 Text(L(textKey)).font(.caption).foregroundStyle(.secondary)
             }
         } icon: {
-            Image(systemName: icon)
+            Icon(icon)
         }
     }
 }

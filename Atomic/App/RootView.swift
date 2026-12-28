@@ -14,23 +14,23 @@ struct RootView: View {
         @Bindable var model = model
         TabView(selection: $model.tab) {
             TabStack { WithElements { PeriodicTableView(table: $0) }.mainScreen(title: L("ios_home")) }
-                .tabItem { Label(L("ios_home"), systemImage: "square.grid.3x3.fill") }
+                .tabItem { Label(L("ios_home"), image: "ic_grid") }
                 .tag(MainTab.home)
             TabStack { TablesView().mainScreen(title: L("Tables")) }
-                .tabItem { Label(L("Tables"), systemImage: "tablecells") }
+                .tabItem { Label(L("Tables"), image: "ic_menu") }
                 .tag(MainTab.tables)
             TabStack { ToolsView().mainScreen(title: L("tools")) }
-                .tabItem { Label(L("tools"), systemImage: "wrench.and.screwdriver") }
+                .tabItem { Label(L("tools"), image: "ic_tools") }
                 .tag(MainTab.tools)
             TabStack {
                 NotPortedView(title: L("learn_title"), icon: "graduationcap")
                     .floatingButtons { AskAtomicButton() }
                     .mainScreen(title: L("learn_title"))
             }
-                .tabItem { Label(L("learn_title"), systemImage: "graduationcap") }
+                .tabItem { Label(L("learn_title"), image: "ic_learn") }
                 .tag(MainTab.learn)
             TabStack { ProView().floatingButtons { AskAtomicButton() }.mainScreen(title: L("pro_title")) }
-                .tabItem { Label(entitlements.hasPro ? L("get_pro_short") : L("get_pro"), systemImage: "star") }
+                .tabItem { Label(entitlements.hasPro ? L("get_pro_short") : L("get_pro"), image: "ic_star") }
                 .tag(MainTab.pro)
         }
     }
@@ -42,7 +42,7 @@ struct NotPortedView: View {
     let icon: String
 
     var body: some View {
-        ContentUnavailableView(title, systemImage: icon, description: Text(L("ios_not_ported")))
+        ContentUnavailableView(title, image: icon, description: Text(L("ios_not_ported")))
     }
 }
 

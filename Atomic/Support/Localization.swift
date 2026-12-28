@@ -12,6 +12,12 @@ func label(_ key: String) -> String {
     return text.hasSuffix(":") || text.hasSuffix("：") ? String(text.dropLast()) : text
 }
 
+/// A text that depends on a number: "1 guide", "2 guides".
+func plural(_ key: String, _ count: Int) -> String { String.localizedStringWithFormat(L(key), count) }
+
+/// A text with places for values: "Level %ld".
+func L(_ key: String, _ values: CVarArg...) -> String { String(format: L(key), locale: .current, arguments: values) }
+
 enum Number {
     /// Reads what a decimal keyboard gives in any region: "2,5" as well as "2.5".
     static func parse(_ text: String) -> Double? {
