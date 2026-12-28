@@ -67,7 +67,8 @@ private struct ChatView: View {
             .background(Color(platform: .systemGroupedBackground))
         }
         .labelStyle(.iconOnly)
-        .onAppear { chat.openIfRestored() }
+        // Not when this appears: a Mac makes the column before it is shown.
+        .onChange(of: chat.isShown, initial: true) { if chat.isShown { chat.openIfRestored() } }
         #if os(macOS)
         .buttonStyle(.borderless)
         #endif

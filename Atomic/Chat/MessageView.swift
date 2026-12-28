@@ -190,7 +190,7 @@ private struct CardFace: View {
         case .ionization: label("table_ionization")
         case .isotopes: label("isotopes_title")
         case .abundance: label("abundance_title")
-        case .emission: label("emission_title")
+        case .emission: label("emission_spectrum_colon")
         case .trend, .heatMap: nil
         }
     }

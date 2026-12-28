@@ -54,7 +54,7 @@ private struct Reading: View {
 private func range(of values: [Double], isLogarithmic: Bool) -> ClosedRange<Double> {
     let scaled = values.map { isLogarithmic ? log10(max($0, 1e-30)) : $0 }
     guard let low = scaled.min(), let high = scaled.max() else { return 0...1 }
-    let room = high > low ? (high - low) * 0.12 : 0.5
+    let room = high > low ? (high - low) * 0.15 : 0.5
     return isLogarithmic ? pow(10, low - room)...pow(10, high + room) : (low - room)...(high + room)
 }
 
@@ -181,7 +181,7 @@ private struct PoissonRanges: View {
                         xStart: .value(label("poissons_ratio"), row.low), xEnd: .value(label("poissons_ratio"), row.high),
                         y: name, height: 12
                     )
-                    .foregroundStyle(index == 0 ? AnyShapeStyle(Color.accentColor) : AnyShapeStyle(.secondary.opacity(0.45)))
+                    .foregroundStyle(index == 0 ? Color.accentColor : Color.secondary.opacity(0.4))
                     .cornerRadius(4)
                 } else {
                     PointMark(x: .value(label("poissons_ratio"), row.low), y: name)
@@ -190,10 +190,11 @@ private struct PoissonRanges: View {
                 }
             }
             if (chart.min...chart.max).contains(0.5) {
-                RuleMark(x: .value(label("poissons_ratio"), 0.5)).lineStyle(referenceLine).foregroundStyle(.secondary)
+                RuleMark(x: .value(label("poissons_ratio"), 0.5)).lineStyle(referenceLine).foregroundStyle(Color.secondary)
             }
         }
         .chartXScale(domain: chart.min...chart.max)
+        .chartYAxis { AxisMarks(preset: .aligned, position: .leading) { AxisValueLabel() } }
         .frame(height: CGFloat(chart.rows.count) * 30 + 24)
     }
 }
@@ -212,7 +213,7 @@ private struct IonizationSteps: View {
             Reading(text: step.map { "\($0.order): \($0.label)" })
             Chart {
                 ForEach(chart.closedShells.filter { $0 < chart.steps.count }, id: \.self) { order in
-                    RuleMark(x: .value(label("element_electrons"), Double(order) + 0.5)).lineStyle(referenceLine).foregroundStyle(.secondary)
+                    RuleMark(x: .value(label("element_electrons"), Double(order) + 0.5)).lineStyle(referenceLine).foregroundStyle(Color.secondary)
                 }
                 ForEach(chart.steps, id: \.order) { step in
                     LineMark(x: .value(label("element_electrons"), Double(step.order)), y: .value(label("table_ionization"), step.value))
@@ -349,18 +350,20 @@ private struct AbundanceBars: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Grid(alignment: .leading, horizontalSpacing: 8, verticalSpacing: 6) {
-                ForEach(Array(chart.groups.enumerated()), id: \.offset) { index, group in
-                    Text(group.unit).font(.caption2).foregroundStyle(.secondary).padding(.top, index > 0 ? 6 : 0)
-                    ForEach(Array(group.bars.enumerated()), id: \.offset) { _, bar in
-                        GridRow {
-                            Text(bar.label).lineLimit(2)
-                            line(bar.share)
-                            Text(verbatim: bar.value).monospacedDigit().foregroundStyle(.secondary).gridColumnAlignment(.trailing)
+            ForEach(Array(chart.groups.enumerated()), id: \.offset) { index, group in
+                Text(group.unit).font(.caption2).foregroundStyle(.secondary).padding(.top, index > 0 ? 6 : 0)
+                ForEach(Array(group.bars.enumerated()), id: \.offset) { _, bar in
+                    // The names are sentences, too long to stand beside the bars.
+                    VStack(alignment: .leading, spacing: 3) {
+                        HStack(alignment: .firstTextBaseline) {
+                            Text(bar.label)
+                            Spacer(minLength: 8)
+                            Text(verbatim: ElementFormat.superscripted(bar.value)).monospacedDigit().foregroundStyle(.secondary)
                         }
                         .font(.caption)
-                        .accessibilityElement(children: .combine)
+                        line(bar.share)
                     }
+                    .accessibilityElement(children: .combine)
                 }
             }
             Text(L("ai_abundance_caption")).font(.caption2).foregroundStyle(.secondary)
@@ -377,8 +380,7 @@ private struct AbundanceBars: View {
                 end.stroke(.secondary, style: referenceLine).frame(width: 14)
             }
         }
-        .frame(minWidth: 60)
-        .frame(height: 12)
+        .frame(height: 10)
         .accessibilityHidden(true)
     }
 }
@@ -410,7 +412,7 @@ private struct TrendLine: View {
                         .lineStyle(StrokeStyle(lineWidth: 2, lineJoin: .round))
                     PointMark(x: .value(label("atomic_number_label"), Double(place)), y: .value("y", point.value))
                         .symbolSize(place == index ? 110 : 45)
-                        .annotation(position: .top, spacing: 3) {
+                        .annotation(position: point.value == values.min() ? .bottom : .top, spacing: 3) {
                             if labelled.contains(place) {
                                 Text(verbatim: point.label).font(.caption2).monospacedDigit().foregroundStyle(Color.primary)
                             }
@@ -426,7 +428,7 @@ private struct TrendLine: View {
             .chartXAxis {
                 AxisMarks(values: Swift.stride(from: 0, to: chart.points.count, by: stride).map(Double.init)) { mark in
                     if let place = mark.as(Double.self).map({ Int($0) }), chart.points.indices.contains(place) {
-                        AxisValueLabel(centered: false) { Text(verbatim: chart.points[place].symbol) }
+                        AxisValueLabel(anchor: .top) { Text(verbatim: chart.points[place].symbol) }
                     }
                 }
             }
