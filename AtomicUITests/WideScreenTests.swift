@@ -182,7 +182,7 @@ final class WideScreenTests: ScreenTestCase {
     func testChat() {
         start(["debug_tier": "pro+"])
         XCTAssertTrue(button(startingWith: "Hydrogen").waitForExistence(timeout: 20))
-        tap(app.buttons["Ask Atomic"].firstMatch)
+        tap(app.buttons["ask-atomic"].firstMatch)
         expect("chemistry buddy")
         keep("chat")
         ask("How does electronegativity vary across the periodic table?")

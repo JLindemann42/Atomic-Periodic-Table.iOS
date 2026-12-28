@@ -34,6 +34,18 @@ class ScreenTestCase: XCTestCase {
         #endif
     }
 
+    /// A failure is hard to understand without what was on the screen.
+    nonisolated override func record(_ issue: XCTIssue) {
+        MainActor.assumeIsolated {
+            let test = name.split(separator: " ").last.map { String($0.dropLast()) } ?? "test"
+            let attachment = XCTAttachment(screenshot: screenshot())
+            attachment.name = "failed-\(test)-\(testRun?.failureCount ?? 0)"
+            attachment.lifetime = .keepAlways
+            add(attachment)
+        }
+        super.record(issue)
+    }
+
     func keepScreenshot(_ name: String) {
         // Lets pushes and pictures finish.
         Thread.sleep(forTimeInterval: 1)

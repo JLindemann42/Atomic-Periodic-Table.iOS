@@ -252,9 +252,13 @@ private struct QuizTurn: View {
             .padding(.horizontal, 14)
             .frame(minHeight: 44)
             .background(
-                isRight ? AnyShapeStyle(Color(rgb: 0x2E9E4F)) : isWrong ? AnyShapeStyle(Color(rgb: 0xD64545)) : AnyShapeStyle(.quaternary),
+                isRight ? AnyShapeStyle(Color(rgb: 0x2E9E4F)) : isWrong ? AnyShapeStyle(Color(rgb: 0xD64545))
+                    : AnyShapeStyle(Color.accentColor.opacity(0.08)),
                 in: .rect(cornerRadius: 12)
             )
+            .overlay {
+                if !isRight && !isWrong { RoundedRectangle(cornerRadius: 12).strokeBorder(Color.primary.opacity(0.08)) }
+            }
             .contentShape(.rect(cornerRadius: 12))
             .opacity(pick == nil || isRight || isWrong ? 1 : 0.45)
         }
@@ -301,7 +305,7 @@ private struct ActionChips: View {
             ForEach(message.actions, id: \.self) { action in
                 Button { perform(action) } label: { Text(action.label).lineLimit(1) }.chip()
             }
-            if let question, message.quiz == nil {
+            if let question, message.quiz == nil, !isDeclined {
                 // The words are always there, the picture only with PRO+.
                 let picture = AnswerPicture(question: question, message: message, hasCard: entitlements.hasProPlus)
                 ShareLink(item: picture, preview: SharePreview(question)) {
@@ -312,6 +316,8 @@ private struct ActionChips: View {
             }
         }
     }
+
+    private var isDeclined: Bool { message.actions.contains { $0.target == "ReportQuestion" } }
 
     private func perform(_ action: ChatAction) {
         switch action.target {

@@ -172,7 +172,7 @@ private struct ChatInput: View {
                 .padding(.leading, 16)
                 .padding(.trailing, 8)
                 .padding(.vertical, 8)
-                .glassSurface(cornerRadius: 26)
+                .fieldSurface()
             }
             .padding(.horizontal, 12)
         }
@@ -195,8 +195,7 @@ private struct ChatInput: View {
                         } label: {
                             Text(question).font(.subheadline.weight(.medium)).lineLimit(1)
                         }
-                        .glassButton()
-                        .buttonBorderShape(.capsule)
+                        .suggestionChip()
                     }
                 }
             }
@@ -236,6 +235,26 @@ private struct ChatInput: View {
         isWriting = false
         #endif
         Task { await chat.send(question) }
+    }
+}
+
+private extension View {
+    /// Glass on a phone and an iPad. On a Mac it turns grey over a plain column, so there these are cards.
+    func fieldSurface() -> some View {
+        #if os(iOS)
+        glassSurface(cornerRadius: 26)
+        #else
+        background(Color(platform: .secondarySystemGroupedBackground), in: .rect(cornerRadius: 20))
+            .overlay { RoundedRectangle(cornerRadius: 20).strokeBorder(Color.primary.opacity(0.12)) }
+        #endif
+    }
+
+    func suggestionChip() -> some View {
+        #if os(iOS)
+        glassButton().buttonBorderShape(.capsule)
+        #else
+        buttonStyle(ChipStyle(isSelected: false))
+        #endif
     }
 }
 

@@ -11,6 +11,6 @@ let package = Package(
     ],
     targets: [
         .target(name: "AtomicCore", resources: [.process("Resources")]),
-        .testTarget(name: "AtomicCoreTests", dependencies: ["AtomicCore"]),
+        .testTarget(name: "AtomicCoreTests", dependencies: ["AtomicCore"], exclude: ["ask-atomic-answers.json"]),
     ]
 )

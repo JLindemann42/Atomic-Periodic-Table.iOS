@@ -5,7 +5,7 @@ import XCTest
 final class ChatScreenTests: ScreenTestCase {
     #if os(iOS)
     private func openChat() {
-        tap(app.buttons["Ask Atomic"].firstMatch)
+        tap(app.buttons["ask-atomic"].firstMatch)
         expect("chemistry buddy")
     }
 
@@ -72,7 +72,7 @@ final class ChatScreenTests: ScreenTestCase {
 
     func testHistoryAndActions() {
         launch(settings: ["debug_tier": "pro"])
-        tap(app.buttons["Ask Atomic"].firstMatch)
+        tap(app.buttons["ask-atomic"].firstMatch)
         tap(app.buttons["New chat"].firstMatch)
         expect("chemistry buddy")
         ask("balance H2 + O2 -> H2O")
@@ -80,7 +80,7 @@ final class ChatScreenTests: ScreenTestCase {
         XCTAssertTrue(app.navigationBars["Equation Balancer"].firstMatch.waitForExistence(timeout: 10))
         expect("2")
         keepScreenshot("chat-to-balancer")
-        tap(app.buttons["Ask Atomic"].firstMatch)
+        tap(app.buttons["ask-atomic"].firstMatch)
         tap(app.buttons["Chat history"].firstMatch)
         expect("balance H2 + O2")
         keepScreenshot("chat-history")
@@ -88,8 +88,7 @@ final class ChatScreenTests: ScreenTestCase {
 
     func testDarkAndSwedish() {
         launch(language: "sv", settings: ["debug_tier": "pro+", "theme": "dark"])
-        let button = app.buttons.matching(NSPredicate(format: "label CONTAINS 'Atomic'")).firstMatch
-        tap(button)
+        tap(app.buttons["ask-atomic"].firstMatch)
         ask("Hur många isotoper har kol?")
         expect("Isotoper av Kol")
         Thread.sleep(forTimeInterval: 2)

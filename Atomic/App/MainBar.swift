@@ -119,6 +119,7 @@ struct AskAtomicButton: View {
         .buttonBorderShape(isCompact ? .circle : .capsule)
         .controlSize(.large)
         .accessibilityLabel(L("ask_atomic"))
+        .accessibilityIdentifier("ask-atomic")
     }
 }
 
