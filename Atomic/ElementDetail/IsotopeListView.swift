@@ -9,17 +9,19 @@ struct IsotopeListView: View {
         let isotopes = element.isotopes.filter { matches(query, $0.name) }
         List {
             ForEach(isotopes) { isotope in
-                Section(isotope.name) {
+                Section {
                     ValueRow(titleKey: "neutrons", value: isotope.neutrons)
                     ValueRow(titleKey: "atomic_mass", value: isotope.mass.map { "\($0) u" })
                     ValueRow(titleKey: "iso_half_life_colon", value: isotope.halfLife)
                     ValueRow(titleKey: "game_isotope_decay", value: decayText(isotope.decay))
+                } header: {
+                    // Headers are in capitals by default, and "HE-4" is no symbol.
+                    Text(isotope.name).textCase(nil)
                 }
             }
         }
         .emptySearch(isotopes.isEmpty)
-        .searchable(text: $query, prompt: L("iso_search_hint"))
-        .autocorrectionDisabled()
+        .tableSearch(text: $query, prompt: L("iso_search_hint"))
         .navigationTitle("\(element.name) – \(label("isotopes_title"))")
         .navigationBarTitleDisplayMode(.inline)
     }

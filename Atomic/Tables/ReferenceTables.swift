@@ -23,8 +23,7 @@ private struct FilteredList<Item: Hashable, Row: View>: View {
         let shown = self.shown
         List(shown, id: \.self) { row($0) }
             .emptySearch(shown.isEmpty)
-            .searchable(text: $query, prompt: L(promptKey))
-            .autocorrectionDisabled()
+            .tableSearch(text: $query, prompt: L(promptKey))
             .safeAreaInset(edge: .top, spacing: 0) {
                 if !filters.isEmpty { CategoryFilter(options: filters, selection: $category) }
             }

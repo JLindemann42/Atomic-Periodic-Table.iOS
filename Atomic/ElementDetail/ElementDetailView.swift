@@ -15,19 +15,26 @@ struct ElementDetailView: View {
                     .id(element.key)
                     .toolbar {
                         ToolbarItemGroup(placement: .bottomBar) {
-                            step(to: table.neighbour(of: element, offset: -1), icon: "chevron.backward")
+                            step(to: table.neighbour(of: element, offset: -1), isForward: false)
                             Spacer()
-                            step(to: table.neighbour(of: element, offset: 1), icon: "chevron.forward")
+                            step(to: table.neighbour(of: element, offset: 1), isForward: true)
                         }
                     }
             }
         }
     }
 
-    @ViewBuilder private func step(to neighbour: Element?, icon: String) -> some View {
+    @ViewBuilder private func step(to neighbour: Element?, isForward: Bool) -> some View {
         if let neighbour {
-            Button { key = neighbour.key } label: { Label(neighbour.name, systemImage: icon) }
-                .labelStyle(.titleAndIcon)
+            Button { key = neighbour.key } label: {
+                // Not a Label: a toolbar shows only its icon.
+                HStack(spacing: 4) {
+                    if !isForward { Image(systemName: "chevron.backward") }
+                    Text(neighbour.name)
+                    if isForward { Image(systemName: "chevron.forward") }
+                }
+            }
+            .accessibilityLabel(neighbour.name)
         }
     }
 }

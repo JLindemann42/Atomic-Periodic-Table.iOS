@@ -27,8 +27,7 @@ struct PeriodicTableView: View {
         }
         .navigationTitle(L("app_name"))
         .navigationBarTitleDisplayMode(.inline)
-        .searchable(text: $query, prompt: L("search"))
-        .autocorrectionDisabled()
+        .tableSearch(text: $query, prompt: L("search"))
         .toolbar {
             ToolbarItemGroup(placement: .topBarTrailing) {
                 Button(L("random_element"), systemImage: "shuffle") { randomKey = table.elements.randomElement()?.key }

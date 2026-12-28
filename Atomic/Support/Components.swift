@@ -83,6 +83,12 @@ struct WikipediaLink: View {
 }
 
 extension View {
+    /// A search field that stays in sight. By default a list hides it until somebody pulls the list down.
+    func tableSearch(text: Binding<String>, prompt: String) -> some View {
+        searchable(text: text, placement: .navigationBarDrawer(displayMode: .always), prompt: prompt)
+            .autocorrectionDisabled()
+    }
+
     /// The "no results" page over an empty list.
     @ViewBuilder
     func emptySearch(_ isEmpty: Bool) -> some View {

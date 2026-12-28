@@ -28,6 +28,8 @@ Android is the reference. Where this app does something else, it is listed here 
 ## Before a release
 
 - `Atomic/Assets.xcassets/AppIcon` is the Windows app's 512-pixel icon enlarged. It needs a 1024-pixel original.
+- The PRO page and some descriptions are Android's texts and mention things that are not here yet: the nuclide table
+  and saved calculations.
 - Purchases: `Entitlements` always says free.
 - The licence is GPLv3, copied from Android. Its terms are widely held to conflict with the App Store's, so either
   every copyright holder has to agree to an exception, translators included, or the licence has to change.

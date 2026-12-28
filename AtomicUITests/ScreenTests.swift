@@ -58,7 +58,7 @@ final class ScreenTests: XCTestCase {
         XCTAssertTrue(app.buttons["Hydrogen"].waitForExistence(timeout: 20))
         keepScreenshot("table")
         app.buttons["Hydrogen"].tap()
-        expect("Henry Cavendish")
+        scroll(to: element(containing: "Henry Cavendish"))
     }
 
     func testElementPage() {
@@ -175,8 +175,10 @@ final class ScreenTests: XCTestCase {
         XCTAssertTrue(app.buttons["Väte"].waitForExistence(timeout: 20))
         keepScreenshot("sv-dark-table")
         app.buttons["Väte"].tap()
-        expect("Henry Cavendish")
+        XCTAssertTrue(app.navigationBars["Väte"].waitForExistence(timeout: 10))
         keepScreenshot("sv-dark-element")
+        scroll(to: element(containing: "Henry Cavendish"))
+        keepScreenshot("sv-dark-overview")
     }
 
     func testUrduRunsRightToLeft() {

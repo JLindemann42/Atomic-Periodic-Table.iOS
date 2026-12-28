@@ -25,8 +25,7 @@ private struct ElementList<Detail: View>: View {
             .disabled(!hasPage(element))
         }
         .emptySearch(elements.isEmpty)
-        .searchable(text: $query, prompt: L("search"))
-        .autocorrectionDisabled()
+        .tableSearch(text: $query, prompt: L("search"))
     }
 }
 
@@ -71,8 +70,7 @@ struct ElectrochemicalTableView: View {
                 }
             }
             .emptySearch(rows.isEmpty)
-            .searchable(text: $query, prompt: L("electrochemical_series_search"))
-            .autocorrectionDisabled()
+            .tableSearch(text: $query, prompt: L("electrochemical_series_search"))
         }
     }
 }
