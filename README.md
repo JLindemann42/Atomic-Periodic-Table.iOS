@@ -1,6 +1,6 @@
-# Atomic – Periodic Table for iOS
+# Atomic – Periodic Table for iPhone, iPad and Mac
 
-The iOS version of Atomic, written in Swift and SwiftUI. It follows the
+The version of Atomic for Apple's systems, written in Swift and SwiftUI. It follows the
 [Android app](https://github.com/JLindemann42/Atomic-Periodic-Table.Android), which is where features start, and
 reads the same element data from
 [Atomic-Shared-Data](https://github.com/JLindemann42/Atomic-Shared-Data).
@@ -9,7 +9,8 @@ reads the same element data from
 
 ## Building
 
-Needs a Mac with Xcode 26 or later. The app runs on iOS 17 and up, and has Liquid Glass from iOS 26.
+Needs a Mac with Xcode 26 or later. The app runs on iOS 17, iPadOS 17 and macOS 14 and up, and has
+Liquid Glass from version 26 of each.
 
 ```sh
 git submodule update --init
@@ -27,7 +28,7 @@ The core has no screens and needs no simulator:
 swift test --package-path AtomicCore
 ```
 
-The UI tests open every screen in a simulator and keep a screenshot of each. On GitHub they run when started by hand:
+The UI tests open every screen on an iPhone, an iPad and a Mac and keep a screenshot of each. On GitHub they run when started by hand:
 
 ```sh
 gh workflow run screenshots.yml

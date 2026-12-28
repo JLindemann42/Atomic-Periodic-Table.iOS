@@ -30,6 +30,26 @@ Everything stands where Android has it, drawn with iOS's own components:
 | Element page: compare, Wikipedia and isotopes above; arrows on the picture; favourite bar under it | `ElementDetailView` |
 
 Glass that is not part of a bar, menu or sheet goes through `Glass.swift`, which has the look for iOS 17 and 18 too.
+
+## iPad and Mac
+
+One target builds both. Screens are written once; these files hold what differs:
+
+- `Wide.swift` has the rules for wide pages, with the limits of Android's `WideScreen.kt`. A screen reads
+  `\.pageWidth`, the width of the page and not of the device, so it also suits a split iPad and a small Mac window.
+  `RowList` shows rows as a list or as cards in columns, and `textPage()` keeps forms to 840 points.
+- `Platform.swift` gives the Mac what SwiftUI only has on iOS, by the same names, and `GroupedList` and `SheetPage`.
+- `MacRootView.swift` is the Mac's window: a sidebar with every table and tool instead of tabs, and the menus. The
+  settings are a window of their own.
+
+| Where there is room | |
+| --- | --- |
+| Home | The whole table at once, with one element in the gap above the transition metals: the one pointed at, or the one opened last |
+| Element page | The picture and the overview beside the cards |
+| Tables, tools, search | Cards in two or three columns |
+| Reader | The contents beside the page |
+| Flashcards | The level and the next game beside the games |
+
 On an iPad the tabs are iPadOS's bar at the top, where Android has a rail at the side.
 
 ## Learn
@@ -58,13 +78,15 @@ and a policy that forbids loading anything.
   side.
 - **D10. Sorting by electronegativity** in the search sorts by it, highest first. On Android it keeps the order.
 
-- **D11. Negative numbers in the games** keep their minus sign. Android replaces every hyphen in an answer with a space.
+- **D11. After an answer** the right one is marked for a moment before the effect covers it. Android starts the effect at
+  once, so the right answer is only seen in the results.
 - **D12. Questions a guide suggests for Ask Atomic** are a plain list until there is an Ask Atomic to send them to.
 - **D13. Account.** There is no signing in, so what is owned on other platforms is shown as not synced.
 
 ## Before a release
 
-- `Atomic/Assets.xcassets/AppIcon` is the Windows app's 512-pixel icon enlarged. It needs a 1024-pixel original.
+- `Atomic/Assets.xcassets/AppIcon` is the Windows app's 512-pixel icon enlarged, and the Mac's sizes are cut from it. It
+  needs a 1024-pixel original.
 - Purchases: `Entitlements` always says free.
 - Sign-in and sync need an iOS app in Atomic's Firebase project, and Sign in with Apple beside Google's.
 - The introduction's pictures are screenshots of this app, and go out of date with it.

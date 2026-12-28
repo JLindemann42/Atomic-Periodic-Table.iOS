@@ -28,7 +28,7 @@ final class WideScreenTests: ScreenTestCase {
     }
 
     /// A table or a tool: one press on a Mac, and through its tab on an iPad.
-    private func openEntry(_ id: String) {
+    private func openPlace(_ id: String) {
         #if os(iOS)
         openEntry(id)
         #else
@@ -97,7 +97,7 @@ final class WideScreenTests: ScreenTestCase {
             ("isotopes_title", "Hydrogen"), ("table_ph", "Bromothymol Blue"), ("table_equations", "Density"),
             ("table_nuclide", ""), ("table_alloy", "Stainless steel"),
         ] {
-            openEntry(key)
+            openPlace(key)
             if content.isEmpty { Thread.sleep(forTimeInterval: 3) } else { expect(content) }
             keep("table-\(key)")
             leaveEntry()
@@ -106,12 +106,12 @@ final class WideScreenTests: ScreenTestCase {
         open("Tools", "")
         keep("tools")
         #endif
-        openEntry("calculator_title")
+        openPlace("calculator_title")
         write("H2SO4\n")
         expect("98.0")
         keep("tool-molar-mass")
         leaveEntry()
-        openEntry("dictionary")
+        openPlace("dictionary")
         expect("Density")
         keep("dictionary")
     }
