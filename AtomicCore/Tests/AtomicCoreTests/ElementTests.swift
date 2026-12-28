@@ -10,7 +10,9 @@ final class ElementTests: XCTestCase {
         for language in SharedData.languages {
             let table = try SharedData.table(language)
             XCTAssertEqual(table.elements.map(\.number), Array(1...118), language)
-            XCTAssertTrue(table.elements.allSatisfy { !$0.name.isEmpty && !$0.isotopes.isEmpty }, language)
+            XCTAssertTrue(table.elements.allSatisfy { !$0.name.isEmpty }, language)
+            // The data has no isotopes from bohrium on.
+            XCTAssertEqual(table.elements.filter { $0.isotopes.isEmpty && $0.number < 107 }.map(\.key), [], language)
         }
     }
 

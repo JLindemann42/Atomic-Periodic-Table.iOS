@@ -5,6 +5,8 @@ import SwiftUI
 private struct ElementList<Detail: View>: View {
     let table: ElementTable
     let route: (Element) -> Route
+    /// False for an element the table has nothing about.
+    let hasPage: (Element) -> Bool
     @ViewBuilder let detail: (Element) -> Detail
     @State private var query = ""
 
@@ -20,6 +22,7 @@ private struct ElementList<Detail: View>: View {
                     }
                 }
             }
+            .disabled(!hasPage(element))
         }
         .emptySearch(elements.isEmpty)
         .searchable(text: $query, prompt: L("search"))
@@ -30,7 +33,7 @@ private struct ElementList<Detail: View>: View {
 struct IsotopeTableView: View {
     var body: some View {
         WithElements { table in
-            ElementList(table: table, route: { .isotopes($0.key) }) { element in
+            ElementList(table: table, route: { .isotopes($0.key) }, hasPage: { !$0.isotopes.isEmpty }) { element in
                 Text("\(label("isotopes_title")): \(element.isotopes.count)")
             }
         }
@@ -40,7 +43,9 @@ struct IsotopeTableView: View {
 struct IonizationTableView: View {
     var body: some View {
         WithElements { table in
-            ElementList(table: table, route: { .ionization($0.key) }) { element in
+            ElementList(
+                table: table, route: { .ionization($0.key) }, hasPage: { !$0.ionizationEnergies.isEmpty }
+            ) { element in
                 Text(element.ionizationEnergies.first ?? "---")
             }
         }

@@ -199,6 +199,7 @@ private struct ElementPage: View {
             NavigationLink(value: Route.isotopes(element.key)) {
                 LabeledContent(label("isotopes_title"), value: String(element.isotopes.count))
             }
+            .disabled(element.isotopes.isEmpty)
         }
     }
 
