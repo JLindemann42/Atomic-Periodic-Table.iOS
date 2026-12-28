@@ -9,6 +9,7 @@ enum ReferenceTable: String, DirectoryItem {
 
     var id: String { rawValue }
     var route: Route { .table(self) }
+    var usage: Usage? { .tables }
 
     var isPro: Bool {
         switch self {

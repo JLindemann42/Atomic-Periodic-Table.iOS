@@ -22,6 +22,8 @@ protocol DirectoryItem: CaseIterable, Identifiable, Hashable, RawRepresentable<S
     var entry: DirectoryEntry { get }
     var isPro: Bool { get }
     var route: Route { get }
+    /// What opening it counts as in the statistics.
+    var usage: Usage? { get }
 }
 
 /// The user's order and how often each item has been opened, kept as text: "alloys,isotopes" and "isotopes=3,alloys=1".
@@ -157,6 +159,7 @@ private struct UseCounter<Item: DirectoryItem>: ViewModifier {
             var counts = DirectoryStore.uses(uses)
             counts[item.rawValue, default: 0] += 1
             uses = DirectoryStore.text(counts)
+            if let usage = item.usage { Usage.count(usage) }
         }
     }
 }

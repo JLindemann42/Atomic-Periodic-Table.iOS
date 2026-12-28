@@ -37,9 +37,6 @@ final class MainScreenTests: ScreenTestCase {
 
     func testMainScreens() {
         launch()
-        openTab(.learn)
-        expect("not in the iOS app yet")
-        keepScreenshot("learn")
         openTab(.pro)
         expect("PRO cannot be bought")
         keepScreenshot("pro")
@@ -47,7 +44,12 @@ final class MainScreenTests: ScreenTestCase {
         keepScreenshot("pro-table")
         openTab(.home)
         tap(app.buttons["Account"])
-        expect("not in the iOS app yet")
+        expect("Usage Statistics")
+        keepScreenshot("account")
+        app.swipeUp()
+        keepScreenshot("account-achievements")
+        app.swipeUp()
+        keepScreenshot("account-end")
         goBack()
         XCTAssertFalse(app.tabBars.buttons.element(boundBy: Tab.pro.rawValue).isSelected)
         tap(app.buttons["brand"])
@@ -62,7 +64,7 @@ final class MainScreenTests: ScreenTestCase {
             openTab(.home)
             Thread.sleep(forTimeInterval: pause)
             tap(app.buttons["Account"])
-            let isOpen = element(containing: "not in the iOS app yet").waitForExistence(timeout: 3)
+            let isOpen = element(containing: "User Page").waitForExistence(timeout: 3)
             XCTAssertTrue(isOpen, "Account did not open \(pause) s after the tab")
             if isOpen { goBack() } else { keepScreenshot("lost-tap") }
         }

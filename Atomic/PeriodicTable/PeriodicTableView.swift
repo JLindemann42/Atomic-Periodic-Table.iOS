@@ -64,7 +64,10 @@ private struct DisplayModePanel: View {
         .bottomBar {
             Button {
                 dismiss()
-                if let element = table.elements.randomElement() { push(.element(element.key)) }
+                if let element = table.elements.randomElement() {
+                    Usage.count(.randomElements)
+                    push(.element(element.key))
+                }
             } label: {
                 Label { Text(L("random_element")) } icon: { Icon("ic_random") }.frame(maxWidth: .infinity)
             }

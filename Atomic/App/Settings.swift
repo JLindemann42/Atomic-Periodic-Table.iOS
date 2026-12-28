@@ -9,6 +9,8 @@ enum SettingsKey {
     static let isotopeOrder = "isotope_order"
     static let cardOrder = "card_order"
     static let favouriteBar = "favourite_bar"
+    static let announcedBonus = "announced_bonus"
+    static let introductionShown = "introduction_shown"
 
     static func note(_ elementKey: String) -> String { "note.\(elementKey)" }
 }

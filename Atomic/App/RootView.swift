@@ -9,6 +9,7 @@ enum MainTab: Hashable {
 struct RootView: View {
     @Environment(AppModel.self) private var model
     @Environment(Entitlements.self) private var entitlements
+    @AppStorage(SettingsKey.introductionShown) private var isIntroduced = false
 
     var body: some View {
         @Bindable var model = model
@@ -23,15 +24,16 @@ struct RootView: View {
                 .tabItem { Label(L("tools"), image: "ic_tools") }
                 .tag(MainTab.tools)
             TabStack {
-                NotPortedView(title: L("learn_title"), icon: "graduationcap")
-                    .floatingButtons { AskAtomicButton() }
-                    .mainScreen(title: L("learn_title"))
+                LearnView().mainScreen(title: L("learn_title"))
             }
                 .tabItem { Label(L("learn_title"), image: "ic_learn") }
                 .tag(MainTab.learn)
             TabStack { ProView().floatingButtons { AskAtomicButton() }.mainScreen(title: L("pro_title")) }
                 .tabItem { Label(entitlements.hasPro ? L("get_pro_short") : L("get_pro"), image: "ic_star") }
                 .tag(MainTab.pro)
+        }
+        .fullScreenCover(isPresented: Binding { !isIntroduced } set: { isIntroduced = !$0 }) {
+            IntroductionView { isIntroduced = true }
         }
     }
 }

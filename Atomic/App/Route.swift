@@ -6,6 +6,8 @@ enum Route: Hashable {
     case element(String)
     case table(ReferenceTable)
     case tool(Tool)
+    /// A guide or an article, by its id.
+    case entry(String)
     case search, account, settings, pro
     case favouriteBar, cardOrder, units, report, licences, credits, about
 }
@@ -31,10 +33,8 @@ struct TabStack<Content: View>: View {
         case .table(let table): table.screen
         case .tool(let tool): tool.screen
         case .search: WithElements { ElementSearchView(table: $0) }
-        case .account:
-            NotPortedView(title: L("account"), icon: "person.crop.circle")
-                .navigationTitle(L("account"))
-                .navigationBarTitleDisplayMode(.inline)
+        case .account: AccountView()
+        case .entry(let id): EntryView(id: id)
         case .settings: SettingsView()
         case .pro: ProView().navigationTitle(L("pro_title")).navigationBarTitleDisplayMode(.inline)
         case .favouriteBar: FavouriteBarSettingsView()

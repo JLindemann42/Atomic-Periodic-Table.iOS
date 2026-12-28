@@ -34,6 +34,7 @@ struct ElementDetailView: View {
             }
         }
         .navigationBarTitleDisplayMode(.inline)
+        .onChange(of: key, initial: true) { Usage.count(.elements) }
     }
 
     private func buttons(for element: Element) -> some ToolbarContent {

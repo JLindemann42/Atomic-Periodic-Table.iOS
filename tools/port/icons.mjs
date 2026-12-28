@@ -39,16 +39,21 @@ for (const file of readdirSync(join(root, 'Atomic'), { recursive: true })) {
 }
 
 const names = [...used].sort();
-const files = readMany(names.map((name) => `app/src/main/res/drawable/${name}.xml`));
+// Drawings that are not in Android's recorded commit yet are kept here, and go first.
+const ownFolder = join(root, 'tools/port/drawable');
+const own = new Set(readdirSync(ownFolder).map((file) => file.replace('.xml', '')));
+const fromAndroid = names.filter((name) => !own.has(name));
+const files = new Map(readMany(fromAndroid.map((name) => `app/src/main/res/drawable/${name}.xml`)).map((file, i) => [fromAndroid[i], file]));
+for (const name of own) files.set(name, readFileSync(join(ownFolder, `${name}.xml`)));
 const folder = join(root, 'Atomic/Assets.xcassets/Icons');
 rmSync(folder, { recursive: true, force: true });
 mkdirSync(folder, { recursive: true });
 const contents = (value) => JSON.stringify({ ...value, info: { author: 'xcode', version: 1 } }, null, 2) + '\n';
 writeFileSync(join(folder, 'Contents.json'), contents({}));
-names.forEach((name, i) => {
+names.forEach((name) => {
   const set = join(folder, `${name}.imageset`);
   mkdirSync(set);
-  writeFileSync(join(set, `${name}.svg`), toSVG(text(files[i]), name));
+  writeFileSync(join(set, `${name}.svg`), toSVG(text(files.get(name)), name));
   writeFileSync(join(set, 'Contents.json'), contents({
     images: [{ filename: `${name}.svg`, idiom: 'universal' }],
     properties: { 'preserves-vector-representation': true, 'template-rendering-intent': 'template' },

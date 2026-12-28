@@ -15,7 +15,9 @@ class ScreenTestCase: XCTestCase {
     ///   - keepsDisplayMode: true to let the test change what the tiles show. The app remembers that, so the other
     ///     tests have it set for them.
     func launch(language: String = "en", settings: [String: String] = [:], keepsDisplayMode: Bool = false) {
-        let settings = keepsDisplayMode ? settings : settings.merging(["display_mode": "name"]) { given, _ in given }
+        var usual = ["introduction_shown": "1"]
+        if !keepsDisplayMode { usual["display_mode"] = "name" }
+        let settings = settings.merging(usual) { given, _ in given }
         // One broken screen should not hide the others.
         continueAfterFailure = true
         app.launchArguments = ["-AppleLanguages", "(\(language))", "-AppleLocale", language]

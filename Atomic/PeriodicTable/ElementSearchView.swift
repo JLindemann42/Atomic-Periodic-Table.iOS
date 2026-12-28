@@ -55,6 +55,8 @@ struct ElementSearchView: View {
             text: $query, isPresented: $isSearching, placement: .navigationBarDrawer(displayMode: .always),
             prompt: L("search_elements")
         )
+        // A search is one that was typed for, however many letters it took.
+        .onChange(of: query.isEmpty) { _, isEmpty in if !isEmpty { Usage.count(.searches) } }
         .searchScopes($order, activation: .onSearchPresentation) {
             ForEach(ElementOrder.allCases) { Text(label($0.titleKey)).tag($0) }
         }

@@ -68,5 +68,77 @@
     "sv": "Återställ",
     "ur": "ری سیٹ کریں",
     "zh-Hans": "重置"
+  },
+  "ios_rate_description": {
+    "en": "Let us know what you think of the app by rating it in the App Store!",
+    "af": "Laat weet ons wat jy van die app dink deur dit in die App Store te beoordeel!",
+    "de": "Teilen Sie uns mit, was Sie von der App halten, indem Sie sie im App Store bewerten!",
+    "es": "¡Déjanos saber qué piensas de la aplicación calificándola en el App Store!",
+    "fil": "Ipaalam sa amin kung ano ang tingin mo sa app sa pamamagitan ng pag-rate nito sa App Store!",
+    "fr": "Faites-nous savoir ce que vous pensez de l’application en l’évaluant sur l’App Store !",
+    "hi": "App Store पर रेटिंग देकर हमें बताएं कि आपको ऐप कैसा लगा!",
+    "it": "Facci sapere cosa pensi dell’app valutandola sull’App Store!",
+    "pt-BR": "Conte para nós o que você acha do aplicativo avaliando-o na App Store!",
+    "sv": "Låt oss veta vad du tycker om appen genom att betygsätta den i App Store!",
+    "ur": "App Store پر ریٹنگ دے کر ہمیں بتائیں کہ آپ کو ایپ کیسی لگی!",
+    "zh-Hans": "在 App Store 上评分，让我们知道您对应用的看法！"
+  },
+  "ios_sync_unavailable": {
+    "en": "Signing in and syncing are not in the iOS app yet. Your progress is kept on this device.",
+    "af": "Aanmelding en sinkronisering is nog nie in die iOS-app nie. Jou vordering word op hierdie toestel bewaar.",
+    "de": "Anmeldung und Synchronisierung gibt es in der iOS-App noch nicht. Dein Fortschritt bleibt auf diesem Gerät gespeichert.",
+    "es": "La app para iOS aún no permite iniciar sesión ni sincronizar. Tu progreso se guarda en este dispositivo.",
+    "fil": "Wala pa sa iOS app ang pag-sign in at pag-sync. Nakatago sa device na ito ang iyong progreso.",
+    "fr": "La connexion et la synchronisation ne sont pas encore dans l’app iOS. Votre progression est conservée sur cet appareil.",
+    "hi": "साइन इन और सिंक अभी iOS ऐप में नहीं हैं। आपकी प्रगति इस डिवाइस पर रखी जाती है।",
+    "it": "L’accesso e la sincronizzazione non sono ancora nell’app iOS. I tuoi progressi restano su questo dispositivo.",
+    "pt-BR": "O login e a sincronização ainda não estão no app para iOS. Seu progresso fica guardado neste dispositivo.",
+    "sv": "Inloggning och synkronisering finns inte i iOS-appen än. Dina framsteg sparas på den här enheten.",
+    "ur": "سائن اِن اور ہم آہنگی ابھی iOS ایپ میں نہیں ہیں۔ آپ کی پیش رفت اسی آلے پر محفوظ رہتی ہے۔",
+    "zh-Hans": "iOS 版暂不支持登录和同步。您的进度保存在此设备上。"
+  },
+  "ios_web_version_description": {
+    "en": "Use Atomic in any browser at atomic.jlindemann.se.",
+    "af": "Gebruik Atomic in enige blaaier by atomic.jlindemann.se.",
+    "de": "Nutze Atomic in jedem Browser unter atomic.jlindemann.se.",
+    "es": "Usa Atomic en cualquier navegador en atomic.jlindemann.se.",
+    "fil": "Gamitin ang Atomic sa anumang browser sa atomic.jlindemann.se.",
+    "fr": "Utilisez Atomic dans n’importe quel navigateur sur atomic.jlindemann.se.",
+    "hi": "atomic.jlindemann.se पर किसी भी ब्राउज़र में Atomic का उपयोग करें।",
+    "it": "Usa Atomic in qualsiasi browser su atomic.jlindemann.se.",
+    "pt-BR": "Use o Atomic em qualquer navegador em atomic.jlindemann.se.",
+    "sv": "Använd Atomic i valfri webbläsare på atomic.jlindemann.se.",
+    "ur": "atomic.jlindemann.se پر کسی بھی براؤزر میں Atomic استعمال کریں۔",
+    "zh-Hans": "在任何浏览器中访问 atomic.jlindemann.se 即可使用 Atomic。"
+  },
+  "learn_everything": {
+    "en": "Everything"
+  },
+  "learn_band_title": {
+    "en": "Short guides that start with the first element and build up from there."
+  },
+  "learn_band_started": {
+    "en": "Good start. Every guide builds on the last one."
+  },
+  "learn_band_quarter": {
+    "en": "You've got the basics. Time to go deeper."
+  },
+  "learn_band_half": {
+    "en": "Halfway there. You know more than most."
+  },
+  "learn_band_most": {
+    "en": "The finish line is in sight."
+  },
+  "learn_band_all": {
+    "en": "You've read every guide. Pick any one to refresh your memory."
+  },
+  "xp_reward_badge": {
+    "en": "+%1$ld%% XP"
+  },
+  "learn_next_bonus": {
+    "en": "Level %1$ld: +5%% XP"
+  },
+  "learn_next_bonus_pro_plus": {
+    "en": "Level %1$ld: +5%% XP (PRO+)"
   }
 }

@@ -9,6 +9,14 @@ enum Tool: String, DirectoryItem {
     var isPro: Bool { false }
     var route: Route { .tool(self) }
 
+    var usage: Usage? {
+        switch self {
+        case .calculator, .idealGas: .calculations
+        case .dictionary: .dictionary
+        case .units, .balancer: nil
+        }
+    }
+
     var entry: DirectoryEntry {
         switch self {
         case .calculator: DirectoryEntry("calculator_title", "calculator_text", "cal", "ic_calculator")

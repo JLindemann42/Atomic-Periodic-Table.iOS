@@ -13,14 +13,14 @@ on:
     inputs:
       tests:
         description: The tests to run, as a JSON list
-        default: '["MainScreenTests", "TableScreenTests", "PanelAndToolTests"]'
+        default: '["MainScreenTests", "TableScreenTests", "PanelAndToolTests", "LearnScreenTests", "GameScreenTests"]'
 
 concurrency:
   group: screenshots-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  # Three simulators side by side, because opening everything on one takes three times as long.
+  # Simulators side by side, one per class, because opening everything on one takes that many times as long.
   simulator:
     strategy:
       fail-fast: false
