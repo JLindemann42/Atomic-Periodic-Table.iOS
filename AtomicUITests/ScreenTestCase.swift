@@ -29,7 +29,8 @@ class ScreenTestCase: XCTestCase {
         #if os(macOS)
         app.windows.firstMatch.screenshot()
         #else
-        app.screenshot()
+        // The app's own picture is cut off on an iPad that lies on its side.
+        XCUIDevice.shared.orientation.isLandscape ? XCUIScreen.main.screenshot() : app.screenshot()
         #endif
     }
 
@@ -51,7 +52,14 @@ class ScreenTestCase: XCTestCase {
     }
 
     func expect(_ text: String, line: UInt = #line) {
-        XCTAssertTrue(element(containing: text).waitForExistence(timeout: 10), "\"\(text)\" is not shown", line: line)
+        #if os(macOS)
+        // A Mac has the words of a text as its value, and those of a control as its label.
+        let shown = app.staticTexts.matching(NSPredicate(format: "value CONTAINS %@", text)).firstMatch
+        let isShown = shown.waitForExistence(timeout: 10) || element(containing: text).exists
+        #else
+        let isShown = element(containing: text).waitForExistence(timeout: 10)
+        #endif
+        XCTAssertTrue(isShown, "\"\(text)\" is not shown", line: line)
     }
 
     /// Lists only create the rows that are near the screen, so one further down has to be scrolled to.

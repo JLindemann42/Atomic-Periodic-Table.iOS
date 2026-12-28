@@ -414,9 +414,10 @@ private struct NoteField: View {
 
     var body: some View {
         Label {
-            TextField(title, text: $note, axis: .vertical)
+            // A Mac shows a title beside the field, and a prompt in it.
+            TextField(title, text: $note, prompt: Text(title), axis: .vertical).labelsHidden()
         } icon: {
-            Icon("ic_edit")
+            Icon("ic_edit").foregroundStyle(Color.accentColor)
         }
     }
 }

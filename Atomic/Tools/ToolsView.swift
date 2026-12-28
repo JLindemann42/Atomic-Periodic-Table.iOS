@@ -38,7 +38,7 @@ enum Tool: String, DirectoryItem {
             }
         }
         .navigationTitle(label(entry.titleKey))
-        .navigationBarTitleDisplayMode(self == .dictionary ? .inline : .large)
+        .modifier(ToolTitle(isSmall: self == .dictionary))
         .countingUse(of: self)
     }
 }
@@ -48,6 +48,16 @@ struct ToolsView: View {
     var body: some View { DirectoryList<Tool>() }
 }
 #endif
+
+/// Large on a phone. On a wide page the tool is in the middle, and so is its title.
+private struct ToolTitle: ViewModifier {
+    let isSmall: Bool
+    @Environment(\.pageWidth) private var width
+
+    func body(content: Content) -> some View {
+        content.navigationBarTitleDisplayMode(isSmall || width.hasTwoParts ? .inline : .large)
+    }
+}
 
 extension View {
     /// For a formula: capitals mean something in one, so the keyboard must leave them alone.

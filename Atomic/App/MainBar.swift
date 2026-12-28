@@ -9,7 +9,17 @@ extension View {
         navigationTitle(title)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { MainBar() }
+            // On an iPad the tabs are where a title would be, and it would get a row of its own below them.
+            .toolbar(removing: isPad ? .title : nil)
     }
+}
+
+@MainActor private var isPad: Bool {
+    #if os(iOS)
+    UIDevice.current.userInterfaceIdiom == .pad
+    #else
+    false
+    #endif
 }
 
 struct MainBar: ToolbarContent {
@@ -22,7 +32,9 @@ struct MainBar: ToolbarContent {
             ToolbarItem(placement: .topBarLeading) { Brand() }
         }
         // Takes the title's place, which would repeat the selected tab's name.
-        ToolbarItem(placement: .principal) { Color.clear.frame(width: 1, height: 1).accessibilityHidden(true) }
+        if !isPad {
+            ToolbarItem(placement: .principal) { Color.clear.frame(width: 1, height: 1).accessibilityHidden(true) }
+        }
         #endif
         ToolbarItemGroup(placement: .topBarTrailing) {
             NavigationLink(value: Route.search) { Label(L("search"), image: "ic_search") }

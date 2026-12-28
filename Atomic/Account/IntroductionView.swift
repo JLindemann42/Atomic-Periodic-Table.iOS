@@ -37,7 +37,13 @@ struct IntroductionView: View {
         pages
         .onGeometryChange(for: Bool.self) { $0.size.width > max($0.size.height, 700) } action: { isWide = $0 }
         // The pages end below the status bar, and the first ones' sky goes on behind it.
-        .background { sky.ignoresSafeArea() }
+        .background {
+            HStack(spacing: 0) {
+                sky
+                if isWide { Color(platform: .systemGroupedBackground) }
+            }
+            .ignoresSafeArea()
+        }
         .safeAreaInset(edge: .bottom, spacing: 0) { buttons }
     }
 

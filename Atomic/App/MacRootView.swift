@@ -41,7 +41,16 @@ private struct MacSidebar: View {
     @Environment(Entitlements.self) private var entitlements
 
     var body: some View {
+        VStack(spacing: 0) {
+            list
+            Divider()
+            AskAtomicButton(isInSidebar: true).padding(12)
+        }
+    }
+
+    private var list: some View {
         List(selection: Binding<MacPlace?> { model.place } set: { if let place = $0 { model.place = place } }) {
+            Brand().padding(.bottom, 6).selectionDisabled()
             MacSidebarRow(title: L("ios_home"), icon: "ic_grid").tag(MacPlace.home).accessibilityIdentifier("home")
             MacSidebarRow(title: L("learn_title"), icon: "ic_learn").tag(MacPlace.learn).accessibilityIdentifier("learn")
             MacSidebarRow(title: entitlements.hasPro ? L("get_pro_short") : L("get_pro"), icon: "ic_star")
@@ -49,12 +58,6 @@ private struct MacSidebar: View {
                 .accessibilityIdentifier("pro")
             MacSidebarSection<ReferenceTable>(title: L("Tables")) { .table($0) }
             MacSidebarSection<Tool>(title: L("tools")) { .tool($0) }
-        }
-        .safeAreaInset(edge: .top, spacing: 0) {
-            Brand().frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 16).padding(.vertical, 8)
-        }
-        .safeAreaInset(edge: .bottom, spacing: 0) {
-            AskAtomicButton(isInSidebar: true).padding(12)
         }
     }
 }
@@ -92,10 +95,12 @@ private struct MacSidebarRow: View {
     let title: String
     let icon: String
     var isLocked = false
+    /// Increased on the chosen row, which is filled with the accent colour.
+    @Environment(\.backgroundProminence) private var prominence
 
     var body: some View {
         HStack(spacing: 8) {
-            Icon(icon, size: 18).foregroundStyle(Color.accentColor)
+            Icon(icon, size: 18).foregroundStyle(prominence == .increased ? Color.white : .accentColor)
             Text(title).lineLimit(1)
             Spacer(minLength: 0)
             if isLocked {

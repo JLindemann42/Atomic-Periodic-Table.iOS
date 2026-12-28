@@ -4,9 +4,9 @@
 #   gh workflow run screenshots.yml
 #
 # Or only some of the tests, each entry on a machine of its own. They run on an iPhone unless "iPad:" or "Mac:" is
-# written before them:
+# written before them, and "+" is between several for one machine:
 #
-#   gh workflow run screenshots.yml -f tests='["MainScreenTests/testHome", "Mac:WideScreenTests"]'
+#   gh workflow run screenshots.yml -f tests='["MainScreenTests/testHome+GameScreenTests", "Mac:WideScreenTests"]'
 name: Screenshots
 
 on:
@@ -44,6 +44,11 @@ jobs:
           case "$ENTRY" in
             Mac:*)
               echo "DESTINATION=platform=macOS" >> "$GITHUB_ENV"
+              # These machines start with a small screen and without animations, which few Macs have.
+              echo "reduceMotion was $(defaults read com.apple.universalaccess reduceMotion 2>&1 | tail -1)"
+              sudo defaults write com.apple.universalaccess reduceMotion -bool false || true
+              defaults write com.apple.universalaccess reduceMotion -bool false || true
+              swift tools/ci/larger-screen.swift || true
               # Signed for this machine only, which needs no developer account.
               echo "SIGNING=CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual ENABLE_HARDENED_RUNTIME=NO" >> "$GITHUB_ENV" ;;
             *)
@@ -56,12 +61,14 @@ jobs:
               xcrun simctl boot "$udid"
               echo "DESTINATION=id=$udid" >> "$GITHUB_ENV" ;;
           esac
-          echo "TESTS=${ENTRY#*:}" >> "$GITHUB_ENV"
+          only=
+          for test in $(echo "${ENTRY#*:}" | tr + ' '); do only="$only -only-testing AtomicUITests/$test"; done
+          echo "TESTS=$only" >> "$GITHUB_ENV"
 
       - name: Open every screen
         run: >
           xcodebuild test -project Atomic.xcodeproj -scheme Atomic
-          -only-testing "AtomicUITests/$TESTS"
+          $TESTS
           -destination "$DESTINATION" -resultBundlePath Screens.xcresult $SIGNING
 
       - name: Take the screenshots out of the result

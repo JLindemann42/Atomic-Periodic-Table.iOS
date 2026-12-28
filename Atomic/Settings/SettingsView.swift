@@ -36,7 +36,7 @@ struct SettingsView: View {
                 Picker(selection: $theme) {
                     ForEach(Theme.allCases) { Text(label($0.titleKey)).tag($0) }
                 } label: {
-                    Label { Text(label("themes")) } icon: { Icon("ic_themes") }
+                    Label { Text(label("themes")) } icon: { Icon("ic_themes").foregroundStyle(Color.accentColor) }
                 }
                 link(.favouriteBar, "favorite_bar", "personalise_favorite_bar", "ic_star")
                 link(.cardOrder, "detail_card_order", "customize_detail_card_order", "ic_alphab")
@@ -88,7 +88,7 @@ struct SettingsView: View {
     private func site(_ name: String, _ icon: String, _ address: String) -> some View {
         Link(destination: URL(string: address)!) {
             VStack(spacing: 4) {
-                Icon(icon)
+                Icon(icon).foregroundStyle(Color.accentColor)
                 Text(name).font(.caption)
             }
             .frame(maxWidth: .infinity)

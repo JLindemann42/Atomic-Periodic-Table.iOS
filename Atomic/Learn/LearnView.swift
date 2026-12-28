@@ -103,6 +103,8 @@ private struct SearchBox: View {
         HStack(spacing: 8) {
             Icon("ic_search", size: 20).foregroundStyle(.secondary)
             TextField(L("search_guides_and_articles"), text: $query)
+                // The row around it is the field; a Mac would draw another in it.
+                .textFieldStyle(.plain)
                 .autocorrectionDisabled()
                 .submitLabel(.search)
             if !query.isEmpty {

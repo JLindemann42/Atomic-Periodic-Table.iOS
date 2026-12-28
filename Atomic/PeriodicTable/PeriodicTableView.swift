@@ -92,7 +92,12 @@ private struct ZoomableTable: View {
     private static let baseTile: CGFloat = 76
     private static let header: CGFloat = 24
     /// Smaller than this the names cannot be read, and the table scrolls sideways instead.
+    #if os(macOS)
+    // A pointer is more exact than a finger, and the element pointed at is shown large in the gap.
+    private static let smallestTile: CGFloat = 36
+    #else
     private static let smallestTile: CGFloat = 52
+    #endif
     /// The gap above the transition metals, which has room for one element in full.
     private static let gap = (column: 2, columns: 10, rows: 3)
 
@@ -147,7 +152,11 @@ private struct ZoomableTable: View {
             )
             .onGeometryChange(for: CGPoint.self) { $0.frame(in: .global).origin } action: { origin.point = $0 }
             .padding(.trailing, 8)
-            .frame(minWidth: fittingTile == nil ? nil : space.width - Self.header)
+            // A table that is smaller than the screen is in the middle, right below the numbers.
+            .frame(
+                minWidth: fittingTile == nil ? nil : max(space.width - Self.header, 0),
+                minHeight: max(space.height - Self.header - 8, 0), alignment: fittingTile == nil ? .topLeading : .top
+            )
         }
         .defaultScrollAnchor(.topLeading)
         .background(Color(platform: .systemGroupedBackground))
@@ -335,6 +344,12 @@ private struct ElementTile: View {
     let temperature: TemperatureUnit
     let size: CGFloat
 
+    #if os(macOS)
+    private static let canBePointedAt = true
+    #else
+    private static let canBePointedAt = false
+    #endif
+
     /// Red to yellow in light and dark mode alike, so the text on it has to stay dark.
     private var scale: Color? {
         mode == .electronegativity ? TableDisplayMode.electronegativityColour(for: element).map { Color(rgb: $0) } : nil
@@ -346,20 +361,26 @@ private struct ElementTile: View {
 
     var body: some View {
         let value = mode.text(for: element, temperature: temperature) ?? "---"
+        // A name would be too small to read on the tiles of a small window on a Mac.
+        let isSymbolOnly = size < 48 && mode == .name && Self.canBePointedAt
         // Sized with the tile and not with Dynamic Type: zooming is how this text is made larger.
         VStack(spacing: 0) {
             Text(verbatim: "\(element.number)")
-                .font(.system(size: size * 0.14, weight: .medium, design: .rounded))
+                .font(.system(size: size * (isSymbolOnly ? 0.2 : 0.14), weight: .medium, design: .rounded))
                 .opacity(0.75)
                 .frame(maxWidth: .infinity, alignment: .trailing)
-            Text(element.symbol).font(.system(size: size * 0.33, weight: .semibold, design: .rounded))
-            Text(value)
-                .font(.system(size: size * 0.13, weight: .medium))
-                .opacity(0.75)
-                .lineLimit(2)
-                .minimumScaleFactor(0.6)
-                .multilineTextAlignment(.center)
-                .frame(maxHeight: .infinity)
+            Text(element.symbol)
+                .font(.system(size: size * (isSymbolOnly ? 0.42 : 0.33), weight: .semibold, design: .rounded))
+                .frame(maxHeight: isSymbolOnly ? .infinity : nil)
+            if !isSymbolOnly {
+                Text(value)
+                    .font(.system(size: size * 0.13, weight: .medium))
+                    .opacity(0.75)
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.6)
+                    .multilineTextAlignment(.center)
+                    .frame(maxHeight: .infinity)
+            }
         }
         .padding(size * 0.08)
         .foregroundStyle(scale == nil ? Color.primary : .black)

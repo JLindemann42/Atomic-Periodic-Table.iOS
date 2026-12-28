@@ -119,6 +119,7 @@ struct PracticeSection: View {
                 ForEach(GameDifficulty.allCases) { Text($0.title).tag($0) }
             }
             .pickerStyle(.segmented)
+            .labelsHidden()
             .frame(maxWidth: 230)
         }
         .padding(.top, 8)
@@ -153,6 +154,8 @@ struct PracticeSection: View {
             .buttonBorderShape(.capsule)
             .controlSize(.large)
         }
+        // The tile would otherwise take all the height there is.
+        .fixedSize(horizontal: false, vertical: true)
         .disabled(!canPlay)
         .opacity(canPlay ? 1 : 0.5)
     }

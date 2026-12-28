@@ -9,11 +9,11 @@ final class WideScreenTests: ScreenTestCase {
     private let device = "mac"
     #endif
 
-    private func start(_ settings: [String: String] = [:]) {
+    private func start(_ settings: [String: String] = [:], keepsDisplayMode: Bool = false) {
         #if os(iOS)
         XCUIDevice.shared.orientation = .landscapeLeft
         #endif
-        launch(settings: settings)
+        launch(settings: settings, keepsDisplayMode: keepsDisplayMode)
     }
 
     private func keep(_ name: String) { keepScreenshot("\(device)-\(name)") }
@@ -34,7 +34,7 @@ final class WideScreenTests: ScreenTestCase {
         #else
         let row = app.descendants(matching: .any).matching(identifier: id).firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: 10))
-        for _ in 0..<6 where !row.isHittable { app.outlines.firstMatch.scroll(byDeltaX: 0, deltaY: -150) }
+        for _ in 0..<8 where !row.isHittable { app.outlines.firstMatch.scroll(byDeltaX: 0, deltaY: -150) }
         row.click()
         #endif
     }
@@ -52,7 +52,7 @@ final class WideScreenTests: ScreenTestCase {
     }
 
     func testHomeAndElement() {
-        start(["last_element": "gold"])
+        start(keepsDisplayMode: true)
         XCTAssertTrue(button(startingWith: "Oganesson").waitForExistence(timeout: 20))
         // The whole table is on screen, and one element is in its gap.
         XCTAssertTrue(button(startingWith: "Hydrogen").isHittable)
@@ -195,6 +195,21 @@ final class WideScreenTests: ScreenTestCase {
         keep("upright-learn")
     }
     #else
+    /// The smallest window still has the whole table.
+    func testSmallWindow() {
+        start()
+        XCTAssertTrue(button(startingWith: "Hydrogen").waitForExistence(timeout: 20))
+        let corner = app.windows.firstMatch.coordinate(withNormalizedOffset: CGVector(dx: 1, dy: 1)).withOffset(CGVector(dx: -2, dy: -2))
+        corner.click(forDuration: 0.2, thenDragTo: corner.withOffset(CGVector(dx: -900, dy: -600)))
+        XCTAssertTrue(button(startingWith: "Oganesson").isHittable)
+        XCTAssertTrue(button(startingWith: "Lawrencium").isHittable)
+        keep("small-home")
+        press(button(startingWith: "Iron"))
+        expect("Overview")
+        Thread.sleep(forTimeInterval: 3)
+        keep("small-element")
+    }
+
     /// The menus act on the window.
     func testMenus() {
         start()

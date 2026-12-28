@@ -11,7 +11,7 @@ struct AtomicApp: App {
     var body: some Scene {
         #if os(macOS)
         Window("Atomic", id: "main") {
-            shared(MacRootView()).frame(minWidth: 860, minHeight: 580)
+            shared(MacRootView()).frame(minWidth: 960, minHeight: 600)
         }
         .defaultSize(width: 1360, height: 880)
         .commands { MacCommands(model: model) }
