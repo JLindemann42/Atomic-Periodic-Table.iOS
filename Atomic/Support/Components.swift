@@ -94,8 +94,6 @@ struct ChipBar<Chips: View>: View {
         }
         // Glass has a shadow, which the scroll view would cut off.
         .scrollClipDisabled()
-        // Beside something else, a scroll view takes all the height it is offered.
-        .fixedSize(horizontal: false, vertical: true)
     }
 }
 

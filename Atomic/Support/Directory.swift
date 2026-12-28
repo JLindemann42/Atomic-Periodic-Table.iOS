@@ -83,6 +83,8 @@ struct DirectoryList<Item: DirectoryItem>: View {
             }
         }
         .environment(\.editMode, $editMode)
+        // Before the bar, whose own scroll view would get the clearance too.
+        .floatingButtons { AskAtomicButton() }
         .topBar {
             HStack(spacing: 0) {
                 ChipBar {
@@ -102,7 +104,6 @@ struct DirectoryList<Item: DirectoryItem>: View {
                 .padding(.horizontal)
             }
         }
-        .floatingButtons { AskAtomicButton() }
     }
 
     private func row(_ item: Item) -> some View {

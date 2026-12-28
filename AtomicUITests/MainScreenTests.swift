@@ -4,9 +4,8 @@ import XCTest
 @MainActor
 final class MainScreenTests: ScreenTestCase {
     func testHome() {
-        launch()
-        let hydrogen = app.buttons["Hydrogen"]
-        XCTAssertTrue(hydrogen.waitForExistence(timeout: 20))
+        launch(keepsDisplayMode: true)
+        XCTAssertTrue(button(startingWith: "Hydrogen").waitForExistence(timeout: 20))
         XCTAssertEqual(app.tabBars.buttons.count, 5)
         keepScreenshot("home")
 
@@ -18,6 +17,7 @@ final class MainScreenTests: ScreenTestCase {
         expect("Random Element")
         keepScreenshot("display-mode")
         tap(button(startingWith: "Electronegativity"))
+        expect("Gold, 2.54")
         keepScreenshot("home-electronegativity")
 
         tap(app.buttons["Ask Atomic"])
