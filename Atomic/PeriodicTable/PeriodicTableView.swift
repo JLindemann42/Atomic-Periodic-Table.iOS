@@ -61,17 +61,18 @@ private struct DisplayModePanel: View {
             .foregroundStyle(.primary)
             .accessibilityAddTraits(mode == chosen ? .isSelected : [])
         }
-        .safeAreaInset(edge: .bottom) {
+        .bottomBar {
             Button {
                 dismiss()
                 if let element = table.elements.randomElement() { push(.element(element.key)) }
             } label: {
-                Label(L("random_element"), systemImage: "shuffle")
+                Label(L("random_element"), systemImage: "shuffle").frame(maxWidth: .infinity)
             }
             .glassButton(isProminent: true)
             .buttonBorderShape(.capsule)
             .controlSize(.large)
-            .padding(.bottom, 8)
+            .padding(.horizontal)
+            .padding(.vertical, 8)
         }
         .panel(title: label("display_mode"))
     }
@@ -119,17 +120,20 @@ private struct ZoomableTable: View {
         }
         .defaultScrollAnchor(.topLeading)
         .background(Color(.systemGroupedBackground))
-        // The numbers are bars of their own, so they share the navigation bar's layer and its blur.
-        .leadingBar {
+        // The groups' numbers and the navigation bar lie on one sheet of blur, so neither brings its own.
+        .withoutEdgeEffect([.top, .leading])
+        .toolbarBackground(.hidden, for: .navigationBar)
+        .safeAreaInset(edge: .leading, spacing: 0) {
             NumberStrip(axis: .vertical, count: PeriodicTableLayout.periods, tile: tile, origin: origin)
                 .frame(width: Self.header)
+                .background { TableBarBackground(axis: .vertical, origin: origin) }
         }
-        .topBar {
+        .safeAreaInset(edge: .top, spacing: 0) {
             NumberStrip(axis: .horizontal, count: PeriodicTableLayout.columns, tile: tile, origin: origin)
                 .frame(height: Self.header)
                 .padding(.leading, Self.header)
+                .background { TableBarBackground(axis: .horizontal, origin: origin) }
         }
-        .evenBlurUnderBars()
         // Hydrogen is at the left in every language.
         .environment(\.layoutDirection, .leftToRight)
         .simultaneousGesture(
@@ -196,6 +200,24 @@ private struct NumberStrip: View {
     }
 }
 
+/// The blur behind a strip of numbers, on to the screen's edge. It appears once the table is beneath it.
+private struct TableBarBackground: View {
+    let axis: Axis
+    let origin: TableOrigin
+
+    var body: some View {
+        GeometryReader { space in
+            let bar = space.frame(in: .global)
+            let covered = axis == .horizontal ? bar.maxY - origin.point.y : bar.maxX - origin.point.x
+            Rectangle()
+                .fill(.ultraThinMaterial)
+                .ignoresSafeArea(edges: axis == .horizontal ? [.top, .horizontal] : [.leading, .bottom])
+                .opacity(min(max(covered / 12, 0), 1))
+        }
+        .allowsHitTesting(false)
+    }
+}
+
 /// A tile gives a little under the finger, as icons on the Home Screen do.
 private struct TileButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
@@ -226,12 +248,12 @@ private struct ElementTile: View {
         VStack(spacing: 0) {
             Text(verbatim: "\(element.number)")
                 .font(.system(size: size * 0.14, weight: .medium, design: .rounded))
-                .foregroundStyle(.secondary)
+                .opacity(0.75)
                 .frame(maxWidth: .infinity, alignment: .trailing)
             Text(element.symbol).font(.system(size: size * 0.33, weight: .semibold, design: .rounded))
             Text(value)
                 .font(.system(size: size * 0.13, weight: .medium))
-                .foregroundStyle(.secondary)
+                .opacity(0.75)
                 .lineLimit(2)
                 .minimumScaleFactor(0.6)
                 .multilineTextAlignment(.center)

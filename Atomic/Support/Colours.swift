@@ -40,7 +40,7 @@ extension Color {
 extension View {
     /// The surface of an element's tile, large in the table and small in a list.
     func tileSurface(_ colour: Color, cornerRadius: CGFloat) -> some View {
-        background(colour.gradient, in: .rect(cornerRadius: cornerRadius))
+        background(colour, in: .rect(cornerRadius: cornerRadius))
             .overlay {
                 RoundedRectangle(cornerRadius: cornerRadius).strokeBorder(Color.primary.opacity(0.08), lineWidth: 0.5)
             }

@@ -83,6 +83,8 @@ struct DirectoryList<Item: DirectoryItem>: View {
             }
         }
         .environment(\.editMode, $editMode)
+        // The chips are close above the list, which needs no more room there.
+        .contentMargins(.top, 8, for: .scrollContent)
         // Before the bar, whose own scroll view would get the clearance too.
         .floatingButtons { AskAtomicButton() }
         .topBar {
@@ -91,6 +93,7 @@ struct DirectoryList<Item: DirectoryItem>: View {
                     NavigationLink(value: item.route) { Text(L(item.entry.chipKey)) }.buttonStyle(ChipStyle())
                 }
             } accessory: {
+                Divider().frame(height: 24).padding(.trailing, 6)
                 editButton
             }
             .padding(.horizontal)

@@ -51,8 +51,8 @@ private struct Brand: View {
                     Text(tier)
                         .font(.caption2.bold())
                         .padding(.horizontal, 6)
-                        .background(entitlements.hasPro ? Color.accentColor : Color.secondary, in: .capsule)
-                        .foregroundStyle(Color(.systemBackground))
+                        .foregroundStyle(entitlements.hasPro ? Color(.systemBackground) : .primary)
+                        .background(entitlements.hasPro ? Color.accentColor : Color(.systemGray4), in: .capsule)
                 }
             }
             .fixedSize()

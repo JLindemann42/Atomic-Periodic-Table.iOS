@@ -23,18 +23,18 @@ extension View {
         }
     }
 
-    /// A strip along the leading side, which the content scrolls beneath.
-    @ViewBuilder func leadingBar<Bar: View>(@ViewBuilder _ bar: () -> Bar) -> some View {
-        if #available(iOS 26.0, *) {
-            safeAreaBar(edge: .leading, spacing: 0, content: bar)
-        } else {
-            safeAreaInset(edge: .leading, spacing: 0) { bar().background(.bar) }
-        }
+    /// Takes away the system's own blur along these edges, for a screen that brings its own.
+    @ViewBuilder func withoutEdgeEffect(_ edges: Edge.Set) -> some View {
+        if #available(iOS 26.0, *) { scrollEdgeEffectHidden(true, for: edges) } else { self }
     }
 
-    /// Blurs what is beneath the bars evenly, for bars whose text has nothing behind it.
-    @ViewBuilder func evenBlurUnderBars() -> some View {
-        if #available(iOS 26.0, *) { scrollEdgeEffectStyle(.hard, for: [.top, .leading]) } else { self }
+    /// A bar at the bottom, which the content scrolls beneath.
+    @ViewBuilder func bottomBar<Bar: View>(@ViewBuilder _ bar: () -> Bar) -> some View {
+        if #available(iOS 26.0, *) {
+            safeAreaBar(edge: .bottom, spacing: 0, content: bar)
+        } else {
+            safeAreaInset(edge: .bottom, spacing: 0) { bar().background(.bar) }
+        }
     }
 
     /// A bar under the navigation bar, which the content scrolls beneath.

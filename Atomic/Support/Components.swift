@@ -88,7 +88,7 @@ struct ChipBar<Chips: View, Accessory: View>: View {
     @ViewBuilder let chips: () -> Chips
     @ViewBuilder let accessory: () -> Accessory
 
-    private static var fade: CGFloat { 20 }
+    private static var fade: CGFloat { 28 }
 
     var body: some View {
         HStack(spacing: 0) {
