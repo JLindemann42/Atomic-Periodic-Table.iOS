@@ -1,5 +1,58 @@
 {
+  "ios_home": {
+    "en": "Home",
+    "af": "Tuis",
+    "de": "Start",
+    "es": "Inicio",
+    "fil": "Home",
+    "fr": "Accueil",
+    "hi": "होम",
+    "it": "Home",
+    "pt-BR": "Início",
+    "sv": "Hem",
+    "ur": "ہوم",
+    "zh-Hans": "主页"
+  },
+  "ios_not_ported": {
+    "en": "This part of Atomic is not in the iOS app yet.",
+    "af": "Hierdie deel van Atomic is nog nie in die iOS-app nie.",
+    "de": "Dieser Teil von Atomic ist noch nicht in der iOS-App enthalten.",
+    "es": "Esta parte de Atomic aún no está en la app para iOS.",
+    "fil": "Wala pa sa iOS app ang bahaging ito ng Atomic.",
+    "fr": "Cette partie d’Atomic n’est pas encore dans l’app iOS.",
+    "hi": "Atomic का यह हिस्सा अभी iOS ऐप में नहीं है।",
+    "it": "Questa parte di Atomic non è ancora nell’app iOS.",
+    "pt-BR": "Esta parte do Atomic ainda não está no app para iOS.",
+    "sv": "Den här delen av Atomic finns inte i iOS-appen än.",
+    "ur": "Atomic کا یہ حصہ ابھی iOS ایپ میں نہیں ہے۔",
+    "zh-Hans": "iOS 版 Atomic 尚未提供此部分。"
+  },
   "ios_purchases_unavailable": {
-    "en": "PRO cannot be bought in the iOS app yet."
+    "en": "PRO cannot be bought in the iOS app yet.",
+    "af": "PRO kan nog nie in die iOS-app gekoop word nie.",
+    "de": "PRO kann in der iOS-App noch nicht gekauft werden.",
+    "es": "PRO aún no se puede comprar en la app para iOS.",
+    "fil": "Hindi pa mabibili ang PRO sa iOS app.",
+    "fr": "PRO ne peut pas encore être acheté dans l’app iOS.",
+    "hi": "iOS ऐप में PRO अभी नहीं खरीदा जा सकता।",
+    "it": "PRO non si può ancora acquistare nell’app iOS.",
+    "pt-BR": "Ainda não é possível comprar o PRO no app para iOS.",
+    "sv": "PRO går inte att köpa i iOS-appen än.",
+    "ur": "iOS ایپ میں PRO ابھی خریدا نہیں جا سکتا۔",
+    "zh-Hans": "iOS 版暂时无法购买 PRO。"
+  },
+  "ios_reorder": {
+    "en": "Change Order",
+    "af": "Verander volgorde",
+    "de": "Reihenfolge ändern",
+    "es": "Cambiar el orden",
+    "fil": "Baguhin ang ayos",
+    "fr": "Changer l’ordre",
+    "hi": "क्रम बदलें",
+    "it": "Cambia ordine",
+    "pt-BR": "Alterar ordem",
+    "sv": "Ändra ordning",
+    "ur": "ترتیب بدلیں",
+    "zh-Hans": "更改顺序"
   }
 }

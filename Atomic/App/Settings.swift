@@ -5,6 +5,9 @@ enum SettingsKey {
     static let temperatureUnit = "temperature_unit"
     static let displayMode = "display_mode"
     static let offline = "offline_mode"
+    static let searchOrder = "search_order"
+    static let isotopeOrder = "isotope_order"
+    static let favouriteBar = "favourite_bar"
 
     static func note(_ elementKey: String) -> String { "note.\(elementKey)" }
 }

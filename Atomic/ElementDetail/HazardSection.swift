@@ -3,7 +3,8 @@ import SwiftUI
 
 /// The NFPA 704 ratings in words. PRO.
 struct HazardSection: View {
-    let hazard: Hazard
+    /// One per element shown.
+    let hazards: [Hazard]
 
     private static let health = [
         "ai_nfpa_health_0", "ai_nfpa_health_1", "ai_nfpa_health_2", "ai_nfpa_health_3", "ai_nfpa_health_4",
@@ -19,11 +20,15 @@ struct HazardSection: View {
 
     var body: some View {
         Section(label("hazard_title")) {
-            ValueRow(titleKey: "health_hazard", value: rating(hazard.health, Self.health), isPro: true)
-            ValueRow(titleKey: "fire_hazard", value: rating(hazard.flammability, Self.fire), isPro: true)
-            ValueRow(titleKey: "reactivity_hazard", value: rating(hazard.instability, Self.instability), isPro: true)
-            ValueRow(titleKey: "specific_hazard", value: special, isPro: true)
+            row("fire_hazard") { rating($0.flammability, Self.fire) }
+            row("health_hazard") { rating($0.health, Self.health) }
+            row("reactivity_hazard") { rating($0.instability, Self.instability) }
+            row("specific_hazard") { special(of: $0) }
         }
+    }
+
+    private func row(_ titleKey: String, _ text: (Hazard) -> String) -> ValueRow {
+        ValueRow(titleKey: titleKey, values: hazards.map(text), isPro: true)
     }
 
     private func rating(_ level: Int?, _ keys: [String]) -> String {
@@ -31,7 +36,7 @@ struct HazardSection: View {
         return "\(level) – \(L(keys[level]))"
     }
 
-    private var special: String {
+    private func special(of hazard: Hazard) -> String {
         switch hazard.special {
         case "SA": "SA – \(L("ai_nfpa_special_sa"))"
         case "W": "W – \(L("ai_nfpa_special_w"))"

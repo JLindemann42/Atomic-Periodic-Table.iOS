@@ -8,16 +8,16 @@ struct MolarMassView: View {
         WithElements { table in
             let result = ChemistryMath.parseFormula(formula) { table.element(symbol: $0)?.atomicMass }
             Form {
-                Section(label("calculator_formula")) {
-                    TextField("C6H12O6", text: $formula).formulaField()
-                }
-                Section {
+                Section(label("calculator_card_title")) {
+                    HStack {
+                        TextField(label("calculator_formula"), text: $formula, prompt: Text(verbatim: "C6H12O6"))
+                            .formulaField()
+                        SaveButton(tool: .calculator, current: result.map { _ in SavedItem(title: formula, fields: [formula]) })
+                    }
                     LabeledContent(
                         label("calc_molar_mass"), value: result.map { "\(Number.format($0.molarMass)) g/mol" } ?? "---"
                     )
                     .font(.headline)
-                }
-                Section {
                     if let result {
                         ForEach(result.parts) { part in
                             LabeledContent {
@@ -34,6 +34,7 @@ struct MolarMassView: View {
                         Text(L("calc_elements_shown")).foregroundStyle(.secondary)
                     }
                 }
+                SavedSection(tool: .calculator) { formula = $0.fields.first ?? "" }
             }
         }
     }

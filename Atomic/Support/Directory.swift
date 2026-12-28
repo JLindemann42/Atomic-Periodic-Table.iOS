@@ -4,39 +4,151 @@ import SwiftUI
 struct DirectoryEntry {
     let titleKey: String
     let textKey: String
+    /// The short name on its chip.
+    let chipKey: String
     let icon: String
 
-    init(_ titleKey: String, _ textKey: String, _ icon: String) {
+    init(_ titleKey: String, _ textKey: String, _ chipKey: String, _ icon: String) {
         self.titleKey = titleKey
         self.textKey = textKey
+        self.chipKey = chipKey
         self.icon = icon
     }
 }
 
-struct DirectoryRow: View {
+protocol DirectoryItem: CaseIterable, Identifiable, Hashable, RawRepresentable<String> {
+    /// Names its order and its use in the settings.
+    static var directory: String { get }
+    var entry: DirectoryEntry { get }
+    var isPro: Bool { get }
+    var route: Route { get }
+}
+
+/// The user's order and how often each item has been opened, kept as text: "alloys,isotopes" and "isotopes=3,alloys=1".
+private enum DirectoryStore {
+    static func orderKey<Item: DirectoryItem>(_: Item.Type) -> String { "\(Item.directory).order" }
+    static func usesKey<Item: DirectoryItem>(_: Item.Type) -> String { "\(Item.directory).uses" }
+
+    /// All the items: one that is newer than the saved order comes last.
+    static func ordered<Item: DirectoryItem>(_ saved: String) -> [Item] {
+        let known = saved.split(separator: ",").compactMap { Item(rawValue: String($0)) }
+        return known + Item.allCases.filter { !known.contains($0) }
+    }
+
+    static func uses(_ saved: String) -> [String: Int] {
+        var uses: [String: Int] = [:]
+        for pair in saved.split(separator: ",") {
+            let parts = pair.split(separator: "=")
+            if parts.count == 2 { uses[String(parts[0])] = Int(parts[1]) }
+        }
+        return uses
+    }
+
+    static func text(_ uses: [String: Int]) -> String {
+        uses.sorted { $0.key < $1.key }.map { "\($0.key)=\($0.value)" }.joined(separator: ",")
+    }
+}
+
+/// A tab's list, as Android has it: chips for the most used, a button to change the order, and the items.
+struct DirectoryList<Item: DirectoryItem>: View {
     @Environment(Entitlements.self) private var entitlements
-    let entry: DirectoryEntry
-    let isPro: Bool
-    let route: Route
+    @AppStorage private var order: String
+    @AppStorage private var uses: String
+    @State private var editMode = EditMode.inactive
+
+    init() {
+        _order = AppStorage(wrappedValue: "", DirectoryStore.orderKey(Item.self))
+        _uses = AppStorage(wrappedValue: "", DirectoryStore.usesKey(Item.self))
+    }
+
+    private var items: [Item] { DirectoryStore.ordered(order) }
+
+    private var mostUsed: [Item] {
+        let uses = DirectoryStore.uses(self.uses)
+        // Sorting keeps no promise about ties, so the place in the list settles them.
+        return Array(Item.allCases).enumerated()
+            .sorted { a, b in
+                let (x, y) = (uses[a.element.rawValue] ?? 0, uses[b.element.rawValue] ?? 0)
+                return x == y ? a.offset < b.offset : x > y
+            }
+            .map(\.element)
+    }
 
     var body: some View {
-        NavigationLink(value: route) {
+        List {
+            ForEach(items) { row($0) }.onMove { from, to in
+                var moved = items
+                moved.move(fromOffsets: from, toOffset: to)
+                order = moved.map(\.rawValue).joined(separator: ",")
+            }
+        }
+        .environment(\.editMode, $editMode)
+        .topBar {
+            HStack(spacing: 0) {
+                ChipBar {
+                    ForEach(mostUsed) { item in
+                        NavigationLink(value: item.route) { Text(L(item.entry.chipKey)) }.glassButton()
+                    }
+                }
+                .clipped()
+                Button {
+                    withAnimation { editMode = editMode == .active ? .inactive : .active }
+                } label: {
+                    Image(systemName: editMode == .active ? "checkmark" : "pencil").frame(width: 20, height: 20)
+                }
+                .glassButton(isProminent: editMode == .active)
+                .buttonBorderShape(.circle)
+                .accessibilityLabel(L("ios_reorder"))
+                .padding(.horizontal)
+            }
+        }
+        .floatingButtons { AskAtomicButton() }
+    }
+
+    private func row(_ item: Item) -> some View {
+        NavigationLink(value: item.route) {
             Label {
-                VStack(alignment: .leading) {
+                VStack(alignment: .leading, spacing: 2) {
                     HStack {
-                        Text(label(entry.titleKey))
-                        if isPro && !entitlements.hasPro {
+                        Text(label(item.entry.titleKey)).font(.headline)
+                        if item.isPro && !entitlements.hasPro {
                             Label(L("get_pro_short"), systemImage: "lock.fill").font(.caption).foregroundStyle(.secondary)
                         }
                     }
-                    Text(L(entry.textKey)).font(.caption).foregroundStyle(.secondary)
+                    Text(L(item.entry.textKey)).font(.subheadline).foregroundStyle(.secondary)
                 }
             } icon: {
-                Image(systemName: entry.icon)
+                Image(systemName: item.entry.icon)
             }
         }
-        .accessibilityIdentifier(entry.titleKey)
+        .accessibilityIdentifier(item.entry.titleKey)
     }
+}
+
+/// Counts one use each time its item is opened, but not when somebody comes back to it from a screen above.
+private struct UseCounter<Item: DirectoryItem>: ViewModifier {
+    let item: Item
+    @AppStorage private var uses: String
+    @State private var isCounted = false
+
+    init(item: Item) {
+        self.item = item
+        _uses = AppStorage(wrappedValue: "", DirectoryStore.usesKey(Item.self))
+    }
+
+    func body(content: Content) -> some View {
+        content.onAppear {
+            guard !isCounted else { return }
+            isCounted = true
+            var counts = DirectoryStore.uses(uses)
+            counts[item.rawValue, default: 0] += 1
+            uses = DirectoryStore.text(counts)
+        }
+    }
+}
+
+extension View {
+    func countingUse<Item: DirectoryItem>(of item: Item) -> some View { modifier(UseCounter(item: item)) }
 }
 
 /// Its content, or the PRO page for somebody who has not bought what it needs.

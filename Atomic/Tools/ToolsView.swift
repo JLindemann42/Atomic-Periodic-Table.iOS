@@ -1,17 +1,21 @@
 import SwiftUI
 
-enum Tool: String, CaseIterable, Identifiable {
+enum Tool: String, DirectoryItem {
     case calculator, units, balancer, idealGas, dictionary
 
+    static let directory = "tools"
+
     var id: String { rawValue }
+    var isPro: Bool { false }
+    var route: Route { .tool(self) }
 
     var entry: DirectoryEntry {
         switch self {
-        case .calculator: DirectoryEntry("calculator_title", "calculator_text", "scalemass")
-        case .units: DirectoryEntry("unit_title", "unit_description", "ruler")
-        case .balancer: DirectoryEntry("balancer_tool_title", "balancer_tool_text", "equal.circle")
-        case .idealGas: DirectoryEntry("ideal_gas_calculator_title", "ideal_gas_text", "gauge.with.dots.needle.50percent")
-        case .dictionary: DirectoryEntry("dictionary", "dictionary_text", "character.book.closed")
+        case .calculator: DirectoryEntry("calculator_title", "calculator_text", "cal", "scalemass")
+        case .units: DirectoryEntry("unit_title", "unit_description", "uni", "ruler")
+        case .balancer: DirectoryEntry("balancer_tool_title", "balancer_tool_text", "bal", "equal.circle")
+        case .idealGas: DirectoryEntry("ideal_gas_calculator_title", "ideal_gas_text", "gas", "gauge.with.dots.needle.50percent")
+        case .dictionary: DirectoryEntry("dictionary", "dictionary_text", "dic", "character.book.closed")
         }
     }
 
@@ -26,17 +30,13 @@ enum Tool: String, CaseIterable, Identifiable {
             }
         }
         .navigationTitle(label(entry.titleKey))
-        .navigationBarTitleDisplayMode(.inline)
+        .navigationBarTitleDisplayMode(self == .dictionary ? .inline : .large)
+        .countingUse(of: self)
     }
 }
 
 struct ToolsView: View {
-    var body: some View {
-        List(Tool.allCases) { tool in
-            DirectoryRow(entry: tool.entry, isPro: false, route: .tool(tool))
-        }
-        .navigationTitle(L("tools"))
-    }
+    var body: some View { DirectoryList<Tool>() }
 }
 
 extension View {

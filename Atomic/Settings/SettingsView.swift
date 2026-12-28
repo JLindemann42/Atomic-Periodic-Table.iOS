@@ -1,40 +1,65 @@
 import AtomicCore
 import SwiftUI
 
+/// Android's settings in Android's order, less those for what this app does not have.
 struct SettingsView: View {
     @Environment(Entitlements.self) private var entitlements
     @Environment(\.openURL) private var openURL
     @AppStorage(SettingsKey.theme) private var theme = Theme.system
-    @AppStorage(SettingsKey.temperatureUnit) private var temperature = TemperatureUnit.kelvin
     @AppStorage(SettingsKey.offline) private var isOffline = false
-
-    private var version: String {
-        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "---"
-    }
+    @State private var cacheSize = URLCache.shared.currentDiskUsage
 
     var body: some View {
         Form {
             Section {
-                Picker(label("themes"), selection: $theme) {
+                HStack {
+                    site("Instagram", "https://www.instagram.com/jlindemanndev")
+                    site("Facebook", "https://www.facebook.com/jlindemanndev")
+                    site("Bluesky", "https://bsky.app/profile/jlindemanndev.bsky.social")
+                    Spacer()
+                    site(L("blog"), "https://www.jlindemann.se/homepage")
+                }
+                .font(.subheadline)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+                .buttonStyle(.borderless)
+            }
+            Section(label("personalization_settings")) {
+                Picker(selection: $theme) {
                     ForEach(Theme.allCases) { Text(label($0.titleKey)).tag($0) }
+                } label: {
+                    Label(label("themes"), systemImage: "paintpalette")
                 }
-                TemperatureUnitPicker(selection: $temperature)
+                link(.favouriteBar, "favorite_bar", "personalise_favorite_bar", "star")
+                link(.units, "table_units", "customize_units_table", "ruler")
                 // iOS keeps each app's language in the Settings app.
-                Button(label("language_title")) {
+                Button {
                     if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+                } label: {
+                    described("language_title", "language_content", "globe")
                 }
+                .foregroundStyle(.primary)
             }
-            Section {
-                Toggle(label("offline_mode"), isOn: $isOffline)
-            } footer: {
-                Text(L("offline_mode_desc"))
-            }
-            Section {
-                NavigationLink(value: Route.pro) { Text(label("pro_version")) }
-            }
-            Section(label("about_title")) {
-                LabeledContent(label("current_version"), value: version)
-                Link("jlindemann.se", destination: URL(string: "https://www.jlindemann.se/homepage")!)
+            Section(label("other_settings")) {
+                Toggle(isOn: $isOffline) { described("offline_mode", "offline_mode_desc", "icloud.slash") }
+                Button {
+                    URLCache.shared.removeAllCachedResponses()
+                    cacheSize = URLCache.shared.currentDiskUsage
+                } label: {
+                    LabeledContent {
+                        Text(Int64(cacheSize).formatted(.byteCount(style: .file)))
+                    } label: {
+                        Label(label("clear_cache_title"), systemImage: "trash")
+                    }
+                }
+                .foregroundStyle(.primary)
+                link(.report, "submit_title", "submit_text", "ladybug")
+                link(.licences, "licenses_title", "licenses_text", "doc.text")
+                link(.credits, "credits_title", "credits_text", "person.2")
+                link(.about, "info_title", "info_text", "info.circle")
+                web("git_title", "git_text", "chevron.left.forwardslash.chevron.right",
+                    "https://github.com/JLindemann42/Atomic-Periodic-Table.Android")
+                web("win_title", "win_text", "desktopcomputer", "https://apps.microsoft.com/detail/9NBT1TCW2CNT")
             }
             #if DEBUG
             Section("Debug") {
@@ -46,7 +71,34 @@ struct SettingsView: View {
             #endif
         }
         .navigationTitle(label("settings"))
-        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private func site(_ name: String, _ address: String) -> some View { Link(name, destination: URL(string: address)!) }
+
+    private func described(_ titleKey: String, _ textKey: String, _ icon: String) -> some View {
+        Label {
+            VStack(alignment: .leading) {
+                Text(label(titleKey))
+                Text(L(textKey)).font(.caption).foregroundStyle(.secondary)
+            }
+        } icon: {
+            Image(systemName: icon)
+        }
+    }
+
+    private func link(_ route: Route, _ titleKey: String, _ textKey: String, _ icon: String) -> some View {
+        NavigationLink(value: route) { described(titleKey, textKey, icon) }
+    }
+
+    private func web(_ titleKey: String, _ textKey: String, _ icon: String, _ address: String) -> some View {
+        Link(destination: URL(string: address)!) {
+            HStack {
+                described(titleKey, textKey, icon)
+                Spacer()
+                Image(systemName: "arrow.up.right").font(.footnote.bold()).foregroundStyle(.tertiary)
+            }
+        }
+        .foregroundStyle(.primary)
     }
 }
 
@@ -58,37 +110,6 @@ struct TemperatureUnitPicker: View {
             Text(label("kelvin")).tag(TemperatureUnit.kelvin)
             Text(label("celsius")).tag(TemperatureUnit.celsius)
             Text(label("fahrenheit")).tag(TemperatureUnit.fahrenheit)
-        }
-    }
-}
-
-/// What PRO adds. Nothing can be bought yet, and the page says so rather than showing a button that does nothing.
-struct ProView: View {
-    @Environment(Entitlements.self) private var entitlements
-
-    var body: some View {
-        List {
-            Section {
-                Text(entitlements.hasPro ? L("member_already") : L("ios_purchases_unavailable"))
-            }
-            Section(label("pro_features_title")) {
-                feature("pro_additional_data", "get_pro_element_text", "list.bullet.rectangle")
-                feature("pro_additional_tables", "pro_additional_tables_descr", "tablecells")
-                feature("pro_additional_visualisations", "pro_additional_visualisations_descr", "square.grid.3x3")
-            }
-        }
-        .navigationTitle(label("pro_title"))
-        .navigationBarTitleDisplayMode(.inline)
-    }
-
-    private func feature(_ titleKey: String, _ textKey: String, _ icon: String) -> some View {
-        Label {
-            VStack(alignment: .leading) {
-                Text(label(titleKey)).font(.headline)
-                Text(L(textKey)).font(.caption).foregroundStyle(.secondary)
-            }
-        } icon: {
-            Image(systemName: icon)
         }
     }
 }

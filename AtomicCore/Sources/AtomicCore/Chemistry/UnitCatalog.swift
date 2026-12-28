@@ -79,6 +79,19 @@ public enum UnitCatalog {
         ]),
     ]
 
+    /// How `convert` gets from one temperature unit to another, in signs rather than words.
+    public static func temperatureFormula(from: Unit, to: Unit) -> String {
+        switch (from.name, to.name) {
+        case ("Celsius", "Fahrenheit"): "°F = °C × 9/5 + 32"
+        case ("Celsius", "Kelvin"): "K = °C + 273.15"
+        case ("Fahrenheit", "Celsius"): "°C = (°F − 32) × 5/9"
+        case ("Fahrenheit", "Kelvin"): "K = (°F − 32) × 5/9 + 273.15"
+        case ("Kelvin", "Celsius"): "°C = K − 273.15"
+        case ("Kelvin", "Fahrenheit"): "°F = (K − 273.15) × 9/5 + 32"
+        default: "\(from.name) = \(to.name)"
+        }
+    }
+
     public static func convert(_ value: Double, from: Unit, to: Unit, in category: Category) -> Double {
         guard category == temperature else { return value * from.factor / to.factor }
         let celsius = switch from.name {

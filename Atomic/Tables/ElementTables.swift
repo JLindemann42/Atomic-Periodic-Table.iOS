@@ -1,39 +1,57 @@
 import AtomicCore
 import SwiftUI
 
-/// The tables with a row per element.
+/// The tables with a row per element, which opens a panel about it.
 private struct ElementList<Detail: View>: View {
-    let table: ElementTable
-    let route: (Element) -> Route
+    let elements: [Element]
+    let panel: (Element) -> ElementPanel
     /// False for an element the table has nothing about.
-    let hasPage: (Element) -> Bool
+    let hasPanel: (Element) -> Bool
+    let prompt: String
     @ViewBuilder let detail: (Element) -> Detail
     @State private var query = ""
+    @State private var shown: ElementPanel?
 
     var body: some View {
-        let elements = table.search(query)
-        List(elements) { element in
-            NavigationLink(value: route(element)) {
+        let found = elements.filter { matches(query, $0.name, $0.symbol, "\($0.number)") }
+        List(found) { element in
+            Button { shown = panel(element) } label: {
                 HStack(spacing: 12) {
                     SymbolBadge(element: element)
-                    VStack(alignment: .leading) {
-                        Text(element.name)
-                        detail(element).font(.caption).foregroundStyle(.secondary)
-                    }
+                    detail(element)
                 }
+                .contentShape(.rect)
             }
-            .disabled(!hasPage(element))
+            .buttonStyle(.plain)
+            .disabled(!hasPanel(element))
         }
-        .emptySearch(elements.isEmpty)
-        .tableSearch(text: $query, prompt: L("search"))
+        .emptySearch(found.isEmpty)
+        .tableSearch(text: $query, prompt: prompt)
+        .sheet(item: $shown) { $0.content }
     }
 }
 
 struct IsotopeTableView: View {
+    @AppStorage(SettingsKey.isotopeOrder) private var order = ElementOrder.number
+
     var body: some View {
         WithElements { table in
-            ElementList(table: table, route: { .isotopes($0.key) }, hasPage: { !$0.isotopes.isEmpty }) { element in
-                Text("\(label("isotopes_title")): \(element.isotopes.count)")
+            ElementList(
+                elements: order.sorted(table.elements), panel: { .isotopes($0) }, hasPanel: { !$0.isotopes.isEmpty },
+                prompt: L("iso_search_hint")
+            ) { element in
+                LabeledContent(element.name, value: "\(element.number)")
+            }
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Menu {
+                        Picker(L("ios_reorder"), selection: $order) {
+                            ForEach([ElementOrder.alphabetical, .number]) { Text(label($0.titleKey)).tag($0) }
+                        }
+                    } label: {
+                        Label(L("ios_reorder"), systemImage: "arrow.up.arrow.down")
+                    }
+                }
             }
         }
     }
@@ -43,9 +61,15 @@ struct IonizationTableView: View {
     var body: some View {
         WithElements { table in
             ElementList(
-                table: table, route: { .ionization($0.key) }, hasPage: { !$0.ionizationEnergies.isEmpty }
+                elements: table.elements, panel: { .ionization($0) }, hasPanel: { !$0.ionizationEnergies.isEmpty },
+                prompt: L("search")
             ) { element in
-                Text(element.ionizationEnergies.first ?? "---")
+                LabeledContent {
+                    Text(L("view_all"))
+                } label: {
+                    Text(element.name)
+                    Text(element.ionizationEnergies.first ?? "---")
+                }
             }
         }
     }

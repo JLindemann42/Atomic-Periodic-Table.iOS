@@ -2,7 +2,7 @@ import AtomicCore
 import Foundation
 import Observation
 
-/// The element data in the app's language.
+/// The element data in the app's language, and the selected tab.
 @MainActor @Observable
 final class AppModel {
     enum State {
@@ -12,6 +12,7 @@ final class AppModel {
     }
 
     private(set) var state = State.loading
+    var tab = MainTab.home
 
     func load() async {
         if case .ready = state { return }

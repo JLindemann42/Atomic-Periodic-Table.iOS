@@ -1,61 +1,77 @@
 import AtomicCore
 import SwiftUI
 
-/// The first tab: the table, what its tiles show, and search.
+/// The first tab: the table, with Android's two buttons over its lower corner.
 struct PeriodicTableView: View {
     let table: ElementTable
 
     @Environment(Entitlements.self) private var entitlements
     @AppStorage(SettingsKey.displayMode) private var modeID = TableDisplayMode.name.id
     @AppStorage(SettingsKey.temperatureUnit) private var temperature = TemperatureUnit.kelvin
-    @State private var query = ""
-    @State private var randomKey: String?
+    @State private var isChoosingMode = false
 
-    private var modes: [TableDisplayMode] { TableDisplayMode.all.filter { !$0.isPro || entitlements.hasPro } }
-    private var mode: TableDisplayMode { modes.first { $0.id == modeID } ?? .name }
+    private var mode: TableDisplayMode {
+        TableDisplayMode.all.first { $0.id == modeID && (!$0.isPro || entitlements.hasPro) } ?? .name
+    }
 
     var body: some View {
-        Group {
-            if query.isEmpty {
-                ZoomableTable(table: table, mode: mode, temperature: temperature)
-            } else {
-                let results = table.search(query)
-                List(results) { ElementRow(element: $0) }
-                    .listStyle(.plain)
-                    .emptySearch(results.isEmpty)
-            }
-        }
-        .navigationTitle(L("app_name"))
-        .navigationBarTitleDisplayMode(.inline)
-        .tableSearch(text: $query, prompt: L("search"))
-        .toolbar {
-            ToolbarItemGroup(placement: .topBarTrailing) {
-                Button(L("random_element"), systemImage: "shuffle") { randomKey = table.elements.randomElement()?.key }
-                Menu(L("display_mode"), systemImage: "line.3.horizontal.decrease.circle") {
-                    Picker(L("display_mode"), selection: $modeID) {
-                        ForEach(modes) { Text(label($0.labelKey)).tag($0.id) }
-                    }
+        ZoomableTable(table: table, mode: mode, temperature: temperature)
+            .floatingButtons(clearance: 144) {
+                Button { isChoosingMode = true } label: {
+                    Image(systemName: "line.3.horizontal.decrease").frame(width: 28, height: 28)
                 }
-                NavigationLink(value: Route.settings) { Label(L("settings"), systemImage: "gearshape") }
+                .glassButton()
+                .buttonBorderShape(.circle)
+                .controlSize(.large)
+                .accessibilityLabel(L("display_mode"))
+                AskAtomicButton()
             }
-        }
-        .navigationDestination(item: $randomKey) { ElementDetailView(key: $0) }
+            .sheet(isPresented: $isChoosingMode) { DisplayModePanel(table: table, modeID: $modeID, chosen: mode) }
     }
 }
 
-struct ElementRow: View {
-    let element: Element
+/// Android's hover menu: what the tiles show, and a random element.
+private struct DisplayModePanel: View {
+    let table: ElementTable
+    @Binding var modeID: String
+    let chosen: TableDisplayMode
+
+    @Environment(AppModel.self) private var model
+    @Environment(Entitlements.self) private var entitlements
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.push) private var push
 
     var body: some View {
-        NavigationLink(value: Route.element(element.key)) {
-            HStack(spacing: 12) {
-                SymbolBadge(element: element)
-                VStack(alignment: .leading) {
-                    Text(element.name)
-                    Text("\(element.number)").font(.caption).foregroundStyle(.secondary)
+        List(TableDisplayMode.all) { mode in
+            let isLocked = mode.isPro && !entitlements.hasPro
+            Button {
+                if isLocked { model.tab = .pro } else { modeID = mode.id }
+                dismiss()
+            } label: {
+                LabeledContent(label(mode.labelKey)) {
+                    if isLocked {
+                        Image(systemName: "lock.fill").accessibilityLabel(L("get_pro_short"))
+                    } else if mode == chosen {
+                        Image(systemName: "checkmark").foregroundStyle(Color.accentColor)
+                    }
                 }
             }
+            .foregroundStyle(.primary)
+            .accessibilityAddTraits(mode == chosen ? .isSelected : [])
         }
+        .safeAreaInset(edge: .bottom) {
+            Button {
+                dismiss()
+                if let element = table.elements.randomElement() { push(.element(element.key)) }
+            } label: {
+                Label(L("random_element"), systemImage: "shuffle")
+            }
+            .glassButton(isProminent: true)
+            .buttonBorderShape(.capsule)
+            .controlSize(.large)
+            .padding(.bottom, 8)
+        }
+        .panel(title: label("display_mode"))
     }
 }
 
@@ -79,7 +95,6 @@ private struct ZoomableTable: View {
     var body: some View {
         ScrollView([.horizontal, .vertical]) {
             ZStack(alignment: .topLeading) {
-                headers
                 ForEach(table.elements) { element in
                     if let cell = PeriodicTableLayout.cell(number: element.number) {
                         NavigationLink(value: Route.element(element.key)) {
@@ -91,13 +106,13 @@ private struct ZoomableTable: View {
                 }
                 placeholder("57–71", at: PeriodicTableLayout.lanthanoidPlaceholder, .lanthanoid)
                 placeholder("89–103", at: PeriodicTableLayout.actinoidPlaceholder, .actinoid)
+                headers
             }
             .frame(
                 width: Self.header + tile * CGFloat(PeriodicTableLayout.columns),
                 height: Self.header + tile * CGFloat(PeriodicTableLayout.rows),
                 alignment: .topLeading
             )
-            .padding(8)
         }
         .defaultScrollAnchor(.topLeading)
         // Hydrogen is at the left in every language.
@@ -115,17 +130,26 @@ private struct ZoomableTable: View {
         CGSize(width: Self.header + tile * CGFloat(cell.column), height: Self.header + tile * CGFloat(cell.row))
     }
 
+    /// The numbers of the periods and groups stay at the edges while the table scrolls beneath them.
     @ViewBuilder private var headers: some View {
-        ForEach(0..<PeriodicTableLayout.columns, id: \.self) { column in
-            number(column + 1)
-                .frame(width: tile, height: Self.header)
-                .offset(x: Self.header + tile * CGFloat(column))
+        VStack(spacing: 0) {
+            ForEach(1...PeriodicTableLayout.periods, id: \.self) { number($0).frame(width: Self.header, height: tile) }
         }
-        ForEach(0..<PeriodicTableLayout.periods, id: \.self) { row in
-            number(row + 1)
-                .frame(width: Self.header, height: tile)
-                .offset(y: Self.header + tile * CGFloat(row))
+        .background(Color(.systemBackground))
+        .offset(y: Self.header)
+        .visualEffect { content, space in content.offset(x: max(0, -space.frame(in: .scrollView).minX)) }
+        HStack(spacing: 0) {
+            ForEach(1...PeriodicTableLayout.columns, id: \.self) { number($0).frame(width: tile, height: Self.header) }
         }
+        .background(Color(.systemBackground))
+        .offset(x: Self.header)
+        .visualEffect { content, space in content.offset(y: max(0, -space.frame(in: .scrollView).minY)) }
+        Color(.systemBackground)
+            .frame(width: Self.header, height: Self.header)
+            .visualEffect { content, space in
+                let frame = space.frame(in: .scrollView)
+                return content.offset(x: max(0, -frame.minX), y: max(0, -frame.minY))
+            }
     }
 
     private func number(_ value: Int) -> some View {

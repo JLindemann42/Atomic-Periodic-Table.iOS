@@ -17,12 +17,11 @@ struct BalancerView: View {
     var body: some View {
         WithElements { table in
             Form {
-                Section {
-                    TextField(L("balancer_tool_hint"), text: $equation).formulaField()
-                } header: {
-                    Text(label("balancer_tool_card_title"))
-                } footer: {
-                    Text(L("balancer_tool_note"))
+                Section(label("balancer_tool_card_title")) {
+                    HStack {
+                        TextField(L("balancer_tool_hint"), text: $equation).formulaField()
+                        SaveButton(tool: .balancer, current: current(table))
+                    }
                 }
                 switch outcome(table) {
                 case .balanced(let balanced):
@@ -35,11 +34,21 @@ struct BalancerView: View {
                 case .message(let message):
                     Section { Text(message).foregroundStyle(.secondary) }
                 }
-                Section(label("balancer_tool_examples")) {
+                SavedSection(tool: .balancer) { equation = $0.fields.first ?? "" }
+                Section {
                     ForEach(Self.examples, id: \.self) { example in Button(example) { equation = example } }
+                } header: {
+                    Text(label("balancer_tool_examples"))
+                } footer: {
+                    Text(L("balancer_tool_note"))
                 }
             }
         }
+    }
+
+    private func current(_ table: ElementTable) -> SavedItem? {
+        guard case .balanced(let balanced) = outcome(table) else { return nil }
+        return SavedItem(title: text(of: balanced), fields: [equation])
     }
 
     private func outcome(_ table: ElementTable) -> Outcome {

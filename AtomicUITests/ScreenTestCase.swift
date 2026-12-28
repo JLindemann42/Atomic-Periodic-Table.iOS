@@ -1,0 +1,72 @@
+import XCTest
+
+/// Helpers for the tests that open every screen, check that its content is there and keep a screenshot. They run by
+/// hand on GitHub: the "Screenshots" workflow, which gives each class its own simulator.
+@MainActor
+class ScreenTestCase: XCTestCase {
+    enum Tab: Int {
+        case home, tables, tools, learn, pro
+    }
+
+    let app = XCUIApplication()
+
+    /// - Parameter settings: values for the app's `UserDefaults`, for this launch only.
+    func launch(language: String = "en", settings: [String: String] = [:]) {
+        // One broken screen should not hide the others.
+        continueAfterFailure = true
+        app.launchArguments = ["-AppleLanguages", "(\(language))", "-AppleLocale", language]
+            + settings.flatMap { ["-\($0.key)", $0.value] }
+        app.launch()
+    }
+
+    func keepScreenshot(_ name: String) {
+        // Lets pushes and pictures finish.
+        Thread.sleep(forTimeInterval: 1)
+        let attachment = XCTAttachment(screenshot: app.screenshot())
+        attachment.name = name
+        attachment.lifetime = .keepAlways
+        add(attachment)
+    }
+
+    func element(containing text: String) -> XCUIElement {
+        app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", text)).firstMatch
+    }
+
+    func button(startingWith text: String) -> XCUIElement {
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", text)).firstMatch
+    }
+
+    func expect(_ text: String, line: UInt = #line) {
+        XCTAssertTrue(element(containing: text).waitForExistence(timeout: 10), "\"\(text)\" is not shown", line: line)
+    }
+
+    /// Lists only create the rows that are near the screen, so one further down has to be scrolled to.
+    func scroll(to element: XCUIElement, line: UInt = #line) {
+        for _ in 0..<12 where !(element.exists && element.isHittable) { app.swipeUp() }
+        XCTAssertTrue(element.exists && element.isHittable, "Not found by scrolling", line: line)
+    }
+
+    func tap(_ element: XCUIElement, line: UInt = #line) {
+        XCTAssertTrue(element.waitForExistence(timeout: 20), "Not there to tap", line: line)
+        element.tap()
+    }
+
+    func openEntry(_ titleKey: String, line: UInt = #line) {
+        let entry = app.descendants(matching: .any).matching(identifier: titleKey).firstMatch
+        _ = entry.waitForExistence(timeout: 10)
+        scroll(to: entry, line: line)
+        entry.tap()
+    }
+
+    func openTab(_ tab: Tab, line: UInt = #line) { tap(app.tabBars.buttons.element(boundBy: tab.rawValue), line: line) }
+
+    func goBack() { app.navigationBars.buttons.element(boundBy: 0).tap() }
+
+    /// A panel closes when it is pulled down by its title.
+    func closePanel() {
+        let title = app.navigationBars.element(boundBy: app.navigationBars.count - 1)
+        let start = title.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+        start.press(forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 0, dy: 600)))
+        Thread.sleep(forTimeInterval: 1)
+    }
+}

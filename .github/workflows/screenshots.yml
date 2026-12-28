@@ -12,8 +12,13 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Two simulators side by side, because opening everything on one takes twice as long.
   simulator:
-    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        tests: [MainScreenTests, ReferenceScreenTests]
+    runs-on: macos-26
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
@@ -22,11 +27,11 @@ jobs:
       - run: brew install xcodegen
       - run: xcodegen generate
 
-      # Any iPhone will do, and the names change with each Xcode.
+      # Any iPhone will do if there is no iPhone 17: the names change with each Xcode.
       - name: Choose a simulator
         run: |
           udid=$(xcrun simctl list devices available -j \
-            | jq -r '[.devices | to_entries[] | select(.key | contains("iOS")) | .value[] | select(.name | startswith("iPhone"))] | last | .udid')
+            | jq -r '[.devices | to_entries[] | select(.key | contains("iOS")) | .value[] | select(.name | startswith("iPhone"))] | (map(select(.name == "iPhone 17")) | last) // last | .udid')
           test -n "$udid" && test "$udid" != null
           xcrun simctl list devices | grep "$udid"
           xcrun simctl boot "$udid"
@@ -35,6 +40,7 @@ jobs:
       - name: Open every screen
         run: >
           xcodebuild test -project Atomic.xcodeproj -scheme Atomic
+          -only-testing "AtomicUITests/${{ matrix.tests }}"
           -destination "id=$SIMULATOR" -resultBundlePath Screens.xcresult
 
       - name: Take the screenshots out of the result
@@ -54,6 +60,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: screenshots
+          name: screenshots-${{ matrix.tests }}
           path: screenshots
           retention-days: 14

@@ -16,4 +16,5 @@ final class Entitlements {
     }
 
     var hasPro: Bool { tier.hasPro }
+    var hasProPlus: Bool { tier >= .proPlus }
 }

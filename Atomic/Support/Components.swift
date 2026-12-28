@@ -1,26 +1,42 @@
 import AtomicCore
 import SwiftUI
 
-/// A named value. Shows "---" when the data has none, and a lock instead when it needs PRO.
+/// A named value, or two to compare. Shows "---" when the data has none, and a lock instead when it needs PRO.
 struct ValueRow: View {
     @Environment(Entitlements.self) private var entitlements
     let titleKey: String
-    let value: String?
-    var isPro = false
+    let values: [String?]
+    let isPro: Bool
+
+    init(titleKey: String, values: [String?], isPro: Bool = false) {
+        self.titleKey = titleKey
+        self.values = values
+        self.isPro = isPro
+    }
+
+    init(titleKey: String, value: String?) { self.init(titleKey: titleKey, values: [value]) }
 
     var body: some View {
         if isPro && !entitlements.hasPro {
             NavigationLink(value: Route.pro) {
                 LabeledContent(label(titleKey)) { Label(L("get_pro_short"), systemImage: "lock.fill") }
             }
+        } else if values.count == 1 {
+            LabeledContent(label(titleKey)) { text(values[0]).multilineTextAlignment(.trailing) }
         } else {
-            LabeledContent(label(titleKey)) {
-                Text(value ?? "---")
-                    .multilineTextAlignment(.trailing)
-                    .textSelection(.enabled)
+            VStack(alignment: .leading, spacing: 4) {
+                Text(label(titleKey)).font(.subheadline)
+                HStack(alignment: .top, spacing: 12) {
+                    ForEach(values.indices, id: \.self) { index in
+                        text(values[index]).frame(maxWidth: .infinity, alignment: .leading)
+                    }
+                }
+                .foregroundStyle(.secondary)
             }
         }
     }
+
+    private func text(_ value: String?) -> some View { Text(value ?? "---").textSelection(.enabled) }
 }
 
 /// An element's symbol on its group's colour.
@@ -48,27 +64,36 @@ struct FilterOption: Identifiable {
     }
 }
 
-/// The filter above a table: one chip per category. Pressing the chosen one again shows everything.
+/// The filter under a table's title: one chip per category. Pressing the chosen one again shows everything.
 struct CategoryFilter: View {
     let options: [FilterOption]
     @Binding var selection: String?
 
     var body: some View {
-        ScrollView(.horizontal, showsIndicators: false) {
-            HStack {
-                ForEach(options) { option in
-                    let isSelected = selection == option.id
-                    Button(option.title) { selection = isSelected ? nil : option.id }
-                        .buttonStyle(.bordered)
-                        .buttonBorderShape(.capsule)
-                        .tint(isSelected ? Color.accentColor : Color.secondary)
-                        .accessibilityAddTraits(isSelected ? .isSelected : [])
-                }
+        ChipBar {
+            ForEach(options) { option in
+                let isSelected = selection == option.id
+                Button(option.title) { selection = isSelected ? nil : option.id }
+                    .glassButton(isProminent: isSelected)
+                    .accessibilityAddTraits(isSelected ? .isSelected : [])
             }
-            .padding(.horizontal)
-            .padding(.vertical, 8)
         }
-        .background(.bar)
+    }
+}
+
+/// A row of glass chips that scrolls sideways.
+struct ChipBar<Chips: View>: View {
+    @ViewBuilder let chips: () -> Chips
+
+    var body: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            GlassGroup { HStack(content: chips) }
+                .buttonBorderShape(.capsule)
+                .padding(.horizontal)
+                .padding(.vertical, 8)
+        }
+        // Glass has a shadow, which the scroll view would cut off.
+        .scrollClipDisabled()
     }
 }
 
@@ -83,10 +108,9 @@ struct WikipediaLink: View {
 }
 
 extension View {
-    /// A search field that stays in sight. By default a list hides it until somebody pulls the list down.
+    /// Search where Android has it: a button at the top that opens the field.
     func tableSearch(text: Binding<String>, prompt: String) -> some View {
-        searchable(text: text, placement: .navigationBarDrawer(displayMode: .always), prompt: prompt)
-            .autocorrectionDisabled()
+        modifier(TableSearch(text: text, prompt: prompt))
     }
 
     /// The "no results" page over an empty list.
@@ -99,6 +123,23 @@ extension View {
                 )
             }
         }
+    }
+}
+
+private struct TableSearch: ViewModifier {
+    @Binding var text: String
+    let prompt: String
+    @State private var isSearching = false
+
+    func body(content: Content) -> some View {
+        content
+            .searchable(text: $text, isPresented: $isSearching, placement: .navigationBarDrawer, prompt: prompt)
+            .autocorrectionDisabled()
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button(prompt, systemImage: "magnifyingglass") { isSearching = true }
+                }
+            }
     }
 }
 

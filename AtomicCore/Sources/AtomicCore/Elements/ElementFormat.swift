@@ -37,8 +37,8 @@ public enum Abundance: String, CaseIterable, Identifiable, Sendable {
     case earthCrust = "earth_crust"
     case earthSoils = "earth_soils"
     case urbanSoils = "urban_soils"
-    case seaWater = "sea_water"
     case crustalRocks = "crustal_rocks"
+    case seaWater = "sea_water"
     case sun
     case solarSystem = "solar_system"
     case meteorites

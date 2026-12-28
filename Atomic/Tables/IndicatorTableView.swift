@@ -1,31 +1,43 @@
 import AtomicCore
 import SwiftUI
 
+/// One indicator at a time: the colours along the pH scale, and chips to choose which.
 struct IndicatorTableView: View {
+    @State private var indicator = Reference.shared.indicators[0]
+
     var body: some View {
         List {
-            ForEach(Reference.shared.indicators, id: \.self) { indicator in
-                Section(name(of: indicator)) {
-                    row("activity_ph_acid", indicator.acidColor, "pH < \(indicator.acid)")
-                    row("activity_ph_neutral", indicator.neutralColor, "pH \(indicator.neutral)")
-                    row("activity_ph_alkaline", indicator.alkaliColor, "pH > \(indicator.alkali)")
+            Section {
+                HStack(alignment: .top, spacing: 4) {
+                    zone("activity_ph_acid", indicator.acidColor, "< \(indicator.acid)")
+                    zone("activity_ph_neutral", indicator.neutralColor, indicator.neutral)
+                    zone("activity_ph_alkaline", indicator.alkaliColor, "> \(indicator.alkali)")
+                }
+                // The scale runs from acid to alkaline in every language.
+                .environment(\.layoutDirection, .leftToRight)
+                .padding(.vertical, 8)
+            } footer: {
+                ChipBar {
+                    ForEach(Reference.shared.indicators, id: \.self) { option in
+                        Button(name(of: option)) { withAnimation { indicator = option } }
+                            .glassButton(isProminent: option == indicator)
+                            .accessibilityAddTraits(option == indicator ? .isSelected : [])
+                    }
                 }
             }
         }
     }
 
-    private func row(_ titleKey: String, _ colour: String, _ range: String) -> some View {
-        LabeledContent {
-            Text(range)
-        } label: {
-            HStack {
-                RoundedRectangle(cornerRadius: 6)
-                    .fill(Self.colours[colour] ?? .clear)
-                    .frame(width: 32, height: 32)
-                    .accessibilityLabel(colour)
-                Text(label(titleKey))
-            }
+    private func zone(_ titleKey: String, _ colour: String, _ range: String) -> some View {
+        VStack(spacing: 8) {
+            RoundedRectangle(cornerRadius: 12)
+                .fill(Self.colours[colour] ?? .clear)
+                .frame(height: 96)
+                .accessibilityLabel(colour)
+            Text(label(titleKey)).font(.headline)
+            Text("pH \(range)").font(.subheadline).foregroundStyle(.secondary)
         }
+        .frame(maxWidth: .infinity)
     }
 
     private func name(of indicator: Reference.Indicator) -> String {

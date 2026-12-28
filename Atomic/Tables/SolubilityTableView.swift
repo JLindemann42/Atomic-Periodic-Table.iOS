@@ -4,22 +4,20 @@ import SwiftUI
 /// Cations down, anions across.
 struct SolubilityTableView: View {
     private let table = Reference.shared.solubility
+    @State private var isHelpShown = false
 
     var body: some View {
         ScrollView([.horizontal, .vertical]) {
-            VStack(alignment: .leading, spacing: 12) {
-                Text(L("solubility_info_c")).font(.caption).foregroundStyle(.secondary)
-                Grid(horizontalSpacing: 2, verticalSpacing: 2) {
+            Grid(horizontalSpacing: 2, verticalSpacing: 2) {
+                GridRow {
+                    Text(verbatim: "")
+                    ForEach(table.anions, id: \.self) { ion($0) }
+                }
+                ForEach(table.rows, id: \.cation) { row in
                     GridRow {
-                        Text(verbatim: "")
-                        ForEach(table.anions, id: \.self) { ion($0) }
-                    }
-                    ForEach(table.rows, id: \.cation) { row in
-                        GridRow {
-                            ion(row.cation)
-                            ForEach(Array(row.values.enumerated()), id: \.offset) { index, level in
-                                cell(level, name: "\(row.cation) \(table.anions[index])")
-                            }
+                        ion(row.cation)
+                        ForEach(Array(row.values.enumerated()), id: \.offset) { index, level in
+                            cell(level, name: "\(row.cation) \(table.anions[index])")
                         }
                     }
                 }
@@ -27,6 +25,14 @@ struct SolubilityTableView: View {
             .padding()
         }
         .defaultScrollAnchor(.topLeading)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                Button(L("solubility_info_t"), systemImage: "info.circle") { isHelpShown = true }
+            }
+        }
+        .sheet(isPresented: $isHelpShown) {
+            List { Text(L("solubility_info_c")) }.panel(title: L("solubility_info_t"))
+        }
     }
 
     private func ion(_ formula: String) -> some View {

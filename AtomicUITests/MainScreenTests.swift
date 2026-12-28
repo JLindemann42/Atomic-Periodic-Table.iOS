@@ -1,0 +1,139 @@
+import XCTest
+
+/// The table, the element page, settings and the main screens.
+@MainActor
+final class MainScreenTests: ScreenTestCase {
+    func testHome() {
+        launch()
+        let hydrogen = app.buttons["Hydrogen"]
+        XCTAssertTrue(hydrogen.waitForExistence(timeout: 20))
+        XCTAssertEqual(app.tabBars.buttons.count, 5)
+        keepScreenshot("home")
+
+        app.swipeLeft()
+        app.swipeUp()
+        keepScreenshot("home-scrolled")
+
+        tap(app.buttons["Display Mode"])
+        expect("Random Element")
+        keepScreenshot("display-mode")
+        tap(button(startingWith: "Electronegativity"))
+        keepScreenshot("home-electronegativity")
+
+        tap(app.buttons["Ask Atomic"])
+        expect("not in the iOS app yet")
+        keepScreenshot("ask-atomic")
+    }
+
+    func testRandomElement() {
+        launch()
+        tap(app.buttons["Display Mode"])
+        tap(app.buttons["Random Element"])
+        XCTAssertTrue(app.buttons["Isotopes"].waitForExistence(timeout: 10))
+    }
+
+    func testMainScreens() {
+        launch()
+        openTab(.learn)
+        expect("not in the iOS app yet")
+        keepScreenshot("learn")
+        openTab(.pro)
+        expect("PRO cannot be bought")
+        keepScreenshot("pro")
+        app.swipeUp()
+        keepScreenshot("pro-table")
+        openTab(.home)
+        tap(app.buttons["Account"])
+        expect("not in the iOS app yet")
+        goBack()
+        tap(app.buttons["brand"])
+        expect("PRO cannot be bought")
+    }
+
+    func testSearchAndElementPage() {
+        launch(settings: ["debug_tier": "pro+"])
+        tap(app.buttons["Search Elements"])
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 20))
+        search.typeText("iron")
+        XCTAssertTrue(button(startingWith: "Iron").waitForExistence(timeout: 10))
+        keepScreenshot("search")
+        button(startingWith: "Iron").tap()
+        expect("Atomic Mass")
+        for page in 1...9 {
+            keepScreenshot("element-\(page)")
+            app.swipeUp()
+        }
+        tap(app.buttons["Isotopes"].firstMatch)
+        expect("Fe-56")
+        keepScreenshot("element-isotopes")
+        closePanel()
+
+        tap(app.buttons["Select Element to Compare"])
+        tap(button(startingWith: "Hydrogen"))
+        XCTAssertTrue(app.navigationBars["Iron – Hydrogen"].waitForExistence(timeout: 10))
+        keepScreenshot("compare")
+        app.swipeUp()
+        keepScreenshot("compare-properties")
+        tap(app.buttons["Exit Comparison"])
+        tap(app.buttons["Cobalt"])
+        XCTAssertTrue(app.navigationBars["Cobalt"].waitForExistence(timeout: 10))
+    }
+
+    func testPanelsOfTheElementPage() {
+        launch()
+        tap(app.buttons["Hydrogen"])
+        expect("Atomic Mass")
+        keepScreenshot("element-free")
+        let shells = button(startingWith: "Electron Shell")
+        scroll(to: shells)
+        shells.tap()
+        expect("Electron Configuration")
+        keepScreenshot("element-shells")
+        closePanel()
+        let energies = button(startingWith: "Ionization")
+        scroll(to: energies)
+        energies.tap()
+        expect("13.59")
+        keepScreenshot("element-ionization")
+    }
+
+    func testSettings() {
+        launch()
+        tap(app.buttons["Settings"])
+        expect("Offline Mode")
+        keepScreenshot("settings")
+        for (row, content) in [
+            ("Favorite Bar", "Show Density"), ("Table Units", "Kelvin"), ("Report Issue", "Submit issue"),
+            ("Licenses", "GNU"), ("Credits", "Giancarlo"), ("Information", "Current Version"),
+        ] {
+            let row = button(startingWith: row)
+            scroll(to: row)
+            row.tap()
+            expect(content)
+            keepScreenshot("settings-\(content)")
+            goBack()
+        }
+        keepScreenshot("settings-end")
+    }
+
+    func testSwedishInDark() {
+        launch(language: "sv", settings: ["theme": "dark"])
+        XCTAssertTrue(app.buttons["Väte"].waitForExistence(timeout: 20))
+        keepScreenshot("sv-dark-home")
+        app.buttons["Väte"].tap()
+        XCTAssertTrue(app.navigationBars["Väte"].waitForExistence(timeout: 10))
+        keepScreenshot("sv-dark-element")
+        goBack()
+        openTab(.tables)
+        keepScreenshot("sv-dark-tables")
+    }
+
+    func testUrduRunsRightToLeft() {
+        launch(language: "ur")
+        XCTAssertTrue(app.tabBars.buttons.firstMatch.waitForExistence(timeout: 20))
+        keepScreenshot("ur-home")
+        openTab(.tables)
+        keepScreenshot("ur-tables")
+    }
+}

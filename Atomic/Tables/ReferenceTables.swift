@@ -1,17 +1,38 @@
 import AtomicCore
 import SwiftUI
 
-/// A searchable list with a filter above it: what most of the reference tables are.
-private struct FilteredList<Item: Hashable, Row: View>: View {
+/// A searchable list with a filter under its title: what most of the reference tables are. A row with details opens
+/// them in a panel.
+private struct FilteredList<Item: Hashable, Row: View, Detail: View>: View {
+    private struct Selection: Identifiable {
+        let id: Item
+    }
+
     let items: [Item]
-    var filters: [FilterOption] = []
-    var categories: (Item) -> [String] = { _ in [] }
+    let filters: [FilterOption]
+    let categories: (Item) -> [String]
     let promptKey: String
     let text: (Item) -> String
-    @ViewBuilder let row: (Item) -> Row
+    let row: (Item) -> Row
+    let detail: ((Item) -> Detail)?
 
     @State private var query = ""
     @State private var category: String?
+    @State private var selection: Selection?
+
+    init(
+        items: [Item], filters: [FilterOption] = [], categories: @escaping (Item) -> [String] = { _ in [] },
+        promptKey: String, text: @escaping (Item) -> String, @ViewBuilder row: @escaping (Item) -> Row,
+        @ViewBuilder detail: @escaping (Item) -> Detail
+    ) {
+        self.items = items
+        self.filters = filters
+        self.categories = categories
+        self.promptKey = promptKey
+        self.text = text
+        self.row = row
+        self.detail = detail
+    }
 
     private var shown: [Item] {
         items.filter { item in
@@ -21,12 +42,34 @@ private struct FilteredList<Item: Hashable, Row: View>: View {
 
     var body: some View {
         let shown = self.shown
-        List(shown, id: \.self) { row($0) }
-            .emptySearch(shown.isEmpty)
-            .tableSearch(text: $query, prompt: L(promptKey))
-            .safeAreaInset(edge: .top, spacing: 0) {
-                if !filters.isEmpty { CategoryFilter(options: filters, selection: $category) }
+        List(shown, id: \.self) { item in
+            if detail == nil {
+                row(item)
+            } else {
+                Button { selection = Selection(id: item) } label: { row(item).contentShape(.rect) }.buttonStyle(.plain)
             }
+        }
+        .emptySearch(shown.isEmpty)
+        .tableSearch(text: $query, prompt: L(promptKey))
+        .topBar { if !filters.isEmpty { CategoryFilter(options: filters, selection: $category) } }
+        .sheet(item: $selection) { selected in
+            if let detail { List { detail(selected.id) }.panel(title: text(selected.id)) }
+        }
+    }
+}
+
+extension FilteredList where Detail == EmptyView {
+    init(
+        items: [Item], filters: [FilterOption] = [], categories: @escaping (Item) -> [String] = { _ in [] },
+        promptKey: String, text: @escaping (Item) -> String, @ViewBuilder row: @escaping (Item) -> Row
+    ) {
+        self.items = items
+        self.filters = filters
+        self.categories = categories
+        self.promptKey = promptKey
+        self.text = text
+        self.row = row
+        detail = nil
     }
 }
 
@@ -42,16 +85,14 @@ struct ConstantTableView: View {
             promptKey: "constants_search",
             text: { $0.name }
         ) { constant in
-            VStack(alignment: .leading, spacing: 4) {
-                Text(constant.name).font(.headline)
-                Text(ElementFormat.superscripted(value(of: constant))).textSelection(.enabled)
-                if constant.info != "-" { Text(constant.info).font(.caption).foregroundStyle(.secondary) }
+            LabeledContent {
+                if constant.unit != "-" { Text(ElementFormat.superscripted(constant.unit)) }
+            } label: {
+                Text(constant.name)
+                Text(ElementFormat.superscripted(constant.value)).textSelection(.enabled)
+                if constant.info != "-" { Text(constant.info) }
             }
         }
-    }
-
-    private func value(of constant: Reference.Constant) -> String {
-        constant.unit == "-" ? constant.value : "\(constant.value) \(constant.unit)"
     }
 }
 
@@ -70,17 +111,20 @@ struct EquationTableView: View {
             promptKey: "activity_formulas_search",
             text: { $0.title }
         ) { equation in
-            VStack(alignment: .leading, spacing: 8) {
-                Text(equation.title).font(.headline)
-                Image(equation.image)
-                    .resizable()
-                    .scaledToFit()
-                    .frame(maxWidth: .infinity, maxHeight: 80)
-                    .accessibilityLabel(equation.title)
-                if !equation.info.isEmpty { Text(equation.info).font(.caption).foregroundStyle(.secondary) }
+            HStack {
+                Text(equation.title)
+                Spacer()
+                picture(of: equation).frame(width: 120, height: 44).accessibilityHidden(true)
             }
+        } detail: { equation in
+            picture(of: equation).frame(maxWidth: .infinity).frame(height: 120).accessibilityLabel(equation.title)
+            if !equation.info.isEmpty { Text(equation.info).textSelection(.enabled) }
         }
     }
+}
+
+private extension EquationTableView {
+    func picture(of equation: Reference.Equation) -> some View { Image(equation.image).resizable().scaledToFit() }
 }
 
 struct PoissonTableView: View {
@@ -90,16 +134,20 @@ struct PoissonTableView: View {
     var body: some View {
         FilteredList(
             items: Reference.shared.poisson,
-            filters: [
-                FilterOption("rock", L("chip_rocks")), FilterOption("soil", L("chip_soils")),
-                FilterOption("mineral", L("chip_minerals")),
-            ],
+            filters: Self.filters,
             categories: { [$0.type] },
             promptKey: "poi_search_hint",
             text: { $0.name }
         ) { material in
-            VStack(alignment: .leading) {
-                LabeledContent(material.name, value: range(of: material))
+            LabeledContent {
+                Text(name(of: material.type))
+            } label: {
+                Text(material.name)
+                Text(range(of: material))
+            }
+        } detail: { material in
+            VStack(alignment: .leading, spacing: 12) {
+                Text(range(of: material)).font(.title2.bold())
                 GeometryReader { space in
                     let scale = Double(space.size.width) / Self.maximum
                     ZStack(alignment: .leading) {
@@ -110,10 +158,28 @@ struct PoissonTableView: View {
                     }
                 }
                 .frame(height: 6)
-                .accessibilityHidden(true)
+                HStack {
+                    ForEach(0...5, id: \.self) { tenth in
+                        Text(verbatim: "0.\(tenth)")
+                        if tenth < 5 { Spacer() }
+                    }
+                }
+                .font(.caption)
+                .foregroundStyle(.secondary)
             }
+            // The scale runs from 0 in every language.
+            .environment(\.layoutDirection, .leftToRight)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(range(of: material))
         }
     }
+
+    private static let filters = [
+        FilterOption("rock", L("chip_rocks")), FilterOption("soil", L("chip_soils")),
+        FilterOption("mineral", L("chip_minerals")),
+    ]
+
+    private func name(of type: String) -> String { Self.filters.first { $0.id == type }?.title ?? type }
 
     private func range(of material: Reference.Poisson) -> String {
         material.start == material.end ? "\(material.start)" : "\(material.start)–\(material.end)"
@@ -123,7 +189,14 @@ struct PoissonTableView: View {
 struct GeologyTableView: View {
     var body: some View {
         FilteredList(items: Reference.shared.geology, promptKey: "geo_search_hint", text: { $0.name }) { rock in
-            DisclosureGroup {
+            LabeledContent {
+                Text(rock.type)
+            } label: {
+                Text(rock.name)
+                Text(rock.group)
+            }
+        } detail: { rock in
+            Group {
                 ValueRow(titleKey: "type_label", value: rock.type)
                 ValueRow(titleKey: "group_label", value: rock.group)
                 ValueRow(titleKey: "color_label", value: rock.color)
@@ -133,11 +206,6 @@ struct GeologyTableView: View {
                 ValueRow(titleKey: "density_label", value: rock.density)
                 ValueRow(titleKey: "magnetism_label", value: rock.magnetism)
                 Text(rock.hydrochloride).foregroundStyle(.secondary)
-            } label: {
-                VStack(alignment: .leading) {
-                    Text(rock.name)
-                    Text(rock.group).font(.caption).foregroundStyle(.secondary)
-                }
             }
         }
     }
@@ -153,18 +221,18 @@ struct AlloyTableView: View {
                 promptKey: "search",
                 text: { $0.name }
             ) { alloy in
-                DisclosureGroup {
-                    Text(alloy.info)
-                    NavigationLink(value: Route.element(alloy.base)) {
-                        LabeledContent(label("base_label"), value: name(of: alloy.base, in: table))
-                    }
-                    WikipediaLink(address: alloy.wiki)
+                LabeledContent {
+                    Text(name(of: alloy.base, in: table))
                 } label: {
-                    VStack(alignment: .leading) {
-                        Text(alloy.name)
-                        Text(alloy.composition).font(.caption).foregroundStyle(.secondary)
-                    }
+                    Text(alloy.name)
+                    Text(alloy.composition)
                 }
+            } detail: { alloy in
+                ValueRow(titleKey: "base_label", value: name(of: alloy.base, in: table))
+                Text(alloy.composition)
+                Text(alloy.info)
+                WikipediaLink(address: alloy.wiki)
+                OpenElementButton(key: alloy.base)
             }
         }
     }
@@ -175,6 +243,20 @@ struct AlloyTableView: View {
         var seen = Set<String>()
         return Reference.shared.alloys.map(\.base).filter { seen.insert($0).inserted }
             .map { FilterOption($0, name(of: $0, in: table)) }
+    }
+}
+
+/// Leaves the panel it is in for the element's page.
+private struct OpenElementButton: View {
+    let key: String
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.push) private var push
+
+    var body: some View {
+        Button(L("open_base_element")) {
+            dismiss()
+            push(.element(key))
+        }
     }
 }
 
@@ -191,9 +273,13 @@ struct DictionaryView: View {
             promptKey: "dictionary_search",
             text: { $0.heading }
         ) { term in
-            DisclosureGroup(term.heading) {
-                Text(term.text).textSelection(.enabled)
+            VStack(alignment: .leading, spacing: 8) {
+                Text(term.heading).font(.headline)
+                Text(term.text).foregroundStyle(.secondary).textSelection(.enabled)
                 WikipediaLink(address: term.wiki)
+                    .glassButton()
+                    .buttonBorderShape(.capsule)
+                    .frame(maxWidth: .infinity, alignment: .trailing)
             }
         }
     }

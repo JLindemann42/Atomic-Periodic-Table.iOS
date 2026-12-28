@@ -52,6 +52,16 @@ final class ToolTests: XCTestCase {
         XCTAssertEqual(try convert(-40, "Fahrenheit", "Celsius", in: "Temperature"), -40, accuracy: 1e-9)
     }
 
+    func testTemperatureFormulas() {
+        let units = UnitCatalog.temperature.units
+        var formulas = Set<String>()
+        for from in units {
+            for to in units { formulas.insert(UnitCatalog.temperatureFormula(from: from, to: to)) }
+        }
+        XCTAssertEqual(formulas.count, 9)
+        XCTAssertTrue(formulas.contains("°C = (°F − 32) × 5/9"))
+    }
+
     func testTiers() {
         XCTAssertFalse(Tier.free.hasPro)
         XCTAssertTrue(Tier.pro.hasPro)

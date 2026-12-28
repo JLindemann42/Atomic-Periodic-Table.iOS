@@ -47,7 +47,7 @@ for (const folder of ['Atomic', 'AtomicCore/Sources']) {
     const swift = readFileSync(join(root, folder, file), 'utf8');
     for (const m of swift.matchAll(/"([A-Za-z][A-Za-z0-9_]*)"/g))
       if (strings.en.has(m[1]) || m[1] in own) used.add(m[1]);
-    for (const m of swift.matchAll(/(?:\b(?:L|label|row|feature|DirectoryEntry)\(|\b(?:titleKey|labelKey|promptKey): )"([^"\\]*)"(?:, "([A-Za-z_]*)")?/g))
+    for (const m of swift.matchAll(/(?:\b(?:L|label|row|section|described|web|person|feature|DirectoryEntry)\(|\b(?:titleKey|labelKey|promptKey): )"([^"\\]*)"(?:, "([A-Za-z_]*)")?/g))
       for (const key of m.slice(1))
         if (key && !strings.en.has(key) && !(key in own)) missing.add(`${file}: ${key}`);
   }

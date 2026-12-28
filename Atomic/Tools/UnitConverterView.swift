@@ -7,31 +7,60 @@ struct UnitConverterView: View {
     @State private var to = UnitCatalog.categories[0].units[1]
     @State private var typed = "1"
 
-    private var result: String {
-        Number.parse(typed).map { Number.format(UnitCatalog.convert($0, from: from, to: to, in: category)) } ?? "---"
+    private var result: String? {
+        Number.parse(typed).map { Number.format(UnitCatalog.convert($0, from: from, to: to, in: category)) }
+    }
+
+    private var formula: String {
+        if category == UnitCatalog.temperature { return UnitCatalog.temperatureFormula(from: from, to: to) }
+        return "1 \(from.name) = \(Number.format(UnitCatalog.convert(1, from: from, to: to, in: category))) \(to.name)"
+    }
+
+    private var current: SavedItem? {
+        result.map {
+            SavedItem(title: "\(typed) \(from.name) = \($0) \(to.name)", fields: [category.name, from.name, to.name, typed])
+        }
     }
 
     var body: some View {
         Form {
-            Picker(label("unit_category"), selection: $category) {
-                ForEach(UnitCatalog.categories) { Text($0.name).tag($0) }
+            Section(label("unit_category")) {
+                // Set here and not in onChange, which would also undo the units of a restored favourite.
+                Picker(label("unit_category"), selection: Binding { category } set: { chosen in
+                    category = chosen
+                    from = chosen.units[0]
+                    to = chosen.units[1]
+                }) {
+                    ForEach(UnitCatalog.categories) { Text($0.name).tag($0) }
+                }
+                HStack {
+                    TextField(label("unit_enter_value"), text: $typed).keyboardType(.numbersAndPunctuation)
+                    picker(label("unit_enter_value"), $from)
+                }
+                HStack {
+                    Text(result ?? "---").font(.title3.bold()).textSelection(.enabled)
+                    Spacer()
+                    picker(label("unit_output_value"), $to)
+                }
+                HStack {
+                    Text(formula).foregroundStyle(.secondary)
+                    Spacer()
+                    SaveButton(tool: .units, current: current)
+                }
             }
-            Section(label("unit_enter_value")) {
-                TextField("1", text: $typed).keyboardType(.numbersAndPunctuation)
-                picker(label("unit_enter_value"), $from)
-            }
-            Section(label("unit_output_value")) {
-                Text(result).font(.title3.bold()).textSelection(.enabled)
-                picker(label("unit_output_value"), $to)
-            }
-            Button { (from, to) = (to, from) } label: {
-                Label("\(to.name) → \(from.name)", systemImage: "arrow.up.arrow.down")
-            }
+            SavedSection(tool: .units, restore: restore)
         }
-        .onChange(of: category) { _, category in
-            from = category.units[0]
-            to = category.units[1]
-        }
+    }
+
+    private func restore(_ item: SavedItem) {
+        guard item.fields.count == 4,
+              let category = UnitCatalog.categories.first(where: { $0.name == item.fields[0] }),
+              let from = category.units.first(where: { $0.name == item.fields[1] }),
+              let to = category.units.first(where: { $0.name == item.fields[2] }) else { return }
+        self.category = category
+        self.from = from
+        self.to = to
+        typed = item.fields[3]
     }
 
     private func picker(_ title: String, _ unit: Binding<UnitCatalog.Unit>) -> some View {
@@ -39,5 +68,6 @@ struct UnitConverterView: View {
             ForEach(category.units) { Text($0.name).tag($0) }
         }
         .labelsHidden()
+        .fixedSize()
     }
 }
