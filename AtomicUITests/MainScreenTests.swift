@@ -51,6 +51,20 @@ final class MainScreenTests: ScreenTestCase {
         XCTAssertTrue(app.tabBars.buttons.element(boundBy: Tab.pro.rawValue).isSelected)
     }
 
+    /// The top bar has to answer as soon as a tab is chosen.
+    func testTopBarAfterSwitchingTabs() {
+        launch()
+        for pause in [0.0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2] {
+            openTab(.pro)
+            openTab(.home)
+            Thread.sleep(forTimeInterval: pause)
+            tap(app.buttons["Account"])
+            let isOpen = element(containing: "not in the iOS app yet").waitForExistence(timeout: 3)
+            XCTAssertTrue(isOpen, "Account did not open \(pause) s after the tab")
+            if isOpen { goBack() } else { keepScreenshot("lost-tap") }
+        }
+    }
+
     func testSearchAndElementPage() {
         launch(settings: ["debug_tier": "pro+"])
         tap(app.buttons["Search Elements"])
