@@ -68,7 +68,7 @@ struct ProView: View {
                     ForEach(Self.functions) { function in
                         Divider()
                         GridRow {
-                            Text(label(function.id))
+                            Text(label(function.id)).fixedSize(horizontal: false, vertical: true)
                             ForEach(Tier.allCases, id: \.self) { mark($0 >= function.tier) }
                         }
                     }
