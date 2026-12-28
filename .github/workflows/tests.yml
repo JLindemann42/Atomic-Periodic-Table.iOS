@@ -1,0 +1,40 @@
+# The core's tests, and a build of the app. The two jobs share nothing, so they run side by side.
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  core:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      # The tests read the submodule's files, so a checkout without them must fail here and say why.
+      - name: Shared data is checked out
+        run: test -f shared/elements/elements_en.json && test -f shared/golden/solubility.tsv
+      - name: Test AtomicCore
+        run: swift test --package-path AtomicCore --parallel
+
+  app:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - run: brew install xcodegen
+      - run: xcodegen generate
+      - name: Build the app
+        run: >
+          xcodebuild build -project Atomic.xcodeproj -scheme Atomic
+          -destination 'generic/platform=iOS Simulator'
+          CODE_SIGNING_ALLOWED=NO
