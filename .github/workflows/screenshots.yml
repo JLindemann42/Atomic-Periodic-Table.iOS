@@ -42,7 +42,10 @@ jobs:
           ENTRY: ${{ matrix.tests }}
         run: |
           case "$ENTRY" in
-            Mac:*) echo "DESTINATION=platform=macOS" >> "$GITHUB_ENV" ;;
+            Mac:*)
+              echo "DESTINATION=platform=macOS" >> "$GITHUB_ENV"
+              # Signed for this machine only, which needs no developer account.
+              echo "SIGNING=CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual ENABLE_HARDENED_RUNTIME=NO" >> "$GITHUB_ENV" ;;
             *)
               kind=iPhone; name="iPhone 17"
               case "$ENTRY" in iPad:*) kind=iPad; name="iPad Pro 11-inch" ;; esac
@@ -59,7 +62,7 @@ jobs:
         run: >
           xcodebuild test -project Atomic.xcodeproj -scheme Atomic
           -only-testing "AtomicUITests/$TESTS"
-          -destination "$DESTINATION" -resultBundlePath Screens.xcresult
+          -destination "$DESTINATION" -resultBundlePath Screens.xcresult $SIGNING
 
       - name: Take the screenshots out of the result
         if: always()

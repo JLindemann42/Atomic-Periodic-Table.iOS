@@ -88,7 +88,9 @@ struct DirectoryList<Item: DirectoryItem>: View {
         Group {
             // Only a list can be put in another order.
             if width.columns > 1, editMode != .active {
-                RowList(items, id: \.self) { .route($0.route) } row: { described($0) }
+                RowList(items, id: \.self) { .route($0.route) } row: { item in
+                    described(item).accessibilityIdentifier(item.entry.titleKey)
+                }
             } else {
                 list
             }
@@ -114,7 +116,7 @@ struct DirectoryList<Item: DirectoryItem>: View {
     private var list: some View {
         List {
             ForEach(items) { item in
-                NavigationLink(value: item.route) { described(item) }
+                NavigationLink(value: item.route) { described(item) }.accessibilityIdentifier(item.entry.titleKey)
             }
             .onMove { from, to in order = DirectoryStore.moved(items, from, to) }
         }
@@ -154,7 +156,6 @@ struct DirectoryList<Item: DirectoryItem>: View {
         } icon: {
             Icon(item.entry.icon).foregroundStyle(Color.accentColor)
         }
-        .accessibilityIdentifier(item.entry.titleKey)
     }
 }
 #endif
