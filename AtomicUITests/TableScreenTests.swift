@@ -22,6 +22,22 @@ final class TableScreenTests: ScreenTestCase {
         }
     }
 
+    func testNuclidesAndSpectra() {
+        launch(settings: ["debug_tier": "pro", "theme": "dark"])
+        openTab(.tables)
+        openEntry("table_nuclide")
+        Thread.sleep(forTimeInterval: 3)
+        keepScreenshot("table-nuclides")
+        app.swipeUp()
+        app.swipeLeft()
+        keepScreenshot("table-nuclides-scrolled")
+        goBack()
+        openEntry("emission_title")
+        expect("Hydrogen")
+        Thread.sleep(forTimeInterval: 3)
+        keepScreenshot("table-emission")
+    }
+
     func testSearchInATable() {
         launch()
         openTab(.tables)

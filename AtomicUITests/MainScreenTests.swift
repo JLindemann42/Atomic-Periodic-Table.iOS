@@ -126,7 +126,7 @@ final class MainScreenTests: ScreenTestCase {
         expect("Offline Mode")
         keepScreenshot("settings")
         for (row, content) in [
-            ("Favorite Bar", "Show Density"), ("Table Units", "Kelvin"), ("Report Issue", "Submit issue"),
+            ("Favorite Bar", "Show Density"), ("Detail Card Order", "Overview"), ("Table Units", "Kelvin"), ("Report Issue", "Submit issue"),
             ("Licenses", "GNU"), ("Credits", "Giancarlo"), ("Information", "Current Version"),
         ] {
             let row = button(startingWith: row)
