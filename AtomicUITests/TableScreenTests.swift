@@ -51,6 +51,18 @@ final class TableScreenTests: ScreenTestCase {
         keepScreenshot("table-search")
     }
 
+    func testFilterOfATable() {
+        launch(settings: ["debug_tier": "pro"])
+        openTab(.tables)
+        openEntry("table_equations")
+        let chip = app.buttons["Mechanics"].firstMatch
+        XCTAssertTrue(chip.waitForExistence(timeout: 20))
+        XCTAssertGreaterThan(chip.frame.minY, app.navigationBars.firstMatch.frame.maxY - 1, "The chips are under the title")
+        tap(chip)
+        XCTAssertTrue(chip.isSelected)
+        keepScreenshot("table-filter")
+    }
+
     func testOrderAndLockedTable() {
         launch()
         openTab(.tables)

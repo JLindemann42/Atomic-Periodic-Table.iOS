@@ -95,8 +95,8 @@ struct ChipBar<Chips: View, Accessory: View>: View {
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 4, content: chips).padding(.leading, 6).padding(.trailing, Self.fade)
             }
-            // A page of text keeps its margins to itself.
-            .contentMargins(.horizontal, 0, for: .scrollContent)
+            // A page keeps its margins to itself, those of a text and that below for a floating button.
+            .contentMargins(.all, 0, for: .scrollContent)
             .mask {
                 // The chips fade out at the end, which says that there are more.
                 HStack(spacing: 0) {

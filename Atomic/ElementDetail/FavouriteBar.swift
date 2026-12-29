@@ -100,7 +100,7 @@ struct FavouriteBar: View {
                 .font(.subheadline)
                 .padding(.leading)
             }
-            .contentMargins(.horizontal, 0, for: .scrollContent)
+            .contentMargins(.all, 0, for: .scrollContent)
             Button { push(.favouriteBar) } label: { Icon("ic_edit", size: 20).foregroundStyle(Color.accentColor) }
                 .buttonStyle(.borderless)
                 .accessibilityLabel(L("personalise_favorite_bar"))
