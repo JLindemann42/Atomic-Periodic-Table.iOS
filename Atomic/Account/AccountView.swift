@@ -74,7 +74,9 @@ struct AccountView: View {
                         LabeledContent(L("account_id")) {
                             Text(hasCopied ? L("account_id_copied") : profile.uid).lineLimit(1).truncationMode(.middle)
                         }
+                        .contentShape(.rect)
                     }
+                    .buttonStyle(.plain)
                     .accessibilityHint(L("ios_copy"))
                 } else {
                     LabeledContent(L("account_id"), value: L("account_id_signed_out"))
@@ -91,20 +93,19 @@ struct AccountView: View {
             } footer: {
                 if account.profile != nil { Text(L("account_id_hint")) }
             }
-            .foregroundStyle(.primary)
             if account.profile != nil {
                 Section {
                     if entitlements.hasPro { Button(L("ios_sync_now")) { Task { await account.sync(isForced: true) } } }
                     Button(L("sign_out")) { Task { await account.signOut() } }
                     Button(L("ios_delete_account"), role: .destructive) { isDeleting = true }
+                        .confirmationDialog(L("ios_delete_account"), isPresented: $isDeleting, titleVisibility: .visible) {
+                            Button(L("ios_delete_account"), role: .destructive, action: delete)
+                        } message: {
+                            Text(L("ios_delete_account_text"))
+                        }
                 }
                 .disabled(account.work != nil)
             }
-        }
-        .confirmationDialog(L("ios_delete_account"), isPresented: $isDeleting, titleVisibility: .visible) {
-            Button(L("ios_delete_account"), role: .destructive, action: delete)
-        } message: {
-            Text(L("ios_delete_account_text"))
         }
         .navigationTitle(L("account"))
         .navigationBarTitleDisplayMode(.inline)
