@@ -241,11 +241,15 @@ final class AccountStore {
                 guard profile?.uid == uid else { return }
                 var merged = outcome.merged
                 merged.chats.removeAll { forgotten.contains($0.id) }
+                var sent = local.withoutChats
+                sent.licences = Licences()
+                let isAllSent = device.quickData == sent
                 await device.take(merged, since: local)
                 keep(outcome.memory, for: uid)
                 take(merged.licences)
                 lastSynced = outcome.memory.lastSynced
-                settled = device.quickData
+                // What was done during the sync is still to be sent.
+                settled = isAllSent ? device.quickData : nil
             }
         } while hasChangedSince && problem == nil && profile != nil
     }
