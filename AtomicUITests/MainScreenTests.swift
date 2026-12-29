@@ -24,9 +24,6 @@ final class MainScreenTests: ScreenTestCase {
         tap(button(startingWith: "Element Groups"))
         keepScreenshot("home-groups")
 
-        tap(app.buttons["Ask Atomic"])
-        expect("not in this app yet")
-        keepScreenshot("ask-atomic")
     }
 
     func testRandomElement() {

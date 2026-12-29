@@ -65,8 +65,8 @@ final class ChatScreenTests: ScreenTestCase {
         keepScreenshot("chat-quiz")
         for turn in 1...5 {
             Thread.sleep(forTimeInterval: 1.5)
-            // The last four are those of the question that waits.
-            options.element(boundBy: options.count - 4).tap()
+            // The last one belongs to the question that waits.
+            options.element(boundBy: options.count - 1).tap()
             if turn == 1 {
                 expect("Question 2 of 5")
                 keepScreenshot("chat-quiz-answered")

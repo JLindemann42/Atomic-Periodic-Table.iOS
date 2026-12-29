@@ -14,6 +14,9 @@ final class WideScreenTests: ScreenTestCase {
         XCUIDevice.shared.orientation = .landscapeLeft
         #endif
         launch(settings: settings, keepsDisplayMode: keepsDisplayMode)
+        // The system opens the chat again if the test before this one left it open.
+        let close = app.buttons["chat-close"].firstMatch
+        if close.waitForExistence(timeout: 2) { press(close) }
     }
 
     private func keep(_ name: String) { keepScreenshot("\(device)-\(name)") }
@@ -34,7 +37,9 @@ final class WideScreenTests: ScreenTestCase {
         #else
         let row = app.descendants(matching: .any).matching(identifier: id).firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: 10))
-        for _ in 0..<8 where !row.isHittable { app.outlines.firstMatch.scroll(byDeltaX: 0, deltaY: -150) }
+        // A row under the bar at the bottom counts as one that can be clicked.
+        let bottom = app.buttons["ask-atomic"].firstMatch.frame.minY - 20
+        for _ in 0..<8 where !row.isHittable || row.frame.maxY > bottom { app.outlines.firstMatch.scroll(byDeltaX: 0, deltaY: -150) }
         row.click()
         #endif
     }
@@ -197,7 +202,7 @@ final class WideScreenTests: ScreenTestCase {
 
     #if os(iOS)
     func testUpright() {
-        launch()
+        start()
         XCUIDevice.shared.orientation = .portrait
         XCTAssertTrue(button(startingWith: "Hydrogen").waitForExistence(timeout: 20))
         keep("upright-home")

@@ -27,7 +27,10 @@ private struct ChatPanel: ViewModifier {
     func body(content: Content) -> some View {
         content
             .inspector(isPresented: isShown(beside: true)) {
-                ChatView().inspectorColumnWidth(min: 320, ideal: 380, max: 480)
+                ChatView()
+                    // The column exists before it is opened, where VoiceOver would find it.
+                    .accessibilityHidden(!chat.isShown)
+                    .inspectorColumnWidth(min: 320, ideal: 380, max: 480)
             }
             .sheet(isPresented: isShown(beside: false)) {
                 ChatView().presentationDetents([.large]).presentationDragIndicator(.visible)
@@ -43,6 +46,7 @@ private struct ChatView: View {
     var body: some View {
         SheetPage {
             Button { chat.isShown = false } label: { Label(L("ios_close"), systemImage: "xmark") }
+                .accessibilityIdentifier("chat-close")
         } title: {
             HStack(spacing: 6) {
                 Icon("ic_ai_mascot", size: 22, relativeTo: .headline).foregroundStyle(Color.accentColor)

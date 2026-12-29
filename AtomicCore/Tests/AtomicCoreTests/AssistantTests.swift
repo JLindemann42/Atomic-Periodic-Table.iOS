@@ -47,8 +47,9 @@ final class AssistantTests: XCTestCase {
             let quiz = try XCTUnwrap(reply.quiz)
             XCTAssertEqual(quiz.done, done)
             XCTAssertTrue(quiz.options.contains(try XCTUnwrap(quiz.answer)))
-            reply = try await assistant.ask(quiz.options[0], plan: everything)
-            XCTAssertEqual(reply.quiz?.isRight, quiz.options[0] == quiz.answer)
+            let pick = try XCTUnwrap(quiz.options.last)
+            reply = try await assistant.ask(pick, plan: everything)
+            XCTAssertEqual(reply.quiz?.isRight, pick == quiz.answer)
         }
         XCTAssertNil(reply.quiz?.question)
         XCTAssertEqual(reply.quiz?.done, total)
