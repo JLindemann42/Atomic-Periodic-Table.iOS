@@ -2,7 +2,7 @@ import Foundation
 
 public enum LearnSubject: String, CaseIterable, Identifiable, Sendable {
     // In the order they are listed, which is also the order of precedence for a post tagged with several.
-    case introduction, chemistry, physics, mathematics, biology
+    case introduction, chemistry, physics, mathematics, biology, water
     public var id: String { rawValue }
 }
 

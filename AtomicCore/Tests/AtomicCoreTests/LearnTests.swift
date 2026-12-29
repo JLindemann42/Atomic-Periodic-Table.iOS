@@ -60,6 +60,8 @@ final class LearnPostTests: XCTestCase {
         XCTAssertEqual(entry.level, .beginner)
         XCTAssertEqual(entry.topic, "Atoms")
         XCTAssertNil(try guide("<p>One</p>", tags: ["biology"]).topic)
+        XCTAssertEqual(try guide("<p>One</p>", tags: ["advanced", "guide", "water"]).subject, .water)
+        XCTAssertNil(try guide("<p>One</p>", tags: ["advanced", "guide", "water"]).topic)
         XCTAssertEqual(try guide("<p>One</p>").subject, .chemistry)
     }
 
@@ -236,6 +238,15 @@ final class LearnContentTests: XCTestCase {
         XCTAssertEqual(content.currentSubject(reading(["b": (0, true, 3)])), .introduction)
         let all = Dictionary(uniqueKeysWithValues: content.guides.map { ($0.id, (0, true, 1.0)) })
         XCTAssertNil(content.currentSubject(reading(all)))
+    }
+
+    func testBandOrder() {
+        let some = LearnContent([guide("i", .introduction), guide("c"), guide("p", .physics), guide("b", .biology)])
+        XCTAssertEqual(some.bandOrder(from: .introduction), [.introduction, .chemistry, .physics, .biology, .mathematics, .water])
+        let every = LearnContent(LearnSubject.allCases.map { guide($0.rawValue, $0) })
+        XCTAssertEqual(every.bandOrder(from: .physics), [.physics, .mathematics, .biology, .water, .introduction, .chemistry])
+        // Every guide read.
+        XCTAssertEqual(every.bandOrder(from: nil), LearnSubject.allCases)
     }
 
     func testProgress() {

@@ -27,6 +27,7 @@ struct LearnView: View {
     @State private var tab = LearnSectionTab.all
     @State private var shelf: LearnShelf?
     @State private var query = ""
+    @State private var showsAllSubjects = false
     @State private var games = GameLauncher()
 
     private static let widest: CGFloat = 1240
@@ -41,7 +42,7 @@ struct LearnView: View {
                     results
                 } else {
                     switch tab {
-                    case .all: AllSection(show: show)
+                    case .all: AllSection(showsAllSubjects: $showsAllSubjects, show: show)
                     case .practice: PracticeSection()
                     case .guides: GuidesSection(shelf: $shelf)
                     case .articles: articles
@@ -166,11 +167,17 @@ struct ShelfHeading: View {
     }
 }
 
-/// Every subject with its guides, on the website's mint band. The one that is shown is marked.
+/// The subjects with their guides, on the website's mint band. With its headline, on All, it has the subject to go on
+/// with on top, two tiles wide, and the next four under it until all are asked for. Without, it has a tile for
+/// every guide and all the subjects, and the one that is shown is marked.
 struct SubjectBand: View {
     enum Selection: Equatable { case none, everything, subject(LearnSubject) }
 
+    /// How many subjects All shows until the rest are asked for.
+    private static let few = 5
+
     var hasHeadline = false
+    var showsAll: Binding<Bool> = .constant(true)
     let selection: Selection
     let choose: (LearnSubject?) -> Void
     @Environment(LearnStore.self) private var store
@@ -187,35 +194,69 @@ struct SubjectBand: View {
         }
     }
 
+    /// Of the tiles, the first of which takes two: five fill six columns, and all of them eight cells.
+    private var columns: Int {
+        if showsAll.wrappedValue { return width.columns > 1 ? 4 : 2 }
+        return width.hasSide ? 6 : width.columns > 1 ? 3 : 2
+    }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             if hasHeadline { Text(headline).font(.title2.bold()).fixedSize(horizontal: false, vertical: true) }
-            LazyVGrid(
-                columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: width.hasSide ? 6 : width.columns > 1 ? 3 : 2),
-                spacing: 10
-            ) {
-                tile(L("learn_everything"), store.content.progress(store.reading), selection == .everything) { choose(nil) }
-                ForEach(LearnSubject.allCases) { subject in
-                    tile(
-                        subject.title, store.content.progress(of: subject, store.reading), selection == .subject(subject)
-                    ) { choose(subject) }
+            WideFirstGrid(columns: columns, spacing: 10) {
+                if hasHeadline {
+                    let current = store.content.currentSubject(store.reading)
+                    ForEach(store.content.bandOrder(from: current).prefix(showsAll.wrappedValue ? .max : Self.few)) { subject in
+                        tile(subject, label: subject == current ? label(of: subject) : nil)
+                    }
+                    if showsAll.wrappedValue { everything }
+                } else {
+                    everything
+                    ForEach(LearnSubject.allCases) { tile($0) }
                 }
+            }
+            if hasHeadline {
+                Button { showsAll.wrappedValue.toggle() } label: {
+                    Text(L(showsAll.wrappedValue ? "learn_show_fewer_subjects" : "learn_show_all_subjects"))
+                        .font(.subheadline.weight(.semibold))
+                        .frame(maxWidth: .infinity, minHeight: 44)
+                        .contentShape(.rect)
+                }
+                .buttonStyle(.plain)
+                .padding(.vertical, -10)
             }
         }
         .learnCard(LearnTint.mint.colour)
     }
 
+    /// Over the subject to go on with: whether any of its guides has been opened.
+    private func label(of subject: LearnSubject) -> String {
+        let isStarted = store.content.guides(of: subject).contains { store.reading.states[$0.id] != nil }
+        return L(isStarted ? "continue_learning" : "learn_band_next")
+    }
+
+    private var everything: some View {
+        tile(L("learn_everything"), store.content.progress(store.reading), selection == .everything) { choose(nil) }
+    }
+
+    private func tile(_ subject: LearnSubject, label: String? = nil) -> some View {
+        tile(
+            subject.title, label: label, store.content.progress(of: subject, store.reading), selection == .subject(subject)
+        ) { choose(subject) }
+    }
+
     private func tile(
-        _ title: String, _ part: GuideProgress, _ isSelected: Bool, action: @escaping () -> Void
+        _ title: String, label: String? = nil, _ part: GuideProgress, _ isSelected: Bool, action: @escaping () -> Void
     ) -> some View {
         Button(action: action) {
             VStack(alignment: .leading, spacing: 4) {
-                Text(title).font(.headline).lineLimit(1).minimumScaleFactor(0.8)
+                if let label { Text(label).font(.caption.weight(.semibold)).opacity(0.75) }
+                Text(title).font(label == nil ? .headline : .title2.bold()).lineLimit(1).minimumScaleFactor(0.8)
                 Text(plural("learn_guide_count", part.total)).font(.caption).opacity(0.75)
                 ProgressLine(share: Double(part.percent) / 100).opacity(part.percent > 0 ? 1 : 0)
             }
             .padding(12)
-            .frame(maxWidth: .infinity, alignment: .leading)
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
             .foregroundStyle(isSelected ? Color(platform: .systemBackground) : .primary)
             .background(
                 isSelected ? Color.primary : Color(platform: .secondarySystemGroupedBackground), in: .rect(cornerRadius: 14)
@@ -225,5 +266,45 @@ struct SubjectBand: View {
         .disabled(part.total == 0)
         .opacity(part.total == 0 ? 0.45 : 1)
         .accessibilityAddTraits(isSelected ? .isSelected : [])
+    }
+}
+
+/// Children in equal columns, the first of them two wide, and each row as high as its highest child.
+private struct WideFirstGrid: Layout {
+    let columns: Int
+    let spacing: CGFloat
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let width = proposal.replacingUnspecifiedDimensions().width
+        return CGSize(width: width, height: place(subviews, in: width).map(\.maxY).max() ?? 0)
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        for (view, frame) in zip(subviews, place(subviews, in: bounds.width)) {
+            view.place(at: CGPoint(x: bounds.minX + frame.minX, y: bounds.minY + frame.minY), proposal: ProposedViewSize(frame.size))
+        }
+    }
+
+    private func place(_ subviews: Subviews, in width: CGFloat) -> [CGRect] {
+        let cell = max((width - CGFloat(columns - 1) * spacing) / CGFloat(columns), 0)
+        var frames: [CGRect] = []
+        var row = 0
+        var column = 0
+        var top: CGFloat = 0
+        for (index, view) in subviews.enumerated() {
+            let span = index == 0 ? min(2, columns) : 1
+            if column + span > columns {
+                top = (frames.map(\.maxY).max() ?? 0) + spacing
+                row = index
+                column = 0
+            }
+            let width = CGFloat(span) * cell + CGFloat(span - 1) * spacing
+            let height = view.sizeThatFits(ProposedViewSize(width: width, height: nil)).height
+            let highest = max(height, frames[row...].map(\.height).max() ?? 0)
+            frames.append(CGRect(x: CGFloat(column) * (cell + spacing), y: top, width: width, height: highest))
+            for i in row..<frames.count { frames[i].size.height = highest }
+            column += span
+        }
+        return frames
     }
 }

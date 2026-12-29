@@ -9,6 +9,7 @@ extension LearnSubject {
         case .physics: L("learn_subject_physics")
         case .mathematics: L("learn_subject_mathematics")
         case .biology: L("learn_subject_biology")
+        case .water: L("learn_subject_water")
         }
     }
 
@@ -19,6 +20,7 @@ extension LearnSubject {
         case .physics: "ic_physics"
         case .mathematics: "ic_math"
         case .biology: "ic_biology"
+        case .water: "ic_water"
         }
     }
 }
@@ -52,14 +54,19 @@ extension LearnEntry {
         case .mathematics: .blue
         case .physics: .red
         case .biology: .green
+        case .water: .cyan
         default: .mint
         }
     }
 }
 
 /// The website's colours for Learn. They are mixed into the surface, so that text reads on them in light and dark.
-enum LearnTint: UInt32, CaseIterable {
+enum LearnTint: UInt32 {
     case mint = 0x7FE0C0, blue = 0x86B8F0, red = 0xEA9184, green = 0x74DC9C, violet = 0xA3A8EE, peach = 0xF4A58A
+    case cyan = 0x5AC8F5
+
+    /// Those a topic can have.
+    private static let topics: [LearnTint] = [.mint, .blue, .red, .green, .violet, .peach]
 
     var colour: Color {
         Color(platform: .onCard { card, _ in
@@ -69,7 +76,7 @@ enum LearnTint: UInt32, CaseIterable {
 
     /// Always the same one for the same text.
     static func of(_ text: String) -> LearnTint {
-        allCases[text.unicodeScalars.reduce(0) { ($0 &* 31 &+ Int($1.value)) & 0xFFFF } % allCases.count]
+        topics[text.unicodeScalars.reduce(0) { ($0 &* 31 &+ Int($1.value)) & 0xFFFF } % topics.count]
     }
 }
 

@@ -86,6 +86,18 @@
   "learn_everything": {
     "en": "Everything"
   },
+  "learn_band_next": {
+    "en": "Up next"
+  },
+  "learn_show_all_subjects": {
+    "en": "Show all subjects"
+  },
+  "learn_show_fewer_subjects": {
+    "en": "Show fewer"
+  },
+  "learn_subject_water": {
+    "en": "Water"
+  },
   "learn_band_title": {
     "en": "Short guides that start with the first element and build up from there."
   },

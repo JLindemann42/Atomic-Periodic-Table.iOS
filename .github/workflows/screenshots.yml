@@ -8,7 +8,8 @@
 #
 #   gh workflow run screenshots.yml -f tests='["MainScreenTests/testHome+GameScreenTests", "Mac:WideScreenTests"]'
 #
-# With "-f times=6" each test is repeated until it fails, for what only goes wrong now and then.
+# With "-f times=6" each test is repeated until it fails, for what only goes wrong now and then, and "-f busy=3" keeps
+# that many of the processor's cores busy meanwhile.
 name: Screenshots
 
 on:
@@ -20,6 +21,9 @@ on:
       times:
         description: How often to run each test
         default: '1'
+      busy:
+        description: How many cores to keep busy during the tests
+        default: '0'
 
 concurrency:
   group: screenshots-${{ github.ref }}
@@ -75,16 +79,23 @@ jobs:
         timeout-minutes: 28
         env:
           TIMES: ${{ inputs.times }}
+          BUSY: ${{ inputs.busy }}
         run: |
           set -o pipefail
           if [ "$TIMES" -gt 1 ]; then
             again="-test-iterations $TIMES -run-tests-until-failure -test-repetition-relaunch-enabled YES"
           fi
           mkdir frozen
+          # Not while it is built, which would only take longer.
+          (
+            until grep -q '^Test Case .* started' tests.log 2>/dev/null; do sleep 2; done
+            for ((i = 0; i < BUSY; i++)); do yes & done
+          ) > /dev/null 2>&1 &
           # When the app freezes, the log says that its animations did not end. What the app and the processes that draw
           # for it are doing then shows why. An app that has frozen stays so, and the rest of the time would be spent waiting.
           (
             until grep -q 'animations complete notification not received' tests.log 2>/dev/null; do sleep 2; done
+            pkill -x yes
             ps -axo pid,pcpu,stat,etime,comm > frozen/processes.txt
             for name in Atomic backboardd SpringBoard SimRenderServer SimMetalHost; do
               for pid in $(pgrep -x "$name"); do sudo sample "$pid" 3 -file "frozen/$name-$pid.txt" & done

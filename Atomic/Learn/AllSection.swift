@@ -3,6 +3,7 @@ import SwiftUI
 
 /// Learn at a glance: the subjects, what to pick up today, how far the user is, the games, and what to read next.
 struct AllSection: View {
+    @Binding var showsAllSubjects: Bool
     let show: (LearnSectionTab, LearnShelf?) -> Void
     @Environment(LearnStore.self) private var store
     @Environment(\.pageWidth) private var width
@@ -10,7 +11,7 @@ struct AllSection: View {
     private var subject: LearnSubject? { store.content.currentSubject(store.reading) }
 
     var body: some View {
-        SubjectBand(hasHeadline: true, selection: .none) { show(.guides, $0.map(LearnShelf.subject)) }
+        SubjectBand(hasHeadline: true, showsAll: $showsAllSubjects, selection: .none) { show(.guides, $0.map(LearnShelf.subject)) }
         ContentStatus(isEmpty: store.content.entries.isEmpty)
         if width.hasTwoParts {
             HStack(alignment: .top, spacing: 16) {

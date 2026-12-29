@@ -103,6 +103,15 @@ public struct LearnContent: Sendable {
         }
     }
 
+    /// The subjects in the order of the band on All: from the one to go on with, which is `current`, and round. Those
+    /// without a guide come last.
+    public func bandOrder(from current: LearnSubject?) -> [LearnSubject] {
+        let subjects = LearnSubject.allCases
+        let start = current.flatMap { subjects.firstIndex(of: $0) } ?? 0
+        let order = subjects[start...] + subjects[..<start]
+        return order.filter { !guides(of: $0).isEmpty } + order.filter { guides(of: $0).isEmpty }
+    }
+
     /// What to read next of a subject: its guides from the easiest level on, those not read first.
     public func shelf(_ subject: LearnSubject, count: Int, _ reading: LearnProgress) -> [LearnEntry] {
         Array(unreadFirst(guidesByLevel(subject).flatMap(\.guides), reading).prefix(count))
