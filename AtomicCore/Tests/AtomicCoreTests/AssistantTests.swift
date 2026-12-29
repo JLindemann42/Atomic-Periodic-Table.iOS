@@ -55,6 +55,12 @@ final class AssistantTests: XCTestCase {
         XCTAssertEqual(reply.quiz?.done, total)
     }
 
+    func testBareQuizIsACardToo() async throws {
+        let quiz = try await assistant().ask("quiz me", plan: everything).quiz
+        XCTAssertNotNil(quiz?.question)
+        XCTAssertEqual(quiz?.total, 5)
+    }
+
     func testOpensWithQuestionsAndGreeting() async throws {
         let assistant = assistant()
         let suggestions = try await assistant.open(screen: "ph", element: nil)

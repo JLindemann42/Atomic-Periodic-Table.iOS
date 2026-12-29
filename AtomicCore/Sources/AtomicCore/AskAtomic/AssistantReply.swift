@@ -10,6 +10,8 @@ public struct AssistantReply: Decodable, Sendable {
     public let declined: String?
     public let actions: [ChatAction]
     public let card: ChatCard?
+    /// The card by the engine's code for it.
+    public let cardCode: String?
     public let tile: ChatTile?
     public let quiz: ChatQuiz?
     /// Questions to go on with.

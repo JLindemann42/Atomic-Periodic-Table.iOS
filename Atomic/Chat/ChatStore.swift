@@ -212,7 +212,11 @@ final class ChatStore {
 private enum ChatFiles {
     private static let folder = URL.applicationSupportDirectory.appending(path: "Chats", directoryHint: .isDirectory)
 
-    private static func file(_ id: UUID) -> URL { folder.appending(path: "\(id.uuidString).json") }
+    /// Another app's id can have anything in it, also what a file's name cannot.
+    private static func file(_ id: String) -> URL {
+        let name = id.addingPercentEncoding(withAllowedCharacters: .alphanumerics.union(CharacterSet(charactersIn: "-_"))) ?? ""
+        return folder.appending(path: "\(name.prefix(200)).json")
+    }
 
     static func read() -> [ChatSession] {
         let files = (try? FileManager.default.contentsOfDirectory(at: folder, includingPropertiesForKeys: nil)) ?? []
@@ -225,5 +229,5 @@ private enum ChatFiles {
         try? JSONEncoder().encode(session).write(to: file(session.id), options: .atomic)
     }
 
-    static func delete(_ id: UUID) { try? FileManager.default.removeItem(at: file(id)) }
+    static func delete(_ id: String) { try? FileManager.default.removeItem(at: file(id)) }
 }

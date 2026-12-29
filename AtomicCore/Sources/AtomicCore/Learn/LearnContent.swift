@@ -181,3 +181,14 @@ public struct LearnProgress: Codable, Equatable, Sendable {
             .max { $0.1.opened < $1.1.opened }?.0
     }
 }
+
+// The extension is here because only this file can set what it takes over.
+extension LearnProgress {
+    public mutating func take(_ merged: AccountData) {
+        for (id, entry) in merged.reading {
+            // Something opened during the sync stays where the reader is.
+            if let mine = states[id], mine.opened.milliseconds > entry.opened { continue }
+            states[id] = State(section: entry.section, isFinished: entry.isFinished, opened: Date(milliseconds: entry.opened))
+        }
+    }
+}

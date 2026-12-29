@@ -117,3 +117,22 @@ public struct PlayerProgress: Codable, Equatable, Sendable {
             ?? GameCatalog.boxes[0].categories[0]
     }
 }
+
+// The extension is here because only this file can set what it takes over.
+extension PlayerProgress {
+    public var streakRecord: StreakRecord { StreakRecord(days: streakDays, last: lastPlay.map { StreakRecord.day(of: $0) }) }
+
+    /// - Parameter local: what this device had when it was merged. What has been earned since comes on top.
+    public mutating func take(_ merged: AccountData, since local: AccountData) {
+        xp = max(xp, merged.xp + max(0, xp - local.xp))
+        gamesCompleted = max(gamesCompleted, merged.gamesCompleted + max(0, gamesCompleted - local.gamesCompleted))
+        examScores.merge(merged.examScores, uniquingKeysWith: max)
+        for (game, time) in merged.gamesPlayed where time > played[game]?.milliseconds ?? .min { played[game] = Date(milliseconds: time) }
+        let streak = StreakRecord.merge(streakRecord, merged.streak)
+        if streak != streakRecord, let day = StreakRecord.date(of: streak.last) {
+            streakDays = streak.days
+            lastPlay = day
+            bestStreak = max(bestStreak, streak.days)
+        }
+    }
+}

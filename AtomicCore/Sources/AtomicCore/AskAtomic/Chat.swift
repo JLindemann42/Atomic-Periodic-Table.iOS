@@ -1,25 +1,35 @@
 import Foundation
 
 public struct ChatMessage: Codable, Identifiable, Equatable, Sendable {
-    public let id: UUID
+    /// The other apps give theirs other forms, so it is any text.
+    public let id: String
     public let text: String
     public let isFromUser: Bool
     public var actions: [ChatAction] = []
+    /// Nil in what older versions have kept.
+    public var date: Date?
     public var card: ChatCard?
+    /// The card by the engine's code for it, which is how the account keeps it. `Assistant.draw` makes the card of it.
+    public var cardCode: String?
     public var tile: ChatTile?
     public var quiz: ChatQuiz?
     /// What the user answered to the quiz's question.
     public var pick: String?
 
-    public init(_ text: String, isFromUser: Bool, actions: [ChatAction] = []) {
-        id = UUID()
+    public init(
+        id: String = UUID().uuidString, _ text: String, isFromUser: Bool, date: Date = .now, actions: [ChatAction] = [],
+        cardCode: String? = nil
+    ) {
+        self.id = id
         self.text = text
         self.isFromUser = isFromUser
+        self.date = date
         self.actions = actions
+        self.cardCode = cardCode
     }
 
     public init(_ reply: AssistantReply) {
-        self.init(reply.text, isFromUser: false, actions: reply.actions)
+        self.init(reply.text, isFromUser: false, actions: reply.actions, cardCode: reply.cardCode)
         card = reply.card
         tile = reply.tile
         quiz = reply.quiz
@@ -31,12 +41,12 @@ public struct ChatMessage: Codable, Identifiable, Equatable, Sendable {
 
 /// A conversation that is kept.
 public struct ChatSession: Codable, Identifiable, Equatable, Sendable {
-    public let id: UUID
+    public let id: String
     public var date: Date
     public var language: String?
     public var messages: [ChatMessage]
 
-    public init(id: UUID = UUID(), date: Date = .now, language: String? = nil, messages: [ChatMessage] = []) {
+    public init(id: String = UUID().uuidString, date: Date = .now, language: String? = nil, messages: [ChatMessage] = []) {
         self.id = id
         self.date = date
         self.language = language

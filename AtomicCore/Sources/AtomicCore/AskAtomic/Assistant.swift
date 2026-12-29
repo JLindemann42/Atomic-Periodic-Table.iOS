@@ -31,10 +31,13 @@ public actor Assistant {
 
     private struct Language: Encodable { let language: String? }
     private struct Question: Encodable { let question: String }
+    private struct Deck: Encodable { let study: [String: StudyCard] }
+    private struct Code: Encodable { let code, language: String }
+    private struct Drawing: Decodable { let card: ChatCard? }
     private struct Nothing: Codable {}
 
     private let language: String
-    private let memory: AssistantMemory
+    private var memory: AssistantMemory
     private let shared: @Sendable (String) -> String?
     private var engine: JSValue?
 
@@ -69,6 +72,20 @@ public actor Assistant {
     /// Starts over, in the language of an earlier conversation or the app's.
     public func reset(language: String? = nil) throws {
         let _: Nothing = try call("reset", Language(language: language))
+    }
+
+    /// The study coach's cards after a sync, which can have brought some from another device.
+    public func setStudy(_ study: [String: StudyCard]) throws {
+        memory.study = study
+        // Loading takes half a second, and reads them from there.
+        guard engine != nil else { return }
+        let _: Nothing = try call("setStudy", Deck(study: study))
+    }
+
+    /// A card from its code, as another device has kept it. Nil when this version does not know it.
+    public func draw(_ code: String, language: String?) throws -> ChatCard? {
+        let drawing: Drawing = try call("draw", Code(code: code, language: language ?? self.language))
+        return drawing.card
     }
 
     // MARK: The engine
