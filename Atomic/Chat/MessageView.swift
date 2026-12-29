@@ -518,6 +518,8 @@ private struct AnswerPicture: Transferable {
         ForEach(Array(stride(from: 0, to: cards.count, by: 2)), id: \.self) { start in
             HStack(alignment: .top, spacing: 10) {
                 ForEach(start..<min(start + 2, cards.count), id: \.self) { CardFace(card: cards[$0]) }
+                // The last of an odd number is as wide as the ones above it.
+                if start > 0 && start + 1 == cards.count { Color.clear.frame(maxWidth: .infinity, maxHeight: 0) }
             }
         }
     }
