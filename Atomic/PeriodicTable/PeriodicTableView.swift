@@ -217,7 +217,7 @@ private struct TableSpotlight: View {
     let tile: CGFloat
     @AppStorage(SettingsKey.lastElement) private var last = "hydrogen"
     @AppStorage(SettingsKey.favouriteBar) private var favourites = FavouriteField.standard
-    @AppStorage(SettingsKey.temperatureUnit) private var temperature = TemperatureUnit.kelvin
+    @Environment(Entitlements.self) private var entitlements
 
     var body: some View {
         if let element = table.element(key: focus.key ?? last) ?? table.elements.first {
@@ -242,9 +242,9 @@ private struct TableSpotlight: View {
                     Text(group).font(.system(size: tile * 0.23, weight: .medium)).foregroundStyle(.secondary)
                 }
                 HStack(alignment: .top, spacing: tile * 0.35) {
-                    ForEach(FavouriteField.shown(in: favourites).prefix(3)) { field in
+                    ForEach(FavouriteField.shown(in: favourites, hasPro: entitlements.hasPro).prefix(3)) { field in
                         VStack(alignment: .leading, spacing: 1) {
-                            Text(field.value(of: element, in: temperature) ?? "---").font(.system(size: tile * 0.23, weight: .semibold))
+                            Text(field.value(of: element) ?? "---").font(.system(size: tile * 0.23, weight: .semibold))
                             Text(label(field.titleKey)).font(.system(size: tile * 0.18)).foregroundStyle(.secondary)
                         }
                     }
