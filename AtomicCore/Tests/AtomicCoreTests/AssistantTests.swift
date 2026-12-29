@@ -4,7 +4,7 @@ import XCTest
 final class AssistantTests: XCTestCase {
     private struct Expected: Decodable {
         let question, language, text: String
-        let card: ChatCard?
+        let cards: [ChatCard]
     }
 
     private func assistant(_ language: String = "en", memory: AssistantMemory = AssistantMemory()) -> Assistant {
@@ -26,7 +26,7 @@ final class AssistantTests: XCTestCase {
             let reply = try await assistant.ask(answer.question, plan: everything)
             XCTAssertEqual(reply.text, answer.text, answer.question)
             XCTAssertEqual(reply.language, answer.language, answer.question)
-            XCTAssertEqual(reply.card, answer.card, answer.question)
+            XCTAssertEqual(reply.cards, answer.cards, answer.question)
         }
     }
 
@@ -105,9 +105,28 @@ final class ChatTests: XCTestCase {
           {"key": "oganesson", "symbol": "Og", "row": 7, "column": 18, "share": null, "label": ""}]}}
         """
         var message = ChatMessage("Answer", isFromUser: false, actions: [ChatAction(label: "Open", target: "Ion", args: ["key": "gold"])])
-        message.card = try JSONDecoder().decode(ChatCard.self, from: Data(heatMap.utf8))
+        message.cards = [try JSONDecoder().decode(ChatCard.self, from: Data(heatMap.utf8))]
         let session = ChatSession(date: Date(timeIntervalSince1970: 1), language: "sv", messages: [message])
         XCTAssertEqual(try JSONDecoder().decode(ChatSession.self, from: JSONEncoder().encode(session)), session)
+    }
+
+    func testTextIsCutWhereItsCardsStand() throws {
+        func card(_ title: String, at: Int? = nil) throws -> ChatCard {
+            let place = at.map { ", \"at\": \($0)" } ?? ""
+            let json = "{\"kind\": \"EmissionSpectrum\", \"title\": \"\(title)\"\(place), \"chart\": {\"symbol\": \"H\"}}"
+            return try JSONDecoder().decode(ChatCard.self, from: Data(json.utf8))
+        }
+        func cut(_ text: String, _ cards: ChatCard...) -> [String] {
+            var message = ChatMessage(text, isFromUser: false)
+            message.cards = cards
+            return message.pieces.map { "\($0.text)[\($0.cards.map(\.title).joined(separator: ","))]" }
+        }
+        XCTAssertEqual(cut("one\n\ntwo"), ["one\n\ntwo[]"])
+        XCTAssertEqual(try cut("one\n\ntwo", card("a")), ["one\n\ntwo[a]"])
+        XCTAssertEqual(try cut("one\n\ntwo", card("b", at: 3), card("a", at: 3), card("c")), ["one[b,a]", "two[c]"])
+        XCTAssertEqual(try cut("one", card("a", at: 99)), ["one[a]"])
+        // The other apps count in UTF-16.
+        XCTAssertEqual(try cut("💡 é\n\ntwo", card("a", at: 4)), ["💡 é[a]", "two[]"])
     }
 
     func testAllowanceComesBackAtMidnight() throws {

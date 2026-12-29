@@ -9,10 +9,11 @@ public struct AssistantReply: Decodable, Sendable {
     /// Why there is no answer, or nil when there is one.
     public let declined: String?
     public let actions: [ChatAction]
-    public let card: ChatCard?
-    /// The card by the engine's code for it.
+    /// In the order they stand in the text.
+    public let cards: [ChatCard]
+    /// The cards by the engine's code for them.
     public let cardCode: String?
-    public let tile: ChatTile?
+    public let tiles: [ChatTile]
     public let quiz: ChatQuiz?
     /// Questions to go on with.
     public let suggestions: [String]
@@ -49,7 +50,7 @@ public struct ChatAction: Codable, Hashable, Sendable {
     }
 }
 
-/// The element that an answer is about, as its tile in the table.
+/// An element that an answer is about, as its tile in the table.
 public struct ChatTile: Codable, Equatable, Sendable {
     public let key: String
     public let atomicNumber: Int
@@ -57,6 +58,8 @@ public struct ChatTile: Codable, Equatable, Sendable {
     public let name: String
     public let seriesLabel: String
     public let facts: [String]
+    /// As `ChatCard.at`. Nil before the whole text.
+    public let at: Int?
 }
 
 /// A question of a quiz in the chat, or the score when it is over.
@@ -100,15 +103,18 @@ public struct ChatCard: Codable, Equatable, Sendable {
         case heatMap = "HeatMap", emission = "EmissionSpectrum"
     }
 
-    private enum Key: CodingKey { case kind, title, chart }
+    private enum Key: CodingKey { case kind, title, at, chart }
 
     public let title: String
+    /// After how many UTF-16 units of the answer's text it stands. Nil after all of it.
+    public let at: Int?
     public let chart: Chart
 
     public init(from decoder: Decoder) throws {
         let values = try decoder.container(keyedBy: Key.self)
         func read<Value: Decodable>() throws -> Value { try values.decode(Value.self, forKey: .chart) }
         title = try values.decode(String.self, forKey: .title)
+        at = try values.decodeIfPresent(Int.self, forKey: .at)
         chart = switch try values.decode(Kind.self, forKey: .kind) {
         case .electronShell: .electronShell(try read())
         case .crystal: .crystal(try read())
@@ -130,6 +136,7 @@ public struct ChatCard: Codable, Equatable, Sendable {
             try values.encode(chart, forKey: .chart)
         }
         try values.encode(title, forKey: .title)
+        try values.encodeIfPresent(at, forKey: .at)
         switch chart {
         case .electronShell(let chart): try write(.electronShell, chart)
         case .crystal(let chart): try write(.crystal, chart)

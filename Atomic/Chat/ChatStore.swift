@@ -210,10 +210,10 @@ final class ChatStore {
     private func drawCards() async {
         let id = session.id
         for message in session.messages {
-            guard message.card == nil, let code = message.cardCode,
-                  let card = try? await assistant.draw(code, language: session.language) else { continue }
+            guard message.cards == nil, let code = message.cardCode,
+                  let cards = try? await assistant.draw(code, language: session.language) else { continue }
             guard session.id == id, let index = session.messages.firstIndex(where: { $0.id == message.id }) else { return }
-            session.messages[index].card = card
+            session.messages[index].cards = cards
         }
     }
 

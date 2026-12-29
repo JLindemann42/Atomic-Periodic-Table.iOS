@@ -29,18 +29,63 @@ struct MessageView: View {
 
     private var answer: some View {
         VStack(alignment: .leading, spacing: 12) {
-            if let tile = message.tile { TileCard(tile: tile) }
+            ForEach(message.tiles?.filter { $0.at == nil } ?? [], id: \.key) { TileCard(tile: $0) }
             if let quiz = message.quiz {
                 if !quiz.lead.isEmpty { ChatTextView(quiz.lead) }
                 QuizTurn(quiz: quiz, pick: message.pick)
             } else {
-                ChatTextView(message.text)
+                AnswerPieces(pieces: message.pieces)
             }
-            if let card = message.card { PictureCard(card: card) }
             if !message.actions.isEmpty || question != nil { ActionChips(message: message, question: question) }
         }
         .padding(.top, 3)
         .frame(maxWidth: .infinity, alignment: .leading)
+    }
+}
+
+/// An answer in the order it is read, with its tiles and pictures where they belong.
+private struct AnswerPieces: View {
+    let pieces: [ChatPiece]
+
+    var body: some View {
+        // The first picture says what shows them all.
+        let first = pieces.firstIndex { !$0.cards.isEmpty }
+        ForEach(pieces.indices, id: \.self) { index in
+            let piece = pieces[index]
+            if !piece.text.isEmpty { ChatTextView(piece.text) }
+            ForEach(piece.tiles, id: \.key) { TileCard(tile: $0) }
+            if piece.cards.count == 1 {
+                PictureCard(card: piece.cards[0], hasOffer: index == first)
+            } else if !piece.cards.isEmpty {
+                PictureRow(cards: piece.cards, hasOffer: index == first)
+            }
+        }
+    }
+}
+
+/// Pictures side by side. They share the width while they fit, and scroll when they do not.
+private struct PictureRow: View {
+    let cards: [ChatCard]
+    let hasOffer: Bool
+
+    var body: some View {
+        let count = CGFloat(cards.count)
+        let gap: CGFloat = 10
+        ScrollView(.horizontal) {
+            HStack(alignment: .top, spacing: gap) {
+                ForEach(cards.indices, id: \.self) { index in
+                    PictureCard(card: cards[index], hasOffer: hasOffer && index == 0)
+                        .containerRelativeFrame(.horizontal) { width, _ in
+                            // The next one shows that there is more.
+                            max((width - gap * (count - 1)) / count, min(280, width * 0.84))
+                        }
+                }
+            }
+            .scrollTargetLayout()
+        }
+        .scrollTargetBehavior(.viewAligned)
+        .scrollIndicators(.hidden)
+        .accessibilityIdentifier("chat-card-row")
     }
 }
 
@@ -140,9 +185,11 @@ private struct TileCard: View {
     }
 }
 
-/// The picture for an answer, which PRO+ shows. Others see that there is one.
+/// A picture of an answer, which PRO+ shows. Others see that there is one.
 private struct PictureCard: View {
     let card: ChatCard
+    /// Whether it says what shows it.
+    let hasOffer: Bool
     @Environment(Entitlements.self) private var entitlements
     @Environment(AppModel.self) private var model
     @Environment(ChatStore.self) private var chat
@@ -157,9 +204,13 @@ private struct PictureCard: View {
                 .allowsHitTesting(false)
                 .accessibilityHidden(true)
                 .overlay {
-                    VStack(spacing: 10) {
-                        Label { Text(L("ai_card_pro_locked")) } icon: { Icon("ic_lock", size: 18) }.font(.headline)
-                        Button(L("get_pro_plus_button")) { model.showPro(closing: chat) }.glassButton(isProminent: true)
+                    if hasOffer {
+                        VStack(spacing: 10) {
+                            Label { Text(L("ai_card_pro_locked")) } icon: { Icon("ic_lock", size: 18) }.font(.headline)
+                            Button(L("get_pro_plus_button")) { model.showPro(closing: chat) }.glassButton(isProminent: true)
+                        }
+                    } else {
+                        Icon("ic_lock", size: 18)
                     }
                 }
         }
@@ -447,9 +498,12 @@ private struct AnswerPicture: Transferable {
                 .padding(.vertical, 10)
                 .background(Color.accentColor, in: .rect(cornerRadius: 18))
                 .frame(maxWidth: .infinity, alignment: .trailing)
-            ChatTextView(message.text)
-            // The spectrum is on the Atomic site, and a drawing does not wait for it.
-            if hasCard, let card = message.card, !card.isRemote { CardFace(card: card) }
+            let pieces = message.pieces
+            ForEach(pieces.indices, id: \.self) { index in
+                if !pieces[index].text.isEmpty { ChatTextView(pieces[index].text) }
+                // The spectrum is on the Atomic site, and a drawing does not wait for it.
+                if hasCard { pictures(pieces[index].cards.filter { !$0.isRemote }) }
+            }
             HStack(spacing: 8) {
                 Icon("ic_ai_mascot", size: 20).foregroundStyle(Color.accentColor)
                 Text(L("ai_share_footer")).font(.footnote).foregroundStyle(.secondary)
@@ -457,6 +511,15 @@ private struct AnswerPicture: Transferable {
         }
         .padding(20)
         .background(Color(platform: .systemGroupedBackground))
+    }
+
+    /// Two on each line.
+    @MainActor private func pictures(_ cards: [ChatCard]) -> some View {
+        ForEach(Array(stride(from: 0, to: cards.count, by: 2)), id: \.self) { start in
+            HStack(alignment: .top, spacing: 10) {
+                ForEach(start..<min(start + 2, cards.count), id: \.self) { CardFace(card: cards[$0]) }
+            }
+        }
     }
 }
 

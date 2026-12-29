@@ -41,6 +41,14 @@ final class ChatScreenTests: ScreenTestCase {
         ])
     }
 
+    /// Cards beside each other, and cards each at their place in the text.
+    func testSeveralCards() {
+        keepPictures([
+            ("row", "show me the electron shell of gold and silver"),
+            ("places", "show the crystal structure of iron and the emission spectrum of neon"),
+        ])
+    }
+
     private func keepPictures(_ questions: [(name: String, question: String)]) {
         launch(settings: ["debug_tier": "pro+"])
         openChat()

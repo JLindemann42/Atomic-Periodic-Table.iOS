@@ -8,10 +8,11 @@ public struct ChatMessage: Codable, Identifiable, Equatable, Sendable {
     public var actions: [ChatAction] = []
     /// Nil in what older versions have kept.
     public var date: Date?
-    public var card: ChatCard?
-    /// The card by the engine's code for it, which is how the account keeps it. `Assistant.draw` makes the card of it.
+    /// Nil until they have been drawn.
+    public var cards: [ChatCard]?
+    /// The cards by the engine's code for them, which is how the account keeps them. `Assistant.draw` makes the cards of it.
     public var cardCode: String?
-    public var tile: ChatTile?
+    public var tiles: [ChatTile]?
     public var quiz: ChatQuiz?
     /// What the user answered to the quiz's question.
     public var pick: String?
@@ -30,13 +31,44 @@ public struct ChatMessage: Codable, Identifiable, Equatable, Sendable {
 
     public init(_ reply: AssistantReply) {
         self.init(reply.text, isFromUser: false, actions: reply.actions, cardCode: reply.cardCode)
-        card = reply.card
-        tile = reply.tile
+        cards = reply.cards
+        tiles = reply.tiles
         quiz = reply.quiz
     }
 
     /// Whether this is a quiz question that waits for an answer.
     public var isAsking: Bool { quiz?.question != nil && pick == nil }
+
+    /// The text cut where its tiles and cards stand, in the order it is read.
+    public var pieces: [ChatPiece] {
+        let units = text.utf16
+        func place(_ at: Int?) -> Int { min(max(at ?? units.count, 0), units.count) }
+        func cut(_ start: Int, _ end: Int) -> String {
+            let range = units.index(units.startIndex, offsetBy: start)..<units.index(units.startIndex, offsetBy: end)
+            return String(text[range]).trimmingCharacters(in: .whitespacesAndNewlines)
+        }
+        let cards = self.cards ?? []
+        let tiles = (self.tiles ?? []).filter { $0.at != nil }
+        var pieces: [ChatPiece] = []
+        var start = 0
+        for end in Set(cards.map { place($0.at) } + tiles.map { place($0.at) }).sorted() {
+            pieces.append(ChatPiece(
+                text: cut(start, end), tiles: tiles.filter { place($0.at) == end }, cards: cards.filter { place($0.at) == end }
+            ))
+            start = end
+        }
+        let rest = cut(start, units.count)
+        if !rest.isEmpty || pieces.isEmpty { pieces.append(ChatPiece(text: rest, tiles: [], cards: [])) }
+        return pieces
+    }
+}
+
+/// A stretch of an answer, and what stands after it.
+public struct ChatPiece: Equatable, Sendable {
+    public let text: String
+    public let tiles: [ChatTile]
+    /// Side by side when there are several.
+    public let cards: [ChatCard]
 }
 
 /// A conversation that is kept.

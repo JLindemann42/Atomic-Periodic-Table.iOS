@@ -33,7 +33,7 @@ public actor Assistant {
     private struct Question: Encodable { let question: String }
     private struct Deck: Encodable { let study: [String: StudyCard] }
     private struct Code: Encodable { let code, language: String }
-    private struct Drawing: Decodable { let card: ChatCard? }
+    private struct Drawing: Decodable { let cards: [ChatCard] }
     private struct Nothing: Codable {}
 
     private let language: String
@@ -82,10 +82,10 @@ public actor Assistant {
         let _: Nothing = try call("setStudy", Deck(study: study))
     }
 
-    /// A card from its code, as another device has kept it. Nil when this version does not know it.
-    public func draw(_ code: String, language: String?) throws -> ChatCard? {
+    /// The cards of a message from their code, as another device has kept them, without those that this version does not know.
+    public func draw(_ code: String, language: String?) throws -> [ChatCard] {
         let drawing: Drawing = try call("draw", Code(code: code, language: language ?? self.language))
-        return drawing.card
+        return drawing.cards
     }
 
     // MARK: The engine
