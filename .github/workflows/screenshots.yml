@@ -81,10 +81,19 @@ jobs:
             again="-test-iterations $TIMES -run-tests-until-failure -test-repetition-relaunch-enabled YES"
           fi
           mkdir frozen
-          # When the app no longer answers, the log says that it asks again. What the app is doing then shows why.
+          # When the app no longer answers, the log says that it asks again. What the app and the processes that draw for
+          # it are doing then shows why. An app that has frozen stays so, and the rest of the time would be spent waiting.
           (
-            until grep -qE '\(retry [12]\)' tests.log 2>/dev/null; do sleep 2; done
-            for i in 1 2; do sample "$(pgrep -nx Atomic)" 3 -file "frozen/$i.txt" || true; sleep 5; done
+            until grep -qE '\(retry 1\)' tests.log 2>/dev/null; do sleep 2; done
+            ps -axo pid,pcpu,stat,etime,comm > frozen/processes.txt
+            for name in Atomic backboardd SpringBoard SimRenderServer SimMetalHost; do
+              for pid in $(pgrep -x "$name"); do sudo sample "$pid" 3 -file "frozen/$name-$pid.txt" & done
+            done
+            xcrun simctl spawn booted log show --last 4m --style compact \
+              --predicate 'process == "backboardd" OR process == "Atomic"' 2>&1 | tail -4000 > frozen/log.txt &
+            sleep 45
+            sudo chmod -R a+r frozen
+            pkill -x xcodebuild
           ) > /dev/null 2>&1 &
           xcodebuild test -project Atomic.xcodeproj -scheme Atomic $TESTS $again \
             -destination "$DESTINATION" -resultBundlePath Screens.xcresult $SIGNING | tee tests.log
