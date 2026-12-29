@@ -7,6 +7,8 @@
 # written before them, and "+" is between several for one machine:
 #
 #   gh workflow run screenshots.yml -f tests='["MainScreenTests/testHome+GameScreenTests", "Mac:WideScreenTests"]'
+#
+# With "-f times=6" each test is repeated until it fails, for what only goes wrong now and then.
 name: Screenshots
 
 on:
@@ -15,6 +17,9 @@ on:
       tests:
         description: The tests to run, as a JSON list
         default: '["MainScreenTests", "TableScreenTests", "PanelAndToolTests", "LearnScreenTests", "GameScreenTests", "iPad:WideScreenTests", "Mac:WideScreenTests"]'
+      times:
+        description: How often to run each test
+        default: '1'
 
 concurrency:
   group: screenshots-${{ github.ref }}
@@ -66,16 +71,28 @@ jobs:
           echo "TESTS=$only" >> "$GITHUB_ENV"
 
       - name: Open every screen
-        run: >
-          xcodebuild test -project Atomic.xcodeproj -scheme Atomic
-          $TESTS
-          -destination "$DESTINATION" -resultBundlePath Screens.xcresult $SIGNING
+        env:
+          TIMES: ${{ inputs.times }}
+        run: |
+          set -o pipefail
+          if [ "$TIMES" -gt 1 ]; then
+            again="-test-iterations $TIMES -run-tests-until-failure -test-repetition-relaunch-enabled YES"
+          fi
+          mkdir frozen
+          # When the app no longer answers, the log says that it asks again. What the app is doing then shows why.
+          (
+            until grep -qE '\(retry [12]\)' tests.log 2>/dev/null; do sleep 2; done
+            for i in 1 2; do sample "$(pgrep -nx Atomic)" 3 -file "frozen/$i.txt" || true; sleep 5; done
+          ) > /dev/null 2>&1 &
+          xcodebuild test -project Atomic.xcodeproj -scheme Atomic $TESTS $again \
+            -destination "$DESTINATION" -resultBundlePath Screens.xcresult $SIGNING | tee tests.log
 
       - name: Take the screenshots out of the result
         if: always()
         run: |
           xcrun xcresulttool export attachments --path Screens.xcresult --output-path exported
-          mkdir screenshots
+          mkdir -p screenshots
+          cp frozen/*.txt screenshots/ 2>/dev/null || true
           jq -r '.[].attachments[] | [.exportedFileName, .suggestedHumanReadableName] | @tsv' exported/manifest.json \
             | while IFS=$'\t' read -r file name; do
                 case "$file" in
