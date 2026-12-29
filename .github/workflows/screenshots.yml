@@ -33,7 +33,7 @@ jobs:
       matrix:
         tests: ${{ fromJSON(inputs.tests) }}
     runs-on: macos-26
-    timeout-minutes: 30
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v5
         with:
@@ -71,6 +71,8 @@ jobs:
           echo "TESTS=$only" >> "$GITHUB_ENV"
 
       - name: Open every screen
+        # Leaves time to keep what there is.
+        timeout-minutes: 28
         env:
           TIMES: ${{ inputs.times }}
         run: |
@@ -90,9 +92,10 @@ jobs:
       - name: Take the screenshots out of the result
         if: always()
         run: |
-          xcrun xcresulttool export attachments --path Screens.xcresult --output-path exported
-          mkdir -p screenshots
+          mkdir screenshots
+          # First, because a run that was stopped has no result to export.
           cp frozen/*.txt screenshots/ 2>/dev/null || true
+          xcrun xcresulttool export attachments --path Screens.xcresult --output-path exported
           jq -r '.[].attachments[] | [.exportedFileName, .suggestedHumanReadableName] | @tsv' exported/manifest.json \
             | while IFS=$'\t' read -r file name; do
                 case "$file" in
