@@ -91,16 +91,18 @@ jobs:
             until grep -q '^Test Case .* started' tests.log 2>/dev/null; do sleep 2; done
             for ((i = 0; i < BUSY; i++)); do yes & done
           ) > /dev/null 2>&1 &
-          # When the app freezes, the log says that its animations did not end. What the app and the processes that draw
-          # for it are doing then shows why. An app that has frozen stays so, and the rest of the time would be spent waiting.
+          # When the simulator freezes (docs/porting-notes.md), the log says that the animations did not end and then that
+          # it asks again: the first alone also happens to an app that goes on. What the app and the processes that draw
+          # for it are doing then shows why. It stays frozen, and the rest of the time would be spent waiting.
           (
-            until grep -q 'animations complete notification not received' tests.log 2>/dev/null; do sleep 2; done
+            frozen='/animations complete notification not received/,$p'
+            until sed -n "$frozen" tests.log 2>/dev/null | grep -q '(retry 1)'; do sleep 2; done
             pkill -x yes
             ps -axo pid,pcpu,stat,etime,comm > frozen/processes.txt
             for name in Atomic backboardd SpringBoard SimRenderServer SimMetalHost; do
               for pid in $(pgrep -x "$name"); do sudo sample "$pid" 3 -file "frozen/$name-$pid.txt" & done
             done
-            xcrun simctl spawn booted log show --last 3m --style compact \
+            xcrun simctl spawn booted log show --last 4m --style compact \
               --predicate 'process IN {"backboardd", "Atomic"} AND NOT subsystem IN {"com.apple.dt.xctest", "com.apple.Accessibility"}' 2>&1 | tail -4000 > frozen/log.txt &
             sleep 45
             sudo chmod -R a+r frozen
