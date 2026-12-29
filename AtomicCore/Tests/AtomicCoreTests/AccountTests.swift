@@ -157,10 +157,10 @@ final class AccountTests: XCTestCase {
         device.bar = FavouriteBarChoice(keys: ["Phase"], edited: 5)
         device.history = [conversation("a", asked: "What is iron?")]
         try await device.sync()
-        let written = server.requests("PATCH", "").count
+        let written = server.requests("PATCH", "/documents/").count
         XCTAssertEqual(written, 2)
         try await device.sync()
-        XCTAssertEqual(server.requests("PATCH", "").count, written)
+        XCTAssertEqual(server.requests("PATCH", "/documents/").count, written)
     }
 
     func testKeepsWhatIsEarnedDuringTheSync() async throws {
@@ -262,7 +262,7 @@ final class AccountTests: XCTestCase {
         let device = Device(server)
         server.interrupt("GET", "users/user1") { AccountServer.refusal("UNAVAILABLE", 503) }
         await expect(.refused("UNAVAILABLE")) { try await device.sync() }
-        XCTAssertTrue(server.requests("PATCH", "").isEmpty)
+        XCTAssertTrue(server.requests("PATCH", "/documents/").isEmpty)
     }
 
     // MARK: What the others keep
@@ -288,7 +288,7 @@ final class AccountTests: XCTestCase {
         ]))
         XCTAssertEqual(merged.licences.tier(.android), .proPlus)
         XCTAssertNil(merged.licences.tier(.web))
-        for request in server.requests("PATCH", "") {
+        for request in server.requests("PATCH", "/documents/") {
             let query = try XCTUnwrap(request.url?.query)
             XCTAssertTrue(query.contains("updateMask.fieldPaths="))
             for others in ["ultimate", "android", "windows", "entitlements&", "study&", "favorites&"] { XCTAssertFalse(query.contains(others)) }
@@ -302,7 +302,7 @@ final class AccountTests: XCTestCase {
         XCTAssertTrue(licences.hasUltimate())
         XCTAssertFalse(licences.hasUltimate(at: .now.addingTimeInterval(120)))
         XCTAssertEqual(licences.tier(.web), .pro)
-        XCTAssertTrue(server.requests("PATCH", "").isEmpty)
+        XCTAssertTrue(server.requests("PATCH", "/documents/").isEmpty)
     }
 
     func testGoesOnWhenTheLicencesOfTheServerCannotBeRead() async throws {

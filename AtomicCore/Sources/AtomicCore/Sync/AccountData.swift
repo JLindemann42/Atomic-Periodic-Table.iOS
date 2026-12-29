@@ -123,6 +123,13 @@ public struct AccountData: Equatable, Sendable {
 
     public init() {}
 
+    /// To see whether anything is new, without reading the conversations.
+    public var withoutChats: AccountData {
+        var data = self
+        data.chats = []
+        return data
+    }
+
     /// What this device has.
     public init(progress: PlayerProgress, reading: LearnProgress, study: [String: StudyCard]) {
         xp = progress.xp

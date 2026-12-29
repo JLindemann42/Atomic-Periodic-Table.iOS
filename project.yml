@@ -43,7 +43,10 @@ targets:
         "INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]": YES
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphone*]": YES
         # The Mac App Store asks for the sandbox. The app only needs to fetch pictures and guides.
-        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Atomic/Mac.entitlements
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": $(ATOMIC_MAC_ENTITLEMENTS)
+        # Signing in with Apple needs a developer account, so a build that is signed without one gives another file here.
+        ATOMIC_MAC_ENTITLEMENTS: Atomic/Mac.entitlements
+        "CODE_SIGN_ENTITLEMENTS[sdk=iphone*]": Atomic/iOS.entitlements
         "ENABLE_HARDENED_RUNTIME[sdk=macosx*]": YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight

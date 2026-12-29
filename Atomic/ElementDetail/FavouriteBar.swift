@@ -1,99 +1,115 @@
 import AtomicCore
 import SwiftUI
 
-/// What the bar under an element's picture can show, in the order it shows them.
-enum FavouriteField: String, CaseIterable, Identifiable {
-    case molarMass, phase, density, electronegativity, boiling, melting, radiusEmpirical, radiusCalculated
-    case covalentRadius, vanDerWaalsRadius, resistivity, fusionHeat, specificHeat, vaporizationHeat, radioactive
+/// What the bar under an element's picture can show, in the order it shows them. The names are the ones that all the
+/// platforms share, because the choice goes with the account. Port of Android's `preferences/FavoriteBar.kt`.
+struct FavouriteField: Identifiable {
+    let id: String
+    let titleKey: String
+    /// The element data's own name for it.
+    let field: String
+    var isPro = false
 
-    var id: String { rawValue }
+    static let groups: [(titleKey: String, fields: [FavouriteField])] = [
+        ("favorite_settings_general", [
+            FavouriteField(id: "AtomicNumber", titleKey: "atomic_number", field: "element_atomic_number"),
+            FavouriteField(id: "ElementAtomicWeight", titleKey: "atomic_weight", field: "element_atomicmass"),
+            FavouriteField(id: "Phase", titleKey: "phase_stp", field: "element_phase"),
+            FavouriteField(id: "ElementElectronegativity", titleKey: "electronegativity", field: "element_electronegativty"),
+            FavouriteField(id: "ElementDensity", titleKey: "density", field: "element_density"),
+            FavouriteField(id: "ElementBlock", titleKey: "block", field: "element_block"),
+            FavouriteField(id: "ElementGroup", titleKey: "ai_group", field: "element_group"),
+            FavouriteField(id: "ElementAppearance", titleKey: "appearance", field: "element_appearance"),
+        ]),
+        ("favorite_settings_temperatures", [
+            FavouriteField(id: "BoilingPointKelvin", titleKey: "boiling_point_kelvin", field: "element_boiling_kelvin"),
+            FavouriteField(id: "BoilingPointCelsius", titleKey: "boiling_point_celsius", field: "element_boiling_celsius"),
+            FavouriteField(id: "BoilingPointFahrenheit", titleKey: "boiling_point_fahrenheit", field: "element_boiling_fahrenheit"),
+            FavouriteField(id: "MeltingPointKelvin", titleKey: "melting_point_kelvin", field: "element_melting_kelvin"),
+            FavouriteField(id: "MeltingPointCelsius", titleKey: "melting_point_celsius", field: "element_melting_celsius"),
+            FavouriteField(id: "MeltingPointFahrenheit", titleKey: "melting_point_fahrenheit", field: "element_melting_fahrenheit"),
+        ]),
+        ("atomic_properties", [
+            FavouriteField(id: "ElectronConfiguration", titleKey: "electron_configuration_colon", field: "element_electron_config"),
+            FavouriteField(id: "IonCharge", titleKey: "ion_charge_colon", field: "element_ion_charge"),
+            FavouriteField(id: "IonizationEnergies", titleKey: "ion", field: "element_ionization_energy1"),
+            FavouriteField(id: "AtomicRadiusEmpirical", titleKey: "atomic_radius_empirical_colon", field: "element_atomic_radius_e"),
+            FavouriteField(id: "AtomicRadiusCalculated", titleKey: "atomic_radius_calculated_colon", field: "element_atomic_radius"),
+            FavouriteField(id: "CovalentRadius", titleKey: "covalent_radius_colon", field: "element_covalent_radius"),
+            FavouriteField(id: "VanDerWallsRadius", titleKey: "van_der_waals_radius_colon", field: "element_van_der_waals"),
+        ]),
+        ("electromagnetic_properties", [
+            FavouriteField(id: "ElectricalType", titleKey: "electrical_type", field: "electrical_type"),
+            FavouriteField(id: "ElectricalResistivity", titleKey: "electrical_resistivity", field: "resistivity"),
+            FavouriteField(id: "MagneticType", titleKey: "magnetic_type", field: "magnetic_type"),
+            FavouriteField(id: "SuperconductingPoint", titleKey: "superconducting_point", field: "superconducting_point"),
+        ]),
+        ("thermodynamic_properties", [
+            FavouriteField(id: "FusionHeat", titleKey: "fusion_heat", field: "element_fusion_heat"),
+            FavouriteField(id: "SpecificHeatCapacity", titleKey: "specific_heat_capacity", field: "element_specific_heat_capacity"),
+            FavouriteField(id: "VaporizationHeat", titleKey: "vaporization_heat", field: "element_vaporization_heat"),
+        ]),
+        ("nuclear_properties", [
+            FavouriteField(id: "Radioactive", titleKey: "radioactive", field: "radioactive"),
+            FavouriteField(id: "NeutronCrossSectional", titleKey: "neutron_cross_sectional", field: "neutron_cross_sectional"),
+        ]),
+        ("hardness_properties", [
+            FavouriteField(id: "MohsHardness", titleKey: "mohs_hardness", field: "mohs_hardness", isPro: true),
+            FavouriteField(id: "VickersHardness", titleKey: "vickers_hardness", field: "vickers_hardness", isPro: true),
+            FavouriteField(id: "BrinellHardness", titleKey: "brinell_hardness", field: "brinell_hardness", isPro: true),
+        ]),
+        ("other_title", [
+            FavouriteField(id: "CASNumber", titleKey: "cas_number", field: "cas_number"),
+            FavouriteField(id: "EGNumber", titleKey: "eg_number", field: "eg_number"),
+        ]),
+    ]
 
-    static let standard = "molarMass,phase,electronegativity"
+    private static let all = groups.flatMap(\.fields)
 
-    var titleKey: String {
-        switch self {
-        case .molarMass: "atomic_mass"
-        case .phase: "phase_stp"
-        case .density: "density"
-        case .electronegativity: "electronegativity"
-        case .boiling: "boiling_point"
-        case .melting: "melting_point"
-        case .radiusEmpirical: "atomic_radius_empirical_colon"
-        case .radiusCalculated: "atomic_radius_calculated_colon"
-        case .covalentRadius: "covalent_radius_colon"
-        case .vanDerWaalsRadius: "van_der_waals_radius_colon"
-        case .resistivity: "electrical_resistivity"
-        case .fusionHeat: "fusion_heat"
-        case .specificHeat: "specific_heat_capacity"
-        case .vaporizationHeat: "vaporization_heat"
-        case .radioactive: "radioactive"
-        }
+    static let standard = "ElementAtomicWeight,Phase,ElementElectronegativity,ElementDensity"
+
+    func value(of element: Element) -> String? { element[field: field].map(ElementFormat.superscripted) }
+
+    /// Reads what the setting holds: the shown fields, separated by commas. A newer version of another app can have
+    /// chosen some that are not known here.
+    static func shown(in setting: String, hasPro: Bool) -> [FavouriteField] {
+        let names = keys(in: setting)
+        return all.filter { names.contains($0.id) && (hasPro || !$0.isPro) }
     }
 
-    /// Its name in the settings, "Show Density".
-    var settingKey: String {
-        switch self {
-        case .molarMass: "show_molar_mass"
-        case .phase: "show_stp_phase"
-        case .density: "show_density"
-        case .electronegativity: "show_electronegativity"
-        case .boiling: "show_boiling_point"
-        case .melting: "show_melting_point"
-        case .radiusEmpirical: "show_atomic_radius_empirical"
-        case .radiusCalculated: "show_atomic_radius_calculated"
-        case .covalentRadius: "show_covalent_radius"
-        case .vanDerWaalsRadius: "show_van_der_waals_radius"
-        case .resistivity: "show_resistivity"
-        case .fusionHeat: "show_fusion_heat"
-        case .specificHeat: "show_specific_heat_capacity"
-        case .vaporizationHeat: "show_vaporization_heat"
-        case .radioactive: "show_if_radioactive"
-        }
+    static func keys(in setting: String) -> [String] { setting.split(separator: ",").map(String.init) }
+
+    // MARK: The account
+
+    /// What the user has chosen, or nil when they never have. That is not the same as having chosen the standard: a
+    /// device without a choice takes the account's.
+    static var choice: FavouriteBarChoice? {
+        let settings = UserDefaults.standard
+        guard let shown = settings.string(forKey: SettingsKey.favouriteBar),
+              settings.object(forKey: SettingsKey.favouriteBarEdited) != nil else { return nil }
+        return FavouriteBarChoice(keys: keys(in: shown), edited: Int64(settings.integer(forKey: SettingsKey.favouriteBarEdited)))
     }
 
-    func value(of element: Element, in unit: TemperatureUnit) -> String? {
-        let property: ElementProperty
-        switch self {
-        case .boiling: return element.point(.boiling, in: unit)
-        case .melting: return element.point(.melting, in: unit)
-        case .molarMass: property = .atomicMass
-        case .phase: property = .phase
-        case .density: property = .density
-        case .electronegativity: property = .electronegativity
-        case .radiusEmpirical: property = .atomicRadiusEmpirical
-        case .radiusCalculated: property = .atomicRadius
-        case .covalentRadius: property = .covalentRadius
-        case .vanDerWaalsRadius: property = .vanDerWaalsRadius
-        case .resistivity: property = .resistivity
-        case .fusionHeat: property = .fusionHeat
-        case .specificHeat: property = .specificHeat
-        case .vaporizationHeat: property = .vaporizationHeat
-        case .radioactive: property = .radioactive
-        }
-        return element[property].map(ElementFormat.superscripted)
-    }
-
-    /// Reads what the setting holds: the shown fields, separated by commas.
-    static func shown(in setting: String) -> [FavouriteField] {
-        let names = Set(setting.split(separator: ",").map(String.init))
-        return allCases.filter { names.contains($0.rawValue) }
+    static func keep(_ choice: FavouriteBarChoice) {
+        UserDefaults.standard.set(choice.keys.joined(separator: ","), forKey: SettingsKey.favouriteBar)
+        UserDefaults.standard.set(Int(choice.edited), forKey: SettingsKey.favouriteBarEdited)
     }
 }
 
 struct FavouriteBar: View {
     let element: Element
     @AppStorage(SettingsKey.favouriteBar) private var setting = FavouriteField.standard
-    @AppStorage(SettingsKey.temperatureUnit) private var temperature = TemperatureUnit.kelvin
+    @Environment(Entitlements.self) private var entitlements
     @Environment(\.push) private var push
 
     var body: some View {
         HStack {
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 16) {
-                    ForEach(FavouriteField.shown(in: setting)) { field in
+                    ForEach(FavouriteField.shown(in: setting, hasPro: entitlements.hasPro)) { field in
                         HStack(spacing: 4) {
                             Text("\(label(field.titleKey)):").fontWeight(.semibold)
-                            Text(field.value(of: element, in: temperature) ?? "---").foregroundStyle(.secondary)
+                            Text(field.value(of: element) ?? "---").foregroundStyle(.secondary)
                         }
                     }
                 }
@@ -112,37 +128,31 @@ struct FavouriteBar: View {
 
 struct FavouriteBarSettingsView: View {
     @AppStorage(SettingsKey.favouriteBar) private var setting = FavouriteField.standard
-    @AppStorage(SettingsKey.temperatureUnit) private var temperature = TemperatureUnit.kelvin
+    @Environment(Entitlements.self) private var entitlements
+    @Environment(AccountStore.self) private var account
 
     var body: some View {
         Form {
-            section("favorite_settings_general", [.molarMass, .phase, .electronegativity, .density])
-            Section(label("favorite_settings_temperatures")) {
-                TemperatureUnitPicker(selection: $temperature).pickerStyle(.segmented)
-                toggle(.boiling)
-                toggle(.melting)
+            ForEach(FavouriteField.groups, id: \.titleKey) { group in
+                Section(label(group.titleKey)) { ForEach(group.fields) { row($0) } }
             }
-            section(
-                "favorite_settings_atomic_properties",
-                [.radiusEmpirical, .radiusCalculated, .covalentRadius, .vanDerWaalsRadius]
-            )
-            section("favorite_settings_electromagnetic", [.resistivity])
-            section("favorite_settings_thermodynamics", [.fusionHeat, .specificHeat, .vaporizationHeat])
-            section("favorite_settings_nuclear", [.radioactive])
         }
         .navigationTitle(L("favorite_settings_title"))
     }
 
-    private func section(_ titleKey: String, _ fields: [FavouriteField]) -> some View {
-        Section(label(titleKey)) { ForEach(fields) { toggle($0) } }
-    }
-
-    private func toggle(_ field: FavouriteField) -> some View {
-        Toggle(label(field.settingKey), isOn: Binding {
-            FavouriteField.shown(in: setting).contains(field)
-        } set: { isShown in
-            let others = FavouriteField.shown(in: setting).filter { $0 != field }
-            setting = (isShown ? others + [field] : others).map(\.rawValue).joined(separator: ",")
-        })
+    @ViewBuilder private func row(_ field: FavouriteField) -> some View {
+        if field.isPro && !entitlements.hasPro {
+            ValueRow(titleKey: field.titleKey, values: [nil], isPro: true)
+        } else {
+            Toggle(label(field.titleKey), isOn: Binding {
+                FavouriteField.keys(in: setting).contains(field.id)
+            } set: { isShown in
+                let others = FavouriteField.keys(in: setting).filter { $0 != field.id }
+                FavouriteField.keep(FavouriteBarChoice(
+                    keys: isShown ? others + [field.id] : others, edited: Int64(Date.now.timeIntervalSince1970 * 1000)
+                ))
+                account.changed()
+            })
+        }
     }
 }

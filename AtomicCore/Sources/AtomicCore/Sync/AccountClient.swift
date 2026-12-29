@@ -82,6 +82,8 @@ public actor AccountClient {
     }
 
     private func current() async throws -> AccountSession {
+        // The keychain cannot be read before a device is unlocked for the first time.
+        if key == nil { key = keys.read() }
         guard let key else { throw AccountError.signedOut }
         if let session, session.isFresh(at: now()) { return session }
         do {

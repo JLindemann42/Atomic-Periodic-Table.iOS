@@ -29,39 +29,50 @@ struct IdealGasView: View {
                     SaveButton(tool: .idealGas, current: current)
                 }
             }
-            SavedSection(tool: .idealGas, restore: restore)
+            SavedSection(tool: .idealGas) { "\($0.value) (\($0.key))" } restore: { restore($0) }
         }
     }
 
-    /// The fields of a saved item: the unknown, then each quantity's text and unit.
-    private var current: SavedItem? {
-        result.map { result in
-            SavedItem(
-                title: "\(label(unknown.titleKey)): \(result) \(unit(of: unknown).symbol)",
-                fields: [unknown.rawValue] + GasLaw.Quantity.allCases.flatMap { [typed[$0] ?? "", unit(of: $0).symbol] }
+    private var current: SavedResult? {
+        solved.map { solved in
+            let known = GasLaw.Quantity.allCases.filter { $0 != unknown }.map {
+                // With a point, because in "22,4" the comma would be read as the end.
+                GasSummary.Known(
+                    quantity: $0, value: Number.parse(typed[$0] ?? "").map(PlainNumber.text) ?? "", unit: unit(of: $0).symbol
+                )
+            }
+            return SavedResult(
+                key: GasSummary(known: known).key, value: "\(PlainNumber.rounded(solved)) \(unit(of: unknown).symbol)"
             )
         }
     }
 
-    private func restore(_ item: SavedItem) {
-        let quantities = GasLaw.Quantity.allCases
-        guard item.fields.count == 1 + 2 * quantities.count, let saved = GasLaw.Quantity(rawValue: item.fields[0])
-        else { return }
-        unknown = saved
-        for (index, quantity) in quantities.enumerated() {
-            typed[quantity] = item.fields[1 + 2 * index]
-            units[quantity] = GasUnit.units(of: quantity).first { $0.symbol == item.fields[2 + 2 * index] }
+    private func restore(_ result: SavedResult) {
+        let summary = GasSummary(key: result.key)
+        guard let missing = summary.unknown else { return }
+        func unit(_ symbol: String, of quantity: GasLaw.Quantity) -> GasUnit? {
+            GasUnit.units(of: quantity).first { $0.symbol == symbol }
+        }
+        unknown = missing
+        typed[missing] = nil
+        units[missing] = result.value.split(separator: " ").last.flatMap { unit(String($0), of: missing) }
+        for known in summary.known {
+            typed[known.quantity] = known.value
+            units[known.quantity] = unit(known.unit, of: known.quantity)
         }
     }
 
-    private var result: String? {
+    private var result: String? { solved.map(Number.format) }
+
+    /// In the unit that is chosen for it.
+    private var solved: Double? {
         func base(_ quantity: GasLaw.Quantity) -> Double? {
             quantity == unknown ? nil : Number.parse(typed[quantity] ?? "").map(unit(of: quantity).toBase)
         }
         guard let solved = GasLaw.solve(
             atm: base(.pressure), litres: base(.volume), moles: base(.moles), kelvin: base(.temperature)
         ) else { return nil }
-        return Number.format(unit(of: solved.unknown).fromBase(solved.value))
+        return unit(of: solved.unknown).fromBase(solved.value)
     }
 
     private func unit(of quantity: GasLaw.Quantity) -> GasUnit { units[quantity] ?? GasUnit.units(of: quantity)[0] }

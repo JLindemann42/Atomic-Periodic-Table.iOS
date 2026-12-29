@@ -4,13 +4,18 @@ import Foundation
 public typealias AccountTransport = @Sendable (URLRequest) async throws -> (Data, HTTPURLResponse)
 
 public struct AccountProfile: Codable, Equatable, Sendable {
+    public enum Provider: String, Codable, Sendable { case google, apple }
+
     public let uid: String
+    /// How they signed in.
+    public var provider: Provider
     public var name: String?
     public var email: String?
     public var photo: URL?
 
-    public init(uid: String, name: String? = nil, email: String? = nil, photo: URL? = nil) {
+    public init(uid: String, provider: Provider = .google, name: String? = nil, email: String? = nil, photo: URL? = nil) {
         self.uid = uid
+        self.provider = provider
         self.name = name
         self.email = email
         self.photo = photo
@@ -43,6 +48,7 @@ struct FirebaseServer: Sendable {
 
     func signIn(_ proof: SignInProof, now: Date) async throws -> (AccountSession, AccountProfile) {
         let body: [(String, String)]
+        let provider: AccountProfile.Provider
         var givenName: String?
         switch proof {
         case .google(let request, let callback):
@@ -51,6 +57,7 @@ struct FirebaseServer: Sendable {
                 ("code", try request.code(from: callback)), ("client_id", config.clientID), ("code_verifier", request.verifier),
                 ("grant_type", "authorization_code"), ("redirect_uri", request.redirect),
             ]))
+            provider = .google
             body = [("id_token", answer.id_token), ("providerId", "google.com")]
         case .apple(let token, let nonce, let name, _):
             var fields = [("id_token", token), ("providerId", "apple.com"), ("nonce", nonce.raw)]
@@ -58,6 +65,7 @@ struct FirebaseServer: Sendable {
                 fields.append(("user", user))
                 givenName = name.formatted()
             }
+            provider = .apple
             body = fields
         }
         struct Request: Encodable {
@@ -75,7 +83,7 @@ struct FirebaseServer: Sendable {
         )
         func text(_ value: String?) -> String? { value?.isEmpty == false ? value : nil }
         let profile = AccountProfile(
-            uid: uid, name: text(tokens.displayName) ?? text(givenName), email: text(tokens.email),
+            uid: uid, provider: provider, name: text(tokens.displayName) ?? text(givenName), email: text(tokens.email),
             photo: text(tokens.photoUrl).flatMap { URL(string: $0) }
         )
         return (session, profile)

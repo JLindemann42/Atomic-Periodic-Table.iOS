@@ -12,7 +12,10 @@ struct MolarMassView: View {
                     HStack {
                         TextField(label("calculator_formula"), text: $formula, prompt: Text(verbatim: "C6H12O6"))
                             .formulaField()
-                        SaveButton(tool: .calculator, current: result.map { _ in SavedItem(title: formula, fields: [formula]) })
+                        SaveButton(tool: .calculator, current: result.map {
+                            // As many decimals as the other platforms write.
+                            SavedResult(key: formula, value: PlainNumber.text(($0.molarMass * 1e5).rounded() / 1e5))
+                        })
                     }
                     LabeledContent(
                         label("calc_molar_mass"), value: result.map { "\(Number.format($0.molarMass)) g/mol" } ?? "---"
@@ -34,7 +37,7 @@ struct MolarMassView: View {
                         Text(L("calc_elements_shown")).foregroundStyle(.secondary)
                     }
                 }
-                SavedSection(tool: .calculator) { formula = $0.fields.first ?? "" }
+                SavedSection(tool: .calculator, title: \.key) { formula = $0.key }
             }
         }
     }

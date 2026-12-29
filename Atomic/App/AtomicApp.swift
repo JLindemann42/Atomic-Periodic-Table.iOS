@@ -2,19 +2,28 @@ import SwiftUI
 
 @main @MainActor
 struct AtomicApp: App {
-    @State private var model = AppModel()
+    @State private var model: AppModel
     @State private var entitlements: Entitlements
     @State private var player: Player
-    @State private var learn = LearnStore()
+    @State private var learn: LearnStore
     @State private var chat: ChatStore
+    @State private var account: AccountStore
+    @Environment(\.scenePhase) private var phase
     @AppStorage(SettingsKey.theme) private var theme = Theme.system
 
     init() {
+        let model = AppModel()
         let entitlements = Entitlements()
         let player = Player()
+        let learn = LearnStore()
+        let chat = ChatStore(entitlements: entitlements, player: player)
+        let device = DeviceData(model: model, player: player, learn: learn, chat: chat)
+        _model = State(initialValue: model)
         _entitlements = State(initialValue: entitlements)
         _player = State(initialValue: player)
-        _chat = State(initialValue: ChatStore(entitlements: entitlements, player: player))
+        _learn = State(initialValue: learn)
+        _chat = State(initialValue: chat)
+        _account = State(initialValue: AccountStore(device: device, entitlements: entitlements))
     }
 
     var body: some Scene {
@@ -39,7 +48,17 @@ struct AtomicApp: App {
             .environment(player)
             .environment(learn)
             .environment(chat)
+            .environment(account)
             .preferredColorScheme(theme.colorScheme)
             .task { await model.load() }
+            .task { await account.run() }
+            .onChange(of: phase) {
+                #if os(macOS)
+                if phase != .active { account.leave() }
+                #else
+                if phase == .background { account.leave() }
+                #endif
+                if phase == .active { Task { await account.sync() } }
+            }
     }
 }

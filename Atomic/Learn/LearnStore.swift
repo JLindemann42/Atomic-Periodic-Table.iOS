@@ -48,6 +48,9 @@ final class LearnStore {
 
     func finish(_ entry: LearnEntry) { change { $0.finish(entry.id) } }
 
+    /// How far things have been read on other devices.
+    func take(_ merged: AccountData) { change { $0.take(merged) } }
+
     private func change(_ edit: (inout LearnProgress) -> Void) {
         edit(&reading)
         Saved.write(reading, Self.readingKey)

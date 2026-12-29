@@ -62,6 +62,25 @@ final class MainScreenTests: ScreenTestCase {
         XCTAssertTrue(app.tabBars.buttons.element(boundBy: Tab.pro.rawValue).isSelected)
     }
 
+    func testAccountPage() {
+        launch(settings: ["debug_account": ""])
+        tap(app.buttons["Account"])
+        expect("Sign in with Google")
+        keepScreenshot("account-sign-in")
+        app.terminate()
+        launch(settings: ["debug_account": "Ada Example", "debug_tier": "pro+"])
+        tap(app.buttons["Account"])
+        expect("Ada Example")
+        expect("Progress synced")
+        keepScreenshot("account-signed-in")
+        for _ in 0..<4 { app.swipeUp() }
+        expect("Sync Now")
+        keepScreenshot("account-signed-in-end")
+        tap(app.buttons["Delete Account"].firstMatch)
+        expect("cannot be undone")
+        keepScreenshot("account-delete")
+    }
+
     /// The top bar has to answer as soon as a tab is chosen.
     func testTopBarAfterSwitchingTabs() {
         launch()
@@ -132,7 +151,7 @@ final class MainScreenTests: ScreenTestCase {
         expect("Offline Mode")
         keepScreenshot("settings")
         for (row, content) in [
-            ("Favorite Bar", "Show Density"), ("Detail Card Order", "Temperatures"), ("Table Units", "Kelvin"), ("Report Issue", "Submit issue"),
+            ("Favorite Bar", "Atomic Weight"), ("Detail Card Order", "Temperatures"), ("Table Units", "Kelvin"), ("Report Issue", "Submit issue"),
             ("Licenses", "GNU"), ("Credits", "Giancarlo"), ("Information", "Current Version"),
         ] {
             let row = button(startingWith: row)

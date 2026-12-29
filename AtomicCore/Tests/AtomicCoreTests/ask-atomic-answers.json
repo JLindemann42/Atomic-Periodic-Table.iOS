@@ -1,5 +1,11 @@
 [
  {
+  "question": "quiz me",
+  "language": "en",
+  "text": "A quiz of **5 questions** from the whole table. Tap an answer, or say stop to end it.\n\n**Question 1 of 5.** What is the element group of Bromine?",
+  "card": null
+ },
+ {
   "question": "Tell me about gold",
   "language": "en",
   "text": "### Basic Facts\n\n• **Atomic Number**: 79\n• **Element Symbols**: Au\n• **Atomic Mass**: 196.967 (u)\n• **Phase (STP)**: Solid\n\nGold is a chemical element with the symbol Au (from Latin: aurum) and atomic number 79, making it one of the higher atomic number elements that occur naturally. In a pure form, it is a bright, slightly reddish yellow, dense, soft, malleable, and ductile metal.\n\n### Safety & Hazards\n• **Health rating**: 2/4 — Hazardous\n• **Flammability rating**: 0/4 — Will not burn\n• **Instability rating**: 0/4 — Stable\n\n### Advanced Atomic Data\n• **Electron Configuration**: 4f^14, 5d^10, 6s^1\n• **Electron Affinity**: 222.8 kJ/mol\n\n### Notable Isotopes\n• **Au-197** — stable\n\n💡 Pro tip: You can also ask me about its origin, biological role, or reactivity!",

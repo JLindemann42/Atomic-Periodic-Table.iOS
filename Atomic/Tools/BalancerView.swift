@@ -35,7 +35,7 @@ struct BalancerView: View {
                 case .message(let message):
                     Section { Text(message).foregroundStyle(.secondary) }
                 }
-                SavedSection(tool: .balancer) { equation = $0.fields.first ?? "" }
+                SavedSection(tool: .balancer) { ElementFormat.subscripted(formula: $0.value) } restore: { equation = $0.key }
                 Section {
                     ForEach(Self.examples, id: \.self) { example in Button(example) { equation = example } }
                 } header: {
@@ -53,9 +53,13 @@ struct BalancerView: View {
         }
     }
 
-    private func current(_ table: ElementTable) -> SavedItem? {
+    private func current(_ table: ElementTable) -> SavedResult? {
         guard case .balanced(let balanced) = outcome(table) else { return nil }
-        return SavedItem(title: text(of: balanced), fields: [equation])
+        // "4Fe + 3O2 → 2Fe2O3", as the other platforms write it.
+        func side(_ terms: [EquationBalancer.Term]) -> String {
+            terms.map { $0.coefficient == 1 ? $0.formula : "\($0.coefficient)\($0.formula)" }.joined(separator: " + ")
+        }
+        return SavedResult(key: equation, value: "\(side(balanced.reactants)) → \(side(balanced.products))")
     }
 
     private func outcome(_ table: ElementTable) -> Outcome {

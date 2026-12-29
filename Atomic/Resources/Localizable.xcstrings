@@ -1425,6 +1425,184 @@
         }
       }
     },
+    "account_id_copied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Account ID copied"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rekening-ID gekopieer"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto-ID kopiert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID de cuenta copiado"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID de cuenta copiado"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID de cuenta copiado"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nakopya ang Account ID"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID du compte copié"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खाता ID कॉपी किया गया"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID account copiato"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID da conta copiado"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto-ID kopierat"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ آئی ڈی کاپی ہو گئی"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "账户 ID 已复制"
+          }
+        }
+      }
+    },
+    "account_id_hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This must match the ID shown in the Windows app. If it differs, the two devices are syncing to separate accounts."
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dit moet ooreenstem met die ID wat in die Windows-toepassing gewys word. As dit verskil, sinkroniseer die twee toestelle met aparte rekeninge."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese ID muss mit der in der Windows-App angezeigten ID übereinstimmen. Weicht sie ab, synchronisieren die beiden Geräte mit getrennten Konten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debe coincidir con el ID que aparece en la app de Windows. Si es distinto, los dos dispositivos se sincronizan con cuentas separadas."
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debe coincidir con el ID que aparece en la app de Windows. Si es distinto, los dos dispositivos se sincronizan con cuentas separadas."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debe coincidir con el ID que aparece en la app de Windows. Si es distinto, los dos dispositivos se sincronizan con cuentas separadas."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dapat itong tumugma sa ID na ipinapakita sa Windows app. Kung iba ito, magkahiwalay na account ang sini-sync ng dalawang device."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il doit correspondre à l'ID affiché dans l'application Windows. S'il diffère, les deux appareils se synchronisent avec des comptes distincts."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यह Windows ऐप में दिखाई गई ID से मेल खानी चाहिए। अगर यह अलग है, तो दोनों डिवाइस अलग-अलग खातों में सिंक हो रहे हैं।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deve corrispondere all'ID mostrato nell'app Windows. Se è diverso, i due dispositivi si sincronizzano con account separati."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ele deve corresponder ao ID exibido no app do Windows. Se for diferente, os dois dispositivos estão sincronizando com contas separadas."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Det måste matcha ID:t som visas i Windows-appen. Om det skiljer sig synkroniserar de två enheterna mot separata konton."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یہ ونڈوز ایپ میں دکھائی گئی آئی ڈی سے مماثل ہونی چاہیے۔ اگر مختلف ہو تو دونوں آلات الگ اکاؤنٹس سے ہم آہنگ ہو رہے ہیں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "它必须与 Windows 应用中显示的 ID 一致。如果不同，说明两台设备正在同步到不同的账户。"
+          }
+        }
+      }
+    },
     "account_id_signed_out": {
       "extractionState": "manual",
       "localizations": {
@@ -3557,6 +3735,95 @@
           "stringUnit": {
             "state": "translated",
             "value": "这个方程有不止一种独立的配平方式 —— 它读起来像是把两个反应写成了一个。拆开后我可以分别配平。"
+          }
+        }
+      }
+    },
+    "ai_group": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Group"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Groep"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppe"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grupo"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grupo"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grupo"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Group"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Groupe"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समूह"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gruppo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grupo"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grupp"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گروپ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "族"
           }
         }
       }
@@ -21005,184 +21272,6 @@
         }
       }
     },
-    "favorite_settings_atomic_properties": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Atomic properties"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Atoomeienskappe"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Atomare Eigenschaften"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Atomic properties"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Propiedades atómicas"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Propiedades atómicas"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Katangiang Atomiko"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Propriétés atomiques"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "आणविक गुण"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Proprietà atomiche"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Propriedades atômicas"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Atomära egenskaper"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Atomic properties"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "原子属性"
-          }
-        }
-      }
-    },
-    "favorite_settings_electromagnetic": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Electromagnetic Properties"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elektromagnetiese Eienskappe"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elektromagnetische Eigenschaften"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Electromagnetic Properties"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Propiedades electromagnéticas"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Propiedades electromagnéticas"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Katangiang Elektromagnetiko"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Propriétés électromagnétiques"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "वैद्युतचुंबकीय गुण"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Proprietà elettromagnetiche"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Propriedades eletromagnéticas"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elektromagnetiska egenskaper"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Electromagnetic Properties"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "电磁属性"
-          }
-        }
-      }
-    },
     "favorite_settings_general": {
       "extractionState": "manual",
       "localizations": {
@@ -21272,95 +21361,6 @@
         }
       }
     },
-    "favorite_settings_nuclear": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nuclear"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kern"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nuklear"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nuclear"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nuclear"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nuclear"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nukleyar"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nucléaire"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "नाभिकीय"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nucleare"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nuclear"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kärnämnen"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nuclear"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核"
-          }
-        }
-      }
-    },
     "favorite_settings_temperatures": {
       "extractionState": "manual",
       "localizations": {
@@ -21446,95 +21446,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "温度"
-          }
-        }
-      }
-    },
-    "favorite_settings_thermodynamics": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thermodynamic"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Termodinamies"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thermodynamik"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thermodynamic"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Termodinámica"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Termodinámica"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Termodinamika"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thermodynamique"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ऊष्मागतिक"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Termodinamica"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Termodinâmica"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Termodynamik"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Thermodynamic"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "热力学"
           }
         }
       }
@@ -28214,6 +28125,95 @@
         }
       }
     },
+    "ios_copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies the ID"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopieer die ID"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiert die ID"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia el ID"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia el ID"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia el ID"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kinokopya ang ID"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copie l’identifiant"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आईडी कॉपी करता है"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia l’ID"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia o ID"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopierar ID:t"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آئی ڈی کاپی کرتا ہے"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制 ID"
+          }
+        }
+      }
+    },
     "ios_delete": {
       "extractionState": "manual",
       "localizations": {
@@ -28299,6 +28299,451 @@
           "stringUnit": {
             "state": "translated",
             "value": "删除"
+          }
+        }
+      }
+    },
+    "ios_delete_account": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Account"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vee rekening uit"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto löschen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar cuenta"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar cuenta"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar cuenta"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I-delete ang account"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer le compte"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खाता हटाएँ"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina account"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir conta"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Radera konto"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ حذف کریں"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除账号"
+          }
+        }
+      }
+    },
+    "ios_delete_account_failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The account could not be deleted"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die rekening kon nie uitgevee word nie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Konto konnte nicht gelöscht werden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo eliminar la cuenta"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo eliminar la cuenta"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo eliminar la cuenta"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hindi ma-delete ang account"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le compte n’a pas pu être supprimé"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खाता हटाया नहीं जा सका"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile eliminare l’account"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível excluir a conta"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontot kunde inte raderas"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ حذف نہیں ہو سکا"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法删除账号"
+          }
+        }
+      }
+    },
+    "ios_delete_account_other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That is another account. Sign in with the one you want to delete."
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dit is ’n ander rekening. Meld aan met die een wat jy wil uitvee."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das ist ein anderes Konto. Melde dich mit dem an, das du löschen möchtest."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esa es otra cuenta. Inicia sesión con la que quieres eliminar."
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esa es otra cuenta. Inicia sesión con la que quieres eliminar."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esa es otra cuenta. Inicia sesión con la que quieres eliminar."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ibang account iyon. Mag-sign in gamit ang gusto mong i-delete."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’est un autre compte. Connectez-vous avec celui que vous voulez supprimer."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यह कोई दूसरा खाता है। जिस खाते को हटाना है उससे साइन इन करें।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questo è un altro account. Accedi con quello che vuoi eliminare."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Essa é outra conta. Faça login com a que você quer excluir."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Det är ett annat konto. Logga in med det du vill radera."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یہ کوئی اور اکاؤنٹ ہے۔ جسے حذف کرنا ہے اس سے سائن اِن کریں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这是另一个账号。请使用要删除的账号登录。"
+          }
+        }
+      }
+    },
+    "ios_delete_account_text": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This deletes your account and everything synced with it, for all platforms, and cannot be undone. What is on this device stays. You sign in once more to confirm."
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dit vee jou rekening en alles wat daarmee gesinkroniseer is uit, vir alle platforms, en kan nie ongedaan gemaak word nie. Wat op hierdie toestel is, bly. Jy meld weer aan om te bevestig."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Konto und alles damit Synchronisierte wird für alle Plattformen gelöscht. Das lässt sich nicht rückgängig machen. Was auf diesem Gerät ist, bleibt. Zur Bestätigung meldest du dich noch einmal an."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se eliminará tu cuenta y todo lo sincronizado con ella en todas las plataformas, y no se puede deshacer. Lo que hay en este dispositivo se conserva. Inicia sesión de nuevo para confirmarlo."
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se eliminará tu cuenta y todo lo sincronizado con ella en todas las plataformas, y no se puede deshacer. Lo que hay en este dispositivo se conserva. Inicia sesión de nuevo para confirmarlo."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se eliminará tu cuenta y todo lo sincronizado con ella en todas las plataformas, y no se puede deshacer. Lo que hay en este dispositivo se conserva. Inicia sesión de nuevo para confirmarlo."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ide-delete nito ang iyong account at lahat ng naka-sync dito, sa lahat ng platform, at hindi na ito maibabalik. Mananatili ang nasa device na ito. Mag-sign in ulit para kumpirmahin."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre compte et tout ce qui est synchronisé avec lui seront supprimés sur toutes les plateformes, sans retour possible. Ce qui est sur cet appareil reste. Connectez-vous à nouveau pour confirmer."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इससे आपका खाता और उससे सिंक की गई हर चीज़ सभी प्लेटफ़ॉर्म से हट जाएगी और इसे पूर्ववत नहीं किया जा सकता। इस डिवाइस का डेटा बना रहेगा। पुष्टि के लिए फिर से साइन इन करें।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo account e tutto ciò che vi è sincronizzato verranno eliminati su tutte le piattaforme, senza possibilità di annullare. Ciò che è su questo dispositivo resta. Accedi di nuovo per confermare."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isso exclui sua conta e tudo o que foi sincronizado com ela em todas as plataformas e não pode ser desfeito. O que está neste dispositivo permanece. Faça login novamente para confirmar."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ditt konto och allt som har synkats med det raderas på alla plattformar och kan inte återställas. Det som finns på den här enheten blir kvar. Du loggar in en gång till för att bekräfta."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اس سے آپ کا اکاؤنٹ اور اس سے ہم آہنگ ہر چیز تمام پلیٹ فارمز سے حذف ہو جائے گی اور یہ واپس نہیں ہو سکتا۔ جو اس آلے پر ہے وہ رہے گا۔ تصدیق کے لیے دوبارہ سائن اِن کریں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这将在所有平台上删除您的账号及其同步的全部内容，且无法撤销。此设备上的内容会保留。请再次登录以确认。"
+          }
+        }
+      }
+    },
+    "ios_deleting_account": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleting the account…"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vee tans die rekening uit…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto wird gelöscht…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminando la cuenta…"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminando la cuenta…"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminando la cuenta…"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dine-delete ang account…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suppression du compte…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खाता हटाया जा रहा है…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminazione dell’account…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluindo a conta…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raderar kontot…"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ حذف ہو رہا ہے…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在删除账号…"
           }
         }
       }
@@ -28837,91 +29282,447 @@
         }
       }
     },
-    "ios_sync_unavailable": {
+    "ios_sign_in_google": {
       "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Signing in and syncing are not in this app yet. Your progress is kept on this device."
+            "value": "Sign in with Google"
           }
         },
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aanmelding en sinkronisering is nog nie in hierdie app nie. Jou vordering word op hierdie toestel bewaar."
+            "value": "Meld aan met Google"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anmeldung und Synchronisierung gibt es in dieser App noch nicht. Dein Fortschritt bleibt auf diesem Gerät gespeichert."
+            "value": "Über Google anmelden"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta app aún no permite iniciar sesión ni sincronizar. Tu progreso se guarda en este dispositivo."
+            "value": "Iniciar sesión con Google"
           }
         },
         "es-AR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta app aún no permite iniciar sesión ni sincronizar. Tu progreso se guarda en este dispositivo."
+            "value": "Iniciar sesión con Google"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta app aún no permite iniciar sesión ni sincronizar. Tu progreso se guarda en este dispositivo."
+            "value": "Iniciar sesión con Google"
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wala pa sa app na ito ang pag-sign in at pag-sync. Nakatago sa device na ito ang iyong progreso."
+            "value": "Mag-sign in gamit ang Google"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "La connexion et la synchronisation ne sont pas encore dans cette app. Votre progression est conservée sur cet appareil."
+            "value": "Se connecter avec Google"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "साइन इन और सिंक अभी इस ऐप में नहीं हैं। आपकी प्रगति इस डिवाइस पर रखी जाती है।"
+            "value": "Google से साइन इन करें"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "L’accesso e la sincronizzazione non sono ancora in questa app. I tuoi progressi restano su questo dispositivo."
+            "value": "Accedi con Google"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O login e a sincronização ainda não estão neste app. Seu progresso fica guardado neste dispositivo."
+            "value": "Fazer login com o Google"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inloggning och synkronisering finns inte i den här appen än. Dina framsteg sparas på den här enheten."
+            "value": "Logga in med Google"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "سائن اِن اور ہم آہنگی ابھی اس ایپ میں نہیں ہیں۔ آپ کی پیش رفت اسی آلے پر محفوظ رہتی ہے۔"
+            "value": "Google کے ساتھ سائن اِن کریں"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "此版本暂不支持登录和同步。您的进度保存在此设备上。"
+            "value": "使用 Google 账号登录"
+          }
+        }
+      }
+    },
+    "ios_sign_in_hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in the same way on all your devices. Apple and Google can give you two separate accounts."
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meld op al jou toestelle op dieselfde manier aan. Apple en Google kan vir jou twee aparte rekeninge gee."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melde dich auf allen Geräten auf dieselbe Weise an. Apple und Google können zu zwei getrennten Konten führen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión de la misma forma en todos tus dispositivos. Con Apple y Google puedes acabar con dos cuentas distintas."
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión de la misma forma en todos tus dispositivos. Con Apple y Google puedes acabar con dos cuentas distintas."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión de la misma forma en todos tus dispositivos. Con Apple y Google puedes acabar con dos cuentas distintas."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mag-sign in sa parehong paraan sa lahat ng iyong device. Maaaring magbigay ang Apple at Google ng dalawang magkahiwalay na account."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connectez-vous de la même façon sur tous vos appareils. Apple et Google peuvent donner deux comptes distincts."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अपने सभी डिवाइस पर एक ही तरीके से साइन इन करें। Apple और Google से दो अलग खाते बन सकते हैं।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accedi nello stesso modo su tutti i tuoi dispositivi. Con Apple e Google potresti avere due account separati."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faça login da mesma forma em todos os seus dispositivos. Apple e Google podem criar duas contas separadas."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logga in på samma sätt på alla dina enheter. Apple och Google kan ge dig två skilda konton."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اپنے تمام آلات پر ایک ہی طریقے سے سائن اِن کریں۔ Apple اور Google سے دو الگ اکاؤنٹ بن سکتے ہیں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在所有设备上使用相同的登录方式。通过 Apple 和 Google 登录可能会得到两个不同的账号。"
+          }
+        }
+      }
+    },
+    "ios_sign_in_other": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There is already an account with this address. Sign in the way you did before."
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daar is reeds ’n rekening met hierdie adres. Meld aan soos jy voorheen gedoen het."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es gibt schon ein Konto mit dieser Adresse. Melde dich so an wie zuvor."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ya existe una cuenta con esta dirección. Inicia sesión como lo hiciste antes."
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ya existe una cuenta con esta dirección. Inicia sesión como lo hiciste antes."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ya existe una cuenta con esta dirección. Inicia sesión como lo hiciste antes."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "May account na sa address na ito. Mag-sign in gaya ng ginawa mo dati."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un compte existe déjà avec cette adresse. Connectez-vous comme auparavant."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इस पते से पहले से एक खाता है। पहले की तरह साइन इन करें।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esiste già un account con questo indirizzo. Accedi come hai fatto in precedenza."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Já existe uma conta com este endereço. Faça login como antes."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Det finns redan ett konto med den här adressen. Logga in på samma sätt som tidigare."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اس پتے کے ساتھ پہلے سے ایک اکاؤنٹ موجود ہے۔ پہلے کی طرح سائن اِن کریں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此地址已有账号。请使用之前的方式登录。"
+          }
+        }
+      }
+    },
+    "ios_sign_in_unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signing in is not set up in this version. Your progress is kept on this device."
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aanmelding is nie in hierdie weergawe opgestel nie. Jou vordering word op hierdie toestel bewaar."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Anmeldung ist in dieser Version nicht eingerichtet. Dein Fortschritt bleibt auf diesem Gerät gespeichert."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El inicio de sesión no está configurado en esta versión. Tu progreso se guarda en este dispositivo."
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El inicio de sesión no está configurado en esta versión. Tu progreso se guarda en este dispositivo."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El inicio de sesión no está configurado en esta versión. Tu progreso se guarda en este dispositivo."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hindi naka-set up ang pag-sign in sa bersyong ito. Nakatago sa device na ito ang iyong progreso."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La connexion n’est pas configurée dans cette version. Votre progression est conservée sur cet appareil."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इस संस्करण में साइन इन सेट अप नहीं है। आपकी प्रगति इस डिवाइस पर रखी जाती है।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’accesso non è configurato in questa versione. I tuoi progressi restano su questo dispositivo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O login não está configurado nesta versão. Seu progresso fica guardado neste dispositivo."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inloggning är inte konfigurerad i den här versionen. Dina framsteg sparas på den här enheten."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اس ورژن میں سائن اِن ترتیب نہیں دیا گیا۔ آپ کی پیش رفت اسی آلے پر محفوظ رہتی ہے۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此版本未设置登录功能。您的进度保存在此设备上。"
+          }
+        }
+      }
+    },
+    "ios_sync_now": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync Now"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinkroniseer nou"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jetzt synchronisieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar ahora"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar ahora"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar ahora"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mag-sync ngayon"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchroniser maintenant"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अभी सिंक करें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizza ora"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar agora"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synka nu"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابھی ہم آہنگ کریں"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即同步"
           }
         }
       }
@@ -39226,6 +40027,95 @@
                 }
               }
             }
+          }
+        }
+      }
+    },
+    "login_for_sync_and_more": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Login to sync data"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meld aan om data te sinkroniseer"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmelden, um Daten zu synchronisieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Login to sync data"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión para sincronizar datos"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión para sincronizar datos"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mag-login upang i-sync ang data"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se connecter pour synchroniser les données"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डेटा सिंक करने के लिए लॉगिन करें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accedi per sincronizzare i dati"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faça login para sincronizar dados"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logga in för att synkronisera data"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Login to sync data"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录以同步数据"
           }
         }
       }
@@ -53490,1337 +54380,269 @@
         }
       }
     },
-    "show_atomic_radius_calculated": {
+    "sign_in_failed": {
       "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show Atomic Radius (Calculated)"
+            "value": "Sign in failed"
           }
         },
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wys Atoomradius (Berekend)"
+            "value": "Aanmelding het misluk"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atomradius anzeigen (Berechnet)"
+            "value": "Anmeldung fehlgeschlagen"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show Atomic Radius (Calculated)"
+            "value": "Sign in failed"
           }
         },
         "es-AR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar radio atómico (calculado)"
+            "value": "Error al iniciar sesión"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar radio atómico (calculado)"
+            "value": "Error al iniciar sesión"
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ipakita ang Atomic Radius (Kalkulado)"
+            "value": "Nabigo ang pag-sign in"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher le rayon atomique (Calculé)"
+            "value": "Échec de la connexion"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "आणविक त्रिज्या (गणना की गई) दिखाएँ"
+            "value": "साइन इन विफल"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostra raggio atomico (calcolato)"
+            "value": "Accesso fallito"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar raio atômico (Calculado)"
+            "value": "Falha ao entrar"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visa atomradie (beräknad)"
+            "value": "Inloggning misslyckades"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show Atomic Radius (Calculated)"
+            "value": "Sign in failed"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示原子半径（计算值）"
+            "value": "登录失败"
           }
         }
       }
     },
-    "show_atomic_radius_empirical": {
+    "sign_out": {
       "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show Atomic Radius (Empirical)"
+            "value": "Sign out"
           }
         },
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wys Atoomradius (Empiries)"
+            "value": "Teken uit"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atomradius anzeigen (Empirisch)"
+            "value": "Abmelden"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show Atomic Radius (Empirical)"
+            "value": "Sign out"
           }
         },
         "es-AR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar radio atómico (empírico)"
+            "value": "Cerrar sesión"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar radio atómico (empírico)"
+            "value": "Cerrar sesión"
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ipakita ang Atomic Radius (Empirical)"
+            "value": "Mag-sign out"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher le rayon atomique (Empirique)"
+            "value": "Se déconnecter"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "आणविक त्रिज्या (अनुभवजन्य) दिखाएँ"
+            "value": "साइन आउट करें"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostra raggio atomico (empirico)"
+            "value": "Disconnetti"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar raio atômico (Empírico)"
+            "value": "Sair"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visa atomradie (empirisk)"
+            "value": "Logga ut"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show Atomic Radius (Empirical)"
+            "value": "Sign out"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示原子半径（实验值）"
+            "value": "登出"
           }
         }
       }
     },
-    "show_boiling_point": {
+    "signing_in": {
       "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show Boiling Point"
+            "value": "Signing in…"
           }
         },
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wys Kookpunt"
+            "value": "Teken in…"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Siedepunkt anzeigen"
+            "value": "Anmelden…"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show Boiling Point"
+            "value": "Signing in…"
           }
         },
         "es-AR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar punto de ebullición"
+            "value": "Iniciando sesión…"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar punto de ebullición"
+            "value": "Iniciando sesión…"
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ipakita ang Punto ng Pag-kulo"
+            "value": "Pumapasok…"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher le point d'ébullition"
+            "value": "Connexion en cours…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "उबाल बिंदु दिखाएँ"
+            "value": "साइन इन हो रहा है…"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostra punto di ebollizione"
+            "value": "Accesso in corso…"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar ponto de ebulição"
+            "value": "Entrando…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visa kokpunkt"
+            "value": "Loggar in…"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show Boiling Point"
+            "value": "Signing in…"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示沸点"
-          }
-        }
-      }
-    },
-    "show_covalent_radius": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Covalent Radius"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys Kovalente radius"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kovalenten Radius anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Covalent Radius"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar radio covalente"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar radio covalente"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita ang Covalent Radius"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher le rayon covalent"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "कोवेलेंट त्रिज्या दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra raggio covalente"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar raio covalente"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa kovalent radie"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Covalent Radius"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示共价半径"
-          }
-        }
-      }
-    },
-    "show_density": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Density"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys Digtheid"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dichte anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Density"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar densidad"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar densidad"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita ang Densidad"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher la densité"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "घनत्व दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra densità"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar densidade"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa densitet"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Density"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示密度"
-          }
-        }
-      }
-    },
-    "show_electronegativity": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Electronegativity"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys Elektronegatiwiteit"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elektronegativität anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Electronegativity"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar electronegatividad"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar electronegatividad"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita ang Elektronegati-bidad"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher l'électronégativité"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "इलेक्ट्रोनगेटिविटी दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra elettronegatività"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar eletronegatividade"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa elektronegativitet"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Electronegativity"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示电负性"
-          }
-        }
-      }
-    },
-    "show_fusion_heat": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Fusion Heat"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys Fusiemassa"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Schmelzwärme anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Fusion Heat"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar calor de fusión"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar calor de fusión"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita ang Init ng Pagsasanib"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher la chaleur de fusion"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "संलयन ऊष्मा दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra calore di fusione"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar calor de fusão"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa smältvärme"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Fusion Heat"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示熔化热"
-          }
-        }
-      }
-    },
-    "show_if_radioactive": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show if Radioactive element"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys As Radioaktief"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Radioaktives Element anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show if Radioactive element"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar si es un elemento radiactivo"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar si es un elemento radiactivo"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita kung radyaktibo ang elemento"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher si élément radioactif"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "यदि रेडियोधर्मी तत्व है तो दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra se è un elemento radioattivo"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar se elemento radioativo"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa om grundämnet är radioaktivt"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show if Radioactive element"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示是否为放射性元素"
-          }
-        }
-      }
-    },
-    "show_melting_point": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Melting Point"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys Smeltpunt"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Schmelzpunkt anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Melting Point"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar punto de fusión"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar punto de fusión"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita ang Punto ng Pagkatunaw"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher le point de fusion"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "गलनांक दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra punto di fusione"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar ponto de fusão"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa smältpunkt"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Melting Point"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示熔点"
-          }
-        }
-      }
-    },
-    "show_molar_mass": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Molar Mass"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys Molêre Massa"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Molare Masse anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Molar Mass"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar masa molar"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar masa molar"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita ang Molar Mass"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher la masse molaire"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "मोलर भार दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra massa molare"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar massa molar"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa molmassa"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Molar Mass"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示摩尔质量"
-          }
-        }
-      }
-    },
-    "show_resistivity": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Resistivity"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys Weerstand"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Widerstand anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Resistivity"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar resistividad"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar resistividad"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita ang Resistibidad"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher la résistivité"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "प्रतिरोधकता दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra resistività"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar resistividade"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa resistivitet"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Resistivity"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示电阻率"
-          }
-        }
-      }
-    },
-    "show_specific_heat_capacity": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Specific Heat Capacity"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys Spesifieke Hittekapasiteit"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Spezifische Wärmekapazität anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Specific Heat Capacity"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar capacidad calorífica específica"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar capacidad calorífica específica"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita ang Tiyak na Kapasidad ng Init"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher la capacité thermique spécifique"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "विशिष्ट ऊष्मा धारिता दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra capacità termica specifica"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar capacidade de calor específico"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa specifik värmekapacitet"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Specific Heat Capacity"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示比热容"
-          }
-        }
-      }
-    },
-    "show_stp_phase": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show STP Phase"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys STP-fase"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "STP-Phase anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show STP Phase"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar fase STP"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar fase STP"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita ang STP Phase"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher la phase STP"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "STP अवस्था दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra fase STP"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar fase STP"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa STP-fas"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show STP Phase"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示STP相"
-          }
-        }
-      }
-    },
-    "show_van_der_waals_radius": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Van Der Waals Radius"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys Van der Waals-radius"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Van-der-Waals-Radius anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Van Der Waals Radius"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar radio de Van der Waals"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar radio de Van der Waals"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita ang Van Der Waals Radius"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher le rayon de Van Der Waals"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "वान डेर वाल्स त्रिज्या दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra raggio di Van der Waals"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar raio de Van Der Waals"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa Van Der Waals-radie"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Van Der Waals Radius"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示范德华半径"
-          }
-        }
-      }
-    },
-    "show_vaporization_heat": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Vaporization Heat"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wys Verdampingshitte"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verdampfungswärme anzeigen"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Vaporization Heat"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar calor de vaporización"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar calor de vaporización"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ipakita ang Init ng Pag-singaw"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afficher la chaleur de vaporisation"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "वाष्पीकरण ऊष्मा दिखाएँ"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra calore di vaporizzazione"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar calor de vaporização"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Visa förångningsvärme"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Show Vaporization Heat"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示汽化热"
+            "value": "正在登录…"
           }
         }
       }
@@ -56512,6 +56334,362 @@
           "stringUnit": {
             "state": "translated",
             "value": "超导点"
+          }
+        }
+      }
+    },
+    "sync_available_pro_only": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get PRO or PRO+ to enable cloud sync"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kry PRO of PRO+ om wolksinkronisasie te aktiveer"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Holen Sie sich PRO oder PRO+, um Cloud-Synchronisation zu aktivieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get PRO or PRO+ to enable cloud sync"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consigue PRO o PRO+ para activar sincronización en la nube"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consigue PRO o PRO+ para activar sincronización en la nube"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumuha ng PRO o PRO+ upang paganahin ang cloud sync"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenez PRO ou PRO+ pour activer la synchronisation cloud"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "क्लाउड सिंक सक्षम करने के लिए PRO या PRO+ प्राप्त करें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ottieni PRO o PRO+ per abilitare la sincronizzazione cloud"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenha PRO ou PRO+ para ativar a sincronização na nuvem"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skaffa PRO eller PRO+ för att aktivera molnsynkronisering"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get PRO or PRO+ to enable cloud sync"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "获取PRO或PRO+以启用云同步"
+          }
+        }
+      }
+    },
+    "sync_complete": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progress synced"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vordering gesinkroniseer"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortschritt synchronisiert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progreso sincronizado"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progreso sincronizado"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progreso sincronizado"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na-synchronize na ang progress"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progrès synchronisé"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "प्रगति सिंक हो गई"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progresso sincronizzato"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progresso sincronizado"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Framsteg synkroniserat"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پیش رفت ہم آہنگ ہو گئی"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "进度已同步"
+          }
+        }
+      }
+    },
+    "sync_failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync failed"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinkronisasie het misluk"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchronisation fehlgeschlagen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error de sincronización"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error de sincronización"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error de sincronización"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nabigo ang pag-sync"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de la synchronisation"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सिंक विफल"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizzazione fallita"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na sincronização"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synkronisering misslyckades"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ہم آہنگی ناکام"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步失败"
+          }
+        }
+      }
+    },
+    "syncing_progress": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Syncing progress…"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinkroniseer vordering…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortschritt wird synchronisiert…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizando progreso…"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizando progreso…"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizando progreso…"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nag-s-synchronize ng progress…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchronisation en cours…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "प्रगति सिंक हो रही है…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizzazione in corso…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizando progresso…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synkroniserar framsteg…"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پیش رفت ہم آہنگ ہو رہی ہے…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在同步进度…"
           }
         }
       }
@@ -59364,6 +59542,95 @@
         }
       }
     },
+    "ultimate_version": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO+ Ultimate"
+          }
+        }
+      }
+    },
     "uni": {
       "extractionState": "manual",
       "localizations": {
@@ -60606,6 +60873,95 @@
           "stringUnit": {
             "state": "translated",
             "value": "成就"
+          }
+        }
+      }
+    },
+    "user_signed_in_fmt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signed in as %1$@"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aangemeld as %1$@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Angemeldet als %1$@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signed in as %1$@"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesión iniciada como %1$@"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesión iniciada como %1$@"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naka-sign in bilang %1$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecté en tant que %1$@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ के रूप में साइन इन किया गया"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connesso come %1$@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado como %1$@"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inloggad som %1$@"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signed in as %1$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已登录为%1$@"
           }
         }
       }

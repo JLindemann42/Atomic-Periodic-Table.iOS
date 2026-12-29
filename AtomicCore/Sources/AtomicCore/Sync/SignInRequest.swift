@@ -20,6 +20,9 @@ public struct GoogleSignInRequest: Sendable {
         self.state = state
     }
 
+    /// How the sign-in window knows that Google is finished.
+    public var callbackScheme: String { config.callbackScheme }
+
     var redirect: String { "\(config.callbackScheme):/oauth2redirect" }
 
     public var url: URL? {

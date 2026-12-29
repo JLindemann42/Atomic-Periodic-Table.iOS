@@ -100,7 +100,7 @@ public struct SavedResult: Codable, Equatable, Identifiable, Sendable {
     static let removalsKept: Int64 = 180 * 24 * 60 * 60 * 1000
 
     /// The newer of each, saved or removed, with the newest first.
-    static func merge(local: [SavedResult], cloud: [SavedResult], now: Date) -> [SavedResult] {
+    public static func merge(local: [SavedResult], cloud: [SavedResult], now: Date = .now) -> [SavedResult] {
         var byKey: [String: SavedResult] = [:]
         // One without a key is something this version cannot read, which is no reason to lose it.
         let unread = cloud.filter(\.key.isEmpty)

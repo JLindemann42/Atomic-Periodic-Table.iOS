@@ -54,7 +54,12 @@ final class ChatStore {
     @ObservationIgnored private let entitlements: Entitlements
     @ObservationIgnored private let player: Player
     @ObservationIgnored private let assistant: Assistant
+    /// Tells the account, which would otherwise bring a deleted conversation back.
+    @ObservationIgnored var onDelete: (String) -> Void = { _ in }
+    /// A conversation has gone on.
+    @ObservationIgnored var onKeep: () -> Void = {}
     @ObservationIgnored private var hasOpened = false
+    @ObservationIgnored private var hasResumed = false
     @ObservationIgnored private var hasReadHistory = false
     @ObservationIgnored private var answered = Date.distantPast
 
@@ -177,11 +182,18 @@ final class ChatStore {
 
     /// The last conversation goes on when the app is opened again.
     private func readHistory() async {
-        guard !hasReadHistory else { return }
+        await loadHistory()
+        guard !hasResumed else { return }
+        hasResumed = true
+        if keepsHistory, messages.isEmpty, let latest = history.first { await resume(latest) }
+    }
+
+    private func loadHistory() async {
+        guard !hasReadHistory, keepsHistory else { return }
         hasReadHistory = true
-        guard keepsHistory else { return }
-        history = await Task.detached(priority: .userInitiated) { ChatFiles.read() }.value
-        if messages.isEmpty, let latest = history.first { await resume(latest) }
+        let kept = await Task.detached(priority: .userInitiated) { ChatFiles.read() }.value
+        // One can have been added while they were read.
+        history += kept.filter { old in !history.contains { $0.id == old.id } }
     }
 
     func resume(_ earlier: ChatSession) async {
@@ -191,11 +203,24 @@ final class ChatStore {
         if messages.last?.isAsking == true { session.messages[messages.count - 1].pick = "" }
         try? await assistant.reset(language: earlier.language)
         suggestions = (try? await assistant.suggestions()) ?? []
+        await drawCards()
+    }
+
+    /// A conversation from another device says what its charts are of, and they are drawn here.
+    private func drawCards() async {
+        let id = session.id
+        for message in session.messages {
+            guard message.card == nil, let code = message.cardCode,
+                  let card = try? await assistant.draw(code, language: session.language) else { continue }
+            guard session.id == id, let index = session.messages.firstIndex(where: { $0.id == message.id }) else { return }
+            session.messages[index].card = card
+        }
     }
 
     func delete(_ earlier: ChatSession) async {
         history.removeAll { $0.id == earlier.id }
         ChatFiles.delete(earlier.id)
+        onDelete(earlier.id)
         if session.id == earlier.id { await startNew() }
     }
 
@@ -205,6 +230,39 @@ final class ChatStore {
         history.removeAll { $0.id == session.id }
         history.insert(session, at: 0)
         ChatFiles.write(session)
+        onKeep()
+    }
+
+    // MARK: The account
+
+    /// The conversations as an account keeps them.
+    func records() async -> [ChatRecord] {
+        await loadHistory()
+        return history.compactMap(ChatRecord.init)
+    }
+
+    /// The study coach's cards.
+    var study: [String: StudyCard] { (Saved.read(Self.memoryKey) ?? AssistantMemory()).study }
+
+    /// Takes over what a sync has brought from other devices.
+    func take(_ merged: AccountData) async {
+        var memory: AssistantMemory = Saved.read(Self.memoryKey) ?? AssistantMemory()
+        let before = memory
+        memory.take(merged)
+        if memory != before {
+            Saved.write(memory, Self.memoryKey)
+            try? await assistant.setStudy(memory.study)
+        }
+        for news in ChatRecord.news(in: merged.chats, for: history) {
+            // The one on the screen goes on there, unless an answer is on its way into it.
+            let isShown = session.id == news.id
+            if isShown && isAnswering { continue }
+            history.removeAll { $0.id == news.id }
+            history.append(news)
+            ChatFiles.write(news)
+            if isShown { await resume(news) }
+        }
+        history.sort { $0.date > $1.date }
     }
 }
 

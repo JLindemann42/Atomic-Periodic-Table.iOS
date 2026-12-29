@@ -7,19 +7,24 @@ struct UnitConverterView: View {
     @State private var to = UnitCatalog.categories[0].units[1]
     @State private var typed = "1"
 
-    private var result: String? {
-        Number.parse(typed).map { Number.format(UnitCatalog.convert($0, from: from, to: to, in: category)) }
-    }
+    private var converted: Double? { Number.parse(typed).map { UnitCatalog.convert($0, from: from, to: to, in: category) } }
+
+    private var result: String? { converted.map(Number.format) }
 
     private var formula: String {
         if category == UnitCatalog.temperature { return UnitCatalog.temperatureFormula(from: from, to: to) }
         return "1 \(from.name) = \(Number.format(UnitCatalog.convert(1, from: from, to: to, in: category))) \(to.name)"
     }
 
-    private var current: SavedItem? {
-        result.map {
-            SavedItem(title: "\(typed) \(from.name) = \($0) \(to.name)", fields: [category.name, from.name, to.name, typed])
-        }
+    private var current: SavedResult? {
+        guard let input = Number.parse(typed), let converted else { return nil }
+        let conversion = UnitConversion(category: category.name, from: from.name, to: to.name, input: input)
+        return SavedResult(key: conversion.key, value: PlainNumber.rounded(converted))
+    }
+
+    private func title(of result: SavedResult) -> String {
+        guard let saved = UnitConversion(key: result.key), let converted = Double(result.value) else { return result.value }
+        return "\(Number.format(saved.input)) \(saved.from) = \(Number.format(converted)) \(saved.to)"
     }
 
     var body: some View {
@@ -48,19 +53,19 @@ struct UnitConverterView: View {
                     SaveButton(tool: .units, current: current)
                 }
             }
-            SavedSection(tool: .units, restore: restore)
+            SavedSection(tool: .units, title: title, restore: restore)
         }
     }
 
-    private func restore(_ item: SavedItem) {
-        guard item.fields.count == 4,
-              let category = UnitCatalog.categories.first(where: { $0.name == item.fields[0] }),
-              let from = category.units.first(where: { $0.name == item.fields[1] }),
-              let to = category.units.first(where: { $0.name == item.fields[2] }) else { return }
+    private func restore(_ result: SavedResult) {
+        guard let saved = UnitConversion(key: result.key),
+              let category = UnitCatalog.categories.first(where: { $0.name == saved.category }),
+              let from = category.units.first(where: { $0.name == saved.from }),
+              let to = category.units.first(where: { $0.name == saved.to }) else { return }
         self.category = category
         self.from = from
         self.to = to
-        typed = item.fields[3]
+        typed = PlainNumber.text(saved.input)
     }
 
     private func picker(_ title: String, _ unit: Binding<UnitCatalog.Unit>) -> some View {

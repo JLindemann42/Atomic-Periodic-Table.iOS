@@ -404,10 +404,12 @@ private struct ElementPage: View {
     }
 }
 
-/// The user's own note about an element. Kept on this device.
+/// The user's own note about an element. It goes with the account.
 private struct NoteField: View {
     let title: String
     @AppStorage private var note: String
+    @Environment(AccountStore.self) private var account
+    @FocusState private var isWriting: Bool
 
     init(element: Element, isNamed: Bool) {
         title = isNamed ? "\(label("take_notes_for_element")) – \(element.name)" : label("take_notes_for_element")
@@ -417,7 +419,11 @@ private struct NoteField: View {
     var body: some View {
         Label {
             // A Mac shows a title beside the field, and a prompt in it.
-            TextField(title, text: $note, prompt: Text(title), axis: .vertical).labelsHidden()
+            TextField(title, text: $note, prompt: Text(title), axis: .vertical)
+                .labelsHidden()
+                .focused($isWriting)
+                // Not when it is a sync that changes it.
+                .onChange(of: note) { if isWriting { account.changed() } }
         } icon: {
             Icon("ic_edit").foregroundStyle(Color.accentColor)
         }

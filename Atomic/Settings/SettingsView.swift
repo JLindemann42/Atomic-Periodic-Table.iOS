@@ -75,8 +75,7 @@ struct SettingsView: View {
             }
             #if DEBUG
             Section("Debug") {
-                @Bindable var entitlements = entitlements
-                Picker("Tier", selection: $entitlements.tier) {
+                Picker("Tier", selection: Binding { entitlements.tier } set: { entitlements.pretended = $0 }) {
                     ForEach(Tier.allCases, id: \.self) { Text($0.rawValue).tag($0) }
                 }
             }
