@@ -104,7 +104,7 @@ final class MainScreenTests: ScreenTestCase {
         XCTAssertTrue(button(startingWith: "Iron").waitForExistence(timeout: 10))
         keepScreenshot("search")
         button(startingWith: "Iron").tap()
-        expect("Atomic Mass")
+        expect("Atomic Weight")
         for page in 1...9 {
             keepScreenshot("element-\(page)")
             app.swipeUp()
@@ -128,7 +128,7 @@ final class MainScreenTests: ScreenTestCase {
     func testPanelsOfTheElementPage() {
         launch()
         tap(app.buttons["Hydrogen"])
-        expect("Atomic Mass")
+        expect("Atomic Weight")
         // The picture is from the web.
         Thread.sleep(forTimeInterval: 2)
         keepScreenshot("element-free")
