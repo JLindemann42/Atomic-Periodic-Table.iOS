@@ -11,6 +11,15 @@ public struct DailyElement: Codable, Equatable, Sendable {
     /// Where it stands out among the elements, if it does.
     public let fact: String?
 
+    public init(key: String, symbol: String, name: String, group: String, description: String, fact: String?) {
+        self.key = key
+        self.symbol = symbol
+        self.name = name
+        self.group = group
+        self.description = description
+        self.fact = fact
+    }
+
     /// The fact and then the description, as on Android.
     public var text: String { [fact, description].compactMap { $0 }.joined(separator: "\n") }
 }

@@ -26,8 +26,23 @@ final class AssistantTests: XCTestCase {
             let reply = try await assistant.ask(answer.question, plan: everything)
             XCTAssertEqual(reply.text, answer.text, answer.question)
             XCTAssertEqual(reply.language, answer.language, answer.question)
-            XCTAssertEqual(reply.cards, answer.cards, answer.question)
+            XCTAssertEqual(try comparable(reply.cards), try comparable(answer.cards), answer.question)
         }
+    }
+
+    /// The cards as JSON, with twelve digits of each number: the last ones of a logarithm differ between JavaScriptCore
+    /// and Node.
+    private func comparable(_ cards: [ChatCard]) throws -> NSArray {
+        func rounded(_ value: Any) -> Any {
+            switch value {
+            case let list as [Any]: list.map(rounded)
+            case let fields as [String: Any]: fields.mapValues(rounded)
+            case let number as NSNumber: String(format: "%.12g", number.doubleValue)
+            default: value
+            }
+        }
+        let json = try JSONSerialization.jsonObject(with: JSONEncoder().encode(cards))
+        return try XCTUnwrap(rounded(json) as? NSArray)
     }
 
     /// Several things asked for in one message, which every platform answers alike (`corpus/several.tsv`).

@@ -3144,12 +3144,6 @@
   ]
  },
  {
-  "question": "thanks! what about silver?",
-  "language": "en",
-  "text": "### Basic Facts\n\n• **Atomic Number**: 47\n• **Element Symbols**: Ag\n• **Atomic Mass**: 107.8682 (u)\n• **Phase (STP)**: Solid\n\nSilver is a chemical element with the symbol Ag (from the Latin argentum, derived from the Proto-Indo-European h₂erǵ: \"shiny\" or \"white\") and atomic number 47. A soft, white, lustrous transition metal, it exhibits the highest electrical conductivity, thermal conductivity, and reflectivity of any metal.\n\n### Where is Silver found?\n• **In earth's crust**: 0.07\n• The metal is found in the Earth's crust in the pure, free elemental form (\"native silver\"), as an alloy with gold and other metals, and in minerals such as argentite and chlorargyrite.\n\n### Safety & Hazards\n• **Health rating**: 1/4 — Slightly hazardous\n• **Flammability rating**: 0/4 — Will not burn\n• **Instability rating**: 0/4 — Stable\n\n### Advanced Atomic Data\n• **Electron Configuration**: 4d^10 5s^1\n• **Electron Affinity**: 125.6 kJ/mol\n\n💡 Pro tip: You can also ask me about its origin, biological role, or reactivity!",
-  "cards": []
- },
- {
   "question": "dilute 50 mL of 2 mol/L HCl to 0.5 mol/L",
   "language": "en",
   "text": "Diluting **2 mol/L** from **50 mL** gives **0.5 mol/L** at **200 mL**.\nAdd **150 mL** of solvent.\n\n### Working\nC₁V₁ = C₂V₂ → 2 × 50 = 0.5 × 200\n\n### Sources\n• Atomic Mass — element data (Hydrogen)\n• Atomic Mass — element data (Chlorine)",

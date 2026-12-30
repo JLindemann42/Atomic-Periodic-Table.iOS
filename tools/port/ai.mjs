@@ -138,8 +138,10 @@ const kinds = {};
 const expected = [];
 for (const question of new Set(questions)) {
   const first = answer(question, () => 0.1);
-  // What is said at random cannot be compared.
-  if (JSON.stringify(first) !== JSON.stringify(answer(question, () => 0.9))) continue;
+  // What is said at random cannot be compared. Two draws can agree by chance, so there are more.
+  const isRandom = [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+    .some((draw) => JSON.stringify(answer(question, () => draw)) !== JSON.stringify(first));
+  if (isRandom) continue;
   // Two of each kind of card are enough, because they are long.
   const [card] = first.cards;
   if (card && (kinds[card.kind] = (kinds[card.kind] ?? 0) + 1) > 2) continue;
