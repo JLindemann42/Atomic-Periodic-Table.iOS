@@ -8798,6 +8798,8 @@ const digits = (s) => s.replace(/[₀-₉]/g, (d) => SUB.indexOf(d)).replace(/[�
 const STOP = new Set('a an the of is are was were be do does did to in on at for and or it its this that these those what which who whom when where can could would should will shall may might must i me my you your we our they their there here so than then as by with from into about tell explain please one mean means meaning meant definition define'.split(' '));
 const ELEMENTS = new Set('hydrogen helium lithium beryllium boron carbon nitrogen oxygen fluorine neon sodium magnesium aluminium aluminum silicon phosphorus sulfur sulphur chlorine argon potassium calcium scandium titanium vanadium chromium manganese iron cobalt nickel copper zinc gallium germanium arsenic selenium bromine krypton rubidium strontium yttrium zirconium niobium molybdenum technetium ruthenium rhodium palladium silver cadmium indium tin antimony tellurium iodine xenon caesium cesium barium lanthanum cerium praseodymium neodymium promethium samarium europium gadolinium terbium dysprosium holmium erbium thulium ytterbium lutetium hafnium tantalum tungsten rhenium osmium iridium platinum gold mercury thallium lead bismuth polonium astatine radon francium radium actinium thorium protactinium uranium neptunium plutonium americium curium berkelium californium einsteinium fermium mendelevium nobelium lawrencium rutherfordium dubnium seaborgium bohrium hassium meitnerium darmstadtium roentgenium copernicium nihonium flerovium moscovium livermorium tennessine oganesson'.split(' '));
 const THRESHOLD = 0.72;
+// "What is its density?" asks about what the chat is on, and is not "What is density?".
+const refersBack = (s) => /\b(?:it|its|they|them|their)\b/i.test(s);
 
 /** The meaningful words, plurals as singulars and -ing as the word, on both sides alike: "gases"/"gas". */
 function tokens(s) {
@@ -8811,16 +8813,18 @@ const same = (a, b) => a.size === b.size && [...a].every((x) => b.has(x));
 class GuideAnswers {
   /** entries: [{ q, a, kind: 'ask'|'quiz', id, title }], as the build writes them. */
   constructor(entries) {
-    this.index = (entries || []).map((e) => ({ entry: e, ...indexOf(tokens(e.q)) }));
+    this.index = (entries || []).map((e) => ({ entry: e, refers: refersBack(e.q), ...indexOf(tokens(e.q)) }));
   }
   /** The guide question `message` asks, if any: Dice overlap of the meaningful words, same elements and numbers. */
   match(message) {
     const words = tokens(message);
     if (!words.length) return null;
     const m = indexOf(words);
+    const refers = refersBack(message);
     let best = null, bestScore = 0;
     for (const e of this.index) {
       if (!same(m.elements, e.elements) || !same(m.numbers, e.numbers)) continue;
+      if (refers && !e.refers) continue;
       // "What is an acid and a base" is not "Is ammonia an acid or a base?".
       if (m.words.size < 3 && !m.elements.size && e.words.size > m.words.size) continue;
       let both = 0;
@@ -10561,7 +10565,7 @@ const studyDiffers = (merged, cloud) => {
   return Object.keys(merged).length !== Object.keys(c).length || Object.entries(merged).some(([k, v]) => !c[k] || c[k].last !== v.last || c[k].reps !== v.reps);
 };
 
-return { SKILLS, REVIEW_SIZE, AGAIN, intervalDays, review, loadStudy, saveStudy, cardKey, parseKey, record, due, mergeStudy, studyDiffers };
+return { AGAIN, GOOD, SKILLS, REVIEW_SIZE, intervalDays, review, loadStudy, saveStudy, cardKey, parseKey, record, due, mergeStudy, studyDiffers };
 })();
 
 // The assistant as the app calls it: one conversation over the engine's modules, with JSON going in and out. This

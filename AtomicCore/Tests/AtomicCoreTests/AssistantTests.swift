@@ -102,6 +102,21 @@ final class AssistantTests: XCTestCase {
         XCTAssertEqual(reply.quiz?.done, total)
     }
 
+    /// The study coach asks again what was answered, so a right answer has to leave it a card that can be read.
+    func testRightAnswerComesBackLater() async throws {
+        let assistant = assistant()
+        var reply = try await assistant.ask("quiz me on noble gases", plan: everything)
+        while let answer = reply.quiz?.answer, reply.quiz?.question != nil {
+            reply = try await assistant.ask(answer, plan: everything)
+            XCTAssertEqual(reply.quiz?.isRight, true)
+        }
+        XCTAssertFalse(reply.memory.study.isEmpty)
+        for (key, card) in reply.memory.study {
+            XCTAssertGreaterThan(card.due, card.last, key)
+            XCTAssertEqual(card.lapses, 0, key)
+        }
+    }
+
     func testBareQuizIsACardToo() async throws {
         let quiz = try await assistant().ask("quiz me", plan: everything).quiz
         XCTAssertNotNil(quiz?.question)
