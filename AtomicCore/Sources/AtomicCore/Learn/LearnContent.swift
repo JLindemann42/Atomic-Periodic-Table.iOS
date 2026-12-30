@@ -117,6 +117,17 @@ public struct LearnContent: Sendable {
         Array(unreadFirst(guidesByLevel(subject).flatMap(\.guides), reading).prefix(count))
     }
 
+    /// What to read next: the guide left unfinished and what comes after it in its subject, or once every guide is read the
+    /// articles.
+    public func upNext(_ reading: LearnProgress, count: Int) -> [LearnEntry] {
+        let started = reading.inProgress(in: self)
+        guard let subject = started?.subject ?? currentSubject(reading) else {
+            return Array(unreadFirst(articles, reading).prefix(count))
+        }
+        let unread = shelf(subject, count: guides.count, reading).filter { !reading.isFinished($0.id) && $0.id != started?.id }
+        return Array(([started].compactMap { $0 } + unread).prefix(count))
+    }
+
     /// The easiest level of a subject with something left to read, or the first once all is read.
     public func currentLevel(_ subject: LearnSubject, _ reading: LearnProgress) -> GuideLevel? {
         let levels = guidesByLevel(subject)

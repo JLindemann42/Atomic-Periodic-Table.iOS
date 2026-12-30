@@ -14,9 +14,13 @@ public struct ElementTable: Sendable {
         let decoder = JSONDecoder()
         let englishFile = try decoder.decode(File.self, from: english)
         let localizedFile = try localized.map { try decoder.decode(File.self, from: $0) } ?? [:]
-        elements = englishFile
-            .compactMap { key, fields in Element(key: key, fields: localizedFile[key] ?? fields, english: fields) }
-            .sorted { $0.number < $1.number }
+        self.init(englishFile.compactMap { key, fields in
+            Element(key: key, fields: localizedFile[key] ?? fields, english: fields)
+        })
+    }
+
+    init(_ unordered: [Element]) {
+        elements = unordered.sorted { $0.number < $1.number }
         indexByKey = Dictionary(elements.enumerated().map { ($1.key, $0) }, uniquingKeysWith: { first, _ in first })
         indexBySymbol = Dictionary(elements.enumerated().map { ($1.symbol, $0) }, uniquingKeysWith: { first, _ in first })
     }

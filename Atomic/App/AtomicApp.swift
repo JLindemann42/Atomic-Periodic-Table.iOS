@@ -1,3 +1,4 @@
+import AtomicCore
 import SwiftUI
 
 @main @MainActor
@@ -29,7 +30,7 @@ struct AtomicApp: App {
     var body: some Scene {
         #if os(macOS)
         Window("Atomic", id: "main") {
-            shared(MacRootView()).frame(minWidth: 960, minHeight: 600)
+            main(MacRootView()).frame(minWidth: 960, minHeight: 600)
         }
         .defaultSize(width: 1360, height: 880)
         .commands { MacCommands(model: model) }
@@ -37,8 +38,22 @@ struct AtomicApp: App {
             shared(TabStack { SettingsView() }).frame(width: 640, height: 660)
         }
         #else
-        WindowGroup { shared(RootView()) }
+        WindowGroup { main(RootView()) }
         #endif
+    }
+
+    /// The window that widgets open things in, which the Mac's settings are not.
+    private func main(_ root: some View) -> some View {
+        shared(root).onOpenURL { url in
+            if let link = WidgetLink(url) { model.open(link, chat: chat) }
+        }
+    }
+
+    private var widgets: WidgetSharing { WidgetSharing(player: player, entitlements: entitlements, learn: learn) }
+
+    private func leave() {
+        account.leave()
+        widgets.share()
     }
 
     private func shared(_ root: some View) -> some View {
@@ -54,11 +69,15 @@ struct AtomicApp: App {
             .task { await account.run() }
             .onChange(of: phase) {
                 #if os(macOS)
-                if phase != .active { account.leave() }
+                if phase != .active { leave() }
                 #else
-                if phase == .background { account.leave() }
+                if phase == .background { leave() }
                 #endif
-                if phase == .active { Task { await account.sync() } }
+                if phase == .active {
+                    // Before the sync, which then has them too.
+                    widgets.takeAnswers()
+                    Task { await account.sync() }
+                }
             }
     }
 }

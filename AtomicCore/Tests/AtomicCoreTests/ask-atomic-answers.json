@@ -1,215 +1,30 @@
 [
  {
-  "question": "quiz me",
-  "language": "en",
-  "text": "A quiz of **5 questions** from the whole table. Tap an answer, or say stop to end it.\n\n**Question 1 of 5.** Which of these has the lowest density?",
-  "cards": []
- },
- {
-  "question": "show me the electron shell of gold and silver",
-  "language": "en",
-  "text": "Comparing Gold, Silver:\n\n### Electron Shell\n• **Gold** — K2 L8 M18 N32 O18 P1 Q0 R0\n• **Silver** — K2 L8 M18 N18 O1 P0 Q0 R0\n\n### Sources\n• Electron Shell — element data (Gold)\n• Electron Shell — element data (Silver)",
-  "cards": [
-   {
-    "kind": "ElectronShell",
-    "title": "Gold",
-    "at": 124,
-    "chart": {
-     "symbol": "Au",
-     "shells": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      1
-     ]
-    }
-   },
-   {
-    "kind": "ElectronShell",
-    "title": "Silver",
-    "at": 124,
-    "chart": {
-     "symbol": "Ag",
-     "shells": [
-      2,
-      8,
-      18,
-      18,
-      1
-     ]
-    }
-   }
-  ]
- },
- {
-  "question": "show the crystal structure of iron and the emission spectrum of neon",
-  "language": "en",
-  "text": "Iron's Crystal Structure is Body-centered cubic (bcc).\n\nHere is the emission spectrum of Neon: the light its atoms give off when excited electrons drop back down. The app stores it as an image, so I can show the pattern but cannot name individual lines.\n\n### Sources\n• Crystal Structure — element data (Iron)\n• Emission Spectrum — Neon table",
-  "cards": [
-   {
-    "kind": "CrystalStructure",
-    "title": "Iron",
-    "at": 54,
-    "chart": {
-     "system": "Body-centered cubic (bcc)",
-     "points": [
-      [
-       -0.2328432961252288,
-       -0.3442983317839381
-      ],
-      [
-       1.394913617199839,
-       -0.8181446523924013
-      ],
-      [
-       1.394913617199839,
-       1.0080332282322153
-      ],
-      [
-       -0.2328432961252288,
-       1.4818795488406784
-      ],
-      [
-       -1.394913617199839,
-       -1.0080332282322153
-      ],
-      [
-       0.2328432961252288,
-       -1.4818795488406784
-      ],
-      [
-       0.2328432961252288,
-       0.3442983317839381
-      ],
-      [
-       -1.394913617199839,
-       0.8181446523924013
-      ],
-      [
-       0,
-       0
-      ]
-     ],
-     "edges": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       3,
-       0
-      ],
-      [
-       4,
-       5
-      ],
-      [
-       5,
-       6
-      ],
-      [
-       6,
-       7
-      ],
-      [
-       7,
-       4
-      ],
-      [
-       0,
-       4
-      ],
-      [
-       1,
-       5
-      ],
-      [
-       2,
-       6
-      ],
-      [
-       3,
-       7
-      ],
-      [
-       8,
-       0
-      ],
-      [
-       8,
-       1
-      ],
-      [
-       8,
-       2
-      ],
-      [
-       8,
-       3
-      ],
-      [
-       8,
-       4
-      ],
-      [
-       8,
-       5
-      ],
-      [
-       8,
-       6
-      ],
-      [
-       8,
-       7
-      ]
-     ]
-    }
-   },
-   {
-    "kind": "EmissionSpectrum",
-    "title": "Neon",
-    "at": 253,
-    "chart": {
-     "symbol": "Ne"
-    }
-   }
-  ]
- },
- {
   "question": "Tell me about gold",
   "language": "en",
   "text": "### Basic Facts\n\n• **Atomic Number**: 79\n• **Element Symbols**: Au\n• **Atomic Mass**: 196.967 (u)\n• **Phase (STP)**: Solid\n\nGold is a chemical element with the symbol Au (from Latin: aurum) and atomic number 79, making it one of the higher atomic number elements that occur naturally. In a pure form, it is a bright, slightly reddish yellow, dense, soft, malleable, and ductile metal.\n\n### Safety & Hazards\n• **Health rating**: 2/4 — Hazardous\n• **Flammability rating**: 0/4 — Will not burn\n• **Instability rating**: 0/4 — Stable\n\n### Advanced Atomic Data\n• **Electron Configuration**: 4f^14, 5d^10, 6s^1\n• **Electron Affinity**: 222.8 kJ/mol\n\n### Notable Isotopes\n• **Au-197** — stable\n\n💡 Pro tip: You can also ask me about its origin, biological role, or reactivity!",
   "cards": []
  },
  {
-  "question": "electron shells of carbon",
+  "question": "What is the emission spectrum of hydrogen?",
   "language": "en",
-  "text": "Carbon's Electron Shell is K2 L4 M0 N0 O0 P0 Q0 R0.\n\n### Sources\n• Electron Shell — element data (Carbon)",
+  "text": "Here is the emission spectrum of Hydrogen: the light its atoms give off when excited electrons drop back down. The app stores it as an image, so I can show the pattern but cannot name individual lines.\n\n### Sources\n• Emission Spectrum — Hydrogen table",
   "cards": [
    {
-    "kind": "ElectronShell",
-    "title": "Carbon",
+    "kind": "EmissionSpectrum",
+    "title": "Hydrogen",
     "at": null,
     "chart": {
-     "symbol": "C",
-     "shells": [
-      2,
-      4
-     ]
+     "symbol": "H"
     }
    }
   ]
+ },
+ {
+  "question": "2+3*4",
+  "language": "en",
+  "text": "**2+3×4 = 14**",
+  "cards": []
  },
  {
   "question": "What is the crystal structure of iron?",
@@ -347,28 +162,6 @@
   ]
  },
  {
-  "question": "is sodium flammable?",
-  "language": "en",
-  "text": "### Safety profile for Sodium (NFPA 704):\n• **Health:** 3/4 (Extreme danger)\n• **Flammability:** 3/4 (Ignites at normal temperatures)\n• **Instability:** 2/4\n\n### Sources\n• health rating — element data (Sodium)",
-  "cards": [
-   {
-    "kind": "NfpaDiamond",
-    "title": "Sodium",
-    "at": null,
-    "chart": {
-     "fire": "3",
-     "fireText": "Ignites at normal temperatures",
-     "health": "3",
-     "healthText": "Extreme danger",
-     "reactivity": "2",
-     "reactivityText": "Violent chemical change possible",
-     "special": "W",
-     "specialText": "Reacts with water"
-    }
-   }
-  ]
- },
- {
   "question": "What is the Poisson's ratio of iron?",
   "language": "en",
   "text": "Iron's Poisson's ratio is 0.29.\nThat ranks **33 of 62** elements by poisson's ratio.\n\n### Sources\n• Poisson's ratio — element data (Iron)",
@@ -483,273 +276,375 @@
   ]
  },
  {
-  "question": "How many isotopes does carbon have?",
+  "question": "Show the electron shells and crystal structure of iron and copper",
   "language": "en",
-  "text": "### Isotopes of Carbon\n15 known isotopes, 2 of them stable.\n• **C-12** — stable\n• **C-13** — stable\n• **C-14** — B-, half-life 5730 (Years)\n• **C-11** — B+, half-life 20.364 (min)\n• **C-10** — B+, half-life 19.3009 (s)\n• **C-15** — B-, half-life 2.449 (s)\n• **C-16** — B-, half-life 0.747 (s)\n• **C-17** — B-, half-life 193 (ms)\n…and 7 more.\n\n### Sources\n• Isotopes — element data (Carbon)",
+  "text": "Comparing Iron, Copper:\n\n### Electron Shell\n• **Iron** — K2 L8 M14 N2 O0 P0 Q0 R0\n• **Copper** — K2 L8 M18 N1 O0 P0 Q0 R0\n\n### Crystal Structure\n• **Iron** — Body-centered cubic (bcc)\n• **Copper** — Face-centered cubic (fcc)\n\n### Sources\n• Electron Shell — element data (Iron)\n• Electron Shell — element data (Copper)",
   "cards": [
    {
-    "kind": "IsotopeDecay",
-    "title": "Carbon",
-    "at": null,
-    "chart": {
-     "low": -21,
-     "high": 12,
-     "ticks": [
-      {
-       "at": -21,
-       "label": "0.000001 fs"
-      },
-      {
-       "at": -14,
-       "label": "10 fs"
-      },
-      {
-       "at": -7,
-       "label": "100 ns"
-      },
-      {
-       "at": 0,
-       "label": "1 s"
-      },
-      {
-       "at": 7,
-       "label": "116 d"
-      }
-     ],
-     "isotopes": [
-      {
-       "name": "C-8",
-       "mass": 8,
-       "halfLife": -20.455931955649724,
-       "decay": "NucleonEmission",
-       "label": "3.5×10^−21 (s)"
-      },
-      {
-       "name": "C-9",
-       "mass": 9,
-       "halfLife": -0.8979094744881633,
-       "decay": "BetaPlusEc",
-       "label": "126.5 (ms)"
-      },
-      {
-       "name": "C-10",
-       "mass": 10,
-       "halfLife": 1.2855775606098754,
-       "decay": "BetaPlusEc",
-       "label": "19.3009 (s)"
-      },
-      {
-       "name": "C-11",
-       "mass": 11,
-       "halfLife": 3.0870143387489444,
-       "decay": "BetaPlusEc",
-       "label": "20.364 (min)"
-      },
-      {
-       "name": "C-12",
-       "mass": 12,
-       "halfLife": null,
-       "decay": "Stable",
-       "label": "Stable"
-      },
-      {
-       "name": "C-13",
-       "mass": 13,
-       "halfLife": null,
-       "decay": "Stable",
-       "label": "Stable"
-      },
-      {
-       "name": "C-14",
-       "mass": 14,
-       "halfLife": 11.257258589052618,
-       "decay": "BetaMinus",
-       "label": "5730 (Years)"
-      },
-      {
-       "name": "C-15",
-       "mass": 15,
-       "halfLife": 0.3889887851247141,
-       "decay": "BetaMinus",
-       "label": "2.449 (s)"
-      },
-      {
-       "name": "C-16",
-       "mass": 16,
-       "halfLife": -0.12667939818460122,
-       "decay": "BetaMinus",
-       "label": "0.747 (s)"
-      },
-      {
-       "name": "C-17",
-       "mass": 17,
-       "halfLife": -0.7144426909922262,
-       "decay": "BetaMinus",
-       "label": "193 (ms)"
-      },
-      {
-       "name": "C-18",
-       "mass": 18,
-       "halfLife": -1.0362121726544447,
-       "decay": "BetaMinus",
-       "label": "92 (ms)"
-      },
-      {
-       "name": "C-19",
-       "mass": 19,
-       "halfLife": -1.3353580244438745,
-       "decay": "BetaMinus",
-       "label": "46.2 (ms)"
-      },
-      {
-       "name": "C-20",
-       "mass": 20,
-       "halfLife": -1.7958800173440752,
-       "decay": "BetaMinus",
-       "label": "16 (ms)"
-      },
-      {
-       "name": "C-21",
-       "mass": 21,
-       "halfLife": -1.5228787452803376,
-       "decay": "NucleonEmission",
-       "label": "<30 (ms)"
-      },
-      {
-       "name": "C-22",
-       "mass": 22,
-       "halfLife": -2.207608310501746,
-       "decay": "BetaMinus",
-       "label": "6.2 (ms)"
-      }
-     ]
-    }
-   }
-  ]
- },
- {
-  "question": "How abundant is iron?",
-  "language": "en",
-  "text": "### Iron\n• **crustal abundance** — 46,500 mg/kg (ppm)\n• **abundance in soil** — 38,000 mg/kg (ppm)\n• **abundance in urban soil** — 22,300 mg/kg (ppm)\n• **abundance in sea water** — 3.4 µg/l\n• **abundance in crustal rock** — 5.8 × 10^4 mg/kg (ppm)\n• **abundance in the Sun** — 9.0 × 10^5 atoms per 10⁶ atoms of silicon\n• **abundance in the solar system** — 9.0 × 10^5 atoms per 10⁶ atoms of silicon\n• **abundance in meteorites** — 190000 mg/kg\n• **abundance in the human body** — 0.0042 mg/kg\n\n### Sources\n• In earth's crust — element data (Iron)",
-  "cards": [
-   {
-    "kind": "Abundance",
+    "kind": "ElectronShell",
     "title": "Iron",
-    "at": null,
+    "at": 121,
     "chart": {
-     "groups": [
-      {
-       "unit": "mg/kg (ppm)",
-       "bars": [
-        {
-         "label": "crustal abundance",
-         "value": "46,500",
-         "share": 0.863892897261244
-        },
-        {
-         "label": "abundance in crustal rock",
-         "value": "5.8 × 10^4",
-         "share": 0.874044428764393
-        },
-        {
-         "label": "abundance in soil",
-         "value": "38,000",
-         "share": 0.8546198797576617
-        },
-        {
-         "label": "abundance in urban soil",
-         "value": "22,300",
-         "share": 0.8301357676421183
-        },
-        {
-         "label": "abundance in meteorites",
-         "value": "190000 mg/kg",
-         "share": 0.9285517683926477
-        },
-        {
-         "label": "abundance in the human body",
-         "value": "0.0042 mg/kg",
-         "share": 0.11880902031827757
-        }
-       ]
-      },
-      {
-       "unit": "µg/l",
-       "bars": [
-        {
-         "label": "abundance in sea water",
-         "value": "3.4",
-         "share": 0.42642008738586273
-        }
-       ]
-      },
-      {
-       "unit": "atoms per 10⁶ atoms of silicon",
-       "bars": [
-        {
-         "label": "abundance in the Sun",
-         "value": "9.0 × 10^5",
-         "share": 1
-        },
-        {
-         "label": "abundance in the solar system",
-         "value": "9.0 × 10^5",
-         "share": 1
-        }
-       ]
-      }
+     "symbol": "Fe",
+     "shells": [
+      2,
+      8,
+      14,
+      2
      ]
     }
-   }
-  ]
- },
- {
-  "question": "how does melting point change down group 1",
-  "language": "en",
-  "text": "**Melting Point** across 7 elements, in atomic-number order:\nH 13.99 (K) · Li 453.65 (K) · Na 370.944 (K) · K 336.7 (K) · Rb 312.45 (K) · Cs 301.7 (K) · Fr 281.0 (K)\n\nIt falls overall, from Hydrogen (13.99 (K)) to Francium (281.0 (K)).\nHighest: Lithium (453.65 (K)). Lowest: Hydrogen (13.99 (K)).\n\n### Sources\n• Melting Point — element data (Hydrogen)\n• Melting Point — element data (Francium)",
-  "cards": [
+   },
    {
-    "kind": "TrendLine",
-    "title": "Melting Point trend",
-    "at": null,
+    "kind": "ElectronShell",
+    "title": "Copper",
+    "at": 121,
     "chart": {
-     "isLogarithmic": true,
+     "symbol": "Cu",
+     "shells": [
+      2,
+      8,
+      18,
+      1
+     ]
+    }
+   },
+   {
+    "kind": "CrystalStructure",
+    "title": "Iron",
+    "at": 224,
+    "chart": {
+     "system": "Body-centered cubic (bcc)",
      "points": [
-      {
-       "symbol": "H",
-       "value": 13.99,
-       "label": "13.99"
-      },
-      {
-       "symbol": "Li",
-       "value": 453.65,
-       "label": "453.65"
-      },
-      {
-       "symbol": "Na",
-       "value": 370.944,
-       "label": "370.94"
-      },
-      {
-       "symbol": "K",
-       "value": 336.7,
-       "label": "336.7"
-      },
-      {
-       "symbol": "Rb",
-       "value": 312.45,
-       "label": "312.45"
-      },
-      {
-       "symbol": "Cs",
-       "value": 301.7,
-       "label": "301.7"
-      },
-      {
-       "symbol": "Fr",
-       "value": 281,
-       "label": "281"
-      }
+      [
+       -0.2328432961252288,
+       -0.3442983317839381
+      ],
+      [
+       1.394913617199839,
+       -0.8181446523924013
+      ],
+      [
+       1.394913617199839,
+       1.0080332282322153
+      ],
+      [
+       -0.2328432961252288,
+       1.4818795488406784
+      ],
+      [
+       -1.394913617199839,
+       -1.0080332282322153
+      ],
+      [
+       0.2328432961252288,
+       -1.4818795488406784
+      ],
+      [
+       0.2328432961252288,
+       0.3442983317839381
+      ],
+      [
+       -1.394913617199839,
+       0.8181446523924013
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       8,
+       4
+      ],
+      [
+       8,
+       5
+      ],
+      [
+       8,
+       6
+      ],
+      [
+       8,
+       7
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "CrystalStructure",
+    "title": "Copper",
+    "at": 224,
+    "chart": {
+     "system": "Face-centered cubic (fcc)",
+     "points": [
+      [
+       -0.2328432961252288,
+       -0.3442983317839381
+      ],
+      [
+       1.394913617199839,
+       -0.8181446523924013
+      ],
+      [
+       1.394913617199839,
+       1.0080332282322153
+      ],
+      [
+       -0.2328432961252288,
+       1.4818795488406784
+      ],
+      [
+       -1.394913617199839,
+       -1.0080332282322153
+      ],
+      [
+       0.2328432961252288,
+       -1.4818795488406784
+      ],
+      [
+       0.2328432961252288,
+       0.3442983317839381
+      ],
+      [
+       -1.394913617199839,
+       0.8181446523924013
+      ],
+      [
+       0.5810351605373051,
+       0.33186744822413855
+      ],
+      [
+       -0.5810351605373051,
+       -0.33186744822413855
+      ],
+      [
+       0,
+       -0.9130889403123083
+      ],
+      [
+       0,
+       0.9130889403123083
+      ],
+      [
+       -0.8138784566625339,
+       0.2369231603042316
+      ],
+      [
+       0.8138784566625339,
+       -0.2369231603042316
+      ]
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       9,
+       4
+      ],
+      [
+       9,
+       5
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       10,
+       4
+      ],
+      [
+       10,
+       5
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       12,
+       3
+      ],
+      [
+       12,
+       4
+      ],
+      [
+       12,
+       7
+      ],
+      [
+       13,
+       1
+      ],
+      [
+       13,
+       2
+      ],
+      [
+       13,
+       5
+      ],
+      [
+       13,
+       6
+      ]
      ]
     }
    }
@@ -1718,30 +1613,1606 @@
   ]
  },
  {
-  "question": "What is the emission spectrum of hydrogen?",
+  "question": "how many elements are radioactive",
   "language": "en",
-  "text": "Here is the emission spectrum of Hydrogen: the light its atoms give off when excited electrons drop back down. The app stores it as an image, so I can show the pattern but cannot name individual lines.\n\n### Sources\n• Emission Spectrum — Hydrogen table",
+  "text": "**37** elements match.\n• **Technetium**\n• **Promethium**\n• **Polonium**\n• **Astatine**\n• **Radon**\n• **Francium**\n• **Radium**\n• **Actinium**\n• **Thorium**\n• **Protactinium**\n…and 27 more.",
+  "cards": []
+ },
+ {
+  "question": "average melting point of the alkali metals",
+  "language": "en",
+  "text": "**Average Melting Point**: 342.74 K\nRanges from 281.0 (K) (Francium) to 453.65 (K) (Lithium).\nCalculated over 6 of 6 matching elements.\n\n### Sources\n• Melting Point — element data (Lithium)",
+  "cards": []
+ },
+ {
+  "question": "hur många grundämnen finns det",
+  "language": "sv",
+  "text": "**118** grundämnen matchar.\n• **Väte**\n• **Helium**\n• **Litium**\n• **Beryllium**\n• **Bor**\n• **Kol**\n• **Kväve**\n• **Syre**\n• **Fluor**\n• **Neon**\n…och 108 till.",
+  "cards": []
+ },
+ {
+  "question": "balance CH4 + O2 -> CO2 + H2O",
+  "language": "en",
+  "text": "**CH4 + 2O2 → CO2 + 2H2O**\n\n### Atom check\n• **C** — 1 on the left, 1 on the right\n• **H** — 4 on the left, 4 on the right\n• **O** — 4 on the left, 4 on the right\n\n### Sources\n• Equation Balancer — Equation Balancer table",
+  "cards": []
+ },
+ {
+  "question": "équilibre Fe + O2 -> Fe2O3",
+  "language": "fr",
+  "text": "**4Fe + 3O2 → 2Fe2O3**\n\n### Vérification des atomes\n• **Fe** — 4 à gauche, 4 à droite\n• **O** — 6 à gauche, 6 à droite\n\n### Sources\n• Équilibreur d'équations — tableau Équilibreur d'équations",
+  "cards": []
+ },
+ {
+  "question": "balansera Fe + O2 -> Fe2O3 steg för steg",
+  "language": "sv",
+  "text": "**4Fe + 3O2 → 2Fe2O3**\n\n### Steg för steg\n1. Skriv en okänd koefficient framför varje formel:\n2. a Fe + b O2 → c Fe2O3\n3. Varje grundämne behöver lika många atomer till vänster som till höger:\n4. Fe: a = 2c\n5. O: 2b = 3c\n6. De minsta heltal som uppfyller varje rad:\n7. a = 4, b = 3, c = 2\n8. Atomkontroll\n9. • **Fe** — 4 till vänster, 4 till höger\n10. • **O** — 6 till vänster, 6 till höger\n\n### Källor\n• Ekvationsbalanserare — Ekvationsbalanserare-tabellen",
+  "cards": []
+ },
+ {
+  "question": "what is the molar mass of Ca(OH)2",
+  "language": "en",
+  "text": "The molar mass of **Ca(OH)2** is **74.09 g/mol**.\n\n### Composition of Ca(OH)2\n• **Ca** ×1 — 40.08 g/mol (54.09%)\n• **O** ×2 — 32 g/mol (43.19%)\n• **H** ×2 — 2.02 g/mol (2.72%)\n\n### Sources\n• Atomic Mass — element data (Calcium)\n• Atomic Mass — element data (Oxygen)\n• Atomic Mass — element data (Hydrogen)",
+  "cards": []
+ },
+ {
+  "question": "mass percent of oxygen in Fe2O3",
+  "language": "en",
+  "text": "Oxygen makes up **30.06%** of Fe2O3 by mass.\nThe molar mass of **Fe2O3** is **159.69 g/mol**.\n\n### Composition of Fe2O3\n• **Fe** ×2 — 111.69 g/mol (69.94%)\n• **O** ×3 — 48 g/mol (30.06%)\n\n### Sources\n• Atomic Mass — element data (Iron)\n• Atomic Mass — element data (Oxygen)",
+  "cards": []
+ },
+ {
+  "question": "hur många atomer finns i 2 mol kol",
+  "language": "sv",
+  "text": "**2 mol** av Kol innehåller **1.2 × 10²⁴** atomer.\n**2 mol** Kol har massan **24.02 g**, vid 12.01 g/mol.\nMed Avogadros tal, 6,02214076 × 10²³ per mol.\n\n### Källor\n• Atommassa — grundämnesdata (Kol)",
+  "cards": []
+ },
+ {
+  "question": "what is the pH of 0.01 M HCl",
+  "language": "en",
+  "text": "HCl is a strong acid, so a 0.01 M solution has [H⁺] = 0.01 M and a pH of **2**.",
+  "cards": []
+ },
+ {
+  "question": "electron configuration of iron",
+  "language": "en",
+  "text": "Iron's Electron Configuration is 3d^6 4s^2.\n\n### Sources\n• Electron Configuration — element data (Iron)",
   "cards": [
    {
-    "kind": "EmissionSpectrum",
-    "title": "Hydrogen",
+    "kind": "ElectronShell",
+    "title": "Iron",
     "at": null,
     "chart": {
-     "symbol": "H"
+     "symbol": "Fe",
+     "shells": [
+      2,
+      8,
+      14,
+      2
+     ]
     }
    }
   ]
  },
  {
-  "question": "balance H2 + O2 -> H2O",
+  "question": "how many grams of water from 4 g of H2 in 2H2 + O2 -> 2H2O",
   "language": "en",
-  "text": "**2H2 + O2 → 2H2O**\n\n### Atom check\n• **H** — 4 on the left, 4 on the right\n• **O** — 2 on the left, 2 on the right\n\n### Sources\n• Equation Balancer — Equation Balancer table",
+  "text": "In 2H2 + O2 → 2H2O, 4 g H2 makes **35.75 g H2O** (1.98 mol).\n\n### Sources\n• Atomic Mass — element data (Hydrogen)\n• Atomic Mass — element data (Oxygen)",
   "cards": []
  },
  {
-  "question": "2+3*4",
+  "question": "was kannst du machen",
+  "language": "de",
+  "text": "Ich kann Elementeigenschaften nachschlagen und vergleichen, Gleichungen ausgleichen, Molmassen und Lösungskonzentrationen berechnen, Einheiten umrechnen und Zerfallsrechnungen durchführen. Frag nach einem Element, oder schreib eine Formel oder Gleichung.",
+  "cards": []
+ },
+ {
+  "question": "quali funzioni hai",
+  "language": "it",
+  "text": "Hmm, non sono riuscito a trovare informazioni al riguardo. Prova a chiedere di un elemento come 'ossigeno' o 'oro'!",
+  "cards": []
+ },
+ {
+  "question": "paano gamitin ito",
+  "language": "fil",
+  "text": "Hmm, hindi ako makahanap ng impormasyon tungkol diyan. Subukang magtanong tungkol sa isang elemento tulad ng 'oxygen' o 'gold'!",
+  "cards": []
+ },
+ {
+  "question": "what are the lattice constants of gold",
   "language": "en",
-  "text": "**2+3×4 = 14**",
+  "text": "Gold's Crystal Structure is a: 4.078 Å.\n\n### Sources\n• Crystal Structure — element data (Gold)",
+  "cards": [
+   {
+    "kind": "CrystalStructure",
+    "title": "Gold",
+    "at": null,
+    "chart": {
+     "system": "Face-centered cubic (fcc)",
+     "points": [
+      [
+       -0.2328432961252288,
+       -0.3442983317839381
+      ],
+      [
+       1.394913617199839,
+       -0.8181446523924013
+      ],
+      [
+       1.394913617199839,
+       1.0080332282322153
+      ],
+      [
+       -0.2328432961252288,
+       1.4818795488406784
+      ],
+      [
+       -1.394913617199839,
+       -1.0080332282322153
+      ],
+      [
+       0.2328432961252288,
+       -1.4818795488406784
+      ],
+      [
+       0.2328432961252288,
+       0.3442983317839381
+      ],
+      [
+       -1.394913617199839,
+       0.8181446523924013
+      ],
+      [
+       0.5810351605373051,
+       0.33186744822413855
+      ],
+      [
+       -0.5810351605373051,
+       -0.33186744822413855
+      ],
+      [
+       0,
+       -0.9130889403123083
+      ],
+      [
+       0,
+       0.9130889403123083
+      ],
+      [
+       -0.8138784566625339,
+       0.2369231603042316
+      ],
+      [
+       0.8138784566625339,
+       -0.2369231603042316
+      ]
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       9,
+       4
+      ],
+      [
+       9,
+       5
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       10,
+       4
+      ],
+      [
+       10,
+       5
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       12,
+       3
+      ],
+      [
+       12,
+       4
+      ],
+      [
+       12,
+       7
+      ],
+      [
+       13,
+       1
+      ],
+      [
+       13,
+       2
+      ],
+      [
+       13,
+       5
+      ],
+      [
+       13,
+       6
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "question": "isotopes of uranium",
+  "language": "en",
+  "text": "### Isotopes of Uranium\n29 known isotopes, 0 of them stable.\n• **U-238** — α, half-life 4468000000 years\n• **U-235** — α, half-life 703800000 years\n• **U-236** — α, half-life 23420000 years\n• **U-234** — α, half-life 245500 years\n• **U-233** — α, half-life 159200 years\n• **U-232** — α, half-life 68.9 years\n• **U-230** — α, half-life 20.23 d\n• **U-237** — B-, half-life 6.75 days\n…and 21 more.\n\n### Sources\n• Isotopes — element data (Uranium)",
+  "cards": [
+   {
+    "kind": "IsotopeDecay",
+    "title": "Uranium",
+    "at": null,
+    "chart": {
+     "low": -7,
+     "high": 18,
+     "ticks": [
+      {
+       "at": -7,
+       "label": "100 ns"
+      },
+      {
+       "at": -2,
+       "label": "10 ms"
+      },
+      {
+       "at": 3,
+       "label": "17 min"
+      },
+      {
+       "at": 8,
+       "label": "3 y"
+      },
+      {
+       "at": 13,
+       "label": "317 ky"
+      },
+      {
+       "at": 18,
+       "label": "32 Gy"
+      }
+     ],
+     "isotopes": [
+      {
+       "name": "U-214",
+       "mass": 214,
+       "halfLife": -3.2839966563652006,
+       "decay": "Alpha",
+       "label": "0.52 milliseconds"
+      },
+      {
+       "name": "U-215",
+       "mass": 215,
+       "halfLife": -2.853871964321762,
+       "decay": "Alpha",
+       "label": "1.4 milliseconds"
+      },
+      {
+       "name": "U-216",
+       "mass": 216,
+       "halfLife": -2.161150909262745,
+       "decay": "Alpha",
+       "label": "6.9 ms"
+      },
+      {
+       "name": "U-217",
+       "mass": 217,
+       "halfLife": -3.070581074285707,
+       "decay": "Alpha",
+       "label": "850 µs"
+      },
+      {
+       "name": "U-218",
+       "mass": 218,
+       "halfLife": -3.1870866433571443,
+       "decay": "Alpha",
+       "label": "650 microseconds"
+      },
+      {
+       "name": "U-219",
+       "mass": 219,
+       "halfLife": -4.221848749616356,
+       "decay": "Alpha",
+       "label": "60 microseconds"
+      },
+      {
+       "name": "U-220",
+       "mass": 220,
+       "halfLife": -3.0457574905606752,
+       "decay": "Alpha",
+       "label": "0.9 milliseconds"
+      },
+      {
+       "name": "U-221",
+       "mass": 221,
+       "halfLife": -6.180456064458132,
+       "decay": "Alpha",
+       "label": "660 ns"
+      },
+      {
+       "name": "U-222",
+       "mass": 222,
+       "halfLife": -5.327902142064283,
+       "decay": "Alpha",
+       "label": "4.7 µs"
+      },
+      {
+       "name": "U-223",
+       "mass": 223,
+       "halfLife": -4.187086643357144,
+       "decay": "Alpha",
+       "label": "65 µs"
+      },
+      {
+       "name": "U-224",
+       "mass": 224,
+       "halfLife": -3.402304814074488,
+       "decay": "Alpha",
+       "label": "396 µs"
+      },
+      {
+       "name": "U-225",
+       "mass": 225,
+       "halfLife": -1.207608310501746,
+       "decay": "Alpha",
+       "label": "62 ms"
+      },
+      {
+       "name": "U-226",
+       "mass": 226,
+       "halfLife": -0.5702477199975919,
+       "decay": "Alpha",
+       "label": "269 ms"
+      },
+      {
+       "name": "U-227",
+       "mass": 227,
+       "halfLife": 1.8195439355418688,
+       "decay": "Alpha",
+       "label": "1.1 min"
+      },
+      {
+       "name": "U-228",
+       "mass": 228,
+       "halfLife": 2.7371926427047373,
+       "decay": "Alpha",
+       "label": "9.1 min"
+      },
+      {
+       "name": "U-229",
+       "mass": 229,
+       "halfLife": 3.540079088804173,
+       "decay": "Alpha",
+       "label": "57.8 min"
+      },
+      {
+       "name": "U-230",
+       "mass": 230,
+       "halfLife": 6.242509625249698,
+       "decay": "Alpha",
+       "label": "20.23 d"
+      },
+      {
+       "name": "U-231",
+       "mass": 231,
+       "halfLife": 5.559763032876794,
+       "decay": "BetaMinus",
+       "label": "4.2 d"
+      },
+      {
+       "name": "U-232",
+       "mass": 232,
+       "halfLife": 9.337323188992853,
+       "decay": "Alpha",
+       "label": "68.9 years"
+      },
+      {
+       "name": "U-233",
+       "mass": 233,
+       "halfLife": 12.701047030486878,
+       "decay": "Alpha",
+       "label": "159200 years"
+      },
+      {
+       "name": "U-234",
+       "mass": 234,
+       "halfLife": 12.889155463544215,
+       "decay": "Alpha",
+       "label": "245500 years"
+      },
+      {
+       "name": "U-235",
+       "mass": 235,
+       "halfLife": 16.3465532295844,
+       "decay": "Alpha",
+       "label": "703800000 years"
+      },
+      {
+       "name": "U-236",
+       "mass": 236,
+       "halfLife": 14.868690857821573,
+       "decay": "Alpha",
+       "label": "23420000 years"
+      },
+      {
+       "name": "U-237",
+       "mass": 237,
+       "halfLife": 5.7658175153099185,
+       "decay": "BetaMinus",
+       "label": "6.75 days"
+      },
+      {
+       "name": "U-238",
+       "mass": 238,
+       "halfLife": 17.1492171315288,
+       "decay": "Alpha",
+       "label": "4468000000 years"
+      },
+      {
+       "name": "U-239",
+       "mass": 239,
+       "halfLife": 3.1482940974347455,
+       "decay": "BetaMinus",
+       "label": "23.45 minutes"
+      },
+      {
+       "name": "U-240",
+       "mass": 240,
+       "halfLife": 4.705521613422667,
+       "decay": "BetaMinus",
+       "label": "14.1 hours"
+      },
+      {
+       "name": "U-241",
+       "mass": 241,
+       "halfLife": 0.9084850188786497,
+       "decay": "BetaMinus",
+       "label": "8.1 seconds"
+      },
+      {
+       "name": "U-242",
+       "mass": 242,
+       "halfLife": 3.0034605321095067,
+       "decay": "BetaMinus",
+       "label": "16.8 minutes"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "question": "what is the molar mass of H2SO4",
+  "language": "en",
+  "text": "The molar mass of **H2SO4** is **98.07 g/mol**.\n\n### Composition of H2SO4\n• **H** ×2 — 2.02 g/mol (2.06%)\n• **S** ×1 — 32.06 g/mol (32.69%)\n• **O** ×4 — 64 g/mol (65.25%)\n\n### Sources\n• Atomic Mass — element data (Hydrogen)\n• Atomic Mass — element data (Sulfur)\n• Atomic Mass — element data (Oxygen)",
+  "cards": []
+ },
+ {
+  "question": "elastic properties of tungsten",
+  "language": "en",
+  "text": "### Tungsten\n• **Young's modulus** — 411 (GPa)\n• **Bulk modulus** — 310 (GPa)\n• **Shear modulus** — 161 (GPa)\n• **Poisson's ratio** — 0.28\n• **Mohs hardness** — 7.5\n• **Vickers hardness** — 3430-4600 (MPa)\n• **Brinell hardness** — 2000-4000 (MPa)\n• **Speed of sound** — 4620 (m/s) [room temperature, annealed]\n\n### Sources\n• Young's modulus — element data (Tungsten)",
+  "cards": []
+ },
+ {
+  "question": "how common is aluminium",
+  "language": "en",
+  "text": "### Aluminium\n• **crustal abundance** — 80500 mg/kg (ppm)\n• **abundance in soil** — 71300 mg/kg (ppm)\n• **abundance in urban soil** — 38200 mg/kg (ppm)\n• **abundance in sea water** — 1 µg/l\n• **abundance in crustal rock** — 8.0 × 10^4 mg/kg (ppm)\n• **abundance in the Sun** — 8.3 × 10^4 atoms per 10⁶ atoms of silicon\n• **abundance in the solar system** — 8.5 × 10^4 atoms per 10⁶ atoms of silicon\n• **abundance in meteorites** — 8400 mg/kg\n• **abundance in the human body** — 0.0009 mg/kg\n\n### Sources\n• In earth's crust — element data (Aluminium)",
+  "cards": [
+   {
+    "kind": "Abundance",
+    "title": "Aluminium",
+    "at": null,
+    "chart": {
+     "groups": [
+      {
+       "unit": "mg/kg (ppm)",
+       "bars": [
+        {
+         "label": "crustal abundance",
+         "value": "80500",
+         "share": 0.9974947506805533
+        },
+        {
+         "label": "abundance in crustal rock",
+         "value": "8.0 × 10^4",
+         "share": 0.9972077877831317
+        },
+        {
+         "label": "abundance in soil",
+         "value": "71300",
+         "share": 0.9919051856255664
+        },
+        {
+         "label": "abundance in urban soil",
+         "value": "38200",
+         "share": 0.9631625696621309
+        },
+        {
+         "label": "abundance in meteorites",
+         "value": "8400 mg/kg",
+         "share": 0.8934038621498334
+        },
+        {
+         "label": "abundance in the human body",
+         "value": "0.0009 mg/kg",
+         "share": 0.15422397932427884
+        }
+       ]
+      },
+      {
+       "unit": "µg/l",
+       "bars": [
+        {
+         "label": "abundance in sea water",
+         "value": "1",
+         "share": 0.4772298309632179
+        }
+       ]
+      },
+      {
+       "unit": "atoms per 10⁶ atoms of silicon",
+       "bars": [
+        {
+         "label": "abundance in the Sun",
+         "value": "8.3 × 10^4",
+         "share": 0.9989033435231073
+        },
+        {
+         "label": "abundance in the solar system",
+         "value": "8.5 × 10^4",
+         "share": 1
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "question": "var finns titan",
+  "language": "sv",
+  "text": "### Titan\n• **förekomst i jordskorpan** — 4500 mg/kg (ppm)\n• **förekomst i jord** — 4600 mg/kg (ppm)\n• **förekomst i urban jord** — 4758 mg/kg (ppm)\n• **förekomst i havsvatten** — 1 µg/l\n• **förekomst i berggrund** — 8.6 × 10^3 mg/kg (ppm)\n• **förekomst i solen** — 2.7 ×10^3 atomer per 10⁶ kiselatomer\n• **förekomst i solsystemet** — 2.4 × 10^3 atomer per 10⁶ kiselatomer\n• **förekomst i meteoriter** — 620 mg/kg\n• **förekomst i människokroppen** — 0.7 mg/kg\n\n### Källor\n• I jordskorpan — grundämnesdata (Titan)",
+  "cards": [
+   {
+    "kind": "Abundance",
+    "title": "Titan",
+    "at": null,
+    "chart": {
+     "groups": [
+      {
+       "unit": "mg/kg (ppm)",
+       "bars": [
+        {
+         "label": "förekomst i jordskorpan",
+         "value": "4500",
+         "share": 0.9482406812713585
+        },
+        {
+         "label": "förekomst i berggrund",
+         "value": "8.6 × 10^3",
+         "share": 1
+        },
+        {
+         "label": "förekomst i jord",
+         "value": "4600",
+         "share": 0.9499971116010141
+        },
+        {
+         "label": "förekomst i urban jord",
+         "value": "4758",
+         "share": 0.9526959082151372
+        },
+        {
+         "label": "förekomst i meteoriter",
+         "value": "620 mg/kg",
+         "share": 0.7898413677008285
+        },
+        {
+         "label": "förekomst i människokroppen",
+         "value": "0.7 mg/kg",
+         "share": 0.24751098046710457
+        }
+       ]
+      },
+      {
+       "unit": "µg/l",
+       "bars": [
+        {
+         "label": "förekomst i havsvatten",
+         "value": "1",
+         "share": 0.2760144314065923
+        }
+       ]
+      },
+      {
+       "unit": "atomer per 10⁶ kiselatomer",
+       "bars": [
+        {
+         "label": "förekomst i solen",
+         "value": "2.7 ×10^3",
+         "share": 0.9074183769489439
+        },
+        {
+         "label": "förekomst i solsystemet",
+         "value": "2.4 × 10^3",
+         "share": 0.8980058206833925
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "question": "compare iron cobalt and nickel",
+  "language": "en",
+  "text": "Comparing Iron, Cobalt, Nickel:\n\n### Atomic Number\n• **Iron** — 26\n• **Cobalt** — 27\n• **Nickel** — 28\n\n### Atomic Mass\n• **Iron** — 55.845 (u)\n• **Cobalt** — 58.9332 (u)\n• **Nickel** — 58.6934 (u)\n\n### Density\n• **Iron** — 7.87 (g/cm^3)\n• **Cobalt** — 8.86 (g/cm^3)\n• **Nickel** — 8.90 (g/cm^3)\n\n### Melting Point\n• **Iron** — 1811 (K)\n• **Cobalt** — 1768 (K)\n• **Nickel** — 1728 (K)\n\n### Electronegativity\n• **Iron** — 1.83\n• **Cobalt** — 1.88\n• **Nickel** — 1.91\n\n### Sources\n• Atomic Number — element data (Iron)\n• Atomic Number — element data (Cobalt)\n• Atomic Number — element data (Nickel)",
+  "cards": []
+ },
+ {
+  "question": "which melts first iron or copper",
+  "language": "en",
+  "text": "**Copper.** Its melting point is 1357.77 (K), against 1811 (K) for Iron.\n\n### Sources\n• Melting Point — element data (Iron)\n• Melting Point — element data (Copper)",
+  "cards": []
+ },
+ {
+  "question": "vad är skillnaden mellan guld och silver",
+  "language": "sv",
+  "text": "Jämför Guld, Silver:\n\n### Atomnummer\n• **Guld** — 79\n• **Silver** — 47\n\n### Atommassa\n• **Guld** — 196.967 (u)\n• **Silver** — 107.8682 (u)\n\n### Densitet\n• **Guld** — 19.3 (g/cm^3)\n• **Silver** — 10.5 (g/cm^3)\n\n### Smältpunkt\n• **Guld** — 1337.33 (K)\n• **Silver** — 1234.93 (K)\n\n### Elektronegativitet\n• **Guld** — 2.54\n• **Silver** — 1.93\n\nGuld har det högre värdet på 5 av de 5 jämförda egenskaperna.\n\n### Källor\n• Atomnummer — grundämnesdata (Guld)\n• Atomnummer — grundämnesdata (Silver)",
+  "cards": []
+ },
+ {
+  "question": "which noble gas has the highest atomic mass",
+  "language": "en",
+  "text": "The element with the highest Atomic Mass is **Oganesson**, with a value of 294 (u).\nThat is the highest of the 7 elements with a recorded atomic mass.\nNext is Radon at 222 (u).\n\n### Sources\n• Atomic Mass — element data (Oganesson)",
+  "cards": []
+ },
+ {
+  "question": "which elements are synthetic",
+  "language": "en",
+  "text": "28 elements match:\n• **Technetium**\n• **Promethium**\n• **Neptunium**\n• **Plutonium**\n• **Americium**\n• **Curium**\n• **Berkelium**\n• **Californium**\n• **Einsteinium**\n• **Fermium**\n• **Mendelevium**\n• **Nobelium**\n• **Lawrencium**\n• **Rutherfordium**\n• **Dubnium**\n• **Seaborgium**\n• **Bohrium**\n• **Hassium**\n• **Meitnerium**\n• **Darmstadtium**\n• **Roentgenium**\n• **Copernicium**\n• **Nihonium**\n• **Flerovium**\n• **Moscovium**\n• **Livermorium**\n• **Tennessine**\n• **Oganesson**",
+  "cards": []
+ },
+ {
+  "question": "how many atoms are in 2.5 moles of iron",
+  "language": "en",
+  "text": "**2.5 mol** of Iron contains **1.51 × 10²⁴** atoms.\n**2.5 mol** of Iron has a mass of **139.61 g**, at 55.85 g/mol.\nUsing Avogadro's number, 6.02214076 × 10²³ per mole.\n\n### Sources\n• Atomic Mass — element data (Iron)",
+  "cards": []
+ },
+ {
+  "question": "tell me about gold. also, what is the boiling point of lead",
+  "language": "en",
+  "text": "### Tell me about gold\n**Basic Facts**\n\n• **Atomic Number**: 79\n• **Element Symbols**: Au\n• **Atomic Mass**: 196.967 (u)\n• **Phase (STP)**: Solid\n\nGold is a chemical element with the symbol Au (from Latin: aurum) and atomic number 79, making it one of the higher atomic number elements that occur naturally. In a pure form, it is a bright, slightly reddish yellow, dense, soft, malleable, and ductile metal.\n\n**Safety & Hazards**\n• **Health rating**: 2/4 — Hazardous\n• **Flammability rating**: 0/4 — Will not burn\n• **Instability rating**: 0/4 — Stable\n\n**Advanced Atomic Data**\n• **Electron Configuration**: 4f^14, 5d^10, 6s^1\n• **Electron Affinity**: 222.8 kJ/mol\n\n**Notable Isotopes**\n• **Au-197** — stable\n\n💡 Pro tip: You can also ask me about its origin, biological role, or reactivity!\n\n### What is the boiling point of lead\nLead's Boiling Point is 2022 (K).\nThat ranks **59 of 98** elements by boiling point.\n\n### Sources\n• Boiling Point — element data (Lead)",
+  "cards": []
+ },
+ {
+  "question": "was ist die dichte von gold und wie ist der schmelzpunkt",
+  "language": "de",
+  "text": "Die Dichte von Gold ist 19.3 (g/cm^3).\nDamit liegt es auf Platz **10 von 105** Elementen nach dichte.\n\nDie Schmelzpunkt von Gold ist 1337.33 (K).\nDamit liegt es auf Platz **45 von 102** Elementen nach schmelzpunkt.\n\n### Quellen\n• Dichte — Elementdaten (Gold)\n• Schmelzpunkt — Elementdaten (Gold)",
+  "cards": []
+ },
+ {
+  "question": "protons and neutrons in helium 4",
+  "language": "en",
+  "text": "### Helium-4\nNeutrons = mass number − atomic number = 4 − 2 = **2**.\n• **Protons:** 2\n• **Neutrons:** 2\n• **Mass number:** 4\n\n### Sources\n• Atomic Number — element data (Helium)",
+  "cards": []
+ },
+ {
+  "question": "wat is die verskil tussen 'n periode en 'n groep",
+  "language": "af",
+  "text": "'n **Periode** is 'n ry; sy nommer is die aantal elektronskille in gebruik. 'n **Groep** is 'n kolom; sy elemente het ewe veel buitenste elektrone en dus soortgelyke chemie. Oor 'n periode verander die eienskappe stap vir stap, van metaal tot edelgas. Met 'n groep af bly hulle soortgelyk terwyl die atome groter word. Daar is 7 periodes en 18 groepe.\n\n### Bronne\n• Atoomradius (Bereken) — elementdata (Natrium)\n• Atoomradius (Bereken) — elementdata (Argon)",
+  "cards": [
+   {
+    "kind": "TrendLine",
+    "title": "Tendens: Atoomradius (Bereken)",
+    "at": null,
+    "chart": {
+     "isLogarithmic": false,
+     "points": [
+      {
+       "symbol": "Na",
+       "value": 190,
+       "label": "190"
+      },
+      {
+       "symbol": "Mg",
+       "value": 145,
+       "label": "145"
+      },
+      {
+       "symbol": "Al",
+       "value": 118,
+       "label": "118"
+      },
+      {
+       "symbol": "Si",
+       "value": 111,
+       "label": "111"
+      },
+      {
+       "symbol": "P",
+       "value": 98,
+       "label": "98"
+      },
+      {
+       "symbol": "S",
+       "value": 98,
+       "label": "98"
+      },
+      {
+       "symbol": "Cl",
+       "value": 79,
+       "label": "79"
+      },
+      {
+       "symbol": "Ar",
+       "value": 71,
+       "label": "71"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "question": "ano ang mga catalyst",
+  "language": "fil",
+  "text": "Pinabibilis ng **catalyst** ang isang reaksyon nang hindi nauubos, sa pagbibigay rito ng daang may mas mababang activation energy. Mahusay rito ang mga **transition metal** dahil madali silang magpalit ng karga at dahil kumakapit ang mga molecule sa kanilang ibabaw, kung saan lumuluwag ang mga bond. Tumutulong ang Bakal sa paggawa ng ammonia para sa pataba, nililinis ng Platino, Paladyo at Rodyo ang usok ng sasakyan, at pinatitigas ng Nikel ang mga langis ng halaman. Sa katawan, ganito rin ang ginagawa ng mga enzyme, na marami ay may ion ng metal sa gitna.\n\n**Katalista** (Catalyst)\nA catalyst is a substance that increases the rate of a chemical reaction without itself being consumed; it provides an alternative reaction pathway with lower activation energy.\n\n*Ang sangguniang entry na ito ay available lamang sa Ingles.*\n\n### Mga sanggunian\n• Catalyst — talaan ng dictionary",
+  "cards": []
+ },
+ {
+  "question": "quali elementi prendono il nome da città",
+  "language": "it",
+  "text": "**Paesi**: germanio (Germania), francio e gallio (Francia), polonio (Polonia), nihonio (Giappone), rutenio (Ruthenia in latino, per la Russia).\n**Continenti**: europio, americio.\n**Città e regioni**: afnio (Copenaghen), olmio (Stoccolma), lutezio (Parigi), hassio (Assia), darmstadtio, dubnio, moscovio, berkelio, californio, tennessio, renio (il Reno), stronzio (Strontian, in Scozia), scandio e tulio (Scandinavia).\n**Ytterby**, un villaggio in Svezia, ne ha quattro: ittrio, terbio, erbio e itterbio.",
+  "cards": []
+ },
+ {
+  "question": "what is the electronegativity of fluorine",
+  "language": "en",
+  "text": "Fluorine's Electronegativity is 3.98.\nThat is the highest of the 99 elements with a recorded electronegativity.\n\n### Sources\n• Electronegativity — element data (Fluorine)",
+  "cards": []
+ },
+ {
+  "question": "and copper",
+  "language": "en",
+  "text": "Hmm, I couldn't find information about that. Try asking about an element like 'oxygen' or 'gold'!",
+  "cards": []
+ },
+ {
+  "question": "who discovered iron",
+  "language": "en",
+  "text": "I'm sorry, I don't have the data for Iron's Discovered By right now.\nDiscovered By is recorded for 94 of 118 elements.\nRecorded for Iron: English Name, Symbol, Atomic Number, Description.",
+  "cards": []
+ },
+ {
+  "question": "vad är dess densitet",
+  "language": "sv",
+  "text": "Hmm, jag hittade ingen information om det. Prova att fråga om ett grundämne som 'syre' eller 'guld'!",
+  "cards": []
+ },
+ {
+  "question": "qual è la sua densità",
+  "language": "it",
+  "text": "Hmm, non sono riuscito a trovare informazioni al riguardo. Prova a chiedere di un elemento come 'ossigeno' o 'oro'!",
+  "cards": []
+ },
+ {
+  "question": "ano ang atomic number ng ginto",
+  "language": "fil",
+  "text": "Ang Atomic na Numero ng Ginto ay 79.\n\n### Mga sanggunian\n• Atomic na Numero — datos ng elemento (Ginto)",
+  "cards": []
+ },
+ {
+  "question": "quels éléments sont radioactifs",
+  "language": "fr",
+  "text": "37 éléments correspondent :\n• **Technétium**\n• **Prométhium**\n• **Polonium**\n• **Astate**\n• **Radon**\n• **Francium**\n• **Radium**\n• **Actinium**\n• **Thorium**\n• **Protactinium**\n• **Uranium**\n• **Neptunium**\n• **Plutonium**\n• **Américium**\n• **Curium**\n• **Berkélium**\n• **Californium**\n• **Einsteinium**\n• **Fermium**\n• **Mendélévium**\n• **Nobélium**\n• **Lawrencium**\n• **Rutherfordium**\n• **Dubnium**\n• **Seaborgium**\n• **Bohrium**\n• **Hassium**\n• **Meitnérium**\n• **Darmstadtium**\n• **Roentgenium**\n• **Copernicium**\n• **Nihonium**\n• **Flérovium**\n• **Moscovium**\n• **Livermorium**\n• **Tennesse**\n• **Oganesson**",
+  "cards": []
+ },
+ {
+  "question": "qual é mais denso",
+  "language": "pt",
+  "text": "O elemento com o(a) Densidade mais mais alta é **Seabórgio**, com um valor de 35 (g/cm^3).\nÉ o maior entre os 105 elementos com densidade registrada.\nO próximo é Dúbnio com 29.3 (g/cm^3).\n13 correspondem, mas não têm valor registrado, por isso ficam de fora.\n\n### Fontes\n• Densidade — dados do elemento (Seabórgio)",
+  "cards": []
+ },
+ {
+  "question": "wie viele isotope hat eisen",
+  "language": "de",
+  "text": "### Isotope von Eisen\n31 bekannte Isotope, davon 4 stabil.\n• **Fe-54** — stabil\n• **Fe-56** — stabil\n• **Fe-57** — stabil\n• **Fe-58** — stabil\n• **Fe-60** — B-, Halbwertszeit 2.6×10^6 (years)\n• **Fe-55** — e- capture, Halbwertszeit 2.737 (years)\n• **Fe-59** — B-, Halbwertszeit 44.495 (days)\n• **Fe-52** — B+, Halbwertszeit 8.275 (hours)\n…und 23 weitere.\n\n### Quellen\n• Isotope — Elementdaten (Eisen)",
+  "cards": [
+   {
+    "kind": "IsotopeDecay",
+    "title": "Eisen",
+    "at": null,
+    "chart": {
+     "low": -3,
+     "high": 14,
+     "ticks": [
+      {
+       "at": -3,
+       "label": "1 ms"
+      },
+      {
+       "at": 0,
+       "label": "1 s"
+      },
+      {
+       "at": 3,
+       "label": "17 min"
+      },
+      {
+       "at": 6,
+       "label": "12 d"
+      },
+      {
+       "at": 9,
+       "label": "32 y"
+      },
+      {
+       "at": 12,
+       "label": "32 ky"
+      }
+     ],
+     "isotopes": [
+      {
+       "name": "Fe-45",
+       "mass": 45,
+       "halfLife": -2.7235381958267557,
+       "decay": "NucleonEmission",
+       "label": "1.89 (ms)"
+      },
+      {
+       "name": "Fe-46",
+       "mass": 46,
+       "halfLife": -2.0457574905606752,
+       "decay": "BetaPlusEc",
+       "label": "9 (ms)"
+      },
+      {
+       "name": "Fe-47",
+       "mass": 47,
+       "halfLife": -1.6615435063953952,
+       "decay": "BetaPlusEc",
+       "label": "21.8 (ms)"
+      },
+      {
+       "name": "Fe-48",
+       "mass": 48,
+       "halfLife": -1.3565473235138126,
+       "decay": "BetaPlusEc",
+       "label": "44 (ms)"
+      },
+      {
+       "name": "Fe-49",
+       "mass": 49,
+       "halfLife": -1.154901959985743,
+       "decay": "BetaPlusEc",
+       "label": "70 (ms)"
+      },
+      {
+       "name": "Fe-50",
+       "mass": 50,
+       "halfLife": -0.8096683018297085,
+       "decay": "BetaPlusEc",
+       "label": "155 (ms)"
+      },
+      {
+       "name": "Fe-51",
+       "mass": 51,
+       "halfLife": -0.5157001606532141,
+       "decay": "BetaPlusEc",
+       "label": "305 (ms)"
+      },
+      {
+       "name": "Fe-52",
+       "mass": 52,
+       "halfLife": 4.474070503215044,
+       "decay": "BetaPlusEc",
+       "label": "8.275 (hours)"
+      },
+      {
+       "name": "Fe-53",
+       "mass": 53,
+       "halfLife": 2.7080808104682315,
+       "decay": "BetaPlusEc",
+       "label": "8.51 (min)"
+      },
+      {
+       "name": "Fe-54",
+       "mass": 54,
+       "halfLife": null,
+       "decay": "Stable",
+       "label": "Observationally Stable"
+      },
+      {
+       "name": "Fe-55",
+       "mass": 55,
+       "halfLife": 7.936378764495351,
+       "decay": "Other",
+       "label": "2.737 (years)"
+      },
+      {
+       "name": "Fe-56",
+       "mass": 56,
+       "halfLife": null,
+       "decay": "Stable",
+       "label": "Stable"
+      },
+      {
+       "name": "Fe-57",
+       "mass": 57,
+       "halfLife": null,
+       "decay": "Stable",
+       "label": "Stable"
+      },
+      {
+       "name": "Fe-58",
+       "mass": 58,
+       "halfLife": null,
+       "decay": "Stable",
+       "label": "Stable"
+      },
+      {
+       "name": "Fe-59",
+       "mass": 59,
+       "halfLife": 6.584824953585409,
+       "decay": "BetaMinus",
+       "label": "44.495 (days)"
+      },
+      {
+       "name": "Fe-60",
+       "mass": 60,
+       "halfLife": 13.914077315056046,
+       "decay": "BetaMinus",
+       "label": "2.6×10^6 (years)"
+      },
+      {
+       "name": "Fe-61",
+       "mass": 61,
+       "halfLife": 2.5548524343720547,
+       "decay": "BetaMinus",
+       "label": "5.98 (min)"
+      },
+      {
+       "name": "Fe-62",
+       "mass": 62,
+       "halfLife": 1.8325089127062364,
+       "decay": "BetaMinus",
+       "label": "68 (s)"
+      },
+      {
+       "name": "Fe-63",
+       "mass": 63,
+       "halfLife": 0.785329835010767,
+       "decay": "BetaMinus",
+       "label": "6.1 (s)"
+      },
+      {
+       "name": "Fe-64",
+       "mass": 64,
+       "halfLife": 0.3010299956639812,
+       "decay": "BetaMinus",
+       "label": "2.0 (s)"
+      },
+      {
+       "name": "Fe-65",
+       "mass": 65,
+       "halfLife": 0.11394335230683678,
+       "decay": "BetaMinus",
+       "label": "1.3 (s)"
+      },
+      {
+       "name": "Fe-66",
+       "mass": 66,
+       "halfLife": -0.3565473235138126,
+       "decay": "BetaMinus",
+       "label": "440 (ms)"
+      },
+      {
+       "name": "Fe-67",
+       "mass": 67,
+       "halfLife": -0.40450377817442584,
+       "decay": "BetaMinus",
+       "label": "394 (ms)"
+      },
+      {
+       "name": "Fe-68",
+       "mass": 68,
+       "halfLife": -0.728158393463501,
+       "decay": "BetaMinus",
+       "label": "187 (ms)"
+      },
+      {
+       "name": "Fe-69",
+       "mass": 69,
+       "halfLife": -0.9625735020593764,
+       "decay": "BetaMinus",
+       "label": "109 (ms)"
+      },
+      {
+       "name": "Fe-70",
+       "mass": 70,
+       "halfLife": -1.0268721464003012,
+       "decay": "BetaMinus",
+       "label": "94 (ms)"
+      },
+      {
+       "name": "Fe-71",
+       "mass": 71,
+       "halfLife": -1.5228787452803376,
+       "decay": "BetaMinus",
+       "label": "30 (ms)"
+      },
+      {
+       "name": "Fe-72",
+       "mass": 72,
+       "halfLife": -2,
+       "decay": "BetaMinus",
+       "label": "10 (ms)"
+      },
+      {
+       "name": "Fe-73",
+       "mass": 73,
+       "halfLife": -1.889410289700751,
+       "decay": "BetaMinus",
+       "label": "12.9 ms"
+      },
+      {
+       "name": "Fe-74",
+       "mass": 74,
+       "halfLife": -2.3010299956639813,
+       "decay": "BetaMinus",
+       "label": "5 ms"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "question": "e o flúor",
+  "language": "pt",
+  "text": "Hmm, não consegui encontrar informações sobre isso. Tente perguntar sobre um elemento como 'oxigênio' ou 'ouro'!",
+  "cards": []
+ },
+ {
+  "question": "इनमें से किसका गलनांक सबसे अधिक है",
+  "language": "hi",
+  "text": "सर्वाधिक गलनांक वाला तत्व **टंगस्टन** है, जिसका मान 3695 (K) है।\nयह गलनांक दर्ज वाले 102 तत्वों में सबसे अधिक है।\nइसके बाद रेनियम है, 3459 (K) पर।\n16 मेल खाते हैं लेकिन उनका कोई दर्ज मान नहीं है, इसलिए उन्हें छोड़ दिया गया है।\n\n### स्रोत\n• गलनांक — तत्व डेटा (टंगस्टन)",
+  "cards": []
+ },
+ {
+  "question": "what is the most electronegative",
+  "language": "en",
+  "text": "The element with the highest Electronegativity is **Fluorine**, with a value of 3.98.\nThat is the highest of the 99 elements with a recorded electronegativity.\nNext is Oxygen at 3.44.\n19 matched but have no recorded value, so they are excluded.\n\n### Sources\n• Electronegativity — element data (Fluorine)",
+  "cards": []
+ },
+ {
+  "question": "och dess densitet",
+  "language": "sv",
+  "text": "Hmm, jag hittade ingen information om det. Prova att fråga om ett grundämne som 'syre' eller 'guld'!",
+  "cards": []
+ },
+ {
+  "question": "tell me about quartz",
+  "language": "en",
+  "text": "**Quartz**\nSilicate · Colorless through various colors · Mohs 7 · Vitreous\n\n### Sources\n• Quartz — geology table",
+  "cards": []
+ },
+ {
+  "question": "convert meters to inches",
+  "language": "en",
+  "text": "**Inch**\n1 Inch = 0.0254 (base Length unit)\n\n### Sources\n• Inch — unit table",
+  "cards": []
+ },
+ {
+  "question": "formule de l'énergie cinétique",
+  "language": "fr",
+  "text": "**Énergie cinétique** (Kinetic Energy)\ne(k): Kinetic Energy \nm: Mass \nv: Velocity\n\n*Cette entrée de référence n’est disponible qu’en anglais.*\n\n### Sources\n• Kinetic Energy — tableau equation",
+  "cards": []
+ },
+ {
+  "question": "explain why atomic radius decreases across a period",
+  "language": "en",
+  "text": "Across a period, each element adds one proton to the nucleus and one electron to the same outer shell. Electrons in the same shell shield each other poorly, so the effective nuclear charge on the outer electrons rises at every step and draws the whole shell in. Adding electrons does not make the atom bigger here: the stronger pull wins, and the radius shrinks from sodium to chlorine.\n\n### Sources\n• Atomic Radius (Calculated) — element data (Sodium)\n• Atomic Radius (Calculated) — element data (Argon)",
+  "cards": [
+   {
+    "kind": "TrendLine",
+    "title": "Atomic Radius (Calculated) trend",
+    "at": null,
+    "chart": {
+     "isLogarithmic": false,
+     "points": [
+      {
+       "symbol": "Na",
+       "value": 190,
+       "label": "190"
+      },
+      {
+       "symbol": "Mg",
+       "value": 145,
+       "label": "145"
+      },
+      {
+       "symbol": "Al",
+       "value": 118,
+       "label": "118"
+      },
+      {
+       "symbol": "Si",
+       "value": 111,
+       "label": "111"
+      },
+      {
+       "symbol": "P",
+       "value": 98,
+       "label": "98"
+      },
+      {
+       "symbol": "S",
+       "value": 98,
+       "label": "98"
+      },
+      {
+       "symbol": "Cl",
+       "value": 79,
+       "label": "79"
+      },
+      {
+       "symbol": "Ar",
+       "value": 71,
+       "label": "71"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "question": "what is in the same block",
+  "language": "en",
+  "text": "Hmm, I couldn't find information about that. Try asking about an element like 'oxygen' or 'gold'!",
+  "cards": []
+ },
+ {
+  "question": "vad är densiteten för järn",
+  "language": "sv",
+  "text": "Densitet för Järn är 7.87 (g/cm^3).\nDet placerar sig som **50 av 105** grundämnen efter densitet.\n\n### Källor\n• Densitet — grundämnesdata (Järn)",
+  "cards": []
+ },
+ {
+  "question": "which elements are in the same block as iron",
+  "language": "en",
+  "text": "40 elements match:\n• **Scandium**\n• **Titanium**\n• **Vanadium**\n• **Chromium**\n• **Manganese**\n• **Iron**\n• **Cobalt**\n• **Nickel**\n• **Copper**\n• **Zinc**\n• **Yttrium**\n• **Zirconium**\n• **Niobium**\n• **Molybdenum**\n• **Technetium**\n• **Ruthenium**\n• **Rhodium**\n• **Palladium**\n• **Silver**\n• **Cadmium**\n• **Lanthanum**\n• **Hafnium**\n• **Tantalum**\n• **Tungsten**\n• **Rhenium**\n• **Osmium**\n• **Iridium**\n• **Platinum**\n• **Gold**\n• **Mercury**\n• **Actinium**\n• **Rutherfordium**\n• **Dubnium**\n• **Seaborgium**\n• **Bohrium**\n• **Hassium**\n• **Meitnerium**\n• **Darmstadtium**\n• **Roentgenium**\n• **Copernicium**",
+  "cards": []
+ },
+ {
+  "question": "was ist die dichte von gold",
+  "language": "de",
+  "text": "Die Dichte von Gold ist 19.3 (g/cm^3).\nDamit liegt es auf Platz **10 von 105** Elementen nach dichte.\n\n### Quellen\n• Dichte — Elementdaten (Gold)",
+  "cards": []
+ },
+ {
+  "question": "what is the atomic number of titanium",
+  "language": "en",
+  "text": "Titanium's Atomic Number is 22.\n\n### Sources\n• Atomic Number — element data (Titanium)",
+  "cards": []
+ },
+ {
+  "question": "what is the density of gold",
+  "language": "en",
+  "text": "Gold's Density is 19.3 (g/cm^3).\nThat ranks **10 of 105** elements by density.\n\n### Sources\n• Density — element data (Gold)",
+  "cards": []
+ },
+ {
+  "question": "how many neutrons in U-235",
+  "language": "en",
+  "text": "### Uranium-235\nNeutrons = mass number − atomic number = 235 − 92 = **143**.\n• **Protons:** 92\n• **Neutrons:** 143\n• **Mass number:** 235\n\n### Sources\n• Atomic Number — element data (Uranium)",
+  "cards": []
+ },
+ {
+  "question": "quanti gas nobili ci sono",
+  "language": "it",
+  "text": "**7** elementi corrispondono.\n• **Elio**\n• **Neon**\n• **Argon**\n• **Cripto**\n• **Xeno**\n• **Radon**\n• **Oganesso**",
+  "cards": []
+ },
+ {
+  "question": "cuál es la densidad del oro",
+  "language": "es",
+  "text": "El Densidad de Oro es 19.3 (g/cm^3).\nOcupa el puesto **10 de 105** elementos por densidad.\n\n### Fuentes\n• Densidad — datos del elemento (Oro)",
+  "cards": []
+ },
+ {
+  "question": "wie viele Edelgase gibt es",
+  "language": "de",
+  "text": "**7** Elemente stimmen überein.\n• **Helium**\n• **Neon**\n• **Argon**\n• **Krypton**\n• **Xenon**\n• **Radon**\n• **Oganesson**",
+  "cards": []
+ },
+ {
+  "question": "welche elemente sind dichter als eisen",
+  "language": "de",
+  "text": "Top 10 von 49 passenden Elementen:\n• **Seaborgium** — 35 (g/cm^3)\n• **Dubnium** — 29.3 (g/cm^3)\n• **Rutherfordium** — 23.2 (g/cm^3)\n• **Osmium** — 22.59 (g/cm^3)\n• **Iridium** — 22.56 (g/cm^3)\n• **Platin** — 21.45 (g/cm^3)\n• **Rhenium** — 21.02 (g/cm^3)\n• **Neptunium** — 20.2  (g/cm^3)\n• **Plutonium** — 19.816 (g/cm^3)\n• **Gold** — 19.3 (g/cm^3)\n…und 39 weitere.\n\nDie Werte reichen von 35 (g/cm^3) bis 19.3 (g/cm^3).\n13 stimmten überein, haben aber keinen erfassten Wert und wurden ausgeschlossen.\n\n### Quellen\n• Dichte — Elementdaten (Seaborgium)\n• Dichte — Elementdaten (Dubnium)\n• Dichte — Elementdaten (Rutherfordium)\n• Dichte — Elementdaten (Osmium)",
+  "cards": []
+ },
+ {
+  "question": "cuál es el elemento más denso",
+  "language": "es",
+  "text": "El elemento con el Densidad más más alta es **Seaborgio**, con un valor de 35 (g/cm^3).\nEs el más alto de los 105 elementos con densidad registrada.\nEl siguiente es Dubnio con 29.3 (g/cm^3).\n13 coinciden pero no tienen valor registrado, por lo que quedan excluidos.\n\n### Fuentes\n• Densidad — datos del elemento (Seaborgio)",
+  "cards": []
+ },
+ {
+  "question": "watter element is die digste",
+  "language": "af",
+  "text": "Die element met die hoogste Digtheid is **Seaborgium**, met 'n waarde van 35 (g/cm^3).\nDit is die hoogste van die 105 elemente met 'n aangetekende digtheid.\nVolgende is Dubnium teen 29.3 (g/cm^3).\n13 het gepas maar het geen aangeteken waarde nie, en word dus uitgesluit.\n\n### Bronne\n• Digtheid — elementdata (Seaborgium)",
+  "cards": []
+ },
+ {
+  "question": "vad är elektronegativiteten för guld",
+  "language": "sv",
+  "text": "Elektronegativitet för Guld är 2.54.\nDet placerar sig som **12 av 99** grundämnen efter elektronegativitet.\n\n### Källor\n• Elektronegativitet — grundämnesdata (Guld)",
+  "cards": []
+ },
+ {
+  "question": "vilket grundämne är tätast",
+  "language": "sv",
+  "text": "Grundämnet med högsta Densitet är **Seaborgium**, med värdet 35 (g/cm^3).\nDet är det högsta av de 105 grundämnen som har registrerad densitet.\nNäst kommer Dubnium med 29.3 (g/cm^3).\n13 matchade men har inget registrerat värde och är därför uteslutna.\n\n### Källor\n• Densitet — grundämnesdata (Seaborgium)",
+  "cards": []
+ },
+ {
+  "question": "neutroner i kol 14",
+  "language": "en",
+  "text": "### Carbon-14\nNeutrons = mass number − atomic number = 14 − 6 = **8**.\n• **Protons:** 6\n• **Neutrons:** 8\n• **Mass number:** 14\n\n### Sources\n• Atomic Number — element data (Carbon)",
+  "cards": []
+ },
+ {
+  "question": "vad är mediandensiteten för alkalimetallerna",
+  "language": "sv",
+  "text": "**Median-Densitet**: 1.25 g/cm³\nSträcker sig från 0.534 (g/cm^3) (Litium) till 1.93 (g/cm^3) (Cesium).\nBeräknat över 6 av 6 matchande grundämnen.\n\n### Källor\n• Densitet — grundämnesdata (Litium)",
+  "cards": []
+ },
+ {
+  "question": "welches Element hat die höchste Siedetemperatur",
+  "language": "de",
+  "text": "Das Element mit der/dem höchste Siedepunkt ist **Wolfram**, mit einem Wert von 6203 (K).\nDas ist der höchste Wert der 98 Elemente mit erfasster siedepunkt.\nAls nächstes kommt Rhenium mit 5903 (K).\n20 stimmten überein, haben aber keinen erfassten Wert und wurden ausgeschlossen.\n\n### Quellen\n• Siedepunkt — Elementdaten (Wolfram)",
+  "cards": []
+ },
+ {
+  "question": "aling elemento ang pinakaelectronegative",
+  "language": "fil",
+  "text": "Ang elemento na may pinaka-pinakamataas Elektronegatibidad ay **Plurin**, na may halagang 3.98.\nIto ang pinakamataas sa 99 na elementong may naitalang elektronegatibidad.\nSusunod ay ang Oksiheno na 3.44.\n19 ang tugma ngunit walang naitalang halaga, kaya hindi kasama.\n\n### Mga sanggunian\n• Elektronegatibidad — datos ng elemento (Plurin)",
+  "cards": []
+ },
+ {
+  "question": "numéro atomique de l'argent",
+  "language": "fr",
+  "text": "La Numéro atomique de Argent est 47.\n\n### Sources\n• Numéro atomique — données de l'élément (Argent)",
+  "cards": []
+ },
+ {
+  "question": "compare ouro e prata",
+  "language": "pt",
+  "text": "Comparando Ouro, Prata:\n\n### Número atômico\n• **Ouro** — 79\n• **Prata** — 47\n\n### Massa atômica\n• **Ouro** — 196.967 (u)\n• **Prata** — 107.8682 (u)\n\n### Densidade\n• **Ouro** — 19.3 (g/cm^3)\n• **Prata** — 10.5 (g/cm^3)\n\n### Ponto de fusão\n• **Ouro** — 1337.33 (K)\n• **Prata** — 1234.93 (K)\n\n### Eletronegatividade\n• **Ouro** — 2.54\n• **Prata** — 1.93\n\nOuro tem o valor mais alto em 5 das 5 propriedades comparadas.\n\n### Fontes\n• Número atômico — dados do elemento (Ouro)\n• Número atômico — dados do elemento (Prata)",
+  "cards": []
+ },
+ {
+  "question": "किस तत्व का गलनांक सबसे अधिक है",
+  "language": "hi",
+  "text": "सर्वाधिक गलनांक वाला तत्व **टंगस्टन** है, जिसका मान 3695 (K) है।\nयह गलनांक दर्ज वाले 102 तत्वों में सबसे अधिक है।\nइसके बाद रेनियम है, 3459 (K) पर।\n16 मेल खाते हैं लेकिन उनका कोई दर्ज मान नहीं है, इसलिए उन्हें छोड़ दिया गया है।\n\n### स्रोत\n• गलनांक — तत्व डेटा (टंगस्टन)",
+  "cards": []
+ },
+ {
+  "question": "welches ist das zweitdichteste element",
+  "language": "de",
+  "text": "Das Element mit der/dem höchste Dichte ist **Seaborgium**, mit einem Wert von 35 (g/cm^3).\nDas ist der höchste Wert der 105 Elemente mit erfasster dichte.\nAls nächstes kommt Dubnium mit 29.3 (g/cm^3).\n13 stimmten überein, haben aber keinen erfassten Wert und wurden ausgeschlossen.\n\n### Quellen\n• Dichte — Elementdaten (Seaborgium)",
+  "cards": []
+ },
+ {
+  "question": "qual è il punto di fusione medio dei metalli alcalini",
+  "language": "it",
+  "text": "**Punto di fusione media**: 342.74 K\nVa da 281.0 (K) (Francio) a 453.65 (K) (Litio).\nCalcolato su 6 di 6 elementi corrispondenti.\n\n### Fonti\n• Punto di fusione — dati dell'elemento (Litio)",
+  "cards": []
+ },
+ {
+  "question": "gaano kadensidad ang osmyo kumpara sa aluminyo",
+  "language": "fil",
+  "text": "**Osmyo.** Ang densidad nito ay 22.59 (g/cm^3), kumpara sa 2.70 (g/cm^3) ng Aluminyo.\nAng Osmyo ay may **8.37 beses** na densidad ng Aluminyo — 22.59 (g/cm^3) laban sa 2.70 (g/cm^3).\n\n### Mga sanggunian\n• Densidad — datos ng elemento (Osmyo)\n• Densidad — datos ng elemento (Aluminyo)",
+  "cards": []
+ },
+ {
+  "question": "was ist die elektronegativität von sauerstoff",
+  "language": "de",
+  "text": "Die Elektronegativität von Sauerstoff ist 3.44.\nDamit liegt es auf Platz **2 von 99** Elementen nach elektronegativität.\n\n### Quellen\n• Elektronegativität — Elementdaten (Sauerstoff)",
+  "cards": []
+ },
+ {
+  "question": "quale elemento ha il punto di fusione più basso",
+  "language": "it",
+  "text": "L'elemento con il Punto di fusione più più bassa è **Elio**, con un valore di 0.95 (K).\nÈ il più basso dei 102 elementi con punto di fusione registrata.\nSegue Idrogeno con 13.99 (K).\n16 corrispondono ma non hanno un valore registrato, quindi sono esclusi.\n\n### Fonti\n• Punto di fusione — dati dell'elemento (Elio)",
+  "cards": []
+ },
+ {
+  "question": "ano ang average na atomic mass ng mga halogen",
+  "language": "fil",
+  "text": "**Karaniwang Atomic Mass**: 127.54 u\nMula 18.9984 (u) (Plurin) hanggang 294 (u) (Teneso).\nKinalkula sa 6 sa 6 tugmang elemento.\n\n### Mga sanggunian\n• Atomic Mass — datos ng elemento (Plurin)",
+  "cards": []
+ },
+ {
+  "question": "cuál es el elemento más reactivo",
+  "language": "es",
+  "text": "**Flúor** es generalmente más reactivo que **Cesio** según su posición en la tabla periódica.",
+  "cards": []
+ },
+ {
+  "question": "användning av titan",
+  "language": "sv",
+  "text": "Jag har ingen specifik lista över användningsområden för Titan, men det är ett fascinerande grundämne! Du kan läsa mer i den detaljerade beskrivningen.",
+  "cards": []
+ },
+ {
+  "question": "molmassan för natriumklorid",
+  "language": "sv",
+  "text": "Molmassan för **NaCl** är **58.44 g/mol**.\n\n### Sammansättning av NaCl\n• **Na** ×1 — 22.99 g/mol (39.34%)\n• **Cl** ×1 — 35.45 g/mol (60.66%)\n\n### Källor\n• Atommassa — grundämnesdata (Natrium)\n• Atommassa — grundämnesdata (Klor)",
+  "cards": []
+ },
+ {
+  "question": "is calcium carbonate soluble in water",
+  "language": "en",
+  "text": "**Ca^2+**\nF^- insoluble · Cl^- soluble · Br^- soluble · I^- soluble · OH^- slightly soluble · SO4^2- slightly soluble · CO3^2- insoluble · NO3^- soluble · PO4^3- insoluble · CrO4^2- soluble · CH3CO2^- soluble · SO3^2- insoluble · SiO3^2- insoluble\n\n### Sources\n• Ca^2+ — solubility table",
+  "cards": []
+ },
+ {
+  "question": "density of sodium",
+  "language": "en",
+  "text": "Sodium's Density is 0.97 (g/cm^3).\nThat ranks **92 of 105** elements by density.\n\n### Sources\n• Density — element data (Sodium)",
+  "cards": []
+ },
+ {
+  "question": "who discovered oxygen",
+  "language": "en",
+  "text": "Oxygen's Discovered By is Carl Wilhelm Scheele.\n\n### Sources\n• Discovered By — element data (Oxygen)",
+  "cards": []
+ },
+ {
+  "question": "Vad är densitet för Järn",
+  "language": "sv",
+  "text": "Densitet för Järn är 7.87 (g/cm^3).\nDet placerar sig som **50 av 105** grundämnen efter densitet.\n\n### Källor\n• Densitet — grundämnesdata (Järn)",
+  "cards": []
+ },
+ {
+  "question": "what is the weather today",
+  "language": "en",
+  "text": "Hmm, I couldn't find information about that. Try asking about an element like 'oxygen' or 'gold'!",
+  "cards": []
+ },
+ {
+  "question": "what is the symbol of tin",
+  "language": "en",
+  "text": "Tin's Symbol is Sn.\n\n### Sources\n• Symbol — element data (Tin)",
+  "cards": []
+ },
+ {
+  "question": "which noble gas has the highest boiling point",
+  "language": "en",
+  "text": "The element with the highest Boiling Point is **Radon**, with a value of 211.5 (K).\nThat is the highest of the 6 elements with a recorded boiling point.\nNext is Xenon at 165.051 (K).\n1 matched but have no recorded value, so they are excluded.\n\n### Sources\n• Boiling Point — element data (Radon)",
+  "cards": []
+ },
+ {
+  "question": "safety information for sodium",
+  "language": "en",
+  "text": "### Safety profile for Sodium (NFPA 704):\n• **Health:** 3/4 (Extreme danger)\n• **Flammability:** 3/4 (Ignites at normal temperatures)\n• **Instability:** 2/4\n\n### Sources\n• health rating — element data (Sodium)",
+  "cards": [
+   {
+    "kind": "NfpaDiamond",
+    "title": "Sodium",
+    "at": null,
+    "chart": {
+     "fire": "3",
+     "fireText": "Ignites at normal temperatures",
+     "health": "3",
+     "healthText": "Extreme danger",
+     "reactivity": "2",
+     "reactivityText": "Violent chemical change possible",
+     "special": "W",
+     "specialText": "Reacts with water"
+    }
+   }
+  ]
+ },
+ {
+  "question": "is uranium dangerous",
+  "language": "en",
+  "text": "### Safety profile for Uranium (NFPA 704):\n• **Health:** 3/4 (Extreme danger)\n• **Flammability:** 1/4 (Must be preheated to burn)\n• **Instability:** 1/4\nThis element is radioactive.\n\n### Sources\n• health rating — element data (Uranium)",
+  "cards": [
+   {
+    "kind": "NfpaDiamond",
+    "title": "Uranium",
+    "at": null,
+    "chart": {
+     "fire": "1",
+     "fireText": "Must be preheated to burn",
+     "health": "3",
+     "healthText": "Extreme danger",
+     "reactivity": "1",
+     "reactivityText": "Unstable if heated",
+     "special": "RAD",
+     "specialText": "Radioactive"
+    }
+   }
+  ]
+ },
+ {
+  "question": "thanks! what about silver?",
+  "language": "en",
+  "text": "### Basic Facts\n\n• **Atomic Number**: 47\n• **Element Symbols**: Ag\n• **Atomic Mass**: 107.8682 (u)\n• **Phase (STP)**: Solid\n\nSilver is a chemical element with the symbol Ag (from the Latin argentum, derived from the Proto-Indo-European h₂erǵ: \"shiny\" or \"white\") and atomic number 47. A soft, white, lustrous transition metal, it exhibits the highest electrical conductivity, thermal conductivity, and reflectivity of any metal.\n\n### Where is Silver found?\n• **In earth's crust**: 0.07\n• The metal is found in the Earth's crust in the pure, free elemental form (\"native silver\"), as an alloy with gold and other metals, and in minerals such as argentite and chlorargyrite.\n\n### Safety & Hazards\n• **Health rating**: 1/4 — Slightly hazardous\n• **Flammability rating**: 0/4 — Will not burn\n• **Instability rating**: 0/4 — Stable\n\n### Advanced Atomic Data\n• **Electron Configuration**: 4d^10 5s^1\n• **Electron Affinity**: 125.6 kJ/mol\n\n💡 Pro tip: You can also ask me about its origin, biological role, or reactivity!",
+  "cards": []
+ },
+ {
+  "question": "dilute 50 mL of 2 mol/L HCl to 0.5 mol/L",
+  "language": "en",
+  "text": "Diluting **2 mol/L** from **50 mL** gives **0.5 mol/L** at **200 mL**.\nAdd **150 mL** of solvent.\n\n### Working\nC₁V₁ = C₂V₂ → 2 × 50 = 0.5 × 200\n\n### Sources\n• Atomic Mass — element data (Hydrogen)\n• Atomic Mass — element data (Chlorine)",
+  "cards": []
+ },
+ {
+  "question": "cuántos gramos de NaCl para 250 mL de disolución 0.5 mol/L",
+  "language": "es",
+  "text": "Necesitas **7.3 g** de NaCl para 250 mL de disolución 0.5 mol/L.\n\n### Desarrollo\nn = c × V → 0.13 mol = 0.5 mol/L × 0.25 L\nm = n × M → 7.3 g = 0.13 mol × 58.44 g/mol\n\n### Fuentes\n• Masa atómica — datos del elemento (Sodio)\n• Masa atómica — datos del elemento (Cloro)",
+  "cards": []
+ },
+ {
+  "question": "what is the boiling point of oxigen",
+  "language": "en",
+  "text": "Oxygen's Boiling Point is 90.188 (K).\nThat ranks **92 of 98** elements by boiling point.\n\n### Sources\n• Boiling Point — element data (Oxygen)",
+  "cards": []
+ },
+ {
+  "question": "Schmelzpukt von Eisen",
+  "language": "de",
+  "text": "Die Schmelzpunkt von Eisen ist 1811 (K).\nDamit liegt es auf Platz **26 von 102** Elementen nach schmelzpunkt.\n\n### Quellen\n• Schmelzpunkt — Elementdaten (Eisen)",
+  "cards": []
+ },
+ {
+  "question": "one edit from syre, oxygen in Swedish",
+  "language": "en",
+  "text": "Hmm, I couldn't find information about that. Try asking about an element like 'oxygen' or 'gold'!",
+  "cards": []
+ },
+ {
+  "question": "which element has the highest resistivity",
+  "language": "en",
+  "text": "From the guide “Periodic Trends”: **Fluorine**",
+  "cards": []
+ },
+ {
+  "question": "show me the transition metals",
+  "language": "en",
+  "text": "42 elements match:\n• **Scandium**\n• **Titanium**\n• **Vanadium**\n• **Chromium**\n• **Manganese**\n• **Iron**\n• **Cobalt**\n• **Nickel**\n• **Copper**\n• **Zinc**\n• **Yttrium**\n• **Zirconium**\n• **Niobium**\n• **Molybdenum**\n• **Technetium**\n• **Ruthenium**\n• **Rhodium**\n• **Palladium**\n• **Silver**\n• **Cadmium**\n• **Hafnium**\n• **Tantalum**\n• **Tungsten**\n• **Rhenium**\n• **Osmium**\n• **Iridium**\n• **Platinum**\n• **Gold**\n• **Mercury**\n• **Rutherfordium**\n• **Dubnium**\n• **Seaborgium**\n• **Bohrium**\n• **Hassium**\n• **Meitnerium**\n• **Darmstadtium**\n• **Roentgenium**\n• **Copernicium**\n• **Nihonium**\n• **Flerovium**\n• **Moscovium**\n• **Livermorium**",
+  "cards": []
+ },
+ {
+  "question": "which noble gases are not radioactive",
+  "language": "en",
+  "text": "5 elements match:\n• **Helium**\n• **Neon**\n• **Argon**\n• **Krypton**\n• **Xenon**",
+  "cards": []
+ },
+ {
+  "question": "300 K in fahrenheit",
+  "language": "en",
+  "text": "**300 K** is **80.33 °F**.",
+  "cards": []
+ },
+ {
+  "question": "converti 500 K in °C",
+  "language": "en",
+  "text": "**500 K** is **226.85 °C**.",
+  "cards": []
+ },
+ {
+  "question": "melting point of gold in °F",
+  "language": "en",
+  "text": "Gold's Melting Point is 1947.52 °F.\nThat ranks **19 of 102** elements by melting point.\n\n### Sources\n• Melting Point — element data (Gold)",
   "cards": []
  }
 ]

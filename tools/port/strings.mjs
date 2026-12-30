@@ -47,7 +47,7 @@ const own = JSON.parse(readFileSync(join(root, 'tools/port/ios-strings.json'), '
 
 const used = new Set();
 const missing = new Set();
-for (const folder of ['Atomic', 'AtomicCore/Sources']) {
+for (const folder of ['Atomic', 'AtomicCore/Sources', 'AtomicWidgets']) {
   for (const file of readdirSync(join(root, folder), { recursive: true })) {
     if (!file.endsWith('.swift')) continue;
     const swift = readFileSync(join(root, folder, file), 'utf8');

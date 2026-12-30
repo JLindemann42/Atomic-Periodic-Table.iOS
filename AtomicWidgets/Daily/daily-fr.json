@@ -1,0 +1,889 @@
+{
+ "elements": [
+  {
+   "key": "hydrogen",
+   "symbol": "H",
+   "name": "Hydrogène",
+   "group": "Autres non-métaux",
+   "description": "L'hydrogène est l'élément chimique de symbole H et de numéro atomique 1. Avec un poids atomique standard de 1,008, l'hydrogène est l'élément le plus léger du tableau périodique. L'hydrogène est la substance chimique la plus abondante dans l'univers, constituant environ 75% de toute la masse baryonique. Les étoiles non résiduelles sont principalement composées d'hydrogène à l'état plasma. L'isotope d'hydrogène le plus courant (symbole 1H) se compose d'un proton, d'un électron et d'aucun neutron.",
+   "fact": "Hydrogène a la plus faible valeur de densité parmi les 99 éléments qui en ont une : 0.0000899 (g/cm^3)."
+  },
+  {
+   "key": "helium",
+   "symbol": "He",
+   "name": "Hélium",
+   "group": "Gaz nobles",
+   "description": "L'hélium (du grec : ἥλιος, romanisé : Helios, litt. 'Soleil') est un élément chimique de symbole He et de numéro atomique 2. C'est un gaz incolore, inodore, insipide, non toxique, inerte et monoatomique, le premier du groupe des gaz nobles dans le tableau périodique. Son point d'ébullition est le plus bas parmi tous les éléments. L'hélium est le deuxième élément le plus léger et le deuxième le plus abondant dans l'univers observable (après l'hydrogène), représentant environ 24% de la masse élémentaire totale.",
+   "fact": "Hélium a la plus faible valeur de point de fusion parmi les 98 éléments qui en ont une : 0.95 (K)."
+  },
+  {
+   "key": "lithium",
+   "symbol": "Li",
+   "name": "Lithium",
+   "group": "Métaux alcalins",
+   "description": "Le lithium est un élément chimique de symbole Li et de numéro atomique 3. C'est un métal alcalin mou, de couleur blanc argenté. Dans des conditions standard, c'est le métal le plus léger et l'élément solide le plus léger. Comme tous les métaux alcalins, le lithium est hautement réactif et corrosif, et s'oxyde rapidement dans l'air à une couleur noire terne. Il n'est jamais trouvé librement dans la nature, et n'apparaît que dans des composés, qui sont généralement ioniques. Le lithium apparaît dans un certain nombre de composés de silicate de pegmatite.",
+   "fact": "Lithium est n° 3 sur 89 éléments pour la plus forte valeur de capacité thermique spécifique : 3.582 J/(g·K)."
+  },
+  {
+   "key": "beryllium",
+   "symbol": "Be",
+   "name": "Béryllium",
+   "group": "Métal alcalino-terreux",
+   "description": "Le béryllium est un élément chimique de symbole Be et de numéro atomique 4. C'est un métal alcalino-terreux blanc-gris acier, rigide, léger et cassant. C'est un métal divalent qui se trouve naturellement uniquement en combinaison avec d'autres éléments dans les minéraux. Les pierres précieuses remarquables qui contiennent du béryllium incluent le béryl (aiguemarine, émeraude) et la chrysobéryl. En tant qu'élément de structure d'alliage, le béryllium a uniquement trouvé un succès commercial limité."
+  },
+  {
+   "key": "boron",
+   "symbol": "B",
+   "name": "Bore",
+   "group": "Métalloïdes",
+   "description": "Le bore est un élément chimique de symbole B et de numéro atomique 5. Produit entièrement par la spallation cosmique et par la nucléosynthèse des supernovæ, c'est un élément rare dans le système solaire et dans la croûte terrestre. Les composés de bore, principalement l'oxyde de bore et le borate de sodium, sont utilisés dans les industries du verre et de la céramique depuis des milliers d'années. Dans sa forme cristalline, le bore est un semi-conducteur extrêmement dur et presque inerte qui ressemble à un métalloïde noir et lustré."
+  },
+  {
+   "key": "carbon",
+   "symbol": "C",
+   "name": "Carbone",
+   "group": "Autre non-métal",
+   "description": "Le carbone est un élément chimique de symbole C et de numéro atomique 6. C'est un non-métal et tétravalent - faisant quatre électrons disponibles pour former des liaisons chimiques covalentes. Il appartient au groupe 14 du tableau périodique. Le carbone ne représente que 0,025 % de la croûte terrestre, mais il est crucial pour la vie. Trois isotopes se produisent naturellement, le 12C et le 13C étant stables, tandis que le 14C est un radionucléide, se désintégrant avec une demi-vie d'environ 5730 ans. Le carbone est l'un des rares éléments connus depuis l'Antiquité.",
+   "fact": "Carbone a la plus forte valeur de chaleur de fusion parmi les 95 éléments qui en ont une : 117 (kJ/mol)."
+  },
+  {
+   "key": "nitrogen",
+   "symbol": "N",
+   "name": "Azote",
+   "group": "Autre non-métal",
+   "description": "L'azote est l'élément chimique de symbole N et de numéro atomique 7. Il a été découvert et isolé pour la première fois par le médecin écossais Daniel Rutherford en 1772. Bien que Carl Wilhelm Scheele et Henry Cavendish aient réalisé indépendamment la même expérience à peu près au même moment, Rutherford a observé qu'il s'agissait d'un constituant de l'air et a publié ses découvertes en premier. Le nom azote dérive du grec nitron et -gen signifiant \"formateur de salpêtre\". Antoine Lavoisier a plutôt proposé le nom azote, du grec άζωτος signifiant \"sans vie\", car il ne soutient pas la respiration ou la combustion. L'azote est un gaz diatomique incolore et inodore dans des conditions standard et constitue environ 78% de l'atmosphère terrestre, ce qui en fait l'élément le plus commun dans l'atmosphère."
+  },
+  {
+   "key": "oxygen",
+   "symbol": "O",
+   "name": "Oxygène",
+   "group": "Autre non-métal",
+   "description": "L'oxygène est l'élément chimique de symbole O et de numéro atomique 8. C'est un membre du groupe des chalcogènes dans le tableau périodique, un non-métal hautement réactif et un agent oxydant qui forme facilement des oxydes avec la plupart des éléments ainsi qu'avec d'autres composés. Après l'hydrogène et l'hélium, l'oxygène est le troisième élément le plus abondant dans l'univers, mesuré par masse. À température et pression standard, deux atomes d'oxygène forment du dioxygène gazeux diatomique, un gaz incolore et inodore de formule O2. Le dioxygène gazeux diatomique constitue 20,95% de l'atmosphère terrestre, bien que cette partie ait changé considérablement sur de longues périodes de temps sur Terre. L'oxygène constitue presque la moitié de la croûte terrestre sous forme de minéraux d'oxyde.",
+   "fact": "Oxygène est n° 2 sur 96 éléments pour la plus forte valeur de électronégativité : 3.44."
+  },
+  {
+   "key": "fluorine",
+   "symbol": "F",
+   "name": "Fluor",
+   "group": "Halogènes",
+   "description": "Le fluor est un élément chimique de symbole F et de numéro atomique 9. C'est l'halogène le plus léger et existe comme gaz diatomique jaune pâle hautement toxique dans des conditions standard. En tant qu'élément le plus électronégatif, il est extrêmement réactif, car il réagit avec presque tous les autres éléments, à l'exception du néon et de l'hélium. Parmi les éléments, le fluor a la troisième plus haute électronégativité, derrière seulement l'oxygène et le chlore. En solutions aqueuses, le fluor existe couramment sous forme d'ion fluorure.",
+   "fact": "Fluor a la plus forte valeur de électronégativité parmi les 96 éléments qui en ont une : 3.98."
+  },
+  {
+   "key": "neon",
+   "symbol": "Ne",
+   "name": "Néon",
+   "group": "Gaz nobles",
+   "description": "Le néon est un élément chimique de symbole Ne et de numéro atomique 10. C'est un gaz noble. Le néon est un gaz incolore, inodore et inerte dans des conditions standard, avec environ deux tiers de la densité de l'air. Il a été découvert (avec le krypton et le xénon) en 1898 comme l'un des trois éléments inertes rares résiduels restant dans l'air sec après que l'azote, l'oxygène, l'argon et le dioxyde de carbone ont été éliminés. Le néon est le cinquième élément le plus abondant dans l'univers par masse.",
+   "fact": "Néon est n° 2 sur 86 éléments pour la plus faible valeur de rayon atomique (calculé) : 38 (pm)."
+  },
+  {
+   "key": "sodium",
+   "symbol": "Na",
+   "name": "Sodium",
+   "group": "Métaux alcalins",
+   "description": "Le sodium est un élément chimique de symbole Na (du latin « natrium ») et de numéro atomique 11. C'est un métal mou, blanc argenté et très réactif. Le sodium est un métal alcalin, dans le groupe 1 du tableau périodique. Son seul isotope stable est le Na-23. Le métal libre n'existe pas dans la nature et doit être préparé à partir de composés. Le sodium est le sixième élément le plus abondant de la croûte terrestre et se trouve dans de nombreux minéraux, comme les feldspaths, la sodalite et le sel gemme (NaCl). Beaucoup de sels de sodium sont très solubles dans l'eau : au fil des éons, les ions sodium ont été lessivés des minéraux terrestres par l'action de l'eau, si bien que le sodium et le chlore sont, en masse, les éléments dissous les plus courants dans les océans."
+  },
+  {
+   "key": "magnesium",
+   "symbol": "Mg",
+   "name": "Magnésium",
+   "group": "Métaux alcalino-terreux",
+   "description": "Le magnésium est un élément chimique de symbole Mg et de numéro atomique 12. C'est un solide gris brillant qui a une ressemblance physique étroite avec les cinq autres éléments de la deuxième colonne (groupe 2, ou métaux alcalino-terreux) du tableau périodique : tous les éléments du groupe 2 ont la même configuration électronique dans la couche électronique la plus externe et une structure cristalline similaire. Le magnésium est le neuvième élément le plus abondant dans l'univers. Il est produit dans de grandes étoiles vieillissantes par addition séquentielle de trois noyaux d'hélium à un noyau de carbone."
+  },
+  {
+   "key": "aluminium",
+   "symbol": "Al",
+   "name": "Aluminium",
+   "group": "Métaux pauvres",
+   "description": "L'aluminium (aluminum en anglais américain et canadien) est un élément chimique de symbole Al et de numéro atomique 13. C'est un métal argenté, mou, non magnétique et ductile du groupe du bore. En masse, l'aluminium constitue environ 8% de la croûte terrestre, où il est le troisième élément le plus abondant (après l'oxygène et le silicium) et également le métal le plus abondant. La présence d'aluminium diminue toutefois dans le manteau terrestre en dessous. Le principal minerai d'aluminium est la bauxite. Le métal aluminium est très réactif, de sorte que les spécimens natifs sont rares et limités à des environnements extrêmement réducteurs. Au lieu de cela, il se trouve combiné dans plus de 270 minéraux différents."
+  },
+  {
+   "key": "silicon",
+   "symbol": "Si",
+   "name": "Silicium",
+   "group": "Métalloïdes",
+   "description": "Le silicium est un élément chimique de symbole Si et de numéro atomique 14. C'est un métalloïde brillant, gris-bleu dur. C'est un membre du groupe 14 du tableau périodique: le carbone est au-dessus et le germanium, l'étain, le plomb et le flérovium sont en dessous. Il est relativement inerte. En raison de son énergie d'ionisation chimique élevée, de ses affinités électroniques et de ses énergies de formation de composés, il est presque exclusivement tétravalent dans sa chimie. Le silicium pur cristallin est trop réactif pour être trouvé dans la nature."
+  },
+  {
+   "key": "phosphorus",
+   "symbol": "P",
+   "name": "Phosphore",
+   "group": "Autre non-métal",
+   "description": "Le phosphore est un élément chimique de symbole P et de numéro atomique 15. Le phosphore élémentaire existe sous deux formes principales, le phosphore blanc et le phosphore rouge, mais parce qu'il est très réactif, le phosphore n'est jamais trouvé comme élément libre sur Terre. Il a une concentration dans la croûte terrestre d'environ un gramme par kilogramme. Le phosphore a été découvert en 1669 par Hennig Brand à Hambourg, en Allemagne. Le phosphore est un élément multivalent de la famille de l'azote. Il est essentiel à tous les organismes vivants."
+  },
+  {
+   "key": "sulfur",
+   "symbol": "S",
+   "name": "Soufre",
+   "group": "Autre non-métal",
+   "description": "Le soufre (sulphur en anglais britannique, sulfur en anglais américain) est un élément chimique de symbole S et de numéro atomique 16. Il est abondant, multivalent et non métallique. Dans les conditions normales, les atomes de soufre forment des molécules cycliques de huit atomes, de formule chimique S8. Le soufre élémentaire est un solide cristallin jaune vif à température ambiante."
+  },
+  {
+   "key": "chlorine",
+   "symbol": "Cl",
+   "name": "Chlore",
+   "group": "Halogènes",
+   "description": "Le chlore est un élément chimique de symbole Cl et de numéro atomique 17. Le deuxième halogène le plus léger, il apparaît entre le fluor et le brome dans le tableau périodique et ses propriétés sont principalement intermédiaires entre elles. Le chlore est un gaz vert jaunâtre à température ambiante. C'est un élément extrêmement réactif et un agent oxydant fort : parmi les éléments, il a la troisième plus haute électronégativité, derrière seulement l'oxygène et le fluor.",
+   "fact": "Chlore est n° 3 sur 96 éléments pour la plus forte valeur de électronégativité : 3.16."
+  },
+  {
+   "key": "argon",
+   "symbol": "Ar",
+   "name": "Argon",
+   "group": "Gaz nobles",
+   "description": "L'argon est un élément chimique de symbole Ar et de numéro atomique 18. Il appartient au groupe 18 du tableau périodique et est un gaz noble. L'argon est le troisième gaz le plus abondant dans l'atmosphère terrestre, à 0,934% (9340 ppmv). Il est plus de deux fois plus abondant que la vapeur d'eau (qui représente en moyenne environ 4000 ppmv, mais varie considérablement), 23 fois plus abondant que le dioxyde de carbone (400 ppmv) et plus de 500 fois plus abondant que le néon (18 ppmv). L'argon est l'élément le plus abondant dans l'atmosphère terrestre qui n'est pas un composé chimique."
+  },
+  {
+   "key": "potassium",
+   "symbol": "K",
+   "name": "Potassium",
+   "group": "Métaux alcalins",
+   "description": "Le potassium est un élément chimique de symbole K (du néo-latin kalium) et de numéro atomique 19. Il a été isolé pour la première fois à partir de la potasse, les cendres des plantes, d'où il tire son nom. Dans le tableau périodique, le potassium est l'un des métaux alcalins. Tous les métaux alcalins ont un seul électron de valence dans la couche électronique externe, qui est facilement retiré pour créer un ion de charge positive - un cation, qui se combine avec des anions pour former des sels. Le potassium dans la nature n'apparaît que dans des sels ioniques."
+  },
+  {
+   "key": "calcium",
+   "symbol": "Ca",
+   "name": "Calcium",
+   "group": "Métaux alcalino-terreux",
+   "description": "Le calcium est un élément chimique de symbole Ca et de numéro atomique 20. En tant que métal alcalino-terreux, le calcium est un métal mou gris réactif qui forme une couche d'oxyde sombre à l'air. Ses propriétés physiques et chimiques sont très similaires à celles de ses homologues plus lourds, le strontium et le baryum. C'est le cinquième élément le plus abondant dans la croûte terrestre et le troisième métal le plus abondant, après le fer et l'aluminium. Le composé de calcium le plus courant sur Terre est le carbonate de calcium, que l'on trouve dans le calcaire et les restes fossilisés de la vie marine primitive."
+  },
+  {
+   "key": "scandium",
+   "symbol": "Sc",
+   "name": "Scandium",
+   "group": "Métaux de transition",
+   "description": "Le scandium est un élément chimique de symbole Sc et de numéro atomique 21. Un métal de transition blanc argenté, il a été historiquement classé comme un élément de terre rare, avec l'yttrium et les lanthanides. Il a été découvert en 1879 par analyse spectrale des minéraux euxénite et gadolinite de Scandinavie. Le scandium est présent dans la plupart des gisements de composés de terres rares et d'uranium, mais il est extrait de ces minerais en quelques endroits seulement."
+  },
+  {
+   "key": "titanium",
+   "symbol": "Ti",
+   "name": "Titane",
+   "group": "Métaux de transition",
+   "description": "Le titane est un élément chimique de symbole Ti et de numéro atomique 22. C'est un métal de transition brillant, de couleur argentée, de faible masse volumique et de grande résistance mécanique. Le titane résiste à la corrosion dans l'eau de mer, l'eau régale et le chlore."
+  },
+  {
+   "key": "vanadium",
+   "symbol": "V",
+   "name": "Vanadium",
+   "group": "Métaux de transition",
+   "description": "Le vanadium est un élément chimique de symbole V et de numéro atomique 23. C'est un métal de transition dur, gris argenté et malléable. Le métal à l'état élémentaire est rare dans la nature, mais une fois isolé artificiellement, la formation d'une couche d'oxyde (passivation) stabilise en partie le métal libre contre une oxydation plus poussée."
+  },
+  {
+   "key": "chromium",
+   "symbol": "Cr",
+   "name": "Chrome",
+   "group": "Métaux de transition",
+   "description": "Le chrome est un élément chimique de symbole Cr et de numéro atomique 24. C'est le premier élément du groupe 6. C'est un métal de transition dur, lustré, gris acier et très fragile. Le chrome est le principal élément d'addition dans l'acier inoxydable, auquel il confère ses propriétés anti-corrosives. Le chrome est également très apprécié comme métal qui est capable de prendre un poli élevé tout en résistant au ternissement. Le chrome poli reflète presque 70% du spectre visible, avec près de 90% de la lumière infrarouge réfléchie."
+  },
+  {
+   "key": "manganese",
+   "symbol": "Mn",
+   "name": "Manganèse",
+   "group": "Métaux de transition",
+   "description": "Le manganèse est un élément chimique de symbole Mn et de numéro atomique 25. Ce n'est pas trouvé comme élément libre dans la nature; il est souvent trouvé en combinaison avec le fer. Le manganèse est un métal gris argent qui ressemble au fer. C'est un métal dur et très cassant, difficile à fondre, mais facilement oxydé. Le manganèse et ses composés peuvent être trouvés distribuant dans la croûte terrestre et dans les sols. Le manganèse est crucial à la fois pour l'industrie et la vie."
+  },
+  {
+   "key": "iron",
+   "symbol": "Fe",
+   "name": "Fer",
+   "group": "Métaux de transition",
+   "description": "Le fer est un élément chimique de symbole Fe (du latin : ferrum) et de numéro atomique 26. C'est un métal du premier groupe de transition. C'est de loin l'élément le plus commun sur Terre, formant une grande partie du noyau externe et interne de la Terre. C'est le quatrième élément le plus commun dans la croûte terrestre. Sa forme métallique comprend principalement du fer pur ou peu alliage dans le noyau interne de la Terre, et un alliage fer-nickel (FeNi) dans le noyau externe de la Terre."
+  },
+  {
+   "key": "cobalt",
+   "symbol": "Co",
+   "name": "Cobalt",
+   "group": "Métaux de transition",
+   "description": "Le cobalt est un élément chimique de symbole Co et de numéro atomique 27. Comme le nickel, le cobalt n'est trouvé dans la croûte terrestre que sous forme chimiquement combinée, sauf pour de petits dépôts trouvés dans les alliages de fer météorique naturel. L'élément libre, produit par fusion réductrice, est un métal dur, lustré, gris argenté. Le cobalt a été découvert par le chimiste suédois Georg Brandt en 1735, et son nom vient du mot allemand \"Kobold\" ou \"lutin\" en raison de ses propriétés électrochimiques."
+  },
+  {
+   "key": "nickel",
+   "symbol": "Ni",
+   "name": "Nickel",
+   "group": "Métaux de transition",
+   "description": "Le nickel est un élément chimique de symbole Ni et de numéro atomique 28. C'est un métal blanc argenté brillant avec une légère teinte dorée. Le nickel appartient aux métaux de transition et est dur et ductile. Le nickel pur, en poudre pour maximiser la surface réactive, montre une activité chimique significative, mais les pièces plus grandes sont lentes à réagir avec l'air dans des conditions standard car une couche d'oxyde se forme à la surface et empêche une corrosion supplémentaire (passivation)."
+  },
+  {
+   "key": "copper",
+   "symbol": "Cu",
+   "name": "Cuivre",
+   "group": "Métaux de transition",
+   "description": "Le cuivre est un élément chimique de symbole Cu (du latin : cuprum) et de numéro atomique 29. C'est un métal mou, malléable et ductile avec une conductivité thermique et électrique très élevée. Une surface de cuivre fraîchement exposée a une couleur orange rougeâtre. Le cuivre est utilisé comme conducteur de chaleur et d'électricité, comme matériau de construction et comme constituant de divers alliages métalliques, tels que le métal argenté utilisé dans la joaillerie, le cupronickel utilisé pour fabriquer la quincaillerie marine et les pièces de monnaie, et le constantan utilisé dans les jauges de contrainte et les thermocouples pour la mesure de température.",
+   "fact": "Cuivre est n° 2 sur 94 éléments pour la plus forte valeur de conductivité thermique : 401 W/(m·K)."
+  },
+  {
+   "key": "zinc",
+   "symbol": "Zn",
+   "name": "Zinc",
+   "group": "Métaux de transition",
+   "description": "Le zinc est un élément chimique de symbole Zn et de numéro atomique 30. À température ambiante, le zinc est un métal légèrement cassant, d'aspect gris-bleu argenté une fois débarrassé de sa couche d'oxyde. C'est le premier élément du groupe 12 du tableau périodique. À certains égards, le zinc ressemble chimiquement au magnésium : les deux éléments n'ont qu'un seul état d'oxydation courant (+2), et les ions Zn2+ et Mg2+ ont des tailles voisines. Le zinc est le 24e élément le plus abondant de la croûte terrestre et possède cinq isotopes stables. Son minerai le plus courant est la sphalérite (blende), un sulfure de zinc. Les plus grands gisements exploitables se trouvent en Australie, en Asie et aux États-Unis. Le zinc est raffiné par flottation du minerai, grillage, puis extraction finale à l'électricité (électrolyse)."
+  },
+  {
+   "key": "gallium",
+   "symbol": "Ga",
+   "name": "Gallium",
+   "group": "Métaux pauvres",
+   "description": "Le gallium est un élément chimique de symbole Ga et de numéro atomique 31. Le gallium élémentaire est un métal mou, argenté à température et pression standard; cependant, il est cassant et froid, et fond à une température légèrement au-dessus de la température ambiante à 29,76 °C (85,57 °F), et donc fondra dans la main d'une personne. Le point de fusion du gallium est utilisé comme point de référence de température. Le gallium se trouve naturellement sous forme de traces dans la bauxite et les minerais de zinc."
+  },
+  {
+   "key": "germanium",
+   "symbol": "Ge",
+   "name": "Germanium",
+   "group": "Métalloïdes",
+   "description": "Le germanium est un élément chimique de symbole Ge et de numéro atomique 32. C'est un métalloïde gris-blanc lustré et dur dans le groupe du carbone, chimiquement similaire à ses voisins de groupe l'étain et le silicium. Le germanium élémentaire pur est un semi-conducteur avec une apparence similaire au silicium élémentaire. Comme le silicium, le germanium réagit naturellement et forme des complexes avec l'oxygène dans la nature. Parce qu'il se combine rarement avec d'autres éléments comme un minerai, le germanium a été découvert relativement tard dans l'histoire de la chimie."
+  },
+  {
+   "key": "arsenic",
+   "symbol": "As",
+   "name": "Arsenic",
+   "group": "Métalloïdes",
+   "description": "L'arsenic est un élément chimique de symbole As et de numéro atomique 33. L'arsenic se trouve dans de nombreux minéraux, généralement en combinaison avec le soufre et les métaux, mais aussi sous forme de cristal élémentaire pur. L'arsenic est un métalloïde. Il a diverses apparences allotropiques, mais seule la forme grise, qui a une structure cristalline métallique, est importante industriellement. Le principal minerai d'arsenic est l'arsénopyrite. L'arsenic est utilisé dans les diodes, les lasers et les semi-conducteurs. Il est également utilisé comme agent de dopage dans les semi-conducteurs pour les appareils à semi-conducteurs."
+  },
+  {
+   "key": "selenium",
+   "symbol": "Se",
+   "name": "Sélénium",
+   "group": "Autres non-métaux",
+   "description": "Le sélénium est un élément chimique de symbole Se et de numéro atomique 34. C'est un non-métal (plus rarement considéré comme un métalloïde) avec des propriétés intermédiaires entre les éléments au-dessus et en dessous dans le tableau périodique, le soufre et le tellure, et a également des similitudes avec l'arsenic. Il se produit rarement sous sa forme élémentaire ou comme des composés de sélénium pur dans la croûte terrestre. Le sélénium (du grec σελήνη selene, signifiant \"Lune\") a été découvert en 1817 par Jöns Jacob Berzelius."
+  },
+  {
+   "key": "bromine",
+   "symbol": "Br",
+   "name": "Brome",
+   "group": "Halogènes",
+   "description": "Le brome est un élément chimique de symbole Br et de numéro atomique 35. C'est le troisième halogène le plus léger et est un liquide rouge fumant à température ambiante qui s'évapore facilement pour former un gaz rouge jaunâtre de couleur similaire. Ses propriétés sont intermédiaires entre celles du chlore et de l'iode. Isolé indépendamment par deux chimistes, Carl Jacob Löwig (en 1825) et Antoine Jérôme Balard (en 1826), son nom a été dérivé du grec ancien bromos (\"puanteur\"), se référant à son odeur âcre et désagréable."
+  },
+  {
+   "key": "krypton",
+   "symbol": "Kr",
+   "name": "Krypton",
+   "group": "Gaz nobles",
+   "description": "Le krypton (du grec ancien : κρυπτός, romanisé : kryptos 'le caché') est un élément chimique de symbole Kr et de numéro atomique 36. C'est un gaz incolore, inodore, insipide, non toxique, un gaz noble. Le krypton se trouve dans l'atmosphère terrestre en traces; l'air contient 1 ppm. Le krypton a été découvert en Grande-Bretagne en 1898 par William Ramsay et Morris Travers dans des résidus laissés de l'évaporation de composants d'air liquide."
+  },
+  {
+   "key": "rubidium",
+   "symbol": "Rb",
+   "name": "Rubidium",
+   "group": "Métaux alcalins",
+   "description": "Le rubidium est un élément chimique de symbole Rb et de numéro atomique 37. Le rubidium est un métal alcalin très mou, de couleur blanc argenté, avec un éclat métallique. Le métal rubidium partage des similitudes avec le potassium et le césium dans son apparence physique, sa douceur et sa conductivité. Le rubidium s'enflamme immédiatement au contact de l'air et réagit violemment avec l'eau, enflammant le gaz hydrogène libéré. Comme tous les autres métaux alcalins, le rubidium réagit violemment avec l'eau et forme de l'hydroxyde de rubidium.",
+   "fact": "Rubidium est n° 2 sur 86 éléments pour la plus forte valeur de rayon atomique (calculé) : 265 (pm)."
+  },
+  {
+   "key": "strontium",
+   "symbol": "Sr",
+   "name": "Strontium",
+   "group": "Métaux alcalino-terreux",
+   "description": "Le strontium est l'élément chimique de symbole Sr et de numéro atomique 38. Métal alcalino-terreux, le strontium est un élément métallique mou, blanc argenté à jaunâtre, très réactif chimiquement. Le métal se couvre d'une couche d'oxyde sombre à l'air. Ses propriétés physiques et chimiques sont proches de celles de ses deux voisins verticaux dans le tableau périodique, le calcium et le baryum. On le trouve à l'état naturel principalement dans les minéraux célestine et strontianite, dont il est surtout extrait."
+  },
+  {
+   "key": "yttrium",
+   "symbol": "Y",
+   "name": "Yttrium",
+   "group": "Métaux de transition",
+   "description": "L'yttrium est un élément chimique de symbole Y et de numéro atomique 39. C'est un métal de transition argenté, chimiquement proche des lanthanides, souvent classé parmi les « terres rares ». L'yttrium se trouve presque toujours associé aux lanthanides dans les minéraux de terres rares, et jamais à l'état libre dans la nature. L'Y-89 est son seul isotope stable, et le seul isotope présent dans la croûte terrestre."
+  },
+  {
+   "key": "zirconium",
+   "symbol": "Zr",
+   "name": "Zirconium",
+   "group": "Métaux de transition",
+   "description": "Le zirconium est un élément chimique de symbole Zr et de numéro atomique 40. Son nom vient du minéral zircon (mot apparenté au persan zargun, « semblable à l'or » ou « comme l'or »), la principale source de zirconium. C'est un métal de transition brillant, blanc-gris et résistant, qui ressemble beaucoup au hafnium et, dans une moindre mesure, au titane. Le zirconium sert surtout de matériau réfractaire et d'opacifiant, bien que de petites quantités soient utilisées comme élément d'alliage pour sa grande résistance à la corrosion. Il forme toute une gamme de composés inorganiques et organométalliques, comme le dioxyde de zirconium et le dichlorure de zirconocène. Cinq isotopes existent à l'état naturel, dont trois sont stables. On ne connaît aucun rôle biologique aux composés du zirconium."
+  },
+  {
+   "key": "niobium",
+   "symbol": "Nb",
+   "name": "Niobium",
+   "group": "Métaux de transition",
+   "description": "Le niobium, aussi appelé columbium, est un élément chimique de symbole Nb (anciennement Cb) et de numéro atomique 41. C'est un métal de transition gris clair, cristallin et ductile. Le niobium s'oxyde très lentement dans l'atmosphère terrestre, d'où son emploi en bijouterie comme alternative hypoallergénique au nickel. On le trouve souvent dans les minéraux pyrochlore et columbite, d'où son ancien nom de « columbium ». Son nom vient de la mythologie grecque, plus précisément de Niobé, fille de Tantale, qui a donné son nom au tantale. Ce nom traduit la grande ressemblance entre les propriétés physiques et chimiques des deux éléments, qui les rend difficiles à distinguer."
+  },
+  {
+   "key": "molybdenum",
+   "symbol": "Mo",
+   "name": "Molybdène",
+   "group": "Métaux de transition",
+   "description": "Le molybdène est un élément chimique de symbole Mo et de numéro atomique 42. Le nom est du néo-latin molybdaenum, du grec ancien Μόλυβδος molybdos, signifiant plomb, car ses minerais ont été confondus avec des minerais de plomb. Les minéraux de molybdène sont connus depuis la préhistoire, mais l'élément a été découvert (dans le sens de différencié comme une nouvelle entité des sels minéraux d'autres métaux) en 1778 par Carl Wilhelm Scheele."
+  },
+  {
+   "key": "technetium",
+   "symbol": "Tc",
+   "name": "Technétium",
+   "group": "Métaux de transition",
+   "description": "Le technétium est un élément chimique de symbole Tc et de numéro atomique 43. C'est l'élément le plus léger dont tous les isotopes sont radioactifs ; aucun n'est stable, hormis l'état entièrement ionisé du Tc-97. Presque tout le technétium disponible est produit de façon synthétique, et on estime qu'environ 18 000 tonnes seulement existent à un instant donné dans la croûte terrestre. Le technétium naturel est un produit de fission spontanée dans les minerais d'uranium et de thorium, la source la plus courante, ou le produit d'une capture de neutrons dans les minerais de molybdène. Ce métal de transition gris argenté et cristallin se situe entre le manganèse et le rhénium dans le groupe 7 du tableau périodique, et ses propriétés chimiques sont intermédiaires entre celles de ces deux voisins. L'isotope naturel le plus courant est le Tc-99."
+  },
+  {
+   "key": "ruthenium",
+   "symbol": "Ru",
+   "name": "Ruthénium",
+   "group": "Métaux de transition",
+   "description": "Le ruthénium est un élément chimique de symbole Ru et de numéro atomique 44. C'est un métal de transition rare appartenant au groupe du platine du tableau périodique. Comme les autres métaux du groupe du platine, le ruthénium est inerte à la plupart des autres produits chimiques. Le chimiste russe d'origine balte Karl Ernst Claus a découvert l'élément en 1844 à l'Université d'État de Kazan, en Russie, et l'a nommé ruthénium en l'honneur de la Russie. Le ruthénium se trouve généralement avec d'autres métaux du groupe du platine dans les minéraux d'oural et en Amérique du Nord et du Sud."
+  },
+  {
+   "key": "rhodium",
+   "symbol": "Rh",
+   "name": "Rhodium",
+   "group": "Métaux de transition",
+   "description": "Le rhodium est un élément chimique de symbole Rh et de numéro atomique 45. C'est un métal de transition rare, dur, blanc argenté et chimiquement inerte qui est un métal précieux. C'est un métal noble et un membre du groupe du platine. Il n'a qu'un seul isotope naturel, 103Rh. Le rhodium naturel est généralement trouvé sous forme de métal libre, allié avec des métaux similaires et rarement sous forme de composé chimique dans des minéraux comme le bowieite et la rhodplumsite."
+  },
+  {
+   "key": "palladium",
+   "symbol": "Pd",
+   "name": "Palladium",
+   "group": "Métaux de transition",
+   "description": "Le palladium est un élément chimique de symbole Pd et de numéro atomique 46. C'est un métal blanc argenté brillant rare et lustré découvert en 1803 par le chimiste anglais William Hyde Wollaston. Il l'a nommé d'après l'astéroïde Pallas, qui avait été découvert deux ans plus tôt. Le palladium, le platine, le rhodium, le ruthénium, l'iridium et l'osmium forment un groupe d'éléments appelés les métaux du groupe du platine. Ils ont des propriétés chimiques similaires, mais le palladium a le point de fusion le plus bas et est le moins dense d'entre eux."
+  },
+  {
+   "key": "silver",
+   "symbol": "Ag",
+   "name": "Argent",
+   "group": "Métaux de transition",
+   "description": "L'argent est un élément chimique de symbole Ag (du latin argentum, issu du proto-indo-européen h₂erǵ, « brillant » ou « blanc ») et de numéro atomique 47. Métal de transition mou, blanc et brillant, il possède la plus haute conductivité électrique, la plus haute conductivité thermique et le plus grand pouvoir réfléchissant de tous les métaux. On le trouve dans la croûte terrestre à l'état natif, pur (« argent natif »), en alliage avec l'or et d'autres métaux, et dans des minéraux comme l'argentite et la chlorargyrite. La majeure partie de l'argent est produite comme sous-produit du raffinage du cuivre, de l'or, du plomb et du zinc.",
+   "fact": "Argent a la plus forte valeur de conductivité thermique parmi les 94 éléments qui en ont une : 429 W/(m·K)."
+  },
+  {
+   "key": "cadmium",
+   "symbol": "Cd",
+   "name": "Cadmium",
+   "group": "Métaux de transition",
+   "description": "Le cadmium est un élément chimique de symbole Cd et de numéro atomique 48. Ce métal mou, blanc bleuâtre est chimiquement similaire aux deux autres métaux stables du groupe 12, le zinc et le mercure. Comme le zinc, il préfère l'état d'oxydation +2 dans la plupart de ses composés, et comme le mercure, il a un point de fusion inférieur à celui des métaux de transition des groupes 3 à 11. Le cadmium et ses congénères du groupe 12 ne sont pas toujours considérés comme des métaux de transition, car ils n'ont pas d'orbitale d ou f partiellement remplie dans aucun de leurs états d'oxydation courants."
+  },
+  {
+   "key": "indium",
+   "symbol": "In",
+   "name": "Indium",
+   "group": "Métaux pauvres",
+   "description": "L'indium est un élément chimique de symbole In et de numéro atomique 49. L'indium est le métal le plus mou qui n'est pas un métal alcalin. C'est un métal post-transition blanc argenté brillant. Le spectre de l'indium est dominé par une ligne indigo, d'où son nom. L'indium a un point de fusion plus élevé que le sodium et le gallium, mais inférieur au lithium et à l'étain. Chimiquement, l'indium est similaire au gallium et au thallium, et il est en grande partie intermédiaire entre les deux en termes de ses propriétés."
+  },
+  {
+   "key": "tin",
+   "symbol": "Sn",
+   "name": "Étain",
+   "group": "Métaux pauvres",
+   "description": "L'étain est un élément chimique de symbole Sn (du latin stannum) et de numéro atomique 50. C'est un métal argenté à la teinte légèrement jaune caractéristique. Comme l'indium, l'étain est assez mou pour être coupé sans grand effort. Quand on plie une barre d'étain, on entend le « cri de l'étain », dû au glissement et à la reformation des cristaux ; le cadmium, l'indium et le mercure gelé partagent cette particularité."
+  },
+  {
+   "key": "antimony",
+   "symbol": "Sb",
+   "name": "Antimoine",
+   "group": "Métalloïdes",
+   "description": "L'antimoine est un élément chimique de symbole Sb (du latin : stibium) et de numéro atomique 51. Métalloïde gris lustré, on le trouve dans la nature principalement sous forme de sulfure minéral stibine (Sb2S3). Les composés d'antimoine sont connus depuis l'Antiquité et étaient réduits en poudre pour une utilisation en médecine et en cosmétique, souvent connus sous le nom arabe de khôl. L'antimoine métallique était également connu, mais il a été identifié à tort comme du plomb lors de sa découverte. La première description connue du métal en Occident a été écrite en 1540 par Vannoccio Biringuccio."
+  },
+  {
+   "key": "tellurium",
+   "symbol": "Te",
+   "name": "Tellure",
+   "group": "Métalloïdes",
+   "description": "Le tellure est un élément chimique de symbole Te et de numéro atomique 52. C'est un métalloïde cassant, légèrement toxique, rare et blanc argenté. Le tellure est chimiquement apparenté au sélénium et au soufre, tous trois étant des chalcogènes. On le trouve parfois à l'état natif, sous forme de cristaux élémentaires. Le tellure est bien plus courant dans l'Univers dans son ensemble que sur Terre. Son extrême rareté dans la croûte terrestre, comparable à celle du platine, tient en partie à la formation d'un hydrure volatil qui a fait perdre le tellure dans l'espace sous forme de gaz pendant la formation de la Terre à partir de la nébuleuse chaude, et en partie à sa faible affinité pour l'oxygène, qui le fait se lier de préférence à d'autres éléments chalcophiles dans des minéraux denses qui ont sombré vers le noyau."
+  },
+  {
+   "key": "iodine",
+   "symbol": "I",
+   "name": "Iode",
+   "group": "Halogènes",
+   "description": "L'iode est un élément chimique de symbole I et de numéro atomique 53. L'halogène le plus lourd des éléments stables, il existe sous forme de solide noir lustré dans des conditions standard qui fond pour former un liquide violet foncé à 114 degrés Celsius, et bout pour former un gaz violet à 184 degrés Celsius. L'élément a été découvert par le chimiste français Bernard Courtois en 1811. Il a été nommé deux ans plus tard par Joseph Louis Gay-Lussac, d'après le grec ἰώδης ioeidēs, signifiant violet ou violet."
+  },
+  {
+   "key": "xenon",
+   "symbol": "Xe",
+   "name": "Xénon",
+   "group": "Gaz nobles",
+   "description": "Le xénon est un élément chimique de symbole Xe et de numéro atomique 54. C'est un gaz noble incolore, dense et inodore, présent à l'état de traces dans l'atmosphère terrestre. Bien qu'il soit en général peu réactif, le xénon peut subir quelques réactions chimiques, comme la formation de l'hexafluoroplatinate de xénon, premier composé de gaz noble à avoir été synthétisé.",
+   "fact": "Xénon est n° 2 sur 94 éléments pour la plus faible valeur de conductivité thermique : 0.00565 W/(m·K)."
+  },
+  {
+   "key": "caesium",
+   "symbol": "Cs",
+   "name": "Césium",
+   "group": "Métaux alcalins",
+   "description": "Le césium est un élément chimique de symbole Cs et de numéro atomique 55. C'est un métal alcalin mou, blanc argenté avec un point de fusion de 28,5 °C (83,3 °F), ce qui en fait l'un des cinq seuls métaux liquides à température ambiante ou proche. Le césium a des propriétés physiques et chimiques similaires à celles du rubidium et du potassium. Le métal est extrêmement réactif et pyrophorique, s'enflammant spontanément dans l'air. C'est le plus électropositif et le plus alcalin des éléments naturels stables.",
+   "fact": "Césium a la plus forte valeur de rayon atomique (calculé) parmi les 86 éléments qui en ont une : 298 (pm)."
+  },
+  {
+   "key": "barium",
+   "symbol": "Ba",
+   "name": "Baryum",
+   "group": "Métaux alcalino-terreux",
+   "description": "Le baryum est un élément chimique de symbole Ba et de numéro atomique 56. C'est le cinquième élément du groupe 2 et est un métal mou, argenté et alcalino-terreux. En raison de sa haute réactivité chimique, le baryum n'est jamais trouvé dans la nature comme élément libre. Les composés les plus courants sont le sulfate de baryum (BaSO4) et le carbonate de baryum (BaCO3), tous deux insolubles dans l'eau. Le nom baryum provient du mot grec ancien βαρύς (barys), signifiant \"lourd\".",
+   "fact": "Baryum est n° 3 sur 86 éléments pour la plus forte valeur de rayon atomique (calculé) : 253 (pm)."
+  },
+  {
+   "key": "lanthanum",
+   "symbol": "La",
+   "name": "Lanthane",
+   "group": "Lanthanides",
+   "description": "Le lanthane est un élément chimique de symbole La et de numéro atomique 57. C'est un métal mou, blanc argenté, malléable, ductile et malléable qui se ternit rapidement lorsqu'il est exposé à l'air et est suffisamment mou pour être coupé avec un couteau. Il a donné son nom à la série des lanthanides, un groupe de 15 éléments similaires entre le lanthane et le lutécium dans le tableau périodique, dont le lanthane est le premier et le prototype. Le lanthane est considéré comme l'une des terres rares."
+  },
+  {
+   "key": "cerium",
+   "symbol": "Ce",
+   "name": "Cérium",
+   "group": "Lanthanides",
+   "description": "Le cérium est un élément chimique de symbole Ce et de numéro atomique 58. Le cérium est un métal gris doux, ductile et argenté qui se ternit lorsqu'il est exposé à l'air, et il est suffisamment mou pour être coupé avec un couteau en acier. Le cérium est le deuxième élément de la série des lanthanides et, bien qu'il affiche souvent l'état d'oxydation +3 caractéristique de la série, il présente également l'état +4 de manière exceptionnelle chez les lanthanides. Le cérium n'a pas de rôle biologique connu chez les humains mais n'est pas particulièrement toxique."
+  },
+  {
+   "key": "praseodymium",
+   "symbol": "Pr",
+   "name": "Praséodyme",
+   "group": "Lanthanides",
+   "description": "Le praséodyme est un élément chimique de symbole Pr et de numéro atomique 59. C'est le troisième membre de la série des lanthanides et est considéré comme l'un des métaux de terres rares. C'est un métal ductile blanc argenté mou, apprécié pour ses propriétés magnétiques, électriques, chimiques et optiques. Il est trop réactif pour être trouvé sous forme libre dans la nature. Le praséodyme réagit toujours rapidement avec l'oxygène atmosphérique, formant une couche d'oxyde verte qui s'écaille."
+  },
+  {
+   "key": "neodymium",
+   "symbol": "Nd",
+   "name": "Néodyme",
+   "group": "Lanthanides",
+   "description": "Le néodyme est un élément chimique de symbole Nd et de numéro atomique 60. Le néodyme appartient à la série des lanthanides et est un métal de terre rare. C'est un métal dur, légèrement jaunâtre, argenté qui ternit dans l'air. Le néodyme a été découvert par le chimiste autrichien Carl Auer von Welsbach en 1885. Il constitue actuellement 18% de la production de métaux des terres rares. Le néodyme n'est pas trouvé naturellement dans sa forme métallique ou non mélangé avec d'autres lanthanides, et il est généralement raffiné pour une utilisation générale."
+  },
+  {
+   "key": "promethium",
+   "symbol": "Pm",
+   "name": "Prométhium",
+   "group": "Lanthanides",
+   "description": "Le prométhium est un élément chimique de symbole Pm et de numéro atomique 61. Tous ses isotopes sont radioactifs; il est extrêmement rare, avec seulement environ 500-600 grammes naturellement présents dans la croûte terrestre à tout moment. Le prométhium est l'un des deux seuls éléments radioactifs qui sont suivis dans le tableau périodique par des éléments avec des formes stables. Le prométhium a été découvert en 1945 à l'Oak Ridge National Laboratory par séparation et analyse des produits de fission de l'uranium."
+  },
+  {
+   "key": "samarium",
+   "symbol": "Sm",
+   "name": "Samarium",
+   "group": "Lanthanides",
+   "description": "Le samarium est un élément chimique de symbole Sm et de numéro atomique 62. C'est un métal de terre rare modérément dur, blanc argenté qui s'oxyde facilement dans l'air. En tant que membre typique de la série des lanthanides, le samarium a généralement un état d'oxydation +3. Des composés de samarium(II) sont également connus, notamment le monoxyde SmO, le monochalcogénure SmS, SmSe et SmTe, ainsi que le samarium(II) iodide. Le samarium a été découvert en 1879 par le chimiste français Paul-Émile Lecoq de Boisbaudran."
+  },
+  {
+   "key": "europium",
+   "symbol": "Eu",
+   "name": "Europium",
+   "group": "Lanthanides",
+   "description": "L'europium est un élément chimique de symbole Eu et de numéro atomique 63. L'europium est généralement supposé être le plus réactif des éléments de terres rares; il s'oxyde rapidement dans l'air et ressemble au calcium dans sa réaction avec l'eau. En raison de son degré de réactivité, il n'est jamais trouvé dans la nature comme élément libre. Isolé en 1901, il porte le nom du continent d'Europe. Être un élément de terre rare typique, l'europium a généralement l'état d'oxydation +3, mais l'état d'oxydation +2 est également commun."
+  },
+  {
+   "key": "gadolinium",
+   "symbol": "Gd",
+   "name": "Gadolinium",
+   "group": "Lanthanides",
+   "description": "Le gadolinium est un élément chimique de symbole Gd et de numéro atomique 64. Le gadolinium est un métal blanc argenté lorsque l'oxydation est éliminée et est suffisamment mou pour être coupé avec un couteau. C'est une terre rare malléable et ductile, trouvée dans divers minéraux tels que le monazite et la bastnäsite. Le gadolinium réagit avec l'oxygène atmosphérique ou l'humidité lentement pour former un revêtement d'oxyde noir qui s'écaille et expose plus de surface à l'oxydation. Le gadolinium réagit avec l'eau pour former de l'hydroxyde de gadolinium et du gaz hydrogène."
+  },
+  {
+   "key": "terbium",
+   "symbol": "Tb",
+   "name": "Terbium",
+   "group": "Lanthanides",
+   "description": "Le terbium est un élément chimique de symbole Tb et de numéro atomique 65. C'est un métal des terres rares blanc argenté, malléable, ductile et assez mou pour être coupé au couteau. Neuvième membre de la série des lanthanides, le terbium est un métal assez électropositif qui réagit avec l'eau en dégageant du dihydrogène. On ne le trouve jamais à l'état libre dans la nature, mais il est présent dans de nombreux minéraux, dont la cérite, la gadolinite, la monazite, le xénotime et l'euxénite."
+  },
+  {
+   "key": "dysprosium",
+   "symbol": "Dy",
+   "name": "Dysprosium",
+   "group": "Lanthanides",
+   "description": "Le dysprosium est un élément chimique de symbole Dy et de numéro atomique 66. C'est un élément de terre rare avec un éclat métallique argenté brillant. Le dysprosium n'est jamais trouvé dans la nature comme élément libre, bien qu'il soit trouvé dans divers minéraux, tels que la xénotime. Le dysprosium naturel est composé de sept isotopes, dont le plus abondant est le 164Dy. Le dysprosium a été identifié pour la première fois en 1886 par Paul Émile Lecoq de Boisbaudran, mais n'a été isolé sous forme relativement pure qu'après le développement de techniques de séparation par échange d'ions au milieu du XXe siècle."
+  },
+  {
+   "key": "holmium",
+   "symbol": "Ho",
+   "name": "Holmium",
+   "group": "Lanthanides",
+   "description": "L'holmium est un élément chimique de symbole Ho et de numéro atomique 67. Faisant partie de la série des lanthanides, l'holmium est un élément de terre rare. L'holmium a été découvert par les chimistes suisses Marc Delafontaine et Jacques-Louis Soret en 1878. Son oxyde a été isolé pour la première fois de terres rares en 1878 par Per Teodor Cleve. L'élément porte le nom de Stockholm, Suède. L'holmium élémentaire est un métal relativement mou et malléable assez résistant à la corrosion et stable dans l'air sec à température ambiante."
+  },
+  {
+   "key": "erbium",
+   "symbol": "Er",
+   "name": "Erbium",
+   "group": "Lanthanides",
+   "description": "L'erbium est un élément chimique de symbole Er et de numéro atomique 68. Un élément de terre rare métal argenté blanc solide, l'erbium fait partie de la série des lanthanides et est facilement utilisable dans son état métallique. Il se trouve dans les minéraux tels que la xénotime et l'euxénite. Généralement, en tant qu'exception pour les terres rares, il manque d'utilité commerciale majeure, mais est utilisé dans certaines utilisations spécialisées, telles que dans le dopage du verre de fibre optique pour les amplificateurs de fibre."
+  },
+  {
+   "key": "thulium",
+   "symbol": "Tm",
+   "name": "Thulium",
+   "group": "Lanthanides",
+   "description": "Le thulium est un élément chimique de symbole Tm et de numéro atomique 69. C'est le treizième et antépénultième élément de la série des lanthanides. Comme chez les autres lanthanides, son état d'oxydation le plus courant est +3, comme dans son oxyde, ses halogénures et ses autres composés ; mais comme il arrive tard dans la série, l'état +2 est lui aussi stabilisé par la sous-couche 4f presque pleine. En solution aqueuse, comme les composés des autres lanthanides tardifs, les composés solubles du thulium forment des complexes de coordination avec neuf molécules d'eau."
+  },
+  {
+   "key": "ytterbium",
+   "symbol": "Yb",
+   "name": "Ytterbium",
+   "group": "Lanthanides",
+   "description": "L'ytterbium est un élément chimique de symbole Yb et de numéro atomique 70. C'est le quatorzième et avant-dernier élément de la série des lanthanides, ce qui explique la stabilité relative de son état d'oxydation +2. Comme chez les autres lanthanides, son état d'oxydation le plus courant reste cependant +3, comme dans son oxyde, ses halogénures et ses autres composés. En solution aqueuse, comme les composés des autres lanthanides tardifs, les composés solubles de l'ytterbium forment des complexes avec neuf molécules d'eau. En raison de sa configuration électronique à couches complètes, sa masse volumique et ses points de fusion et d'ébullition diffèrent nettement de ceux de la plupart des autres lanthanides."
+  },
+  {
+   "key": "lutetium",
+   "symbol": "Lu",
+   "name": "Lutécium",
+   "group": "Lanthanides",
+   "description": "Le lutécium est un élément chimique de symbole Lu et de numéro atomique 71. C'est un métal blanc argenté, qui résiste à la corrosion dans l'air sec, mais pas dans l'air humide. Le lutécium est le dernier élément de la série des lanthanides, et il est traditionnellement compté parmi les éléments de terres rares. Le lutécium a été découvert indépendamment en 1907 par trois scientifiques : le scientifique français Georges Urbain, le minéralogiste autrichien Baron Carl Auer von Welsbach, et le chimiste américain Charles James."
+  },
+  {
+   "key": "hafnium",
+   "symbol": "Hf",
+   "name": "Hafnium",
+   "group": "Métaux de transition",
+   "description": "Le hafnium est un élément chimique de symbole Hf et de numéro atomique 72. Un métal de transition lustré, gris argent, le hafnium résiste chimiquement à la corrosion et se trouve chimiquement similaire au zirconium. Le hafnium est utilisé dans les barres de contrôle des réacteurs nucléaires en raison de sa capacité à absorber les neutrons et de son excellente résistance à la corrosion. En raison de cela, il est utilisé dans les barres de commande des réacteurs nucléaires des sous-marins."
+  },
+  {
+   "key": "tantalum",
+   "symbol": "Ta",
+   "name": "Tantale",
+   "group": "Métaux de transition",
+   "description": "Le tantale est un élément chimique de symbole Ta et de numéro atomique 73. Autrefois appelé tantalium, il doit son nom à Tantale, un personnage maléfique de la mythologie grecque. Le tantale est un métal de transition rare, dur, gris-bleu et brillant, très résistant à la corrosion. Il appartient au groupe des métaux réfractaires, largement utilisés comme composants mineurs d'alliages. Son inertie chimique en fait un matériau précieux pour l'équipement de laboratoire et un substitut du platine. Son principal usage aujourd'hui est dans les condensateurs au tantale des appareils électroniques comme les téléphones portables, les lecteurs DVD, les consoles de jeux vidéo et les ordinateurs. Le tantale, toujours associé au niobium, qui lui ressemble chimiquement, se trouve dans les groupes de minéraux tantalite, columbite et coltan (un mélange de columbite et de tantalite, qui n'est pas reconnu comme une espèce minérale distincte). Le tantale est considéré comme un élément critique pour la technologie.",
+   "fact": "Tantale est n° 2 sur 93 éléments pour la plus forte valeur de chaleur de vaporisation : 732.8 (kJ/mol)."
+  },
+  {
+   "key": "tungsten",
+   "symbol": "W",
+   "name": "Tungstène",
+   "group": "Métaux de transition",
+   "description": "Le tungstène, ou wolfram, est un élément chimique de symbole W et de numéro atomique 74. Le nom tungstène vient de l'ancien nom suédois du minéral tungstate scheelite, tungsten, qui signifie « pierre lourde ». Le tungstène est un métal rare, que l'on trouve sur Terre presque exclusivement combiné à d'autres éléments dans des composés chimiques plutôt qu'à l'état libre. Il a été identifié comme un nouvel élément en 1781 et isolé pour la première fois sous forme de métal en 1783. Ses principaux minerais sont la wolframite et la scheelite.",
+   "fact": "Tungstène a la plus forte valeur de point de fusion parmi les 98 éléments qui en ont une : 3695 (K)."
+  },
+  {
+   "key": "rhenium",
+   "symbol": "Re",
+   "name": "Rhénium",
+   "group": "Métaux de transition",
+   "description": "Le rhénium est un élément chimique de symbole Re et de numéro atomique 75. C'est un métal de transition blanc argenté, lourd, de troisième rangée qui résiste à la corrosion et à l'oxydation. Le rhénium ressemble au manganèse et au technétium chimiquement et est principalement obtenu comme sous-produit de l'extraction et du raffinage du molybdène. Le rhénium a la troisième plus haute température de fusion et la deuxième plus haute température d'ébullition de tous les éléments.",
+   "fact": "Rhénium est n° 2 sur 98 éléments pour la plus forte valeur de point de fusion : 3459 (K)."
+  },
+  {
+   "key": "osmium",
+   "symbol": "Os",
+   "name": "Osmium",
+   "group": "Métaux de transition",
+   "description": "L'osmium (du grec ὀσμή osme, \"odeur\") est un élément chimique de symbole Os et de numéro atomique 76. C'est un métal de transition dur, cassant, blanc bleuté du groupe du platine qui se trouve sous forme de trace dans les alliages naturels, notamment l'iridosmium brut. L'osmium est l'élément naturel le plus dense, avec une densité de 22,59 g/cm3. C'est également le métal le plus lourd, bien que le thorium, l'uranium, le neptunium et le plutonium soient plus denses. Son lustre cristallin et sa couleur métallique attrayante ont conduit à son utilisation dans les stylos plume et les pièces de monnaie.",
+   "fact": "Osmium a la plus forte valeur de densité parmi les 99 éléments qui en ont une : 22.59 (g/cm^3)."
+  },
+  {
+   "key": "iridium",
+   "symbol": "Ir",
+   "name": "Iridium",
+   "group": "Métaux de transition",
+   "description": "L'iridium est un élément chimique de symbole Ir et de numéro atomique 77. Un métal de transition très dur, cassant, blanc argenté du groupe du platine, l'iridium est considéré comme le deuxième élément le plus dense (après l'osmium) sur la base de densité mesurée de cristaux simples. C'est également le métal le plus résistant à la corrosion, même à des températures aussi élevées que 2000 °C. Bien que seulement certains composés d'iridium natif soient connus, l'iridium se trouve dans les alliages naturels avec du platine ou de l'osmium brut.",
+   "fact": "Iridium est n° 2 sur 99 éléments pour la plus forte valeur de densité : 22.56 (g/cm^3)."
+  },
+  {
+   "key": "platinum",
+   "symbol": "Pt",
+   "name": "Platine",
+   "group": "Métaux de transition",
+   "description": "Le platine est un élément chimique de symbole Pt et de numéro atomique 78. C'est un métal de transition dense, malléable, ductile, hautement non réactif, précieux, blanc argenté. Son nom provient de l'espagnol platino, diminutif de plata \"argent\". Le platine est un membre du groupe du platine et du groupe 10 du tableau périodique des éléments. Il a six isotopes naturels. C'est l'un des éléments les plus rares de la croûte terrestre, avec une abondance moyenne d'environ 5 μg/kg.",
+   "fact": "Platine est n° 3 sur 99 éléments pour la plus forte valeur de densité : 21.45 (g/cm^3)."
+  },
+  {
+   "key": "gold",
+   "symbol": "Au",
+   "name": "Or",
+   "group": "Métaux de transition",
+   "description": "L'or est un élément chimique de symbole Au (du latin : aurum) et de numéro atomique 79, ce qui en fait l'un des éléments de numéro atomique plus élevé qui se produisent naturellement. Dans sa forme la plus pure, c'est un métal jaune brillant, légèrement rougeâtre, dense, mou, malléable et ductile. Chimiquement, l'or est un métal de transition et un élément du groupe 11. C'est l'un des éléments chimiques les moins réactifs et est solide dans des conditions standard. L'or résiste souvent à la corrosion et ne se ternit pas, ce qui en a fait une base pour de nombreuses cultures tout au long de l'histoire humaine enregistrée.",
+   "fact": "Or est n° 3 sur 94 éléments pour la plus forte valeur de conductivité thermique : 318 W/(m·K)."
+  },
+  {
+   "key": "mercury",
+   "symbol": "Hg",
+   "name": "Mercure",
+   "group": "Métaux de transition",
+   "description": "Le mercure est un élément chimique de symbole Hg et de numéro atomique 80. C'est également connu sous le nom d'argent vif et était autrefois nommé hydrargyre. Un métal lourd blanc argenté liquide à température et pression standard, le mercure est le seul métal élémentaire connu qui est liquide dans ces conditions. Le seul autre élément qui est liquide dans ces conditions est le brome, bien que les métaux césium, gallium et rubidium fondent juste au-dessus de la température ambiante."
+  },
+  {
+   "key": "thallium",
+   "symbol": "Tl",
+   "name": "Thallium",
+   "group": "Métaux pauvres",
+   "description": "Le thallium est un élément chimique de symbole Tl et de numéro atomique 81. C'est un métal pauvre gris qu'on ne trouve pas à l'état libre dans la nature. Isolé, le thallium ressemble à l'étain, mais il se ternit à l'air. Les chimistes William Crookes et Claude-Auguste Lamy ont découvert le thallium indépendamment en 1861, dans des résidus de la production d'acide sulfurique. Tous deux ont utilisé la méthode alors nouvelle de la spectroscopie de flamme, dans laquelle le thallium produit une raie spectrale verte caractéristique. Son nom, du grec θαλλός, thallós, « jeune pousse verte », lui a été donné par Crookes. Il a été isolé par Lamy et par Crookes en 1862 : par électrolyse pour Lamy, par précipitation et fusion de la poudre obtenue pour Crookes. Crookes l'a présenté sous forme de poudre précipitée par le zinc à l'Exposition internationale, ouverte le 1 mai de cette année-là."
+  },
+  {
+   "key": "lead",
+   "symbol": "Pb",
+   "name": "Plomb",
+   "group": "Métaux pauvres",
+   "description": "Le plomb est un élément chimique de symbole Pb (du latin : plumbum) et de numéro atomique 82. C'est un métal lourd plus dense que la plupart des matériaux communs. Le plomb est mou et malléable, et a également un point de fusion relativement bas. Lorsqu'il est fraîchement coupé, le plomb est de couleur blanc bleuté argenté avec une teinte brillante; il ternit à une couleur gris terne lorsqu'il est exposé à l'air. Le plomb a le numéro atomique le plus élevé de tous les éléments stables et trois de ses isotopes sont des points finaux de grandes chaînes de désintégration nucléaire d'éléments plus lourds."
+  },
+  {
+   "key": "bismuth",
+   "symbol": "Bi",
+   "name": "Bismuth",
+   "group": "Métaux pauvres",
+   "description": "Le bismuth est un élément chimique de symbole Bi et de numéro atomique 83. C'est un métal post-transition pentavalent et l'un des pnictogènes aux propriétés chimiques ressemblant à ses homologues plus légers, l'arsenic et l'antimoine. Le bismuth élémentaire peut se produire naturellement, bien que ses sulfures et oxydes constituent d'importants minerais commerciaux. L'élément libre est 86% aussi dense que le plomb. C'est un métal cassant avec une teinte blanc argenté lorsqu'il est fraîchement produit, mais la corrosion de surface peut lui donner une teinte rose iridescente."
+  },
+  {
+   "key": "polonium",
+   "symbol": "Po",
+   "name": "Polonium",
+   "group": "Métalloïdes",
+   "description": "Le polonium est un élément chimique de symbole Po et de numéro atomique 84. Un métal post-transition argenté rare et hautement radioactif, le polonium est chimiquement similaire au sélénium et au tellure, bien qu'il ait des propriétés plus métalliques que ceux-ci. C'est le seul élément avec une structure cristalline cubique simple à température standard. Le polonium a été découvert en 1898 par Marie et Pierre Curie, quand il a été extrait du minerai d'uranium pitchblende, et nommé d'après la Pologne, le pays natal de Marie.",
+   "fact": "Polonium est n° 2 sur 89 éléments pour la plus faible valeur de capacité thermique spécifique : 0.094 J/(g·K)."
+  },
+  {
+   "key": "astatine",
+   "symbol": "At",
+   "name": "Astate",
+   "group": "Halogènes",
+   "description": "L'astate est un élément chimique radioactif de symbole At et de numéro atomique 85. C'est l'élément naturel le plus rare de la croûte terrestre, ne se produisant que comme produit de désintégration de divers éléments plus lourds. Tous les isotopes de l'astate ont une courte demi-vie; le plus stable est l'astate-210, avec une demi-vie de 8,1 heures. Un échantillon de l'élément pur n'a jamais été assemblé, car tout échantillon macroscopique serait immédiatement vaporisé par la chaleur de sa propre radioactivité."
+  },
+  {
+   "key": "radon",
+   "symbol": "Rn",
+   "name": "Radon",
+   "group": "Gaz nobles",
+   "description": "Le radon est un élément chimique de symbole Rn et de numéro atomique 86. C'est un gaz noble radioactif, incolore, inodore et insipide. Le radon se produit naturellement comme produit de désintégration du radium. Son isotope le plus stable, le radon-222, a une demi-vie de 3,8 jours. Le radon est l'un des agents cancérigènes les plus lourds et dangereux, et est considéré comme une menace pour la santé en raison de ses niveaux élevés dans de nombreuses maisons.",
+   "fact": "Radon a la plus faible valeur de conductivité thermique parmi les 94 éléments qui en ont une : 0.00361 W/(m·K)."
+  },
+  {
+   "key": "francium",
+   "symbol": "Fr",
+   "name": "Francium",
+   "group": "Métaux alcalins",
+   "description": "Le francium est un élément chimique de symbole Fr et de numéro atomique 87. Auparavant connu sous le nom d'eka-césium et actinium K, c'est le deuxième élément le moins électronégatif, derrière seulement le césium, et est le deuxième élément naturel le plus rare (après l'astate). Le francium est hautement radioactif; son isotope le plus stable, le francium-223 (à l'origine appelé actinium K d'après la chaîne de désintégration dans laquelle il apparaît), a une demi-vie de seulement 22 minutes. C'est le deuxième élément naturel le plus instable (après l'astate), et est le moins abondant des éléments se produisant naturellement avec moins de 30 grammes présents dans la croûte terrestre à tout moment donné.",
+   "fact": "Francium a la plus faible valeur de électronégativité parmi les 96 éléments qui en ont une : 0.79."
+  },
+  {
+   "key": "radium",
+   "symbol": "Ra",
+   "name": "Radium",
+   "group": "Métaux alcalino-terreux",
+   "description": "Le radium est un élément chimique de symbole Ra et de numéro atomique 88. C'est le sixième élément du groupe 2 du tableau périodique, également connu sous le nom de métaux alcalino-terreux. Le radium pur est presque incolore, mais il s'oxyde facilement lors de son exposition à l'air, devenant noir. Le radium est un élément hautement radioactif et est le métal alcalino-terreux le plus lourd. Son isotope le plus stable, le radium-226, a une demi-vie de 1600 ans et se désintègre en gaz radon."
+  },
+  {
+   "key": "actinium",
+   "symbol": "Ac",
+   "name": "Actinium",
+   "group": "Actinide",
+   "description": "L'actinium est un élément chimique de symbole Ac et de numéro atomique 89. Il a été isolé pour la première fois par le chimiste français André-Louis Debierne en 1899. Friedrich Oskar Giesel l'a ensuite isolé indépendamment en 1902 et, ignorant qu'il était déjà connu, lui a donné le nom d'emanium. L'actinium a donné son nom à la série des actinides, un groupe de 15 éléments similaires entre l'actinium et le lawrencium dans le tableau périodique. Il est également parfois considéré comme le premier des métaux de transition de la 7e période, bien que le lawrencium se voie moins souvent attribuer cette position. Avec le polonium, le radium et le radon, l'actinium a été l'un des premiers éléments radioactifs non primordiaux à être isolé."
+  },
+  {
+   "key": "thorium",
+   "symbol": "Th",
+   "name": "Thorium",
+   "group": "Actinide",
+   "description": "Le thorium est un élément chimique métallique faiblement radioactif de symbole Th et de numéro atomique 90. Le thorium est argenté et noircit à l'air en formant du dioxyde de thorium ; il est modérément dur, malléable et a un point de fusion élevé. C'est un actinide électropositif dont la chimie est dominée par l'état d'oxydation +4 ; il est assez réactif et peut s'enflammer à l'air lorsqu'il est finement divisé."
+  },
+  {
+   "key": "protactinium",
+   "symbol": "Pa",
+   "name": "Protactinium",
+   "group": "Actinide",
+   "description": "Le protactinium est un élément chimique de symbole Pa et de numéro atomique 91. C'est un élément actinide dense, blanc argenté, radioactif qui réagit facilement avec l'oxygène, la vapeur d'eau et les acides inorganiques. Le protactinium forme divers composés chimiques où il est généralement présent dans l'état d'oxydation +5, mais il peut aussi assumer l'état +4 dans certains composés. En raison de sa rareté, de sa radioactivité élevée et de sa toxicité élevée, il n'y a actuellement aucune utilisation du protactinium en dehors de la recherche scientifique."
+  },
+  {
+   "key": "uranium",
+   "symbol": "U",
+   "name": "Uranium",
+   "group": "Actinide",
+   "description": "L'uranium est un élément chimique de symbole U et de numéro atomique 92. C'est un métal gris argenté de la série des actinides du tableau périodique. Un atome d'uranium compte 92 protons et 92 électrons, dont 6 électrons de valence. L'uranium est faiblement radioactif car tous ses isotopes sont instables ; les demi-vies de ses isotopes naturels vont de 159 200 ans à 4,5 milliards d'années. Les isotopes les plus courants de l'uranium naturel sont l'uranium 238 (qui a 146 neutrons et représente plus de 99 % de l'uranium terrestre) et l'uranium 235 (qui a 143 neutrons). L'uranium a la masse atomique la plus élevée des éléments primordiaux. Sa masse volumique est supérieure d'environ 70 % à celle du plomb et légèrement inférieure à celles de l'or et du tungstène. Il est présent naturellement, en faibles concentrations de quelques parties par million, dans le sol, les roches et l'eau, et il est extrait commercialement de minéraux uranifères comme l'uraninite."
+  },
+  {
+   "key": "neptunium",
+   "symbol": "Np",
+   "name": "Neptunium",
+   "group": "Actinide",
+   "description": "Le neptunium est un élément chimique de symbole Np et de numéro atomique 93. Un élément transuranien radioactif métallique, le neptunium est le premier élément transuranien. Son isotope le plus stable, le neptunium-237, est un sous-produit des réacteurs nucléaires et de la production de plutonium et peut être utilisé comme composant dans les armes nucléaires et comme précurseur dans la production de plutonium-238. Le neptunium est également trouvé en traces dans les minerais d'uranium."
+  },
+  {
+   "key": "plutonium",
+   "symbol": "Pu",
+   "name": "Plutonium",
+   "group": "Actinide",
+   "description": "Le plutonium est un élément chimique de symbole Pu et de numéro atomique 94. C'est un élément actinide radioactif, l'un des éléments transuraniens. Le plutonium a l'apparence d'un métal blanc argenté qui devient jaune ternissant lorsqu'il est exposé à l'air, et noircit finalement. C'est un métal radioactif qui peut s'accumuler dans les os, ce qui rend la manipulation du plutonium dangereuse. Le plutonium est principalement synthétisé dans les réacteurs nucléaires à partir de l'uranium-238."
+  },
+  {
+   "key": "americium",
+   "symbol": "Am",
+   "name": "Américium",
+   "group": "Actinide",
+   "description": "L'américium est un élément chimique radioactif synthétique de symbole Am et de numéro atomique 95. C'est un membre transuranien de la série des actinides, situé dans le tableau périodique sous l'élément lanthanide europium, et a donc été nommé par analogie d'après les Amériques.",
+   "fact": "Américium est n° 3 sur 89 éléments pour la plus faible valeur de capacité thermique spécifique : 0.11 J/(g·K)."
+  },
+  {
+   "key": "curium",
+   "symbol": "Cm",
+   "name": "Curium",
+   "group": "Actinide",
+   "description": "Le curium est un élément transuranien radioactif de symbole Cm et de numéro atomique 96. Cet élément de la série des actinides a été nommé d'après Marie et Pierre Curie - tous deux connus pour leurs recherches sur la radioactivité. Le curium a été produit pour la première fois en bombardant du plutonium avec des particules alpha (ions hélium) à l'Université de Californie, Berkeley en 1944. C'était le troisième élément transuranien à être découvert même si le quatrième de la série des actinides."
+  },
+  {
+   "key": "berkelium",
+   "symbol": "Bk",
+   "name": "Berkélium",
+   "group": "Actinide",
+   "description": "Le berkélium est un élément chimique transuranien radioactif synthétique de symbole Bk et de numéro atomique 97. C'est un membre de la série des actinides et des éléments transuraniens. Le berkélium a été découvert pour la première fois en décembre 1949 à l'Université de Californie à Berkeley, et a ainsi reçu son nom. C'était le cinquième élément transuranien découvert après le neptunium, le plutonium, le curium et l'américium."
+  },
+  {
+   "key": "californium",
+   "symbol": "Cf",
+   "name": "Californium",
+   "group": "Actinide",
+   "description": "Le californium est un élément chimique radioactif de symbole Cf et de numéro atomique 98. L'élément a été synthétisé pour la première fois en 1950 au laboratoire de radiations Lawrence de l'Université de Californie, Berkeley, en bombardant du curium avec des particules alpha (ions hélium-4). C'est un élément actinide, le sixième élément transuranien à être synthétisé, et possède le deuxième poids atomique le plus élevé de tous les éléments qui ont été produits en quantités suffisantes pour voir à l'œil nu (après l'einsteinium)."
+  },
+  {
+   "key": "einsteinium",
+   "symbol": "Es",
+   "name": "Einsteinium",
+   "group": "Actinide",
+   "description": "L'einsteinium est un élément chimique de symbole Es et de numéro atomique 99. C'est le septième élément transuranien et un élément de la série des actinides. L'einsteinium a été découvert comme composant des débris du premier test de bombe à hydrogène en 1952 et a été nommé en l'honneur du physicien théoricien Albert Einstein. Son isotope le plus commun, l'einsteinium-253 (demi-vie de 20,47 jours), est produit artificiellement à partir de la désintégration du californium-253 dans quelques réacteurs à haut flux de neutrons dédiés avec une production totale d'environ un milligramme par an."
+  },
+  {
+   "key": "fermium",
+   "symbol": "Fm",
+   "name": "Fermium",
+   "group": "Actinide",
+   "description": "Le fermium est un élément synthétique de symbole Fm et de numéro atomique 100. C'est un élément actinide et l'élément le plus lourd qui peut être formé par bombardement neutronique d'éléments plus légers, et donc le dernier élément qui peut être préparé en quantités macroscopiques. L'isotope pur fermium-257 a une demi-vie de 100,5 jours. Il a été découvert dans les débris du premier test de bombe à hydrogène en 1952 et nommé d'après Enrico Fermi, l'un des pionniers de la physique nucléaire."
+  },
+  {
+   "key": "mendelevium",
+   "symbol": "Md",
+   "name": "Mendélévium",
+   "group": "Actinide",
+   "description": "Le mendélévium est un élément synthétique de symbole Md (anciennement Mv) et de numéro atomique 101. Un élément transuranien radioactif métallique de la série des actinides, le mendélévium est généralement synthétisé en bombardant l'einsteinium avec des particules alpha. Il a été découvert par bombardement d'einsteinium-253 avec des particules alpha à l'Université de Californie, Berkeley en 1955 et nommé en l'honneur de Dmitri Mendeleev, créateur du tableau périodique des éléments chimiques."
+  },
+  {
+   "key": "nobelium",
+   "symbol": "No",
+   "name": "Nobélium",
+   "group": "Actinide",
+   "description": "Le nobélium est un élément synthétique de symbole No et de numéro atomique 102. Un élément transuranien radioactif métallique, c'est le dixième élément transuranien et est le membre pénultième de la série des actinides. Comme tous les éléments avec un numéro atomique supérieur à 100, le nobélium ne peut être produit que dans des bombardements de particules par des accélérateurs de particules nucléaires. Le nobélium a été découvert en 1957 par une équipe de physiciens dirigée par Glenn T. Seaborg, Albert Ghiorso et John R. Walton à l'Université de Californie, Berkeley."
+  },
+  {
+   "key": "lawrencium",
+   "symbol": "Lr",
+   "name": "Lawrencium",
+   "group": "Actinide",
+   "description": "Le lawrencium est un élément chimique de symbole Lr (anciennement Lw) et de numéro atomique 103. C'est un élément synthétique radioactif (un élément qui peut être créé en laboratoire mais qui ne se trouve pas dans la nature) et est le dernier membre de la série des actinides. Comme tous les éléments avec un numéro atomique supérieur à 100, le lawrencium ne peut être produit que dans des bombardements de particules par des accélérateurs de particules nucléaires. Le lawrencium a été synthétisé pour la première fois par l'équipe nucléaire américaine dirigée par Albert Ghiorso le 14 février 1961."
+  },
+  {
+   "key": "rutherfordium",
+   "symbol": "Rf",
+   "name": "Rutherfordium",
+   "group": "Métaux de transition",
+   "description": "Le rutherfordium est un élément chimique de symbole Rf et de numéro atomique 104, nommé en l'honneur du physicien néo-zélandais Ernest Rutherford. En tant qu'élément synthétique, le rutherfordium n'est pas trouvé dans la nature et ne peut être créé qu'en laboratoire. C'est un métal de transition radioactif très instable. Les isotopes les plus stables sont le rutherfodium-267, avec une demi-vie d'environ 1,3 heure, et le rutherfordium-268, avec une demi-vie d'environ 1,3 heure également."
+  },
+  {
+   "key": "dubnium",
+   "symbol": "Db",
+   "name": "Dubnium",
+   "group": "Métaux de transition",
+   "description": "Le dubnium est un élément chimique de symbole Db et de numéro atomique 105. Le dubnium est synthétique et hautement radioactif; l'isotope le plus stable connu, le dubnium-268, a une demi-vie d'environ 28 heures. Cela limite grandement les expériences chimiques de pointe pouvant être effectuées avec le dubnium. Le dubnium n'apparaît pas dans la nature et ne peut être produit artificiellement. Il porte le nom de Dubna, une ville de Russie, où il a été synthétisé pour la première fois."
+  },
+  {
+   "key": "seaborgium",
+   "symbol": "Sg",
+   "name": "Seaborgium",
+   "group": "Métaux de transition",
+   "description": "Le seaborgium est un élément chimique de symbole Sg et de numéro atomique 106. Il porte le nom du chimiste américain Glenn T. Seaborg. En tant qu'élément synthétique, il peut être créé en laboratoire mais n'est pas observé dans la nature. Il est également radioactif; l'isotope le plus stable connu, le seaborgium-271, a une demi-vie d'environ 2,4 minutes, bien qu'il soit possible que le seaborgium-269 non confirmé ait une demi-vie plus longue de 14 minutes."
+  },
+  {
+   "key": "bohrium",
+   "symbol": "Bh",
+   "name": "Bohrium",
+   "group": "Métaux de transition",
+   "description": "Le bohrium est un élément chimique de symbole Bh et de numéro atomique 107. C'est un élément synthétique (un élément qui peut être créé en laboratoire mais qui ne se trouve pas dans la nature) et est radioactif; l'isotope le plus stable connu, le bohrium-270, a une demi-vie d'environ 61 secondes. Dans le tableau périodique, c'est un métal de transition du groupe 7, un membre de la 7e période et est placé dans le groupe du manganèse, bien qu'aucune expérience chimique n'ait été menée pour confirmer qu'il se comporte comme l'homologue plus lourd du rhénium dans le groupe 7."
+  },
+  {
+   "key": "hassium",
+   "symbol": "Hs",
+   "name": "Hassium",
+   "group": "Métaux de transition",
+   "description": "Le hassium est un élément chimique de symbole Hs et de numéro atomique 108. C'est un élément synthétique (un élément qui peut être créé en laboratoire mais qui ne se trouve pas dans la nature) et radioactif; l'isotope le plus stable connu, le hassium-270, a une demi-vie d'environ 10 secondes. On s'attend à ce qu'il soit un solide dans des conditions normales. Le hassium a été synthétisé pour la première fois en 1984 par une équipe allemande dirigée par Peter Armbruster et Gottfried Münzenberg au GSI Helmholtz Centre for Heavy Ion Research à Darmstadt."
+  },
+  {
+   "key": "meitnerium",
+   "symbol": "Mt",
+   "name": "Meitnérium",
+   "group": "Métaux de transition",
+   "description": "Le meitnérium est un élément chimique de symbole Mt et de numéro atomique 109. C'est un élément synthétique extrêmement radioactif (un élément qui peut être créé en laboratoire mais qui ne se trouve pas dans la nature); l'isotope le plus stable connu, le meitnérium-278, a une demi-vie de 7,6 secondes. Le meitnérium a été synthétisé pour la première fois en 1982 par une équipe de recherche allemande menée par Peter Armbruster et Gottfried Münzenberg au GSI Helmholtz Centre for Heavy Ion Research."
+  },
+  {
+   "key": "darmstadtium",
+   "symbol": "Ds",
+   "name": "Darmstadtium",
+   "group": "Métaux de transition",
+   "description": "Le darmstadtium est un élément chimique de symbole Ds et de numéro atomique 110. C'est un élément synthétique extrêmement radioactif (un élément qui peut être créé en laboratoire mais qui ne se trouve pas dans la nature); l'isotope le plus stable connu, le darmstadtium-281, a une demi-vie d'environ 11 secondes. Le darmstadtium a été produit pour la première fois en 1994 par l'équipe du GSI Helmholtz Centre for Heavy Ion Research (Gesellschaft für Schwerionenforschung) à Darmstadt, en Allemagne."
+  },
+  {
+   "key": "roentgenium",
+   "symbol": "Rg",
+   "name": "Roentgenium",
+   "group": "Métaux de transition",
+   "description": "Le roentgenium est un élément chimique de symbole Rg et de numéro atomique 111. C'est un élément synthétique extrêmement radioactif qui peut être créé en laboratoire mais qui ne se trouve pas dans la nature; l'isotope le plus stable connu, le roentgenium-282, a une demi-vie d'environ 2 minutes. Le roentgenium a été synthétisé pour la première fois en 1994 par le GSI Helmholtz Centre for Heavy Ion Research près de Darmstadt, en Allemagne. Il porte le nom du physicien Wilhelm Röntgen, qui a découvert les rayons X."
+  },
+  {
+   "key": "copernicium",
+   "symbol": "Cn",
+   "name": "Copernicium",
+   "group": "Métaux de transition",
+   "description": "Le copernicium est un élément chimique synthétique de symbole Cn et de numéro atomique 112. Son isotope connu le plus stable, le copernicium-285, a une demi-vie de 28 secondes. Le copernicium a été synthétisé pour la première fois en 1996 par l'équipe de Sigurd Hofmann au Gesellschaft für Schwerionenforschung (GSI) à Darmstadt, en Allemagne. Il porte le nom de l'astronome Nicolaus Copernicus. C'est un élément de transition extrêmement radioactif qui a été produit en bombardant du plomb avec du zinc."
+  },
+  {
+   "key": "nihonium",
+   "symbol": "Nh",
+   "name": "Nihonium",
+   "group": "Métaux de transition",
+   "description": "Le nihonium est un élément chimique de symbole Nh et de numéro atomique 113. C'est un élément synthétique extrêmement radioactif (un élément qui peut être créé en laboratoire mais qui ne se trouve pas dans la nature). Son isotope le plus stable connu, le nihonium-286, a une demi-vie d'environ 10 secondes. Le nihonium a été synthétisé pour la première fois en 2003 par une équipe de chercheurs japonais du RIKEN et en 2004 par une équipe de chercheurs russes et américains."
+  },
+  {
+   "key": "flerovium",
+   "symbol": "Fl",
+   "name": "Flérovium",
+   "group": "Métaux de transition",
+   "description": "Le flérovium est un élément chimique super-lourd de symbole Fl et de numéro atomique 114. C'est un élément extrêmement radioactif synthétique. L'élément porte le nom du laboratoire de réactions nucléaires Flerov de l'Institut unifié de recherches nucléaires à Dubna, en Russie, où l'élément a été découvert en 1998. Le nom de l'institut lui-même honore le physicien nucléaire soviétique Gueorgui Flerov. Le nom et le symbole du flérovium ont été approuvés par l'IUPAC le 30 mai 2012."
+  },
+  {
+   "key": "moscovium",
+   "symbol": "Mc",
+   "name": "Moscovium",
+   "group": "Métaux de transition",
+   "description": "Le moscovium est un élément chimique de symbole Mc et de numéro atomique 115. Il a été synthétisé pour la première fois en 2003 par une équipe de chercheurs russes et américains à l'Institut unifié de recherches nucléaires à Dubna, en Russie. En décembre 2015, il a été reconnu comme l'un des quatre nouveaux éléments par le groupe de travail conjoint des unions internationales de chimie pure et appliquée et de physique pure et appliquée. Le 28 novembre 2016, il a été officiellement nommé moscovium d'après la région de Moscou."
+  },
+  {
+   "key": "livermorium",
+   "symbol": "Lv",
+   "name": "Livermorium",
+   "group": "Métaux de transition",
+   "description": "Le livermorium est un élément chimique synthétique de symbole Lv et de numéro atomique 116. C'est un élément extrêmement radioactif qui n'a été créé qu'en laboratoire et n'a jamais été observé dans la nature. Il doit son nom au Lawrence Livermore National Laboratory, aux États-Unis, qui a collaboré avec l'Institut unifié de recherches nucléaires (JINR) de Doubna, en Russie, pour découvrir le livermorium lors d'expériences menées entre 2000 et 2006. Le nom du laboratoire renvoie à la ville de Livermore, en Californie, où il se trouve, elle-même nommée d'après l'éleveur et propriétaire terrien Robert Livermore. Le nom a été adopté par l'UICPA le 30 mai 2012. Quatre isotopes du livermorium sont connus, de nombres de masse compris entre 290 et 293 ; le plus stable est le livermorium 293, avec une demi-vie d'environ 60 millisecondes. Un cinquième isotope possible, de nombre de masse 294, a été signalé mais pas encore confirmé."
+  },
+  {
+   "key": "tennessine",
+   "symbol": "Ts",
+   "name": "Tennesse",
+   "group": "Halogènes",
+   "description": "Le tennesse est un élément chimique synthétique de symbole Ts et de numéro atomique 117. C'est le deuxième élément connu le plus lourd et l'avant-dernier élément de la période 7 du tableau périodique. Sa découverte a été annoncée officiellement à Doubna, en Russie, par une collaboration russo-américaine en avril 2010, ce qui en fait l'élément découvert le plus récemment en 2020. L'un de ses isotopes descendants a été créé directement en 2011, confirmant en partie les résultats de l'expérience. L'expérience elle-même a été répétée avec succès par la même collaboration en 2012, puis par une équipe germano-américaine en mai 2014. En décembre 2015, le groupe de travail conjoint de l'Union internationale de chimie pure et appliquée (UICPA) et de l'Union internationale de physique pure et appliquée, qui évalue les revendications de découverte de nouveaux éléments, a reconnu l'élément et attribué la priorité à l'équipe russo-américaine. En juin 2016, l'UICPA a publié une déclaration indiquant que les découvreurs avaient proposé le nom tennessine, d'après le Tennessee, aux États-Unis. En novembre 2016, le nom a été officiellement adopté."
+  },
+  {
+   "key": "oganesson",
+   "symbol": "Og",
+   "name": "Oganesson",
+   "group": "Gaz nobles",
+   "description": "L'oganesson est un élément chimique synthétique de symbole Og et de numéro atomique 118. Il a été synthétisé pour la première fois en 2002 à l'Institut unifié de recherches nucléaires (JINR) de Doubna, près de Moscou, en Russie, par une équipe conjointe de scientifiques russes et américains. En décembre 2015, il a été reconnu comme l'un des quatre nouveaux éléments par le groupe de travail conjoint des organismes scientifiques internationaux UICPA et UIPPA. Il a été officiellement nommé le 28 novembre 2016. Son nom suit la tradition d'honorer un scientifique, en l'occurrence le physicien nucléaire Iouri Oganessian, qui a joué un rôle de premier plan dans la découverte des éléments les plus lourds du tableau périodique. C'est l'un des deux seuls éléments nommés d'après une personne vivante au moment de leur baptême, l'autre étant le seaborgium, et le seul dont l'éponyme est encore en vie aujourd'hui."
+  }
+ ],
+ "facts": [
+  "Le saviez-vous ? L'oxygène est l'élément le plus abondant dans la croûte terrestre !",
+  "Le saviez-vous ? L’or ne rouille et ne se corrode jamais. Il reste brillant pour toujours !",
+  "Voici quelque chose de cool : l'hydrogène est l'élément le plus abondant de l'univers ! 🌌",
+  "Incroyable : le carbone est la base de toute forme de vie connue sur Terre !",
+  "Intéressant : l'hélium est le seul élément qui ne se solidifie pas sous une pression normale !",
+  "Le saviez-vous ? Le mercure est le seul élément liquide à température ambiante ! 💧",
+  "Le saviez-vous ? Le francium est si radioactif qu’il se vaporiserait instantanément !",
+  "Cool : le diamant et le graphite sont tous deux faits de carbone pur mais ont des propriétés complètement différentes !",
+  "Incroyable : une seule once d'or peut être battue en une feuille de 300 pieds carrés !",
+  "Intéressant : le néon ne forme en fait aucun composé chimique dans des conditions normales !"
+ ],
+ "dataFacts": [
+  "Osmium a la plus forte valeur de densité parmi les 99 éléments qui en ont une : 22.59 (g/cm^3).",
+  "Hydrogène a la plus faible valeur de densité parmi les 99 éléments qui en ont une : 0.0000899 (g/cm^3).",
+  "Tungstène a la plus forte valeur de point de fusion parmi les 98 éléments qui en ont une : 3695 (K).",
+  "Hélium a la plus faible valeur de point de fusion parmi les 98 éléments qui en ont une : 0.95 (K).",
+  "Tungstène a la plus forte valeur de point d'ébullition parmi les 97 éléments qui en ont une : 6203 (K).",
+  "Hélium a la plus faible valeur de point d'ébullition parmi les 97 éléments qui en ont une : 4.222 (K).",
+  "Fluor a la plus forte valeur de électronégativité parmi les 96 éléments qui en ont une : 3.98.",
+  "Césium a la plus faible valeur de électronégativité parmi les 96 éléments qui en ont une : 0.79.",
+  "Césium a la plus forte valeur de rayon atomique (calculé) parmi les 86 éléments qui en ont une : 298 (pm).",
+  "Hélium a la plus faible valeur de rayon atomique (calculé) parmi les 86 éléments qui en ont une : 31 (pm).",
+  "Hélium a la plus forte valeur de énergies d'ionisation parmi les 99 éléments qui en ont une : 24.58741 (eV).",
+  "Césium a la plus faible valeur de énergies d'ionisation parmi les 99 éléments qui en ont une : 3.89390 (eV).",
+  "Argent a la plus forte valeur de conductivité thermique parmi les 94 éléments qui en ont une : 429 W/(m·K).",
+  "Radon a la plus faible valeur de conductivité thermique parmi les 94 éléments qui en ont une : 0.00361 W/(m·K).",
+  "Hydrogène a la plus forte valeur de capacité thermique spécifique parmi les 89 éléments qui en ont une : 14.304 J/(g·K).",
+  "Polonium a la plus faible valeur de capacité thermique spécifique parmi les 89 éléments qui en ont une : 0.094 J/(g·K).",
+  "Carbone a la plus forte valeur de chaleur de fusion parmi les 95 éléments qui en ont une : 117 (kJ/mol).",
+  "Hélium a la plus faible valeur de chaleur de fusion parmi les 95 éléments qui en ont une : 0.02 (kJ/mol).",
+  "Tungstène a la plus forte valeur de chaleur de vaporisation parmi les 93 éléments qui en ont une : 806.7 (kJ/mol).",
+  "Hélium a la plus faible valeur de chaleur de vaporisation parmi les 93 éléments qui en ont une : 0.083 (kJ/mol)."
+ ]
+}

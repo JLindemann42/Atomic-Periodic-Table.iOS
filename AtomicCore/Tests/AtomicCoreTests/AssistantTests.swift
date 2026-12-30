@@ -30,6 +30,38 @@ final class AssistantTests: XCTestCase {
         }
     }
 
+    /// Several things asked for in one message, which every platform answers alike (`corpus/several.tsv`).
+    func testAnswersEverythingAskedInOneMessage() async throws {
+        let assistant = assistant()
+        var last = ""
+        var count = 0
+        for line in String(decoding: try SharedData.file("corpus/several.tsv"), as: UTF8.self).split(whereSeparator: \.isNewline) {
+            if line.hasPrefix("#") || line.hasPrefix("id\t") { continue }
+            let cells = line.split(separator: "\t", omittingEmptySubsequences: false).map(String.init)
+            if cells[1].isEmpty || cells[1] != last { try await assistant.reset(language: cells[2]) }
+            last = cells[1]
+            let reply = try await assistant.ask(cells[3].replacingOccurrences(of: "\\n", with: "\n"), plan: everything)
+
+            var rest = reply.text[...]
+            for said in cells[4].components(separatedBy: " | ") {
+                guard let range = rest.range(of: said) else {
+                    XCTFail("\(cells[0]): \"\(said)\" is missing from: \(reply.text)")
+                    break
+                }
+                rest = rest[range.upperBound...]
+            }
+            let places = cells[5].isEmpty ? [] : cells[5].components(separatedBy: " | ").map { $0.split(separator: " ").count }
+            XCTAssertEqual(ChatMessage(reply).pieces.map(\.cards.count).filter { $0 > 0 }, places, cells[0])
+            XCTAssertEqual(reply.tiles.map(\.key), cells[6].split(separator: " ").map(String.init), cells[0])
+            if let code = reply.cardCode {
+                let drawn = try await assistant.draw(code, language: reply.language)
+                XCTAssertEqual(drawn, reply.cards, cells[0])
+            }
+            count += 1
+        }
+        XCTAssertGreaterThan(count, 60)
+    }
+
     func testUnderstandsTheApostropheOfAppleKeyboards() async throws {
         let assistant = assistant()
         let straight = try await assistant.ask("What is the Poisson's ratio of iron?", plan: everything)

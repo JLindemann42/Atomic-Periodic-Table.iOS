@@ -1,5 +1,5 @@
-// Generates Atomic/Assets.xcassets/Icons from Android's drawings: every "ic_…" the Swift sources name. They are
-// template images, so they take the colour of the text around them.
+// Generates Atomic/Assets.xcassets/Icons from Android's drawings: every "ic_…" the Swift sources name, and the same for the
+// widgets in AtomicWidgets. They are template images, so they take the colour of the text around them.
 //
 //   node tools/port/icons.mjs [--sync]
 import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -32,31 +32,38 @@ export function toSVG(xml, name) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 ${width} ${height}">\n${paths.join('')}</svg>\n`;
 }
 
-const used = new Set();
-for (const file of readdirSync(join(root, 'Atomic'), { recursive: true })) {
-  if (!file.endsWith('.swift')) continue;
-  for (const m of readFileSync(join(root, 'Atomic', file), 'utf8').matchAll(/"(ic_[a-z0-9_]+)"/g)) used.add(m[1]);
+/** The drawings that a target's sources name. */
+function named(target) {
+  const used = new Set();
+  for (const file of readdirSync(join(root, target), { recursive: true })) {
+    if (!file.endsWith('.swift')) continue;
+    for (const m of readFileSync(join(root, target, file), 'utf8').matchAll(/"(ic_[a-z0-9_]+)"/g)) used.add(m[1]);
+  }
+  return [...used].sort();
 }
 
-const names = [...used].sort();
+const targets = new Map(['Atomic', 'AtomicWidgets'].map((target) => [target, named(target)]));
+const names = [...new Set([...targets.values()].flat())];
 // Drawings that are not in Android's recorded commit yet are kept here, and go first.
 const ownFolder = join(root, 'tools/port/drawable');
 const own = new Set(readdirSync(ownFolder).map((file) => file.replace('.xml', '')));
 const fromAndroid = names.filter((name) => !own.has(name));
 const files = new Map(readMany(fromAndroid.map((name) => `app/src/main/res/drawable/${name}.xml`)).map((file, i) => [fromAndroid[i], file]));
 for (const name of own) files.set(name, readFileSync(join(ownFolder, `${name}.xml`)));
-const folder = join(root, 'Atomic/Assets.xcassets/Icons');
-rmSync(folder, { recursive: true, force: true });
-mkdirSync(folder, { recursive: true });
 const contents = (value) => JSON.stringify({ ...value, info: { author: 'xcode', version: 1 } }, null, 2) + '\n';
-writeFileSync(join(folder, 'Contents.json'), contents({}));
-names.forEach((name) => {
-  const set = join(folder, `${name}.imageset`);
-  mkdirSync(set);
-  writeFileSync(join(set, `${name}.svg`), toSVG(text(files.get(name)), name));
-  writeFileSync(join(set, 'Contents.json'), contents({
-    images: [{ filename: `${name}.svg`, idiom: 'universal' }],
-    properties: { 'preserves-vector-representation': true, 'template-rendering-intent': 'template' },
-  }));
-});
+for (const [target, icons] of targets) {
+  const folder = join(root, target, 'Assets.xcassets/Icons');
+  rmSync(folder, { recursive: true, force: true });
+  mkdirSync(folder, { recursive: true });
+  writeFileSync(join(folder, 'Contents.json'), contents({}));
+  for (const name of icons) {
+    const set = join(folder, `${name}.imageset`);
+    mkdirSync(set);
+    writeFileSync(join(set, `${name}.svg`), toSVG(text(files.get(name)), name));
+    writeFileSync(join(set, 'Contents.json'), contents({
+      images: [{ filename: `${name}.svg`, idiom: 'universal' }],
+      properties: { 'preserves-vector-representation': true, 'template-rendering-intent': 'template' },
+    }));
+  }
+}
 console.log(`from Android ${ref.slice(0, 7)}: ${names.length} icons`);

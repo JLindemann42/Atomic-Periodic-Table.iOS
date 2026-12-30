@@ -21,6 +21,39 @@ final class AppModel {
     /// The equation that the balancer is to open with.
     var equation: String?
 
+    /// Whether a widget asks for the games, until Learn has shown them.
+    var wantsGames = false
+    /// The game that a widget asks for, by its key, until Learn has started it.
+    var wantedGame: String?
+
+    /// What a tap on a widget opens.
+    func open(_ link: WidgetLink, chat: ChatStore) {
+        if case .ask(let question) = link { return chat.open(asking: question) }
+        // On a phone the chat would cover it.
+        chat.leave()
+        switch link {
+        case .element(let key): request = .element(key)
+        case .molarMass: request = .tool(.calculator)
+        case .table: showHome()
+        case .games:
+            wantsGames = true
+            showLearn()
+        case .game(let key):
+            wantedGame = key
+            showLearn()
+        case .learn: showLearn()
+        case .entry(let id): request = .entry(id)
+        case .ask: break
+        }
+    }
+
+    func showHome() {
+        tab = .home
+        #if os(macOS)
+        place = .home
+        #endif
+    }
+
     func showPro() {
         tab = .pro
         #if os(macOS)

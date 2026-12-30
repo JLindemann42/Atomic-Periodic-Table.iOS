@@ -81,6 +81,24 @@ public struct PlayerProgress: Codable, Equatable, Sendable {
         return days <= 1 ? streakDays : 0
     }
 
+    /// Whether something was played on the day of `now`.
+    public func hasPlayed(on now: Date = .now, calendar: Calendar = .current) -> Bool {
+        lastPlay.map { calendar.isDate($0, inSameDayAs: now) } ?? false
+    }
+
+    /// Whether a day is one of the streak's, which ends today or, when nothing was played yet, yesterday.
+    public func isInStreak(daysAgo: Int, at now: Date = .now, calendar: Calendar = .current) -> Bool {
+        let last = hasPlayed(on: now, calendar: calendar) ? 0 : 1
+        return (last..<(last + streak(at: now, calendar: calendar))).contains(daysAgo)
+    }
+
+    /// An answer to a card of the widget. It is counted later than it was given, and something may have been played since.
+    public mutating func take(_ answer: FlashcardDeck.Answer, calendar: Calendar = .current) {
+        addXP(answer.xp)
+        if let lastPlay, lastPlay >= answer.date { return }
+        recordDay(at: answer.date, calendar: calendar)
+    }
+
     private mutating func recordDay(at now: Date, calendar: Calendar) {
         let days = lastPlay.flatMap { PlayerProgress.days(from: $0, to: now, calendar) }
         if days == 0, streakDays > 0 { return }
@@ -107,6 +125,15 @@ public struct PlayerProgress: Codable, Equatable, Sendable {
     public mutating func recordExam(_ key: String, correct: Int, of total: Int) {
         guard total > 0 else { return }
         examScores[key] = max(examScores[key] ?? 0, correct * 100 / total)
+    }
+
+    /// The unlocked games not played yet, in order, and then those played longest ago.
+    public func nextGames(_ tier: Tier, count: Int) -> [GameCategory] {
+        let unlocked = GameCatalog.unlocked(level: level, tier: tier).enumerated()
+        let order = unlocked.sorted { a, b in
+            (played[a.element.key] ?? .distantPast, a.offset) < (played[b.element.key] ?? .distantPast, b.offset)
+        }
+        return order.prefix(count).map(\.element)
     }
 
     /// The first unlocked game not played yet, or once all have been, the one played longest ago.

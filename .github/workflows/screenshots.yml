@@ -59,7 +59,7 @@ jobs:
               defaults write com.apple.universalaccess reduceMotion -bool false || true
               swift tools/ci/larger-screen.swift || true
               # Signed for this machine only, which needs no developer account.
-              echo "SIGNING=CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual ENABLE_HARDENED_RUNTIME=NO ATOMIC_MAC_ENTITLEMENTS=tools/ci/Mac.entitlements" >> "$GITHUB_ENV" ;;
+              echo "SIGNING=CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual ENABLE_HARDENED_RUNTIME=NO ATOMIC_MAC_ENTITLEMENTS=tools/ci/Mac.entitlements ATOMIC_MAC_WIDGET_ENTITLEMENTS=tools/ci/MacWidgets.entitlements" >> "$GITHUB_ENV" ;;
             *)
               kind=iPhone; name="iPhone 17"
               case "$ENTRY" in iPad:*) kind=iPad; name="iPad Pro 11-inch" ;; esac

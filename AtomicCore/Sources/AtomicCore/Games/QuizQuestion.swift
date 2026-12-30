@@ -1,5 +1,5 @@
 /// A multiple choice question.
-public struct QuizQuestion: Equatable, Sendable {
+public struct QuizQuestion: Codable, Equatable, Sendable {
     public let text: String
     public let answer: String
     /// Two to four, the answer among them, in the order to show them.

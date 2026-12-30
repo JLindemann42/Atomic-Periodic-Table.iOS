@@ -34,7 +34,8 @@ struct TabStack<Content: View>: View {
         .environment(\.push) { path.append($0) }
         .readingPageWidth()
         .formStyle(.grouped)
-        .onChange(of: model.request) { _, route in
+        // Also at first, because a widget can be what starts the app.
+        .onChange(of: model.request, initial: true) { _, route in
             guard isInFront, let route else { return }
             model.request = nil
             if path.last != route { path.append(route) }

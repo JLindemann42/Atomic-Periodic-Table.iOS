@@ -1,16 +1,10794 @@
-const RECORDED={"enfree":{"open":["Tell me a fun fact","Start a quiz","What are the alkali metals?","Heaviest element?","Balance Fe + O2 -> Fe2O3"],"greeting":"Hey there! 👋 I'm your chemistry buddy. Ask me anything about elements!","replies":{"quiz me":{"text":"A quiz of **5 questions** from the whole table. Tap an answer, or say stop to end it.\n\n**Question 1 of 5.** How many neutrons does Ba-120 have?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"A quiz of **5 questions** from the whole table. Tap an answer, or say stop to end it.","verdict":null,"isRight":false,"done":0,"total":5,"correct":0,"xp":0,"question":"How many neutrons does Ba-120 have?","options":["68","64","63","66"],"answer":"64"},"suggestions":["Stop quiz"],"gainedXP":0,"memory":{"interests":{},"study":{}}},"show me the electron shell of gold and silver":{"text":"Comparing Gold, Silver:\n\n### Electron Shell\n• **Gold** — K2 L8 M18 N32 O18 P1 Q0 R0\n• **Silver** — K2 L8 M18 N18 O1 P0 Q0 R0\n\n### Sources\n• Electron Shell — element data (Gold)\n• Electron Shell — element data (Silver)","language":"en","declined":null,"actions":[{"label":"Open Gold","target":"ElementInfo","args":{"key":"gold"}},{"label":"Open Silver","target":"ElementInfo","args":{"key":"silver"}}],"cards":[{"kind":"ElectronShell","title":"Gold","at":124,"chart":{"symbol":"Au","shells":[2,8,18,32,18,1]}},{"kind":"ElectronShell","title":"Silver","at":124,"chart":{"symbol":"Ag","shells":[2,8,18,18,1]}}],"cardCode":"ElectronShell\u001fgold\u001fGold\u001fat=124\u001e\u001dElectronShell\u001fsilver\u001fSilver\u001fat=124","tiles":[],"quiz":null,"suggestions":["Uses of Gold","Atomic mass of Gold","Is Gold dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":1},"study":{}}},"show the crystal structure of iron and the emission spectrum of neon":{"text":"Iron's Crystal Structure is Body-centered cubic (bcc).\n\nHere is the emission spectrum of Neon: the light its atoms give off when excited electrons drop back down. The app stores it as an image, so I can show the pattern but cannot name individual lines.\n\n### Sources\n• Crystal Structure — element data (Iron)\n• Emission Spectrum — Neon table","language":"en","declined":null,"actions":[{"label":"Open Iron","target":"ElementInfo","args":{"key":"iron"}},{"label":"Open Neon","target":"Emission","args":{"id":"Ne"}}],"cards":[{"kind":"CrystalStructure","title":"Iron","at":54,"chart":{"system":"Body-centered cubic (bcc)","points":[[-0.2328432961252288,-0.3442983317839381],[1.394913617199839,-0.8181446523924013],[1.394913617199839,1.0080332282322153],[-0.2328432961252288,1.4818795488406784],[-1.394913617199839,-1.0080332282322153],[0.2328432961252288,-1.4818795488406784],[0.2328432961252288,0.3442983317839381],[-1.394913617199839,0.8181446523924013],[0,0]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7],[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,6],[8,7]]}},{"kind":"EmissionSpectrum","title":"Neon","at":253,"chart":{"symbol":"Ne"}}],"cardCode":"CrystalStructure\u001firon\u001fIron\u001fat=54\u001e\u001dEmissionSpectrum\u001fneon\u001fNeon\u001fat=253","tiles":[],"quiz":null,"suggestions":["Uses of Neon","Atomic mass of Neon","Is Neon dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":1,"neon":1},"study":{}}},"tell me about gold":{"text":"### Basic Facts\n\n• **Atomic Number**: 79\n• **Element Symbols**: Au\n• **Atomic Mass**: 196.967 (u)\n• **Phase (STP)**: Solid\n\nGold is a chemical element with the symbol Au (from Latin: aurum) and atomic number 79, making it one of the higher atomic number elements that occur naturally. In a pure form, it is a bright, slightly reddish yellow, dense, soft, malleable, and ductile metal.\n\n### Safety & Hazards\n• **Health rating**: 2/4 — Hazardous\n• **Flammability rating**: 0/4 — Will not burn\n• **Instability rating**: 0/4 — Stable\n\n### Advanced Atomic Data\n• **Electron Configuration**: 4f^14, 5d^10, 6s^1\n\n### Notable Isotopes\n• **Au-197** — stable\n\n💡 Pro tip: You can also ask me about its origin, biological role, or reactivity!","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[{"key":"gold","atomicNumber":79,"symbol":"Au","name":"Gold","series":"TransitionMetal","seriesLabel":"Transition Metals","facts":["196.97 u","Solid"]}],"quiz":null,"suggestions":["Uses of Gold","Atomic mass of Gold","Is Gold dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1},"study":{}}},"electron shells of carbon":{"text":"Carbon's Electron Shell is K2 L4 M0 N0 O0 P0 Q0 R0.\n\n### Sources\n• Electron Shell — element data (Carbon)","language":"en","declined":null,"actions":[{"label":"Open Carbon","target":"ElementInfo","args":{"key":"carbon"}}],"cards":[{"kind":"ElectronShell","title":"Carbon","at":null,"chart":{"symbol":"C","shells":[2,4]}}],"cardCode":"ElectronShell\u001fcarbon\u001fCarbon\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Carbon","Atomic mass of Carbon","Is Carbon dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":1},"study":{}}},"what is the crystal structure of iron?":{"text":"Iron's Crystal Structure is Body-centered cubic (bcc).\n\n### Sources\n• Crystal Structure — element data (Iron)","language":"en","declined":null,"actions":[{"label":"Open Iron","target":"ElementInfo","args":{"key":"iron"}}],"cards":[{"kind":"CrystalStructure","title":"Iron","at":null,"chart":{"system":"Body-centered cubic (bcc)","points":[[-0.2328432961252288,-0.3442983317839381],[1.394913617199839,-0.8181446523924013],[1.394913617199839,1.0080332282322153],[-0.2328432961252288,1.4818795488406784],[-1.394913617199839,-1.0080332282322153],[0.2328432961252288,-1.4818795488406784],[0.2328432961252288,0.3442983317839381],[-1.394913617199839,0.8181446523924013],[0,0]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7],[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,6],[8,7]]}}],"cardCode":"CrystalStructure\u001firon\u001fIron\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Iron","Atomic mass of Iron","Is Iron dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":1,"iron":1},"study":{}}},"is sodium flammable?":{"text":"health rating, flammability rating, instability rating is part of Get PRO. Upgrade to see it here, and on every element page.","language":"en","declined":null,"actions":[{"label":"Get PRO","target":"ProPage","args":{}}],"cards":[{"kind":"NfpaDiamond","title":"Sodium","at":null,"chart":{"fire":"3","fireText":"Ignites at normal temperatures","health":"3","healthText":"Extreme danger","reactivity":"2","reactivityText":"Violent chemical change possible","special":"W","specialText":"Reacts with water"}}],"cardCode":"NfpaDiamond\u001fsodium\u001fSodium\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Sodium","Atomic mass of Sodium","Where is Sodium found?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":1,"iron":1,"sodium":1},"study":{}}},"what is the poisson's ratio of iron?":{"text":"poisson's ratio is part of Get PRO. Upgrade to see it here, and on every element page.","language":"en","declined":null,"actions":[{"label":"Get PRO","target":"ProPage","args":{}}],"cards":[{"kind":"PoissonBand","title":"Iron","at":null,"chart":{"min":-0.21400000000000002,"max":0.55,"rows":[{"label":"0.29","low":0.29,"high":0.29},{"label":"Mineral","low":-0.164,"high":0.379},{"label":"Rock","low":0.05,"high":0.4},{"label":"Soil","low":0.15,"high":0.5}]}}],"cardCode":"PoissonBand\u001firon\u001fIron\u001f","tiles":[],"quiz":null,"suggestions":["Poisson's ratio of Iron and Ruthenium","Which element has the highest poisson's ratio?","Uses of Iron"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":1,"iron":2,"sodium":1},"study":{}}},"ionization energies of sodium":{"text":"Sodium's Ionization Energies is 5.13908 (eV).\nThat ranks **98 of 103** elements by ionization energies.\n\n### Sources\n• Ionization Energies — element data (Sodium)","language":"en","declined":null,"actions":[{"label":"Open Sodium","target":"Ion","args":{"key":"sodium"}}],"cards":[{"kind":"IonizationSeries","title":"Sodium","at":null,"chart":{"isLogarithmic":true,"closedShells":[1,9],"steps":[{"order":1,"value":5.13908,"label":"5.13908 (eV)"},{"order":2,"value":47.2864,"label":"47.2864 (eV)"},{"order":3,"value":71.62,"label":"71.6200 (eV)"},{"order":4,"value":98.91,"label":"98.91 (eV)"},{"order":5,"value":138.4,"label":"138.40 (eV)"},{"order":6,"value":172.18,"label":"172.18 (eV)"},{"order":7,"value":208.5,"label":"208.50 (eV)"},{"order":8,"value":264.25,"label":"264.25 (eV)"},{"order":9,"value":299.864,"label":"299.864 (eV)"},{"order":10,"value":1465.121,"label":"1465.121 (eV)"},{"order":11,"value":1648.702,"label":"1648.702 (eV)"}]}}],"cardCode":"IonizationSeries\u001fsodium\u001fSodium\u001f","tiles":[],"quiz":null,"suggestions":["Ionization energies of Sodium and Lithium","Which element has the highest ionization energies?","Ionization energies of Sodium in kJ/mol"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":1,"iron":2,"sodium":2},"study":{}}},"how many isotopes does carbon have?":{"text":"### Isotopes of Carbon\n15 known isotopes, 2 of them stable.\n• **C-12** — stable\n• **C-13** — stable\n• **C-14** — B-, half-life 5730 (Years)\n• **C-11** — B+, half-life 20.364 (min)\n• **C-10** — B+, half-life 19.3009 (s)\n• **C-15** — B-, half-life 2.449 (s)\n• **C-16** — B-, half-life 0.747 (s)\n• **C-17** — B-, half-life 193 (ms)\n…and 7 more.\n\n### Sources\n• Isotopes — element data (Carbon)","language":"en","declined":null,"actions":[{"label":"Open Carbon","target":"Nuclide","args":{"key":"carbon"}}],"cards":[{"kind":"IsotopeDecay","title":"Carbon","at":null,"chart":{"low":-21,"high":12,"ticks":[{"at":-21,"label":"0.000001 fs"},{"at":-14,"label":"10 fs"},{"at":-7,"label":"100 ns"},{"at":0,"label":"1 s"},{"at":7,"label":"116 d"}],"isotopes":[{"name":"C-8","mass":8,"halfLife":-20.455931955649724,"decay":"NucleonEmission","label":"3.5×10^−21 (s)"},{"name":"C-9","mass":9,"halfLife":-0.8979094744881633,"decay":"BetaPlusEc","label":"126.5 (ms)"},{"name":"C-10","mass":10,"halfLife":1.2855775606098754,"decay":"BetaPlusEc","label":"19.3009 (s)"},{"name":"C-11","mass":11,"halfLife":3.0870143387489444,"decay":"BetaPlusEc","label":"20.364 (min)"},{"name":"C-12","mass":12,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-13","mass":13,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-14","mass":14,"halfLife":11.257258589052618,"decay":"BetaMinus","label":"5730 (Years)"},{"name":"C-15","mass":15,"halfLife":0.3889887851247141,"decay":"BetaMinus","label":"2.449 (s)"},{"name":"C-16","mass":16,"halfLife":-0.12667939818460122,"decay":"BetaMinus","label":"0.747 (s)"},{"name":"C-17","mass":17,"halfLife":-0.7144426909922262,"decay":"BetaMinus","label":"193 (ms)"},{"name":"C-18","mass":18,"halfLife":-1.0362121726544447,"decay":"BetaMinus","label":"92 (ms)"},{"name":"C-19","mass":19,"halfLife":-1.3353580244438745,"decay":"BetaMinus","label":"46.2 (ms)"},{"name":"C-20","mass":20,"halfLife":-1.7958800173440752,"decay":"BetaMinus","label":"16 (ms)"},{"name":"C-21","mass":21,"halfLife":-1.5228787452803376,"decay":"NucleonEmission","label":"<30 (ms)"},{"name":"C-22","mass":22,"halfLife":-2.207608310501746,"decay":"BetaMinus","label":"6.2 (ms)"}]}}],"cardCode":"IsotopeDecay\u001fcarbon\u001fCarbon\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Carbon","Atomic mass of Carbon","Is Carbon dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":2,"sodium":2},"study":{}}},"how abundant is iron?":{"text":"### Iron\n• **crustal abundance** — 46,500 mg/kg (ppm)\n• **abundance in soil** — 38,000 mg/kg (ppm)\n• **abundance in urban soil** — 22,300 mg/kg (ppm)\n• **abundance in sea water** — 3.4 µg/l\n• **abundance in crustal rock** — 5.8 × 10^4 mg/kg (ppm)\n• **abundance in the Sun** — 9.0 × 10^5 atoms per 10⁶ atoms of silicon\n• **abundance in the solar system** — 9.0 × 10^5 atoms per 10⁶ atoms of silicon\n• **abundance in meteorites** — 190000 mg/kg\n• **abundance in the human body** — 0.0042 mg/kg\n\n### Sources\n• In earth's crust — element data (Iron)","language":"en","declined":null,"actions":[{"label":"Open Iron","target":"ElementInfo","args":{"key":"iron"}}],"cards":[{"kind":"Abundance","title":"Iron","at":null,"chart":{"groups":[{"unit":"mg/kg (ppm)","bars":[{"label":"crustal abundance","value":"46,500","share":0.863892897261244},{"label":"abundance in crustal rock","value":"5.8 × 10^4","share":0.874044428764393},{"label":"abundance in soil","value":"38,000","share":0.8546198797576617},{"label":"abundance in urban soil","value":"22,300","share":0.8301357676421183},{"label":"abundance in meteorites","value":"190000 mg/kg","share":0.9285517683926477},{"label":"abundance in the human body","value":"0.0042 mg/kg","share":0.11880902031827757}]},{"unit":"µg/l","bars":[{"label":"abundance in sea water","value":"3.4","share":0.42642008738586273}]},{"unit":"atoms per 10⁶ atoms of silicon","bars":[{"label":"abundance in the Sun","value":"9.0 × 10^5","share":1},{"label":"abundance in the solar system","value":"9.0 × 10^5","share":1}]}]}}],"cardCode":"Abundance\u001firon\u001fIron\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Iron","Atomic mass of Iron","Is Iron dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2},"study":{}}},"how does melting point change down group 1":{"text":"**Melting Point** across 7 elements, in atomic-number order:\nH 13.99 (K) · Li 453.65 (K) · Na 370.944 (K) · K 336.7 (K) · Rb 312.45 (K) · Cs 301.7 (K) · Fr 281.0 (K)\n\nIt falls overall, from Hydrogen (13.99 (K)) to Francium (281.0 (K)).\nHighest: Lithium (453.65 (K)). Lowest: Hydrogen (13.99 (K)).\n\n### Sources\n• Melting Point — element data (Hydrogen)\n• Melting Point — element data (Francium)","language":"en","declined":null,"actions":[{"label":"Open Hydrogen","target":"ElementInfo","args":{"key":"hydrogen"}},{"label":"Open Francium","target":"ElementInfo","args":{"key":"francium"}}],"cards":[{"kind":"TrendLine","title":"Melting Point trend","at":null,"chart":{"isLogarithmic":true,"points":[{"symbol":"H","value":13.99,"label":"13.99"},{"symbol":"Li","value":453.65,"label":"453.65"},{"symbol":"Na","value":370.944,"label":"370.94"},{"symbol":"K","value":336.7,"label":"336.7"},{"symbol":"Rb","value":312.45,"label":"312.45"},{"symbol":"Cs","value":301.7,"label":"301.7"},{"symbol":"Fr","value":281,"label":"281"}]}}],"cardCode":"TrendLine\u001fhydrogen\u001fMelting Point trend\u001ffield=melting_point\u001ekeys=hydrogen,lithium,sodium,potassium,rubidium,caesium,francium","tiles":[],"quiz":null,"suggestions":["Uses of Hydrogen","Atomic mass of Hydrogen","Is Hydrogen dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":1},"study":{}}},"how does electronegativity vary across the periodic table?":{"text":"**Electronegativity** across the periodic table: 99 elements have a recorded value.\nHighest: Fluorine (3.98). Lowest: Caesium (0.79).\n19 matched but have no recorded value, so they are excluded.\n\n### Sources\n• Electronegativity — element data (Hydrogen)\n• Electronegativity — element data (Lawrencium)","language":"en","declined":null,"actions":[{"label":"Open Hydrogen","target":"ElementInfo","args":{"key":"hydrogen"}},{"label":"Open Lawrencium","target":"ElementInfo","args":{"key":"lawrencium"}}],"cards":[{"kind":"HeatMap","title":"Electronegativity across the table","at":null,"chart":{"min":"0.79","max":"3.98","cells":[{"key":"hydrogen","symbol":"H","row":1,"column":1,"share":0.4420062695924765,"label":"2.2"},{"key":"helium","symbol":"He","row":1,"column":18,"share":null,"label":""},{"key":"lithium","symbol":"Li","row":2,"column":1,"share":0.05956112852664575,"label":"0.98"},{"key":"beryllium","symbol":"Be","row":2,"column":2,"share":0.2445141065830721,"label":"1.57"},{"key":"boron","symbol":"B","row":2,"column":13,"share":0.39184952978056425,"label":"2.04"},{"key":"carbon","symbol":"C","row":2,"column":14,"share":0.5517241379310345,"label":"2.55"},{"key":"nitrogen","symbol":"N","row":2,"column":15,"share":0.7053291536050157,"label":"3.04"},{"key":"oxygen","symbol":"O","row":2,"column":16,"share":0.8307210031347962,"label":"3.44"},{"key":"fluorine","symbol":"F","row":2,"column":17,"share":1,"label":"3.98"},{"key":"neon","symbol":"Ne","row":2,"column":18,"share":null,"label":""},{"key":"sodium","symbol":"Na","row":3,"column":1,"share":0.043887147335423204,"label":"0.93"},{"key":"magnesium","symbol":"Mg","row":3,"column":2,"share":0.16300940438871475,"label":"1.31"},{"key":"aluminium","symbol":"Al","row":3,"column":13,"share":0.25705329153605017,"label":"1.61"},{"key":"silicon","symbol":"Si","row":3,"column":14,"share":0.34796238244514105,"label":"1.9"},{"key":"phosphorus","symbol":"P","row":3,"column":15,"share":0.43887147335423193,"label":"2.19"},{"key":"sulfur","symbol":"S","row":3,"column":16,"share":0.5611285266457681,"label":"2.58"},{"key":"chlorine","symbol":"Cl","row":3,"column":17,"share":0.7429467084639498,"label":"3.16"},{"key":"argon","symbol":"Ar","row":3,"column":18,"share":null,"label":""},{"key":"potassium","symbol":"K","row":4,"column":1,"share":0.009404388714733517,"label":"0.82"},{"key":"calcium","symbol":"Ca","row":4,"column":2,"share":0.06583072100313479,"label":"1"},{"key":"scandium","symbol":"Sc","row":4,"column":3,"share":0.17868338557993732,"label":"1.36"},{"key":"titanium","symbol":"Ti","row":4,"column":4,"share":0.23510971786833856,"label":"1.54"},{"key":"vanadium","symbol":"V","row":4,"column":5,"share":0.26332288401253917,"label":"1.63"},{"key":"chromium","symbol":"Cr","row":4,"column":6,"share":0.2727272727272727,"label":"1.66"},{"key":"manganese","symbol":"Mn","row":4,"column":7,"share":0.23824451410658307,"label":"1.55"},{"key":"iron","symbol":"Fe","row":4,"column":8,"share":0.3260188087774295,"label":"1.83"},{"key":"cobalt","symbol":"Co","row":4,"column":9,"share":0.341692789968652,"label":"1.88"},{"key":"nickel","symbol":"Ni","row":4,"column":10,"share":0.3510971786833855,"label":"1.91"},{"key":"copper","symbol":"Cu","row":4,"column":11,"share":0.34796238244514105,"label":"1.9"},{"key":"zinc","symbol":"Zn","row":4,"column":12,"share":0.2695924764890282,"label":"1.65"},{"key":"gallium","symbol":"Ga","row":4,"column":13,"share":0.31974921630094044,"label":"1.81"},{"key":"germanium","symbol":"Ge","row":4,"column":14,"share":0.38244514106583066,"label":"2.01"},{"key":"arsenic","symbol":"As","row":4,"column":15,"share":0.4357366771159875,"label":"2.18"},{"key":"selenium","symbol":"Se","row":4,"column":16,"share":0.5517241379310345,"label":"2.55"},{"key":"bromine","symbol":"Br","row":4,"column":17,"share":0.6802507836990596,"label":"2.96"},{"key":"krypton","symbol":"Kr","row":4,"column":18,"share":0.6927899686520376,"label":"3"},{"key":"rubidium","symbol":"Rb","row":5,"column":1,"share":0.009404388714733517,"label":"0.82"},{"key":"strontium","symbol":"Sr","row":5,"column":2,"share":0.0501567398119122,"label":"0.95"},{"key":"yttrium","symbol":"Y","row":5,"column":3,"share":0.1347962382445141,"label":"1.22"},{"key":"zirconium","symbol":"Zr","row":5,"column":4,"share":0.16927899686520378,"label":"1.33"},{"key":"niobium","symbol":"Nb","row":5,"column":5,"share":0.2539184952978057,"label":"1.6"},{"key":"molybdenum","symbol":"Mo","row":5,"column":6,"share":0.42946708463949845,"label":"2.16"},{"key":"technetium","symbol":"Tc","row":5,"column":7,"share":0.34796238244514105,"label":"1.9"},{"key":"ruthenium","symbol":"Ru","row":5,"column":8,"share":0.4420062695924765,"label":"2.2"},{"key":"rhodium","symbol":"Rh","row":5,"column":9,"share":0.46708463949843254,"label":"2.28"},{"key":"palladium","symbol":"Pd","row":5,"column":10,"share":0.4420062695924765,"label":"2.2"},{"key":"silver","symbol":"Ag","row":5,"column":11,"share":0.3573667711598746,"label":"1.93"},{"key":"cadmium","symbol":"Cd","row":5,"column":12,"share":0.28213166144200624,"label":"1.69"},{"key":"indium","symbol":"In","row":5,"column":13,"share":0.3103448275862069,"label":"1.78"},{"key":"tin","symbol":"Sn","row":5,"column":14,"share":0.3667711598746081,"label":"1.96"},{"key":"antimony","symbol":"Sb","row":5,"column":15,"share":0.39498432601880873,"label":"2.05"},{"key":"tellurium","symbol":"Te","row":5,"column":16,"share":0.4106583072100314,"label":"2.1"},{"key":"iodine","symbol":"I","row":5,"column":17,"share":0.5862068965517242,"label":"2.66"},{"key":"xenon","symbol":"Xe","row":5,"column":18,"share":0.5673981191222571,"label":"2.6"},{"key":"caesium","symbol":"Cs","row":6,"column":1,"share":0,"label":"0.79"},{"key":"barium","symbol":"Ba","row":6,"column":2,"share":0.03134796238244513,"label":"0.89"},{"key":"lanthanum","symbol":"La","row":8,"column":3,"share":0.09717868338557996,"label":"1.1"},{"key":"cerium","symbol":"Ce","row":8,"column":4,"share":0.10344827586206899,"label":"1.12"},{"key":"praseodymium","symbol":"Pr","row":8,"column":5,"share":0.10658307210031344,"label":"1.13"},{"key":"neodymium","symbol":"Nd","row":8,"column":6,"share":0.10971786833855796,"label":"1.14"},{"key":"promethium","symbol":"Pm","row":8,"column":7,"share":0.10658307210031344,"label":"1.13"},{"key":"samarium","symbol":"Sm","row":8,"column":8,"share":0.1191222570532915,"label":"1.17"},{"key":"europium","symbol":"Eu","row":8,"column":9,"share":0.12852664576802506,"label":"1.2"},{"key":"gadolinium","symbol":"Gd","row":8,"column":10,"share":0.12852664576802506,"label":"1.2"},{"key":"terbium","symbol":"Tb","row":8,"column":11,"share":0.12852664576802506,"label":"1.2"},{"key":"dysprosium","symbol":"Dy","row":8,"column":12,"share":0.1347962382445141,"label":"1.22"},{"key":"holmium","symbol":"Ho","row":8,"column":13,"share":0.13793103448275862,"label":"1.23"},{"key":"erbium","symbol":"Er","row":8,"column":14,"share":0.14106583072100312,"label":"1.24"},{"key":"thulium","symbol":"Tm","row":8,"column":15,"share":0.14420062695924765,"label":"1.25"},{"key":"ytterbium","symbol":"Yb","row":8,"column":16,"share":null,"label":""},{"key":"lutetium","symbol":"Lu","row":8,"column":17,"share":0.15047021943573669,"label":"1.27"},{"key":"hafnium","symbol":"Hf","row":6,"column":4,"share":0.15987460815047022,"label":"1.3"},{"key":"tantalum","symbol":"Ta","row":6,"column":5,"share":0.2225705329153605,"label":"1.5"},{"key":"tungsten","symbol":"W","row":6,"column":6,"share":0.4921630094043887,"label":"2.36"},{"key":"rhenium","symbol":"Re","row":6,"column":7,"share":0.34796238244514105,"label":"1.9"},{"key":"osmium","symbol":"Os","row":6,"column":8,"share":0.4420062695924765,"label":"2.2"},{"key":"iridium","symbol":"Ir","row":6,"column":9,"share":0.4420062695924765,"label":"2.2"},{"key":"platinum","symbol":"Pt","row":6,"column":10,"share":0.46708463949843254,"label":"2.28"},{"key":"gold","symbol":"Au","row":6,"column":11,"share":0.54858934169279,"label":"2.54"},{"key":"mercury","symbol":"Hg","row":6,"column":12,"share":0.3793103448275862,"label":"2"},{"key":"thallium","symbol":"Tl","row":6,"column":13,"share":0.2601880877742947,"label":"1.62"},{"key":"lead","symbol":"Pb","row":6,"column":14,"share":0.33855799373040757,"label":"1.87"},{"key":"bismuth","symbol":"Bi","row":6,"column":15,"share":0.38557993730407525,"label":"2.02"},{"key":"polonium","symbol":"Po","row":6,"column":16,"share":0.3793103448275862,"label":"2"},{"key":"astatine","symbol":"At","row":6,"column":17,"share":0.4420062695924765,"label":"2.2"},{"key":"radon","symbol":"Rn","row":6,"column":18,"share":0.4420062695924765,"label":"2.2"},{"key":"francium","symbol":"Fr","row":7,"column":1,"share":0,"label":"0.79"},{"key":"radium","symbol":"Ra","row":7,"column":2,"share":0.034482758620689655,"label":"0.9"},{"key":"actinium","symbol":"Ac","row":9,"column":3,"share":0.09717868338557996,"label":"1.1"},{"key":"thorium","symbol":"Th","row":9,"column":4,"share":0.15987460815047022,"label":"1.3"},{"key":"protactinium","symbol":"Pa","row":9,"column":5,"share":0.2225705329153605,"label":"1.5"},{"key":"uranium","symbol":"U","row":9,"column":6,"share":0.1849529780564263,"label":"1.38"},{"key":"neptunium","symbol":"Np","row":9,"column":7,"share":0.17868338557993732,"label":"1.36"},{"key":"plutonium","symbol":"Pu","row":9,"column":8,"share":0.1536050156739812,"label":"1.28"},{"key":"americium","symbol":"Am","row":9,"column":9,"share":0.15987460815047022,"label":"1.3"},{"key":"curium","symbol":"Cm","row":9,"column":10,"share":0.15987460815047022,"label":"1.3"},{"key":"berkelium","symbol":"Bk","row":9,"column":11,"share":0.15987460815047022,"label":"1.3"},{"key":"californium","symbol":"Cf","row":9,"column":12,"share":0.15987460815047022,"label":"1.3"},{"key":"einsteinium","symbol":"Es","row":9,"column":13,"share":0.15987460815047022,"label":"1.3"},{"key":"fermium","symbol":"Fm","row":9,"column":14,"share":0.15987460815047022,"label":"1.3"},{"key":"mendelevium","symbol":"Md","row":9,"column":15,"share":0.15987460815047022,"label":"1.3"},{"key":"nobelium","symbol":"No","row":9,"column":16,"share":0.15987460815047022,"label":"1.3"},{"key":"lawrencium","symbol":"Lr","row":9,"column":17,"share":0.15987460815047022,"label":"1.3"},{"key":"rutherfordium","symbol":"Rf","row":7,"column":4,"share":null,"label":""},{"key":"dubnium","symbol":"Db","row":7,"column":5,"share":null,"label":""},{"key":"seaborgium","symbol":"Sg","row":7,"column":6,"share":null,"label":""},{"key":"bohrium","symbol":"Bh","row":7,"column":7,"share":null,"label":""},{"key":"hassium","symbol":"Hs","row":7,"column":8,"share":null,"label":""},{"key":"meitnerium","symbol":"Mt","row":7,"column":9,"share":null,"label":""},{"key":"darmstadtium","symbol":"Ds","row":7,"column":10,"share":null,"label":""},{"key":"roentgenium","symbol":"Rg","row":7,"column":11,"share":null,"label":""},{"key":"copernicium","symbol":"Cn","row":7,"column":12,"share":null,"label":""},{"key":"nihonium","symbol":"Nh","row":7,"column":13,"share":null,"label":""},{"key":"flerovium","symbol":"Fl","row":7,"column":14,"share":null,"label":""},{"key":"moscovium","symbol":"Mc","row":7,"column":15,"share":null,"label":""},{"key":"livermorium","symbol":"Lv","row":7,"column":16,"share":null,"label":""},{"key":"tennessine","symbol":"Ts","row":7,"column":17,"share":null,"label":""},{"key":"oganesson","symbol":"Og","row":7,"column":18,"share":null,"label":""}]}}],"cardCode":"HeatMap\u001fhydrogen\u001fElectronegativity across the table\u001ffield=electronegativity","tiles":[],"quiz":null,"suggestions":["Uses of Hydrogen","Atomic mass of Hydrogen","Is Hydrogen dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":2},"study":{}}},"what is the emission spectrum of hydrogen?":{"text":"Here is the emission spectrum of Hydrogen: the light its atoms give off when excited electrons drop back down. The app stores it as an image, so I can show the pattern but cannot name individual lines.\n\n### Sources\n• Emission Spectrum — Hydrogen table","language":"en","declined":null,"actions":[{"label":"Open Hydrogen","target":"Emission","args":{"id":"H"}}],"cards":[{"kind":"EmissionSpectrum","title":"Hydrogen","at":null,"chart":{"symbol":"H"}}],"cardCode":"EmissionSpectrum\u001fhydrogen\u001fHydrogen\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Hydrogen","Atomic mass of Hydrogen","Is Hydrogen dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},"balance h2 + o2 -> h2o":{"text":"That answer is part of Get PRO+. Upgrade to unlock it.","language":"en","declined":null,"actions":[{"label":"Get PRO+","target":"ProPage","args":{}}],"cards":[],"cardCode":null,"tiles":[],"quiz":null,"suggestions":["Show the steps","Tell me a fun fact","Start a quiz"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},"asdf qwer":{"text":"Hmm, I couldn't find information about that. Try asking about an element like 'oxygen' or 'gold'!","language":"en","declined":"no_match","actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":null,"suggestions":["Tell me a fun fact","Start a quiz","What are the alkali metals?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},"2+3*4":{"text":"**2+3×4 = 14**","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":null,"suggestions":["Tell me a fun fact","Start a quiz","What are the alkali metals?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}}},"quiz":[{"text":"A quiz of **5 questions** on 7 elements. Tap an answer, or say stop to end it.\n\n**Question 1 of 5.** Which group is Oganesson in?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"A quiz of **5 questions** on 7 elements. Tap an answer, or say stop to end it.","verdict":null,"isRight":false,"done":0,"total":5,"correct":0,"xp":0,"question":"Which group is Oganesson in?","options":["12","17","18","14"],"answer":"18"},"suggestions":["Stop quiz"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},{"text":"Not quite: the answer was **18**.\n\n**Question 2 of 5.** What is the element group of Argon?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Not quite: the answer was **18**.","isRight":false,"done":1,"total":5,"correct":0,"xp":0,"question":"What is the element group of Argon?","options":["Actinide","Nonmetal","Alkaline Earth Metal","Noble Gas"],"answer":"Noble Gas"},"suggestions":["Stop quiz"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},{"text":"✨ Right! **+13 XP**.\n\n**Question 3 of 5.** Which of these has the highest heat of fusion?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"✨ Right! **+13 XP**.","isRight":true,"done":2,"total":5,"correct":1,"xp":13,"question":"Which of these has the highest heat of fusion?","options":["Krypton","Radon","Xenon","Neon"],"answer":"Radon"},"suggestions":["Stop quiz"],"gainedXP":13,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},{"text":"Not quite: the answer was **Radon**.\n\n**Question 4 of 5.** Which of these has the lowest atomic mass?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Not quite: the answer was **Radon**.","isRight":false,"done":3,"total":5,"correct":1,"xp":13,"question":"Which of these has the lowest atomic mass?","options":["Helium","Oganesson"],"answer":"Helium"},"suggestions":["Stop quiz"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},{"text":"Not quite: the answer was **Helium**.\n\n**Question 5 of 5.** Which of these has the lowest melting point?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Not quite: the answer was **Helium**.","isRight":false,"done":4,"total":5,"correct":1,"xp":13,"question":"Which of these has the lowest melting point?","options":["Xenon","Neon","Helium","Radon"],"answer":"Helium"},"suggestions":["Stop quiz"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},{"text":"Not quite: the answer was **Helium**.\n\nThat's the quiz: **1 of 5** right, **13 XP** earned.","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Not quite: the answer was **Helium**.","isRight":false,"done":5,"total":5,"correct":1,"xp":13,"question":null,"options":[],"answer":"Helium"},"suggestions":["Tell me a fun fact","Start a quiz","What are the alkali metals?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}}],"ph":["pH of 0.01 M HCl","pH of 0.05 M NaOH","Tell me a fun fact"],"cards":{"ElectronShell\u001fgold\u001fGold\u001fat=124\u001e\u001dElectronShell\u001fsilver\u001fSilver\u001fat=124":[{"kind":"ElectronShell","title":"Gold","at":124,"chart":{"symbol":"Au","shells":[2,8,18,32,18,1]}},{"kind":"ElectronShell","title":"Silver","at":124,"chart":{"symbol":"Ag","shells":[2,8,18,18,1]}}],"CrystalStructure\u001firon\u001fIron\u001fat=54\u001e\u001dEmissionSpectrum\u001fneon\u001fNeon\u001fat=253":[{"kind":"CrystalStructure","title":"Iron","at":54,"chart":{"system":"Body-centered cubic (bcc)","points":[[-0.2328432961252288,-0.3442983317839381],[1.394913617199839,-0.8181446523924013],[1.394913617199839,1.0080332282322153],[-0.2328432961252288,1.4818795488406784],[-1.394913617199839,-1.0080332282322153],[0.2328432961252288,-1.4818795488406784],[0.2328432961252288,0.3442983317839381],[-1.394913617199839,0.8181446523924013],[0,0]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7],[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,6],[8,7]]}},{"kind":"EmissionSpectrum","title":"Neon","at":253,"chart":{"symbol":"Ne"}}],"ElectronShell\u001fcarbon\u001fCarbon\u001f":[{"kind":"ElectronShell","title":"Carbon","at":null,"chart":{"symbol":"C","shells":[2,4]}}],"CrystalStructure\u001firon\u001fIron\u001f":[{"kind":"CrystalStructure","title":"Iron","at":null,"chart":{"system":"Body-centered cubic (bcc)","points":[[-0.2328432961252288,-0.3442983317839381],[1.394913617199839,-0.8181446523924013],[1.394913617199839,1.0080332282322153],[-0.2328432961252288,1.4818795488406784],[-1.394913617199839,-1.0080332282322153],[0.2328432961252288,-1.4818795488406784],[0.2328432961252288,0.3442983317839381],[-1.394913617199839,0.8181446523924013],[0,0]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7],[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,6],[8,7]]}}],"NfpaDiamond\u001fsodium\u001fSodium\u001f":[{"kind":"NfpaDiamond","title":"Sodium","at":null,"chart":{"fire":"3","fireText":"Ignites at normal temperatures","health":"3","healthText":"Extreme danger","reactivity":"2","reactivityText":"Violent chemical change possible","special":"W","specialText":"Reacts with water"}}],"PoissonBand\u001firon\u001fIron\u001f":[{"kind":"PoissonBand","title":"Iron","at":null,"chart":{"min":-0.21400000000000002,"max":0.55,"rows":[{"label":"0.29","low":0.29,"high":0.29},{"label":"Mineral","low":-0.164,"high":0.379},{"label":"Rock","low":0.05,"high":0.4},{"label":"Soil","low":0.15,"high":0.5}]}}],"IonizationSeries\u001fsodium\u001fSodium\u001f":[{"kind":"IonizationSeries","title":"Sodium","at":null,"chart":{"isLogarithmic":true,"closedShells":[1,9],"steps":[{"order":1,"value":5.13908,"label":"5.13908 (eV)"},{"order":2,"value":47.2864,"label":"47.2864 (eV)"},{"order":3,"value":71.62,"label":"71.6200 (eV)"},{"order":4,"value":98.91,"label":"98.91 (eV)"},{"order":5,"value":138.4,"label":"138.40 (eV)"},{"order":6,"value":172.18,"label":"172.18 (eV)"},{"order":7,"value":208.5,"label":"208.50 (eV)"},{"order":8,"value":264.25,"label":"264.25 (eV)"},{"order":9,"value":299.864,"label":"299.864 (eV)"},{"order":10,"value":1465.121,"label":"1465.121 (eV)"},{"order":11,"value":1648.702,"label":"1648.702 (eV)"}]}}],"IsotopeDecay\u001fcarbon\u001fCarbon\u001f":[{"kind":"IsotopeDecay","title":"Carbon","at":null,"chart":{"low":-21,"high":12,"ticks":[{"at":-21,"label":"0.000001 fs"},{"at":-14,"label":"10 fs"},{"at":-7,"label":"100 ns"},{"at":0,"label":"1 s"},{"at":7,"label":"116 d"}],"isotopes":[{"name":"C-8","mass":8,"halfLife":-20.455931955649724,"decay":"NucleonEmission","label":"3.5×10^−21 (s)"},{"name":"C-9","mass":9,"halfLife":-0.8979094744881633,"decay":"BetaPlusEc","label":"126.5 (ms)"},{"name":"C-10","mass":10,"halfLife":1.2855775606098754,"decay":"BetaPlusEc","label":"19.3009 (s)"},{"name":"C-11","mass":11,"halfLife":3.0870143387489444,"decay":"BetaPlusEc","label":"20.364 (min)"},{"name":"C-12","mass":12,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-13","mass":13,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-14","mass":14,"halfLife":11.257258589052618,"decay":"BetaMinus","label":"5730 (Years)"},{"name":"C-15","mass":15,"halfLife":0.3889887851247141,"decay":"BetaMinus","label":"2.449 (s)"},{"name":"C-16","mass":16,"halfLife":-0.12667939818460122,"decay":"BetaMinus","label":"0.747 (s)"},{"name":"C-17","mass":17,"halfLife":-0.7144426909922262,"decay":"BetaMinus","label":"193 (ms)"},{"name":"C-18","mass":18,"halfLife":-1.0362121726544447,"decay":"BetaMinus","label":"92 (ms)"},{"name":"C-19","mass":19,"halfLife":-1.3353580244438745,"decay":"BetaMinus","label":"46.2 (ms)"},{"name":"C-20","mass":20,"halfLife":-1.7958800173440752,"decay":"BetaMinus","label":"16 (ms)"},{"name":"C-21","mass":21,"halfLife":-1.5228787452803376,"decay":"NucleonEmission","label":"<30 (ms)"},{"name":"C-22","mass":22,"halfLife":-2.207608310501746,"decay":"BetaMinus","label":"6.2 (ms)"}]}}],"Abundance\u001firon\u001fIron\u001f":[{"kind":"Abundance","title":"Iron","at":null,"chart":{"groups":[{"unit":"mg/kg (ppm)","bars":[{"label":"crustal abundance","value":"46,500","share":0.863892897261244},{"label":"abundance in crustal rock","value":"5.8 × 10^4","share":0.874044428764393},{"label":"abundance in soil","value":"38,000","share":0.8546198797576617},{"label":"abundance in urban soil","value":"22,300","share":0.8301357676421183},{"label":"abundance in meteorites","value":"190000 mg/kg","share":0.9285517683926477},{"label":"abundance in the human body","value":"0.0042 mg/kg","share":0.11880902031827757}]},{"unit":"µg/l","bars":[{"label":"abundance in sea water","value":"3.4","share":0.42642008738586273}]},{"unit":"atoms per 10⁶ atoms of silicon","bars":[{"label":"abundance in the Sun","value":"9.0 × 10^5","share":1},{"label":"abundance in the solar system","value":"9.0 × 10^5","share":1}]}]}}],"TrendLine\u001fhydrogen\u001fMelting Point trend\u001ffield=melting_point\u001ekeys=hydrogen,lithium,sodium,potassium,rubidium,caesium,francium":[{"kind":"TrendLine","title":"Melting Point trend","at":null,"chart":{"isLogarithmic":true,"points":[{"symbol":"H","value":13.99,"label":"13.99"},{"symbol":"Li","value":453.65,"label":"453.65"},{"symbol":"Na","value":370.944,"label":"370.94"},{"symbol":"K","value":336.7,"label":"336.7"},{"symbol":"Rb","value":312.45,"label":"312.45"},{"symbol":"Cs","value":301.7,"label":"301.7"},{"symbol":"Fr","value":281,"label":"281"}]}}],"HeatMap\u001fhydrogen\u001fElectronegativity across the table\u001ffield=electronegativity":[{"kind":"HeatMap","title":"Electronegativity across the table","at":null,"chart":{"min":"0.79","max":"3.98","cells":[{"key":"hydrogen","symbol":"H","row":1,"column":1,"share":0.4420062695924765,"label":"2.2"},{"key":"helium","symbol":"He","row":1,"column":18,"share":null,"label":""},{"key":"lithium","symbol":"Li","row":2,"column":1,"share":0.05956112852664575,"label":"0.98"},{"key":"beryllium","symbol":"Be","row":2,"column":2,"share":0.2445141065830721,"label":"1.57"},{"key":"boron","symbol":"B","row":2,"column":13,"share":0.39184952978056425,"label":"2.04"},{"key":"carbon","symbol":"C","row":2,"column":14,"share":0.5517241379310345,"label":"2.55"},{"key":"nitrogen","symbol":"N","row":2,"column":15,"share":0.7053291536050157,"label":"3.04"},{"key":"oxygen","symbol":"O","row":2,"column":16,"share":0.8307210031347962,"label":"3.44"},{"key":"fluorine","symbol":"F","row":2,"column":17,"share":1,"label":"3.98"},{"key":"neon","symbol":"Ne","row":2,"column":18,"share":null,"label":""},{"key":"sodium","symbol":"Na","row":3,"column":1,"share":0.043887147335423204,"label":"0.93"},{"key":"magnesium","symbol":"Mg","row":3,"column":2,"share":0.16300940438871475,"label":"1.31"},{"key":"aluminium","symbol":"Al","row":3,"column":13,"share":0.25705329153605017,"label":"1.61"},{"key":"silicon","symbol":"Si","row":3,"column":14,"share":0.34796238244514105,"label":"1.9"},{"key":"phosphorus","symbol":"P","row":3,"column":15,"share":0.43887147335423193,"label":"2.19"},{"key":"sulfur","symbol":"S","row":3,"column":16,"share":0.5611285266457681,"label":"2.58"},{"key":"chlorine","symbol":"Cl","row":3,"column":17,"share":0.7429467084639498,"label":"3.16"},{"key":"argon","symbol":"Ar","row":3,"column":18,"share":null,"label":""},{"key":"potassium","symbol":"K","row":4,"column":1,"share":0.009404388714733517,"label":"0.82"},{"key":"calcium","symbol":"Ca","row":4,"column":2,"share":0.06583072100313479,"label":"1"},{"key":"scandium","symbol":"Sc","row":4,"column":3,"share":0.17868338557993732,"label":"1.36"},{"key":"titanium","symbol":"Ti","row":4,"column":4,"share":0.23510971786833856,"label":"1.54"},{"key":"vanadium","symbol":"V","row":4,"column":5,"share":0.26332288401253917,"label":"1.63"},{"key":"chromium","symbol":"Cr","row":4,"column":6,"share":0.2727272727272727,"label":"1.66"},{"key":"manganese","symbol":"Mn","row":4,"column":7,"share":0.23824451410658307,"label":"1.55"},{"key":"iron","symbol":"Fe","row":4,"column":8,"share":0.3260188087774295,"label":"1.83"},{"key":"cobalt","symbol":"Co","row":4,"column":9,"share":0.341692789968652,"label":"1.88"},{"key":"nickel","symbol":"Ni","row":4,"column":10,"share":0.3510971786833855,"label":"1.91"},{"key":"copper","symbol":"Cu","row":4,"column":11,"share":0.34796238244514105,"label":"1.9"},{"key":"zinc","symbol":"Zn","row":4,"column":12,"share":0.2695924764890282,"label":"1.65"},{"key":"gallium","symbol":"Ga","row":4,"column":13,"share":0.31974921630094044,"label":"1.81"},{"key":"germanium","symbol":"Ge","row":4,"column":14,"share":0.38244514106583066,"label":"2.01"},{"key":"arsenic","symbol":"As","row":4,"column":15,"share":0.4357366771159875,"label":"2.18"},{"key":"selenium","symbol":"Se","row":4,"column":16,"share":0.5517241379310345,"label":"2.55"},{"key":"bromine","symbol":"Br","row":4,"column":17,"share":0.6802507836990596,"label":"2.96"},{"key":"krypton","symbol":"Kr","row":4,"column":18,"share":0.6927899686520376,"label":"3"},{"key":"rubidium","symbol":"Rb","row":5,"column":1,"share":0.009404388714733517,"label":"0.82"},{"key":"strontium","symbol":"Sr","row":5,"column":2,"share":0.0501567398119122,"label":"0.95"},{"key":"yttrium","symbol":"Y","row":5,"column":3,"share":0.1347962382445141,"label":"1.22"},{"key":"zirconium","symbol":"Zr","row":5,"column":4,"share":0.16927899686520378,"label":"1.33"},{"key":"niobium","symbol":"Nb","row":5,"column":5,"share":0.2539184952978057,"label":"1.6"},{"key":"molybdenum","symbol":"Mo","row":5,"column":6,"share":0.42946708463949845,"label":"2.16"},{"key":"technetium","symbol":"Tc","row":5,"column":7,"share":0.34796238244514105,"label":"1.9"},{"key":"ruthenium","symbol":"Ru","row":5,"column":8,"share":0.4420062695924765,"label":"2.2"},{"key":"rhodium","symbol":"Rh","row":5,"column":9,"share":0.46708463949843254,"label":"2.28"},{"key":"palladium","symbol":"Pd","row":5,"column":10,"share":0.4420062695924765,"label":"2.2"},{"key":"silver","symbol":"Ag","row":5,"column":11,"share":0.3573667711598746,"label":"1.93"},{"key":"cadmium","symbol":"Cd","row":5,"column":12,"share":0.28213166144200624,"label":"1.69"},{"key":"indium","symbol":"In","row":5,"column":13,"share":0.3103448275862069,"label":"1.78"},{"key":"tin","symbol":"Sn","row":5,"column":14,"share":0.3667711598746081,"label":"1.96"},{"key":"antimony","symbol":"Sb","row":5,"column":15,"share":0.39498432601880873,"label":"2.05"},{"key":"tellurium","symbol":"Te","row":5,"column":16,"share":0.4106583072100314,"label":"2.1"},{"key":"iodine","symbol":"I","row":5,"column":17,"share":0.5862068965517242,"label":"2.66"},{"key":"xenon","symbol":"Xe","row":5,"column":18,"share":0.5673981191222571,"label":"2.6"},{"key":"caesium","symbol":"Cs","row":6,"column":1,"share":0,"label":"0.79"},{"key":"barium","symbol":"Ba","row":6,"column":2,"share":0.03134796238244513,"label":"0.89"},{"key":"lanthanum","symbol":"La","row":8,"column":3,"share":0.09717868338557996,"label":"1.1"},{"key":"cerium","symbol":"Ce","row":8,"column":4,"share":0.10344827586206899,"label":"1.12"},{"key":"praseodymium","symbol":"Pr","row":8,"column":5,"share":0.10658307210031344,"label":"1.13"},{"key":"neodymium","symbol":"Nd","row":8,"column":6,"share":0.10971786833855796,"label":"1.14"},{"key":"promethium","symbol":"Pm","row":8,"column":7,"share":0.10658307210031344,"label":"1.13"},{"key":"samarium","symbol":"Sm","row":8,"column":8,"share":0.1191222570532915,"label":"1.17"},{"key":"europium","symbol":"Eu","row":8,"column":9,"share":0.12852664576802506,"label":"1.2"},{"key":"gadolinium","symbol":"Gd","row":8,"column":10,"share":0.12852664576802506,"label":"1.2"},{"key":"terbium","symbol":"Tb","row":8,"column":11,"share":0.12852664576802506,"label":"1.2"},{"key":"dysprosium","symbol":"Dy","row":8,"column":12,"share":0.1347962382445141,"label":"1.22"},{"key":"holmium","symbol":"Ho","row":8,"column":13,"share":0.13793103448275862,"label":"1.23"},{"key":"erbium","symbol":"Er","row":8,"column":14,"share":0.14106583072100312,"label":"1.24"},{"key":"thulium","symbol":"Tm","row":8,"column":15,"share":0.14420062695924765,"label":"1.25"},{"key":"ytterbium","symbol":"Yb","row":8,"column":16,"share":null,"label":""},{"key":"lutetium","symbol":"Lu","row":8,"column":17,"share":0.15047021943573669,"label":"1.27"},{"key":"hafnium","symbol":"Hf","row":6,"column":4,"share":0.15987460815047022,"label":"1.3"},{"key":"tantalum","symbol":"Ta","row":6,"column":5,"share":0.2225705329153605,"label":"1.5"},{"key":"tungsten","symbol":"W","row":6,"column":6,"share":0.4921630094043887,"label":"2.36"},{"key":"rhenium","symbol":"Re","row":6,"column":7,"share":0.34796238244514105,"label":"1.9"},{"key":"osmium","symbol":"Os","row":6,"column":8,"share":0.4420062695924765,"label":"2.2"},{"key":"iridium","symbol":"Ir","row":6,"column":9,"share":0.4420062695924765,"label":"2.2"},{"key":"platinum","symbol":"Pt","row":6,"column":10,"share":0.46708463949843254,"label":"2.28"},{"key":"gold","symbol":"Au","row":6,"column":11,"share":0.54858934169279,"label":"2.54"},{"key":"mercury","symbol":"Hg","row":6,"column":12,"share":0.3793103448275862,"label":"2"},{"key":"thallium","symbol":"Tl","row":6,"column":13,"share":0.2601880877742947,"label":"1.62"},{"key":"lead","symbol":"Pb","row":6,"column":14,"share":0.33855799373040757,"label":"1.87"},{"key":"bismuth","symbol":"Bi","row":6,"column":15,"share":0.38557993730407525,"label":"2.02"},{"key":"polonium","symbol":"Po","row":6,"column":16,"share":0.3793103448275862,"label":"2"},{"key":"astatine","symbol":"At","row":6,"column":17,"share":0.4420062695924765,"label":"2.2"},{"key":"radon","symbol":"Rn","row":6,"column":18,"share":0.4420062695924765,"label":"2.2"},{"key":"francium","symbol":"Fr","row":7,"column":1,"share":0,"label":"0.79"},{"key":"radium","symbol":"Ra","row":7,"column":2,"share":0.034482758620689655,"label":"0.9"},{"key":"actinium","symbol":"Ac","row":9,"column":3,"share":0.09717868338557996,"label":"1.1"},{"key":"thorium","symbol":"Th","row":9,"column":4,"share":0.15987460815047022,"label":"1.3"},{"key":"protactinium","symbol":"Pa","row":9,"column":5,"share":0.2225705329153605,"label":"1.5"},{"key":"uranium","symbol":"U","row":9,"column":6,"share":0.1849529780564263,"label":"1.38"},{"key":"neptunium","symbol":"Np","row":9,"column":7,"share":0.17868338557993732,"label":"1.36"},{"key":"plutonium","symbol":"Pu","row":9,"column":8,"share":0.1536050156739812,"label":"1.28"},{"key":"americium","symbol":"Am","row":9,"column":9,"share":0.15987460815047022,"label":"1.3"},{"key":"curium","symbol":"Cm","row":9,"column":10,"share":0.15987460815047022,"label":"1.3"},{"key":"berkelium","symbol":"Bk","row":9,"column":11,"share":0.15987460815047022,"label":"1.3"},{"key":"californium","symbol":"Cf","row":9,"column":12,"share":0.15987460815047022,"label":"1.3"},{"key":"einsteinium","symbol":"Es","row":9,"column":13,"share":0.15987460815047022,"label":"1.3"},{"key":"fermium","symbol":"Fm","row":9,"column":14,"share":0.15987460815047022,"label":"1.3"},{"key":"mendelevium","symbol":"Md","row":9,"column":15,"share":0.15987460815047022,"label":"1.3"},{"key":"nobelium","symbol":"No","row":9,"column":16,"share":0.15987460815047022,"label":"1.3"},{"key":"lawrencium","symbol":"Lr","row":9,"column":17,"share":0.15987460815047022,"label":"1.3"},{"key":"rutherfordium","symbol":"Rf","row":7,"column":4,"share":null,"label":""},{"key":"dubnium","symbol":"Db","row":7,"column":5,"share":null,"label":""},{"key":"seaborgium","symbol":"Sg","row":7,"column":6,"share":null,"label":""},{"key":"bohrium","symbol":"Bh","row":7,"column":7,"share":null,"label":""},{"key":"hassium","symbol":"Hs","row":7,"column":8,"share":null,"label":""},{"key":"meitnerium","symbol":"Mt","row":7,"column":9,"share":null,"label":""},{"key":"darmstadtium","symbol":"Ds","row":7,"column":10,"share":null,"label":""},{"key":"roentgenium","symbol":"Rg","row":7,"column":11,"share":null,"label":""},{"key":"copernicium","symbol":"Cn","row":7,"column":12,"share":null,"label":""},{"key":"nihonium","symbol":"Nh","row":7,"column":13,"share":null,"label":""},{"key":"flerovium","symbol":"Fl","row":7,"column":14,"share":null,"label":""},{"key":"moscovium","symbol":"Mc","row":7,"column":15,"share":null,"label":""},{"key":"livermorium","symbol":"Lv","row":7,"column":16,"share":null,"label":""},{"key":"tennessine","symbol":"Ts","row":7,"column":17,"share":null,"label":""},{"key":"oganesson","symbol":"Og","row":7,"column":18,"share":null,"label":""}]}}],"EmissionSpectrum\u001fhydrogen\u001fHydrogen\u001f":[{"kind":"EmissionSpectrum","title":"Hydrogen","at":null,"chart":{"symbol":"H"}}]}},"enpro+":{"open":["Tell me a fun fact","Start a quiz","What are the alkali metals?","Heaviest element?","Balance Fe + O2 -> Fe2O3"],"greeting":"Hey there! 👋 I'm your chemistry buddy. Ask me anything about elements!","replies":{"quiz me":{"text":"A quiz of **5 questions** from the whole table. Tap an answer, or say stop to end it.\n\n**Question 1 of 5.** Which of these has the lowest density?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"A quiz of **5 questions** from the whole table. Tap an answer, or say stop to end it.","verdict":null,"isRight":false,"done":0,"total":5,"correct":0,"xp":0,"question":"Which of these has the lowest density?","options":["Palladium","Sodium","Gadolinium","Praseodymium"],"answer":"Sodium"},"suggestions":["Stop quiz"],"gainedXP":0,"memory":{"interests":{},"study":{}}},"show me the electron shell of gold and silver":{"text":"Comparing Gold, Silver:\n\n### Electron Shell\n• **Gold** — K2 L8 M18 N32 O18 P1 Q0 R0\n• **Silver** — K2 L8 M18 N18 O1 P0 Q0 R0\n\n### Sources\n• Electron Shell — element data (Gold)\n• Electron Shell — element data (Silver)","language":"en","declined":null,"actions":[{"label":"Open Gold","target":"ElementInfo","args":{"key":"gold"}},{"label":"Open Silver","target":"ElementInfo","args":{"key":"silver"}}],"cards":[{"kind":"ElectronShell","title":"Gold","at":124,"chart":{"symbol":"Au","shells":[2,8,18,32,18,1]}},{"kind":"ElectronShell","title":"Silver","at":124,"chart":{"symbol":"Ag","shells":[2,8,18,18,1]}}],"cardCode":"ElectronShell\u001fgold\u001fGold\u001fat=124\u001e\u001dElectronShell\u001fsilver\u001fSilver\u001fat=124","tiles":[],"quiz":null,"suggestions":["Uses of Gold","Atomic mass of Gold","Is Gold dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":1},"study":{}}},"show the crystal structure of iron and the emission spectrum of neon":{"text":"Iron's Crystal Structure is Body-centered cubic (bcc).\n\nHere is the emission spectrum of Neon: the light its atoms give off when excited electrons drop back down. The app stores it as an image, so I can show the pattern but cannot name individual lines.\n\n### Sources\n• Crystal Structure — element data (Iron)\n• Emission Spectrum — Neon table","language":"en","declined":null,"actions":[{"label":"Open Iron","target":"ElementInfo","args":{"key":"iron"}},{"label":"Open Neon","target":"Emission","args":{"id":"Ne"}}],"cards":[{"kind":"CrystalStructure","title":"Iron","at":54,"chart":{"system":"Body-centered cubic (bcc)","points":[[-0.2328432961252288,-0.3442983317839381],[1.394913617199839,-0.8181446523924013],[1.394913617199839,1.0080332282322153],[-0.2328432961252288,1.4818795488406784],[-1.394913617199839,-1.0080332282322153],[0.2328432961252288,-1.4818795488406784],[0.2328432961252288,0.3442983317839381],[-1.394913617199839,0.8181446523924013],[0,0]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7],[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,6],[8,7]]}},{"kind":"EmissionSpectrum","title":"Neon","at":253,"chart":{"symbol":"Ne"}}],"cardCode":"CrystalStructure\u001firon\u001fIron\u001fat=54\u001e\u001dEmissionSpectrum\u001fneon\u001fNeon\u001fat=253","tiles":[],"quiz":null,"suggestions":["Uses of Neon","Atomic mass of Neon","Is Neon dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":1,"neon":1},"study":{}}},"tell me about gold":{"text":"### Basic Facts\n\n• **Atomic Number**: 79\n• **Element Symbols**: Au\n• **Atomic Mass**: 196.967 (u)\n• **Phase (STP)**: Solid\n\nGold is a chemical element with the symbol Au (from Latin: aurum) and atomic number 79, making it one of the higher atomic number elements that occur naturally. In a pure form, it is a bright, slightly reddish yellow, dense, soft, malleable, and ductile metal.\n\n### Safety & Hazards\n• **Health rating**: 2/4 — Hazardous\n• **Flammability rating**: 0/4 — Will not burn\n• **Instability rating**: 0/4 — Stable\n\n### Advanced Atomic Data\n• **Electron Configuration**: 4f^14, 5d^10, 6s^1\n• **Electron Affinity**: 222.8 kJ/mol\n\n### Notable Isotopes\n• **Au-197** — stable\n\n💡 Pro tip: You can also ask me about its origin, biological role, or reactivity!","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[{"key":"gold","atomicNumber":79,"symbol":"Au","name":"Gold","series":"TransitionMetal","seriesLabel":"Transition Metals","facts":["196.97 u","Solid"]}],"quiz":null,"suggestions":["Uses of Gold","Atomic mass of Gold","Is Gold dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1},"study":{}}},"electron shells of carbon":{"text":"Carbon's Electron Shell is K2 L4 M0 N0 O0 P0 Q0 R0.\n\n### Sources\n• Electron Shell — element data (Carbon)","language":"en","declined":null,"actions":[{"label":"Open Carbon","target":"ElementInfo","args":{"key":"carbon"}}],"cards":[{"kind":"ElectronShell","title":"Carbon","at":null,"chart":{"symbol":"C","shells":[2,4]}}],"cardCode":"ElectronShell\u001fcarbon\u001fCarbon\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Carbon","Atomic mass of Carbon","Is Carbon dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":1},"study":{}}},"what is the crystal structure of iron?":{"text":"Iron's Crystal Structure is Body-centered cubic (bcc).\n\n### Sources\n• Crystal Structure — element data (Iron)","language":"en","declined":null,"actions":[{"label":"Open Iron","target":"ElementInfo","args":{"key":"iron"}}],"cards":[{"kind":"CrystalStructure","title":"Iron","at":null,"chart":{"system":"Body-centered cubic (bcc)","points":[[-0.2328432961252288,-0.3442983317839381],[1.394913617199839,-0.8181446523924013],[1.394913617199839,1.0080332282322153],[-0.2328432961252288,1.4818795488406784],[-1.394913617199839,-1.0080332282322153],[0.2328432961252288,-1.4818795488406784],[0.2328432961252288,0.3442983317839381],[-1.394913617199839,0.8181446523924013],[0,0]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7],[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,6],[8,7]]}}],"cardCode":"CrystalStructure\u001firon\u001fIron\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Iron","Atomic mass of Iron","Is Iron dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":1,"iron":1},"study":{}}},"is sodium flammable?":{"text":"### Safety profile for Sodium (NFPA 704):\n• **Health:** 3/4 (Extreme danger)\n• **Flammability:** 3/4 (Ignites at normal temperatures)\n• **Instability:** 2/4\n\n### Sources\n• health rating — element data (Sodium)","language":"en","declined":null,"actions":[{"label":"Open Sodium","target":"ElementInfo","args":{"key":"sodium"}}],"cards":[{"kind":"NfpaDiamond","title":"Sodium","at":null,"chart":{"fire":"3","fireText":"Ignites at normal temperatures","health":"3","healthText":"Extreme danger","reactivity":"2","reactivityText":"Violent chemical change possible","special":"W","specialText":"Reacts with water"}}],"cardCode":"NfpaDiamond\u001fsodium\u001fSodium\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Sodium","Atomic mass of Sodium","Where is Sodium found?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":1,"iron":1,"sodium":1},"study":{}}},"what is the poisson's ratio of iron?":{"text":"Iron's Poisson's ratio is 0.29.\nThat ranks **33 of 62** elements by poisson's ratio.\n\n### Sources\n• Poisson's ratio — element data (Iron)","language":"en","declined":null,"actions":[{"label":"Open Iron","target":"Poisson","args":{"key":"iron"}}],"cards":[{"kind":"PoissonBand","title":"Iron","at":null,"chart":{"min":-0.21400000000000002,"max":0.55,"rows":[{"label":"0.29","low":0.29,"high":0.29},{"label":"Mineral","low":-0.164,"high":0.379},{"label":"Rock","low":0.05,"high":0.4},{"label":"Soil","low":0.15,"high":0.5}]}}],"cardCode":"PoissonBand\u001firon\u001fIron\u001f","tiles":[],"quiz":null,"suggestions":["Poisson's ratio of Iron and Ruthenium","Which element has the highest poisson's ratio?","Uses of Iron"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":1,"iron":2,"sodium":1},"study":{}}},"ionization energies of sodium":{"text":"Sodium's Ionization Energies is 5.13908 (eV).\nThat ranks **98 of 103** elements by ionization energies.\n\n### Sources\n• Ionization Energies — element data (Sodium)","language":"en","declined":null,"actions":[{"label":"Open Sodium","target":"Ion","args":{"key":"sodium"}}],"cards":[{"kind":"IonizationSeries","title":"Sodium","at":null,"chart":{"isLogarithmic":true,"closedShells":[1,9],"steps":[{"order":1,"value":5.13908,"label":"5.13908 (eV)"},{"order":2,"value":47.2864,"label":"47.2864 (eV)"},{"order":3,"value":71.62,"label":"71.6200 (eV)"},{"order":4,"value":98.91,"label":"98.91 (eV)"},{"order":5,"value":138.4,"label":"138.40 (eV)"},{"order":6,"value":172.18,"label":"172.18 (eV)"},{"order":7,"value":208.5,"label":"208.50 (eV)"},{"order":8,"value":264.25,"label":"264.25 (eV)"},{"order":9,"value":299.864,"label":"299.864 (eV)"},{"order":10,"value":1465.121,"label":"1465.121 (eV)"},{"order":11,"value":1648.702,"label":"1648.702 (eV)"}]}}],"cardCode":"IonizationSeries\u001fsodium\u001fSodium\u001f","tiles":[],"quiz":null,"suggestions":["Ionization energies of Sodium and Lithium","Which element has the highest ionization energies?","Ionization energies of Sodium in kJ/mol"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":1,"iron":2,"sodium":2},"study":{}}},"how many isotopes does carbon have?":{"text":"### Isotopes of Carbon\n15 known isotopes, 2 of them stable.\n• **C-12** — stable\n• **C-13** — stable\n• **C-14** — B-, half-life 5730 (Years)\n• **C-11** — B+, half-life 20.364 (min)\n• **C-10** — B+, half-life 19.3009 (s)\n• **C-15** — B-, half-life 2.449 (s)\n• **C-16** — B-, half-life 0.747 (s)\n• **C-17** — B-, half-life 193 (ms)\n…and 7 more.\n\n### Sources\n• Isotopes — element data (Carbon)","language":"en","declined":null,"actions":[{"label":"Open Carbon","target":"Nuclide","args":{"key":"carbon"}}],"cards":[{"kind":"IsotopeDecay","title":"Carbon","at":null,"chart":{"low":-21,"high":12,"ticks":[{"at":-21,"label":"0.000001 fs"},{"at":-14,"label":"10 fs"},{"at":-7,"label":"100 ns"},{"at":0,"label":"1 s"},{"at":7,"label":"116 d"}],"isotopes":[{"name":"C-8","mass":8,"halfLife":-20.455931955649724,"decay":"NucleonEmission","label":"3.5×10^−21 (s)"},{"name":"C-9","mass":9,"halfLife":-0.8979094744881633,"decay":"BetaPlusEc","label":"126.5 (ms)"},{"name":"C-10","mass":10,"halfLife":1.2855775606098754,"decay":"BetaPlusEc","label":"19.3009 (s)"},{"name":"C-11","mass":11,"halfLife":3.0870143387489444,"decay":"BetaPlusEc","label":"20.364 (min)"},{"name":"C-12","mass":12,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-13","mass":13,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-14","mass":14,"halfLife":11.257258589052618,"decay":"BetaMinus","label":"5730 (Years)"},{"name":"C-15","mass":15,"halfLife":0.3889887851247141,"decay":"BetaMinus","label":"2.449 (s)"},{"name":"C-16","mass":16,"halfLife":-0.12667939818460122,"decay":"BetaMinus","label":"0.747 (s)"},{"name":"C-17","mass":17,"halfLife":-0.7144426909922262,"decay":"BetaMinus","label":"193 (ms)"},{"name":"C-18","mass":18,"halfLife":-1.0362121726544447,"decay":"BetaMinus","label":"92 (ms)"},{"name":"C-19","mass":19,"halfLife":-1.3353580244438745,"decay":"BetaMinus","label":"46.2 (ms)"},{"name":"C-20","mass":20,"halfLife":-1.7958800173440752,"decay":"BetaMinus","label":"16 (ms)"},{"name":"C-21","mass":21,"halfLife":-1.5228787452803376,"decay":"NucleonEmission","label":"<30 (ms)"},{"name":"C-22","mass":22,"halfLife":-2.207608310501746,"decay":"BetaMinus","label":"6.2 (ms)"}]}}],"cardCode":"IsotopeDecay\u001fcarbon\u001fCarbon\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Carbon","Atomic mass of Carbon","Is Carbon dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":2,"sodium":2},"study":{}}},"how abundant is iron?":{"text":"### Iron\n• **crustal abundance** — 46,500 mg/kg (ppm)\n• **abundance in soil** — 38,000 mg/kg (ppm)\n• **abundance in urban soil** — 22,300 mg/kg (ppm)\n• **abundance in sea water** — 3.4 µg/l\n• **abundance in crustal rock** — 5.8 × 10^4 mg/kg (ppm)\n• **abundance in the Sun** — 9.0 × 10^5 atoms per 10⁶ atoms of silicon\n• **abundance in the solar system** — 9.0 × 10^5 atoms per 10⁶ atoms of silicon\n• **abundance in meteorites** — 190000 mg/kg\n• **abundance in the human body** — 0.0042 mg/kg\n\n### Sources\n• In earth's crust — element data (Iron)","language":"en","declined":null,"actions":[{"label":"Open Iron","target":"ElementInfo","args":{"key":"iron"}}],"cards":[{"kind":"Abundance","title":"Iron","at":null,"chart":{"groups":[{"unit":"mg/kg (ppm)","bars":[{"label":"crustal abundance","value":"46,500","share":0.863892897261244},{"label":"abundance in crustal rock","value":"5.8 × 10^4","share":0.874044428764393},{"label":"abundance in soil","value":"38,000","share":0.8546198797576617},{"label":"abundance in urban soil","value":"22,300","share":0.8301357676421183},{"label":"abundance in meteorites","value":"190000 mg/kg","share":0.9285517683926477},{"label":"abundance in the human body","value":"0.0042 mg/kg","share":0.11880902031827757}]},{"unit":"µg/l","bars":[{"label":"abundance in sea water","value":"3.4","share":0.42642008738586273}]},{"unit":"atoms per 10⁶ atoms of silicon","bars":[{"label":"abundance in the Sun","value":"9.0 × 10^5","share":1},{"label":"abundance in the solar system","value":"9.0 × 10^5","share":1}]}]}}],"cardCode":"Abundance\u001firon\u001fIron\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Iron","Atomic mass of Iron","Is Iron dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2},"study":{}}},"how does melting point change down group 1":{"text":"**Melting Point** across 7 elements, in atomic-number order:\nH 13.99 (K) · Li 453.65 (K) · Na 370.944 (K) · K 336.7 (K) · Rb 312.45 (K) · Cs 301.7 (K) · Fr 281.0 (K)\n\nIt falls overall, from Hydrogen (13.99 (K)) to Francium (281.0 (K)).\nHighest: Lithium (453.65 (K)). Lowest: Hydrogen (13.99 (K)).\n\n### Sources\n• Melting Point — element data (Hydrogen)\n• Melting Point — element data (Francium)","language":"en","declined":null,"actions":[{"label":"Open Hydrogen","target":"ElementInfo","args":{"key":"hydrogen"}},{"label":"Open Francium","target":"ElementInfo","args":{"key":"francium"}}],"cards":[{"kind":"TrendLine","title":"Melting Point trend","at":null,"chart":{"isLogarithmic":true,"points":[{"symbol":"H","value":13.99,"label":"13.99"},{"symbol":"Li","value":453.65,"label":"453.65"},{"symbol":"Na","value":370.944,"label":"370.94"},{"symbol":"K","value":336.7,"label":"336.7"},{"symbol":"Rb","value":312.45,"label":"312.45"},{"symbol":"Cs","value":301.7,"label":"301.7"},{"symbol":"Fr","value":281,"label":"281"}]}}],"cardCode":"TrendLine\u001fhydrogen\u001fMelting Point trend\u001ffield=melting_point\u001ekeys=hydrogen,lithium,sodium,potassium,rubidium,caesium,francium","tiles":[],"quiz":null,"suggestions":["Uses of Hydrogen","Atomic mass of Hydrogen","Is Hydrogen dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":1},"study":{}}},"how does electronegativity vary across the periodic table?":{"text":"**Electronegativity** across the periodic table: 99 elements have a recorded value.\nHighest: Fluorine (3.98). Lowest: Caesium (0.79).\n19 matched but have no recorded value, so they are excluded.\n\n### Sources\n• Electronegativity — element data (Hydrogen)\n• Electronegativity — element data (Lawrencium)","language":"en","declined":null,"actions":[{"label":"Open Hydrogen","target":"ElementInfo","args":{"key":"hydrogen"}},{"label":"Open Lawrencium","target":"ElementInfo","args":{"key":"lawrencium"}}],"cards":[{"kind":"HeatMap","title":"Electronegativity across the table","at":null,"chart":{"min":"0.79","max":"3.98","cells":[{"key":"hydrogen","symbol":"H","row":1,"column":1,"share":0.4420062695924765,"label":"2.2"},{"key":"helium","symbol":"He","row":1,"column":18,"share":null,"label":""},{"key":"lithium","symbol":"Li","row":2,"column":1,"share":0.05956112852664575,"label":"0.98"},{"key":"beryllium","symbol":"Be","row":2,"column":2,"share":0.2445141065830721,"label":"1.57"},{"key":"boron","symbol":"B","row":2,"column":13,"share":0.39184952978056425,"label":"2.04"},{"key":"carbon","symbol":"C","row":2,"column":14,"share":0.5517241379310345,"label":"2.55"},{"key":"nitrogen","symbol":"N","row":2,"column":15,"share":0.7053291536050157,"label":"3.04"},{"key":"oxygen","symbol":"O","row":2,"column":16,"share":0.8307210031347962,"label":"3.44"},{"key":"fluorine","symbol":"F","row":2,"column":17,"share":1,"label":"3.98"},{"key":"neon","symbol":"Ne","row":2,"column":18,"share":null,"label":""},{"key":"sodium","symbol":"Na","row":3,"column":1,"share":0.043887147335423204,"label":"0.93"},{"key":"magnesium","symbol":"Mg","row":3,"column":2,"share":0.16300940438871475,"label":"1.31"},{"key":"aluminium","symbol":"Al","row":3,"column":13,"share":0.25705329153605017,"label":"1.61"},{"key":"silicon","symbol":"Si","row":3,"column":14,"share":0.34796238244514105,"label":"1.9"},{"key":"phosphorus","symbol":"P","row":3,"column":15,"share":0.43887147335423193,"label":"2.19"},{"key":"sulfur","symbol":"S","row":3,"column":16,"share":0.5611285266457681,"label":"2.58"},{"key":"chlorine","symbol":"Cl","row":3,"column":17,"share":0.7429467084639498,"label":"3.16"},{"key":"argon","symbol":"Ar","row":3,"column":18,"share":null,"label":""},{"key":"potassium","symbol":"K","row":4,"column":1,"share":0.009404388714733517,"label":"0.82"},{"key":"calcium","symbol":"Ca","row":4,"column":2,"share":0.06583072100313479,"label":"1"},{"key":"scandium","symbol":"Sc","row":4,"column":3,"share":0.17868338557993732,"label":"1.36"},{"key":"titanium","symbol":"Ti","row":4,"column":4,"share":0.23510971786833856,"label":"1.54"},{"key":"vanadium","symbol":"V","row":4,"column":5,"share":0.26332288401253917,"label":"1.63"},{"key":"chromium","symbol":"Cr","row":4,"column":6,"share":0.2727272727272727,"label":"1.66"},{"key":"manganese","symbol":"Mn","row":4,"column":7,"share":0.23824451410658307,"label":"1.55"},{"key":"iron","symbol":"Fe","row":4,"column":8,"share":0.3260188087774295,"label":"1.83"},{"key":"cobalt","symbol":"Co","row":4,"column":9,"share":0.341692789968652,"label":"1.88"},{"key":"nickel","symbol":"Ni","row":4,"column":10,"share":0.3510971786833855,"label":"1.91"},{"key":"copper","symbol":"Cu","row":4,"column":11,"share":0.34796238244514105,"label":"1.9"},{"key":"zinc","symbol":"Zn","row":4,"column":12,"share":0.2695924764890282,"label":"1.65"},{"key":"gallium","symbol":"Ga","row":4,"column":13,"share":0.31974921630094044,"label":"1.81"},{"key":"germanium","symbol":"Ge","row":4,"column":14,"share":0.38244514106583066,"label":"2.01"},{"key":"arsenic","symbol":"As","row":4,"column":15,"share":0.4357366771159875,"label":"2.18"},{"key":"selenium","symbol":"Se","row":4,"column":16,"share":0.5517241379310345,"label":"2.55"},{"key":"bromine","symbol":"Br","row":4,"column":17,"share":0.6802507836990596,"label":"2.96"},{"key":"krypton","symbol":"Kr","row":4,"column":18,"share":0.6927899686520376,"label":"3"},{"key":"rubidium","symbol":"Rb","row":5,"column":1,"share":0.009404388714733517,"label":"0.82"},{"key":"strontium","symbol":"Sr","row":5,"column":2,"share":0.0501567398119122,"label":"0.95"},{"key":"yttrium","symbol":"Y","row":5,"column":3,"share":0.1347962382445141,"label":"1.22"},{"key":"zirconium","symbol":"Zr","row":5,"column":4,"share":0.16927899686520378,"label":"1.33"},{"key":"niobium","symbol":"Nb","row":5,"column":5,"share":0.2539184952978057,"label":"1.6"},{"key":"molybdenum","symbol":"Mo","row":5,"column":6,"share":0.42946708463949845,"label":"2.16"},{"key":"technetium","symbol":"Tc","row":5,"column":7,"share":0.34796238244514105,"label":"1.9"},{"key":"ruthenium","symbol":"Ru","row":5,"column":8,"share":0.4420062695924765,"label":"2.2"},{"key":"rhodium","symbol":"Rh","row":5,"column":9,"share":0.46708463949843254,"label":"2.28"},{"key":"palladium","symbol":"Pd","row":5,"column":10,"share":0.4420062695924765,"label":"2.2"},{"key":"silver","symbol":"Ag","row":5,"column":11,"share":0.3573667711598746,"label":"1.93"},{"key":"cadmium","symbol":"Cd","row":5,"column":12,"share":0.28213166144200624,"label":"1.69"},{"key":"indium","symbol":"In","row":5,"column":13,"share":0.3103448275862069,"label":"1.78"},{"key":"tin","symbol":"Sn","row":5,"column":14,"share":0.3667711598746081,"label":"1.96"},{"key":"antimony","symbol":"Sb","row":5,"column":15,"share":0.39498432601880873,"label":"2.05"},{"key":"tellurium","symbol":"Te","row":5,"column":16,"share":0.4106583072100314,"label":"2.1"},{"key":"iodine","symbol":"I","row":5,"column":17,"share":0.5862068965517242,"label":"2.66"},{"key":"xenon","symbol":"Xe","row":5,"column":18,"share":0.5673981191222571,"label":"2.6"},{"key":"caesium","symbol":"Cs","row":6,"column":1,"share":0,"label":"0.79"},{"key":"barium","symbol":"Ba","row":6,"column":2,"share":0.03134796238244513,"label":"0.89"},{"key":"lanthanum","symbol":"La","row":8,"column":3,"share":0.09717868338557996,"label":"1.1"},{"key":"cerium","symbol":"Ce","row":8,"column":4,"share":0.10344827586206899,"label":"1.12"},{"key":"praseodymium","symbol":"Pr","row":8,"column":5,"share":0.10658307210031344,"label":"1.13"},{"key":"neodymium","symbol":"Nd","row":8,"column":6,"share":0.10971786833855796,"label":"1.14"},{"key":"promethium","symbol":"Pm","row":8,"column":7,"share":0.10658307210031344,"label":"1.13"},{"key":"samarium","symbol":"Sm","row":8,"column":8,"share":0.1191222570532915,"label":"1.17"},{"key":"europium","symbol":"Eu","row":8,"column":9,"share":0.12852664576802506,"label":"1.2"},{"key":"gadolinium","symbol":"Gd","row":8,"column":10,"share":0.12852664576802506,"label":"1.2"},{"key":"terbium","symbol":"Tb","row":8,"column":11,"share":0.12852664576802506,"label":"1.2"},{"key":"dysprosium","symbol":"Dy","row":8,"column":12,"share":0.1347962382445141,"label":"1.22"},{"key":"holmium","symbol":"Ho","row":8,"column":13,"share":0.13793103448275862,"label":"1.23"},{"key":"erbium","symbol":"Er","row":8,"column":14,"share":0.14106583072100312,"label":"1.24"},{"key":"thulium","symbol":"Tm","row":8,"column":15,"share":0.14420062695924765,"label":"1.25"},{"key":"ytterbium","symbol":"Yb","row":8,"column":16,"share":null,"label":""},{"key":"lutetium","symbol":"Lu","row":8,"column":17,"share":0.15047021943573669,"label":"1.27"},{"key":"hafnium","symbol":"Hf","row":6,"column":4,"share":0.15987460815047022,"label":"1.3"},{"key":"tantalum","symbol":"Ta","row":6,"column":5,"share":0.2225705329153605,"label":"1.5"},{"key":"tungsten","symbol":"W","row":6,"column":6,"share":0.4921630094043887,"label":"2.36"},{"key":"rhenium","symbol":"Re","row":6,"column":7,"share":0.34796238244514105,"label":"1.9"},{"key":"osmium","symbol":"Os","row":6,"column":8,"share":0.4420062695924765,"label":"2.2"},{"key":"iridium","symbol":"Ir","row":6,"column":9,"share":0.4420062695924765,"label":"2.2"},{"key":"platinum","symbol":"Pt","row":6,"column":10,"share":0.46708463949843254,"label":"2.28"},{"key":"gold","symbol":"Au","row":6,"column":11,"share":0.54858934169279,"label":"2.54"},{"key":"mercury","symbol":"Hg","row":6,"column":12,"share":0.3793103448275862,"label":"2"},{"key":"thallium","symbol":"Tl","row":6,"column":13,"share":0.2601880877742947,"label":"1.62"},{"key":"lead","symbol":"Pb","row":6,"column":14,"share":0.33855799373040757,"label":"1.87"},{"key":"bismuth","symbol":"Bi","row":6,"column":15,"share":0.38557993730407525,"label":"2.02"},{"key":"polonium","symbol":"Po","row":6,"column":16,"share":0.3793103448275862,"label":"2"},{"key":"astatine","symbol":"At","row":6,"column":17,"share":0.4420062695924765,"label":"2.2"},{"key":"radon","symbol":"Rn","row":6,"column":18,"share":0.4420062695924765,"label":"2.2"},{"key":"francium","symbol":"Fr","row":7,"column":1,"share":0,"label":"0.79"},{"key":"radium","symbol":"Ra","row":7,"column":2,"share":0.034482758620689655,"label":"0.9"},{"key":"actinium","symbol":"Ac","row":9,"column":3,"share":0.09717868338557996,"label":"1.1"},{"key":"thorium","symbol":"Th","row":9,"column":4,"share":0.15987460815047022,"label":"1.3"},{"key":"protactinium","symbol":"Pa","row":9,"column":5,"share":0.2225705329153605,"label":"1.5"},{"key":"uranium","symbol":"U","row":9,"column":6,"share":0.1849529780564263,"label":"1.38"},{"key":"neptunium","symbol":"Np","row":9,"column":7,"share":0.17868338557993732,"label":"1.36"},{"key":"plutonium","symbol":"Pu","row":9,"column":8,"share":0.1536050156739812,"label":"1.28"},{"key":"americium","symbol":"Am","row":9,"column":9,"share":0.15987460815047022,"label":"1.3"},{"key":"curium","symbol":"Cm","row":9,"column":10,"share":0.15987460815047022,"label":"1.3"},{"key":"berkelium","symbol":"Bk","row":9,"column":11,"share":0.15987460815047022,"label":"1.3"},{"key":"californium","symbol":"Cf","row":9,"column":12,"share":0.15987460815047022,"label":"1.3"},{"key":"einsteinium","symbol":"Es","row":9,"column":13,"share":0.15987460815047022,"label":"1.3"},{"key":"fermium","symbol":"Fm","row":9,"column":14,"share":0.15987460815047022,"label":"1.3"},{"key":"mendelevium","symbol":"Md","row":9,"column":15,"share":0.15987460815047022,"label":"1.3"},{"key":"nobelium","symbol":"No","row":9,"column":16,"share":0.15987460815047022,"label":"1.3"},{"key":"lawrencium","symbol":"Lr","row":9,"column":17,"share":0.15987460815047022,"label":"1.3"},{"key":"rutherfordium","symbol":"Rf","row":7,"column":4,"share":null,"label":""},{"key":"dubnium","symbol":"Db","row":7,"column":5,"share":null,"label":""},{"key":"seaborgium","symbol":"Sg","row":7,"column":6,"share":null,"label":""},{"key":"bohrium","symbol":"Bh","row":7,"column":7,"share":null,"label":""},{"key":"hassium","symbol":"Hs","row":7,"column":8,"share":null,"label":""},{"key":"meitnerium","symbol":"Mt","row":7,"column":9,"share":null,"label":""},{"key":"darmstadtium","symbol":"Ds","row":7,"column":10,"share":null,"label":""},{"key":"roentgenium","symbol":"Rg","row":7,"column":11,"share":null,"label":""},{"key":"copernicium","symbol":"Cn","row":7,"column":12,"share":null,"label":""},{"key":"nihonium","symbol":"Nh","row":7,"column":13,"share":null,"label":""},{"key":"flerovium","symbol":"Fl","row":7,"column":14,"share":null,"label":""},{"key":"moscovium","symbol":"Mc","row":7,"column":15,"share":null,"label":""},{"key":"livermorium","symbol":"Lv","row":7,"column":16,"share":null,"label":""},{"key":"tennessine","symbol":"Ts","row":7,"column":17,"share":null,"label":""},{"key":"oganesson","symbol":"Og","row":7,"column":18,"share":null,"label":""}]}}],"cardCode":"HeatMap\u001fhydrogen\u001fElectronegativity across the table\u001ffield=electronegativity","tiles":[],"quiz":null,"suggestions":["Uses of Hydrogen","Atomic mass of Hydrogen","Is Hydrogen dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":2},"study":{}}},"what is the emission spectrum of hydrogen?":{"text":"Here is the emission spectrum of Hydrogen: the light its atoms give off when excited electrons drop back down. The app stores it as an image, so I can show the pattern but cannot name individual lines.\n\n### Sources\n• Emission Spectrum — Hydrogen table","language":"en","declined":null,"actions":[{"label":"Open Hydrogen","target":"Emission","args":{"id":"H"}}],"cards":[{"kind":"EmissionSpectrum","title":"Hydrogen","at":null,"chart":{"symbol":"H"}}],"cardCode":"EmissionSpectrum\u001fhydrogen\u001fHydrogen\u001f","tiles":[],"quiz":null,"suggestions":["Uses of Hydrogen","Atomic mass of Hydrogen","Is Hydrogen dangerous?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},"balance h2 + o2 -> h2o":{"text":"**2H2 + O2 → 2H2O**\n\n### Atom check\n• **H** — 4 on the left, 4 on the right\n• **O** — 2 on the left, 2 on the right\n\n### Sources\n• Equation Balancer — Equation Balancer table","language":"en","declined":null,"actions":[{"label":"Open Equation Balancer","target":"ReactionBalancer","args":{"equation":"H2 + O2 -> H2O"}}],"cards":[],"cardCode":null,"tiles":[],"quiz":null,"suggestions":["Show the steps","Tell me a fun fact","Start a quiz"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},"asdf qwer":{"text":"Hmm, I couldn't find information about that. Try asking about an element like 'oxygen' or 'gold'!","language":"en","declined":"no_match","actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":null,"suggestions":["Tell me a fun fact","Start a quiz","What are the alkali metals?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},"2+3*4":{"text":"**2+3×4 = 14**","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":null,"suggestions":["Tell me a fun fact","Start a quiz","What are the alkali metals?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}}},"quiz":[{"text":"A quiz of **5 questions** on 7 elements. Tap an answer, or say stop to end it.\n\n**Question 1 of 5.** What is the element group of Helium?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"A quiz of **5 questions** on 7 elements. Tap an answer, or say stop to end it.","verdict":null,"isRight":false,"done":0,"total":5,"correct":0,"xp":0,"question":"What is the element group of Helium?","options":["Alkaline Earth Metal","Noble Gas","Metalloid","Alkali Metal"],"answer":"Noble Gas"},"suggestions":["Stop quiz"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{}}},{"text":"Not quite: the answer was **Noble Gas**.\n\n**Question 2 of 5.** Which of these has the lowest density?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Not quite: the answer was **Noble Gas**.","isRight":false,"done":1,"total":5,"correct":0,"xp":0,"question":"Which of these has the lowest density?","options":["Xenon","Neon"],"answer":"Neon"},"suggestions":["Stop quiz"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{"element_classifications:helium":{"s":0.40255,"d":7.1949,"due":1798666549287,"last":1798580149287,"reps":1,"lapses":1}}}},{"text":"✨ Right! **+60 XP**.\n\n**Question 3 of 5.** How many valence electrons does Argon have?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"✨ Right! **+60 XP**.","isRight":true,"done":2,"total":5,"correct":1,"xp":60,"question":"How many valence electrons does Argon have?","options":["5","4","8","6"],"answer":"8"},"suggestions":["Stop quiz"],"gainedXP":60,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{"element_classifications:helium":{"s":0.40255,"d":7.1949,"due":1798666549287,"last":1798580149287,"reps":1,"lapses":1}}}},{"text":"Not quite: the answer was **8**.\n\n**Question 4 of 5.** Which period is Xenon in?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Not quite: the answer was **8**.","isRight":false,"done":3,"total":5,"correct":1,"xp":60,"question":"Which period is Xenon in?","options":["5","1","6","7"],"answer":"5"},"suggestions":["Stop quiz"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{"element_classifications:helium":{"s":0.40255,"d":7.1949,"due":1798666549287,"last":1798580149287,"reps":1,"lapses":1},"valence_electrons:argon":{"s":0.40255,"d":7.1949,"due":1798666549288,"last":1798580149288,"reps":1,"lapses":1}}}},{"text":"Not quite: the answer was **5**.\n\n**Question 5 of 5.** Which of these has the highest boiling point?","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Not quite: the answer was **5**.","isRight":false,"done":4,"total":5,"correct":1,"xp":60,"question":"Which of these has the highest boiling point?","options":["Argon","Helium","Radon","Krypton"],"answer":"Radon"},"suggestions":["Stop quiz"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{"element_classifications:helium":{"s":0.40255,"d":7.1949,"due":1798666549287,"last":1798580149287,"reps":1,"lapses":1},"valence_electrons:argon":{"s":0.40255,"d":7.1949,"due":1798666549288,"last":1798580149288,"reps":1,"lapses":1},"periodic_period:xenon":{"s":0.40255,"d":7.1949,"due":1798666549288,"last":1798580149288,"reps":1,"lapses":1}}}},{"text":"Not quite: the answer was **Radon**.\n\nThat's the quiz: **1 of 5** right, **60 XP** earned.","language":"en","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Not quite: the answer was **Radon**.","isRight":false,"done":5,"total":5,"correct":1,"xp":60,"question":null,"options":[],"answer":"Radon"},"suggestions":["Tell me a fun fact","Start a quiz","What are the alkali metals?"],"gainedXP":0,"memory":{"interests":{"gold":2,"neon":1,"carbon":2,"iron":3,"sodium":2,"hydrogen":3},"study":{"element_classifications:helium":{"s":0.40255,"d":7.1949,"due":1798666549287,"last":1798580149287,"reps":1,"lapses":1},"valence_electrons:argon":{"s":0.40255,"d":7.1949,"due":1798666549288,"last":1798580149288,"reps":1,"lapses":1},"periodic_period:xenon":{"s":0.40255,"d":7.1949,"due":1798666549288,"last":1798580149288,"reps":1,"lapses":1}}}}],"ph":["pH of 0.01 M HCl","pH of 0.05 M NaOH","Tell me a fun fact"],"cards":{"ElectronShell\u001fgold\u001fGold\u001fat=124\u001e\u001dElectronShell\u001fsilver\u001fSilver\u001fat=124":[{"kind":"ElectronShell","title":"Gold","at":124,"chart":{"symbol":"Au","shells":[2,8,18,32,18,1]}},{"kind":"ElectronShell","title":"Silver","at":124,"chart":{"symbol":"Ag","shells":[2,8,18,18,1]}}],"CrystalStructure\u001firon\u001fIron\u001fat=54\u001e\u001dEmissionSpectrum\u001fneon\u001fNeon\u001fat=253":[{"kind":"CrystalStructure","title":"Iron","at":54,"chart":{"system":"Body-centered cubic (bcc)","points":[[-0.2328432961252288,-0.3442983317839381],[1.394913617199839,-0.8181446523924013],[1.394913617199839,1.0080332282322153],[-0.2328432961252288,1.4818795488406784],[-1.394913617199839,-1.0080332282322153],[0.2328432961252288,-1.4818795488406784],[0.2328432961252288,0.3442983317839381],[-1.394913617199839,0.8181446523924013],[0,0]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7],[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,6],[8,7]]}},{"kind":"EmissionSpectrum","title":"Neon","at":253,"chart":{"symbol":"Ne"}}],"ElectronShell\u001fcarbon\u001fCarbon\u001f":[{"kind":"ElectronShell","title":"Carbon","at":null,"chart":{"symbol":"C","shells":[2,4]}}],"CrystalStructure\u001firon\u001fIron\u001f":[{"kind":"CrystalStructure","title":"Iron","at":null,"chart":{"system":"Body-centered cubic (bcc)","points":[[-0.2328432961252288,-0.3442983317839381],[1.394913617199839,-0.8181446523924013],[1.394913617199839,1.0080332282322153],[-0.2328432961252288,1.4818795488406784],[-1.394913617199839,-1.0080332282322153],[0.2328432961252288,-1.4818795488406784],[0.2328432961252288,0.3442983317839381],[-1.394913617199839,0.8181446523924013],[0,0]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7],[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,6],[8,7]]}}],"NfpaDiamond\u001fsodium\u001fSodium\u001f":[{"kind":"NfpaDiamond","title":"Sodium","at":null,"chart":{"fire":"3","fireText":"Ignites at normal temperatures","health":"3","healthText":"Extreme danger","reactivity":"2","reactivityText":"Violent chemical change possible","special":"W","specialText":"Reacts with water"}}],"PoissonBand\u001firon\u001fIron\u001f":[{"kind":"PoissonBand","title":"Iron","at":null,"chart":{"min":-0.21400000000000002,"max":0.55,"rows":[{"label":"0.29","low":0.29,"high":0.29},{"label":"Mineral","low":-0.164,"high":0.379},{"label":"Rock","low":0.05,"high":0.4},{"label":"Soil","low":0.15,"high":0.5}]}}],"IonizationSeries\u001fsodium\u001fSodium\u001f":[{"kind":"IonizationSeries","title":"Sodium","at":null,"chart":{"isLogarithmic":true,"closedShells":[1,9],"steps":[{"order":1,"value":5.13908,"label":"5.13908 (eV)"},{"order":2,"value":47.2864,"label":"47.2864 (eV)"},{"order":3,"value":71.62,"label":"71.6200 (eV)"},{"order":4,"value":98.91,"label":"98.91 (eV)"},{"order":5,"value":138.4,"label":"138.40 (eV)"},{"order":6,"value":172.18,"label":"172.18 (eV)"},{"order":7,"value":208.5,"label":"208.50 (eV)"},{"order":8,"value":264.25,"label":"264.25 (eV)"},{"order":9,"value":299.864,"label":"299.864 (eV)"},{"order":10,"value":1465.121,"label":"1465.121 (eV)"},{"order":11,"value":1648.702,"label":"1648.702 (eV)"}]}}],"IsotopeDecay\u001fcarbon\u001fCarbon\u001f":[{"kind":"IsotopeDecay","title":"Carbon","at":null,"chart":{"low":-21,"high":12,"ticks":[{"at":-21,"label":"0.000001 fs"},{"at":-14,"label":"10 fs"},{"at":-7,"label":"100 ns"},{"at":0,"label":"1 s"},{"at":7,"label":"116 d"}],"isotopes":[{"name":"C-8","mass":8,"halfLife":-20.455931955649724,"decay":"NucleonEmission","label":"3.5×10^−21 (s)"},{"name":"C-9","mass":9,"halfLife":-0.8979094744881633,"decay":"BetaPlusEc","label":"126.5 (ms)"},{"name":"C-10","mass":10,"halfLife":1.2855775606098754,"decay":"BetaPlusEc","label":"19.3009 (s)"},{"name":"C-11","mass":11,"halfLife":3.0870143387489444,"decay":"BetaPlusEc","label":"20.364 (min)"},{"name":"C-12","mass":12,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-13","mass":13,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-14","mass":14,"halfLife":11.257258589052618,"decay":"BetaMinus","label":"5730 (Years)"},{"name":"C-15","mass":15,"halfLife":0.3889887851247141,"decay":"BetaMinus","label":"2.449 (s)"},{"name":"C-16","mass":16,"halfLife":-0.12667939818460122,"decay":"BetaMinus","label":"0.747 (s)"},{"name":"C-17","mass":17,"halfLife":-0.7144426909922262,"decay":"BetaMinus","label":"193 (ms)"},{"name":"C-18","mass":18,"halfLife":-1.0362121726544447,"decay":"BetaMinus","label":"92 (ms)"},{"name":"C-19","mass":19,"halfLife":-1.3353580244438745,"decay":"BetaMinus","label":"46.2 (ms)"},{"name":"C-20","mass":20,"halfLife":-1.7958800173440752,"decay":"BetaMinus","label":"16 (ms)"},{"name":"C-21","mass":21,"halfLife":-1.5228787452803376,"decay":"NucleonEmission","label":"<30 (ms)"},{"name":"C-22","mass":22,"halfLife":-2.207608310501746,"decay":"BetaMinus","label":"6.2 (ms)"}]}}],"Abundance\u001firon\u001fIron\u001f":[{"kind":"Abundance","title":"Iron","at":null,"chart":{"groups":[{"unit":"mg/kg (ppm)","bars":[{"label":"crustal abundance","value":"46,500","share":0.863892897261244},{"label":"abundance in crustal rock","value":"5.8 × 10^4","share":0.874044428764393},{"label":"abundance in soil","value":"38,000","share":0.8546198797576617},{"label":"abundance in urban soil","value":"22,300","share":0.8301357676421183},{"label":"abundance in meteorites","value":"190000 mg/kg","share":0.9285517683926477},{"label":"abundance in the human body","value":"0.0042 mg/kg","share":0.11880902031827757}]},{"unit":"µg/l","bars":[{"label":"abundance in sea water","value":"3.4","share":0.42642008738586273}]},{"unit":"atoms per 10⁶ atoms of silicon","bars":[{"label":"abundance in the Sun","value":"9.0 × 10^5","share":1},{"label":"abundance in the solar system","value":"9.0 × 10^5","share":1}]}]}}],"TrendLine\u001fhydrogen\u001fMelting Point trend\u001ffield=melting_point\u001ekeys=hydrogen,lithium,sodium,potassium,rubidium,caesium,francium":[{"kind":"TrendLine","title":"Melting Point trend","at":null,"chart":{"isLogarithmic":true,"points":[{"symbol":"H","value":13.99,"label":"13.99"},{"symbol":"Li","value":453.65,"label":"453.65"},{"symbol":"Na","value":370.944,"label":"370.94"},{"symbol":"K","value":336.7,"label":"336.7"},{"symbol":"Rb","value":312.45,"label":"312.45"},{"symbol":"Cs","value":301.7,"label":"301.7"},{"symbol":"Fr","value":281,"label":"281"}]}}],"HeatMap\u001fhydrogen\u001fElectronegativity across the table\u001ffield=electronegativity":[{"kind":"HeatMap","title":"Electronegativity across the table","at":null,"chart":{"min":"0.79","max":"3.98","cells":[{"key":"hydrogen","symbol":"H","row":1,"column":1,"share":0.4420062695924765,"label":"2.2"},{"key":"helium","symbol":"He","row":1,"column":18,"share":null,"label":""},{"key":"lithium","symbol":"Li","row":2,"column":1,"share":0.05956112852664575,"label":"0.98"},{"key":"beryllium","symbol":"Be","row":2,"column":2,"share":0.2445141065830721,"label":"1.57"},{"key":"boron","symbol":"B","row":2,"column":13,"share":0.39184952978056425,"label":"2.04"},{"key":"carbon","symbol":"C","row":2,"column":14,"share":0.5517241379310345,"label":"2.55"},{"key":"nitrogen","symbol":"N","row":2,"column":15,"share":0.7053291536050157,"label":"3.04"},{"key":"oxygen","symbol":"O","row":2,"column":16,"share":0.8307210031347962,"label":"3.44"},{"key":"fluorine","symbol":"F","row":2,"column":17,"share":1,"label":"3.98"},{"key":"neon","symbol":"Ne","row":2,"column":18,"share":null,"label":""},{"key":"sodium","symbol":"Na","row":3,"column":1,"share":0.043887147335423204,"label":"0.93"},{"key":"magnesium","symbol":"Mg","row":3,"column":2,"share":0.16300940438871475,"label":"1.31"},{"key":"aluminium","symbol":"Al","row":3,"column":13,"share":0.25705329153605017,"label":"1.61"},{"key":"silicon","symbol":"Si","row":3,"column":14,"share":0.34796238244514105,"label":"1.9"},{"key":"phosphorus","symbol":"P","row":3,"column":15,"share":0.43887147335423193,"label":"2.19"},{"key":"sulfur","symbol":"S","row":3,"column":16,"share":0.5611285266457681,"label":"2.58"},{"key":"chlorine","symbol":"Cl","row":3,"column":17,"share":0.7429467084639498,"label":"3.16"},{"key":"argon","symbol":"Ar","row":3,"column":18,"share":null,"label":""},{"key":"potassium","symbol":"K","row":4,"column":1,"share":0.009404388714733517,"label":"0.82"},{"key":"calcium","symbol":"Ca","row":4,"column":2,"share":0.06583072100313479,"label":"1"},{"key":"scandium","symbol":"Sc","row":4,"column":3,"share":0.17868338557993732,"label":"1.36"},{"key":"titanium","symbol":"Ti","row":4,"column":4,"share":0.23510971786833856,"label":"1.54"},{"key":"vanadium","symbol":"V","row":4,"column":5,"share":0.26332288401253917,"label":"1.63"},{"key":"chromium","symbol":"Cr","row":4,"column":6,"share":0.2727272727272727,"label":"1.66"},{"key":"manganese","symbol":"Mn","row":4,"column":7,"share":0.23824451410658307,"label":"1.55"},{"key":"iron","symbol":"Fe","row":4,"column":8,"share":0.3260188087774295,"label":"1.83"},{"key":"cobalt","symbol":"Co","row":4,"column":9,"share":0.341692789968652,"label":"1.88"},{"key":"nickel","symbol":"Ni","row":4,"column":10,"share":0.3510971786833855,"label":"1.91"},{"key":"copper","symbol":"Cu","row":4,"column":11,"share":0.34796238244514105,"label":"1.9"},{"key":"zinc","symbol":"Zn","row":4,"column":12,"share":0.2695924764890282,"label":"1.65"},{"key":"gallium","symbol":"Ga","row":4,"column":13,"share":0.31974921630094044,"label":"1.81"},{"key":"germanium","symbol":"Ge","row":4,"column":14,"share":0.38244514106583066,"label":"2.01"},{"key":"arsenic","symbol":"As","row":4,"column":15,"share":0.4357366771159875,"label":"2.18"},{"key":"selenium","symbol":"Se","row":4,"column":16,"share":0.5517241379310345,"label":"2.55"},{"key":"bromine","symbol":"Br","row":4,"column":17,"share":0.6802507836990596,"label":"2.96"},{"key":"krypton","symbol":"Kr","row":4,"column":18,"share":0.6927899686520376,"label":"3"},{"key":"rubidium","symbol":"Rb","row":5,"column":1,"share":0.009404388714733517,"label":"0.82"},{"key":"strontium","symbol":"Sr","row":5,"column":2,"share":0.0501567398119122,"label":"0.95"},{"key":"yttrium","symbol":"Y","row":5,"column":3,"share":0.1347962382445141,"label":"1.22"},{"key":"zirconium","symbol":"Zr","row":5,"column":4,"share":0.16927899686520378,"label":"1.33"},{"key":"niobium","symbol":"Nb","row":5,"column":5,"share":0.2539184952978057,"label":"1.6"},{"key":"molybdenum","symbol":"Mo","row":5,"column":6,"share":0.42946708463949845,"label":"2.16"},{"key":"technetium","symbol":"Tc","row":5,"column":7,"share":0.34796238244514105,"label":"1.9"},{"key":"ruthenium","symbol":"Ru","row":5,"column":8,"share":0.4420062695924765,"label":"2.2"},{"key":"rhodium","symbol":"Rh","row":5,"column":9,"share":0.46708463949843254,"label":"2.28"},{"key":"palladium","symbol":"Pd","row":5,"column":10,"share":0.4420062695924765,"label":"2.2"},{"key":"silver","symbol":"Ag","row":5,"column":11,"share":0.3573667711598746,"label":"1.93"},{"key":"cadmium","symbol":"Cd","row":5,"column":12,"share":0.28213166144200624,"label":"1.69"},{"key":"indium","symbol":"In","row":5,"column":13,"share":0.3103448275862069,"label":"1.78"},{"key":"tin","symbol":"Sn","row":5,"column":14,"share":0.3667711598746081,"label":"1.96"},{"key":"antimony","symbol":"Sb","row":5,"column":15,"share":0.39498432601880873,"label":"2.05"},{"key":"tellurium","symbol":"Te","row":5,"column":16,"share":0.4106583072100314,"label":"2.1"},{"key":"iodine","symbol":"I","row":5,"column":17,"share":0.5862068965517242,"label":"2.66"},{"key":"xenon","symbol":"Xe","row":5,"column":18,"share":0.5673981191222571,"label":"2.6"},{"key":"caesium","symbol":"Cs","row":6,"column":1,"share":0,"label":"0.79"},{"key":"barium","symbol":"Ba","row":6,"column":2,"share":0.03134796238244513,"label":"0.89"},{"key":"lanthanum","symbol":"La","row":8,"column":3,"share":0.09717868338557996,"label":"1.1"},{"key":"cerium","symbol":"Ce","row":8,"column":4,"share":0.10344827586206899,"label":"1.12"},{"key":"praseodymium","symbol":"Pr","row":8,"column":5,"share":0.10658307210031344,"label":"1.13"},{"key":"neodymium","symbol":"Nd","row":8,"column":6,"share":0.10971786833855796,"label":"1.14"},{"key":"promethium","symbol":"Pm","row":8,"column":7,"share":0.10658307210031344,"label":"1.13"},{"key":"samarium","symbol":"Sm","row":8,"column":8,"share":0.1191222570532915,"label":"1.17"},{"key":"europium","symbol":"Eu","row":8,"column":9,"share":0.12852664576802506,"label":"1.2"},{"key":"gadolinium","symbol":"Gd","row":8,"column":10,"share":0.12852664576802506,"label":"1.2"},{"key":"terbium","symbol":"Tb","row":8,"column":11,"share":0.12852664576802506,"label":"1.2"},{"key":"dysprosium","symbol":"Dy","row":8,"column":12,"share":0.1347962382445141,"label":"1.22"},{"key":"holmium","symbol":"Ho","row":8,"column":13,"share":0.13793103448275862,"label":"1.23"},{"key":"erbium","symbol":"Er","row":8,"column":14,"share":0.14106583072100312,"label":"1.24"},{"key":"thulium","symbol":"Tm","row":8,"column":15,"share":0.14420062695924765,"label":"1.25"},{"key":"ytterbium","symbol":"Yb","row":8,"column":16,"share":null,"label":""},{"key":"lutetium","symbol":"Lu","row":8,"column":17,"share":0.15047021943573669,"label":"1.27"},{"key":"hafnium","symbol":"Hf","row":6,"column":4,"share":0.15987460815047022,"label":"1.3"},{"key":"tantalum","symbol":"Ta","row":6,"column":5,"share":0.2225705329153605,"label":"1.5"},{"key":"tungsten","symbol":"W","row":6,"column":6,"share":0.4921630094043887,"label":"2.36"},{"key":"rhenium","symbol":"Re","row":6,"column":7,"share":0.34796238244514105,"label":"1.9"},{"key":"osmium","symbol":"Os","row":6,"column":8,"share":0.4420062695924765,"label":"2.2"},{"key":"iridium","symbol":"Ir","row":6,"column":9,"share":0.4420062695924765,"label":"2.2"},{"key":"platinum","symbol":"Pt","row":6,"column":10,"share":0.46708463949843254,"label":"2.28"},{"key":"gold","symbol":"Au","row":6,"column":11,"share":0.54858934169279,"label":"2.54"},{"key":"mercury","symbol":"Hg","row":6,"column":12,"share":0.3793103448275862,"label":"2"},{"key":"thallium","symbol":"Tl","row":6,"column":13,"share":0.2601880877742947,"label":"1.62"},{"key":"lead","symbol":"Pb","row":6,"column":14,"share":0.33855799373040757,"label":"1.87"},{"key":"bismuth","symbol":"Bi","row":6,"column":15,"share":0.38557993730407525,"label":"2.02"},{"key":"polonium","symbol":"Po","row":6,"column":16,"share":0.3793103448275862,"label":"2"},{"key":"astatine","symbol":"At","row":6,"column":17,"share":0.4420062695924765,"label":"2.2"},{"key":"radon","symbol":"Rn","row":6,"column":18,"share":0.4420062695924765,"label":"2.2"},{"key":"francium","symbol":"Fr","row":7,"column":1,"share":0,"label":"0.79"},{"key":"radium","symbol":"Ra","row":7,"column":2,"share":0.034482758620689655,"label":"0.9"},{"key":"actinium","symbol":"Ac","row":9,"column":3,"share":0.09717868338557996,"label":"1.1"},{"key":"thorium","symbol":"Th","row":9,"column":4,"share":0.15987460815047022,"label":"1.3"},{"key":"protactinium","symbol":"Pa","row":9,"column":5,"share":0.2225705329153605,"label":"1.5"},{"key":"uranium","symbol":"U","row":9,"column":6,"share":0.1849529780564263,"label":"1.38"},{"key":"neptunium","symbol":"Np","row":9,"column":7,"share":0.17868338557993732,"label":"1.36"},{"key":"plutonium","symbol":"Pu","row":9,"column":8,"share":0.1536050156739812,"label":"1.28"},{"key":"americium","symbol":"Am","row":9,"column":9,"share":0.15987460815047022,"label":"1.3"},{"key":"curium","symbol":"Cm","row":9,"column":10,"share":0.15987460815047022,"label":"1.3"},{"key":"berkelium","symbol":"Bk","row":9,"column":11,"share":0.15987460815047022,"label":"1.3"},{"key":"californium","symbol":"Cf","row":9,"column":12,"share":0.15987460815047022,"label":"1.3"},{"key":"einsteinium","symbol":"Es","row":9,"column":13,"share":0.15987460815047022,"label":"1.3"},{"key":"fermium","symbol":"Fm","row":9,"column":14,"share":0.15987460815047022,"label":"1.3"},{"key":"mendelevium","symbol":"Md","row":9,"column":15,"share":0.15987460815047022,"label":"1.3"},{"key":"nobelium","symbol":"No","row":9,"column":16,"share":0.15987460815047022,"label":"1.3"},{"key":"lawrencium","symbol":"Lr","row":9,"column":17,"share":0.15987460815047022,"label":"1.3"},{"key":"rutherfordium","symbol":"Rf","row":7,"column":4,"share":null,"label":""},{"key":"dubnium","symbol":"Db","row":7,"column":5,"share":null,"label":""},{"key":"seaborgium","symbol":"Sg","row":7,"column":6,"share":null,"label":""},{"key":"bohrium","symbol":"Bh","row":7,"column":7,"share":null,"label":""},{"key":"hassium","symbol":"Hs","row":7,"column":8,"share":null,"label":""},{"key":"meitnerium","symbol":"Mt","row":7,"column":9,"share":null,"label":""},{"key":"darmstadtium","symbol":"Ds","row":7,"column":10,"share":null,"label":""},{"key":"roentgenium","symbol":"Rg","row":7,"column":11,"share":null,"label":""},{"key":"copernicium","symbol":"Cn","row":7,"column":12,"share":null,"label":""},{"key":"nihonium","symbol":"Nh","row":7,"column":13,"share":null,"label":""},{"key":"flerovium","symbol":"Fl","row":7,"column":14,"share":null,"label":""},{"key":"moscovium","symbol":"Mc","row":7,"column":15,"share":null,"label":""},{"key":"livermorium","symbol":"Lv","row":7,"column":16,"share":null,"label":""},{"key":"tennessine","symbol":"Ts","row":7,"column":17,"share":null,"label":""},{"key":"oganesson","symbol":"Og","row":7,"column":18,"share":null,"label":""}]}}],"EmissionSpectrum\u001fhydrogen\u001fHydrogen\u001f":[{"kind":"EmissionSpectrum","title":"Hydrogen","at":null,"chart":{"symbol":"H"}}]}},"svfree":{"open":["Berätta en kul fakta","Starta en quiz","Vilka är alkalimetallerna?","Tyngsta grundämnet?","Balansera Fe + O2 -> Fe2O3"],"greeting":"Hej där! 👋 Jag är din kemikompis. Fråga mig vad som helst om grundämnen!","replies":{"hur många isotoper har kol?":{"text":"### Isotoper av Kol\n15 kända isotoper, varav 2 är stabila.\n• **C-12** — stabil\n• **C-13** — stabil\n• **C-14** — B-, halveringstid 5730 (Years)\n• **C-11** — B+, halveringstid 20.364 (min)\n• **C-10** — B+, halveringstid 19.3009 (s)\n• **C-15** — B-, halveringstid 2.449 (s)\n• **C-16** — B-, halveringstid 0.747 (s)\n• **C-17** — B-, halveringstid 193 (ms)\n…och 7 till.\n\n### Källor\n• Isotoper — grundämnesdata (Kol)","language":"sv","declined":null,"actions":[{"label":"Öppna Kol","target":"Nuclide","args":{"key":"carbon"}}],"cards":[{"kind":"IsotopeDecay","title":"Kol","at":null,"chart":{"low":-21,"high":12,"ticks":[{"at":-21,"label":"0.000001 fs"},{"at":-14,"label":"10 fs"},{"at":-7,"label":"100 ns"},{"at":0,"label":"1 s"},{"at":7,"label":"116 d"}],"isotopes":[{"name":"C-8","mass":8,"halfLife":-20.455931955649724,"decay":"NucleonEmission","label":"3.5×10^−21 (s)"},{"name":"C-9","mass":9,"halfLife":-0.8979094744881633,"decay":"BetaPlusEc","label":"126.5 (ms)"},{"name":"C-10","mass":10,"halfLife":1.2855775606098754,"decay":"BetaPlusEc","label":"19.3009 (s)"},{"name":"C-11","mass":11,"halfLife":3.0870143387489444,"decay":"BetaPlusEc","label":"20.364 (min)"},{"name":"C-12","mass":12,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-13","mass":13,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-14","mass":14,"halfLife":11.257258589052618,"decay":"BetaMinus","label":"5730 (Years)"},{"name":"C-15","mass":15,"halfLife":0.3889887851247141,"decay":"BetaMinus","label":"2.449 (s)"},{"name":"C-16","mass":16,"halfLife":-0.12667939818460122,"decay":"BetaMinus","label":"0.747 (s)"},{"name":"C-17","mass":17,"halfLife":-0.7144426909922262,"decay":"BetaMinus","label":"193 (ms)"},{"name":"C-18","mass":18,"halfLife":-1.0362121726544447,"decay":"BetaMinus","label":"92 (ms)"},{"name":"C-19","mass":19,"halfLife":-1.3353580244438745,"decay":"BetaMinus","label":"46.2 (ms)"},{"name":"C-20","mass":20,"halfLife":-1.7958800173440752,"decay":"BetaMinus","label":"16 (ms)"},{"name":"C-21","mass":21,"halfLife":-1.5228787452803376,"decay":"NucleonEmission","label":"<30 (ms)"},{"name":"C-22","mass":22,"halfLife":-2.207608310501746,"decay":"BetaMinus","label":"6.2 (ms)"}]}}],"cardCode":"IsotopeDecay\u001fcarbon\u001fKol\u001f","tiles":[],"quiz":null,"suggestions":["Användning av Kol","Atommassa för Kol","Är Kol farligt?"],"gainedXP":0,"memory":{"interests":{"carbon":1},"study":{}}}},"quiz":[{"text":"Un quiz de **5 questions** sur 7 éléments. Touche une réponse, ou dis stop pour arrêter.\n\n**Question 1 sur 5.** Dans quelle période se trouve Oganesson ?","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"Un quiz de **5 questions** sur 7 éléments. Touche une réponse, ou dis stop pour arrêter.","verdict":null,"isRight":false,"done":0,"total":5,"correct":0,"xp":0,"question":"Dans quelle période se trouve Oganesson ?","options":["7","1","2","5"],"answer":"7"},"suggestions":["Arrêter le quiz"],"gainedXP":0,"memory":{"interests":{"carbon":1},"study":{}}},{"text":"Pas tout à fait : la réponse était **7**.\n\n**Question 2 sur 5.** Combien d’électrons de valence Hélium possède-t-il ?","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Pas tout à fait : la réponse était **7**.","isRight":false,"done":1,"total":5,"correct":0,"xp":0,"question":"Combien d’électrons de valence Hélium possède-t-il ?","options":["6","3","1","2"],"answer":"2"},"suggestions":["Arrêter le quiz"],"gainedXP":0,"memory":{"interests":{"carbon":1},"study":{}}},{"text":"✨ Exact ! **+60 XP**.\n\n**Question 3 sur 5.** Lequel de ces éléments a le point d’ébullition le plus élevé ?","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"✨ Exact ! **+60 XP**.","isRight":true,"done":2,"total":5,"correct":1,"xp":60,"question":"Lequel de ces éléments a le point d’ébullition le plus élevé ?","options":["Hélium","Argon"],"answer":"Argon"},"suggestions":["Arrêter le quiz"],"gainedXP":60,"memory":{"interests":{"carbon":1},"study":{}}},{"text":"✨ Exact ! **+60 XP**.\n\n**Question 4 sur 5.** Lequel de ces éléments a le point d’ébullition le plus élevé ?","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"✨ Exact ! **+60 XP**.","isRight":true,"done":3,"total":5,"correct":2,"xp":120,"question":"Lequel de ces éléments a le point d’ébullition le plus élevé ?","options":["Hélium","Néon","Argon","Radon"],"answer":"Radon"},"suggestions":["Arrêter le quiz"],"gainedXP":60,"memory":{"interests":{"carbon":1},"study":{}}},{"text":"✨ Exact ! **+90 XP**.\n\n**Question 5 sur 5.** Combien de neutrons Xe-123 possède-t-il ?","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"✨ Exact ! **+90 XP**.","isRight":true,"done":4,"total":5,"correct":3,"xp":210,"question":"Combien de neutrons Xe-123 possède-t-il ?","options":["67","69","70","71"],"answer":"69"},"suggestions":["Arrêter le quiz"],"gainedXP":90,"memory":{"interests":{"carbon":1},"study":{}}},{"text":"Pas tout à fait : la réponse était **69**.\n\nQuiz terminé : **3 sur 5** justes, **210 XP** gagnés.","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Pas tout à fait : la réponse était **69**.","isRight":false,"done":5,"total":5,"correct":3,"xp":210,"question":null,"options":[],"answer":"69"},"suggestions":["Raconte-moi une anecdote","Lance un quiz","Quels sont les métaux alcalins ?"],"gainedXP":0,"memory":{"interests":{"carbon":1},"study":{}}}],"ph":["pH för 0,01 M HCl","pH för 0,05 M NaOH","Berätta en kul fakta"],"cards":{"IsotopeDecay\u001fcarbon\u001fKol\u001f":[{"kind":"IsotopeDecay","title":"Kol","at":null,"chart":{"low":-21,"high":12,"ticks":[{"at":-21,"label":"0.000001 fs"},{"at":-14,"label":"10 fs"},{"at":-7,"label":"100 ns"},{"at":0,"label":"1 s"},{"at":7,"label":"116 d"}],"isotopes":[{"name":"C-8","mass":8,"halfLife":-20.455931955649724,"decay":"NucleonEmission","label":"3.5×10^−21 (s)"},{"name":"C-9","mass":9,"halfLife":-0.8979094744881633,"decay":"BetaPlusEc","label":"126.5 (ms)"},{"name":"C-10","mass":10,"halfLife":1.2855775606098754,"decay":"BetaPlusEc","label":"19.3009 (s)"},{"name":"C-11","mass":11,"halfLife":3.0870143387489444,"decay":"BetaPlusEc","label":"20.364 (min)"},{"name":"C-12","mass":12,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-13","mass":13,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-14","mass":14,"halfLife":11.257258589052618,"decay":"BetaMinus","label":"5730 (Years)"},{"name":"C-15","mass":15,"halfLife":0.3889887851247141,"decay":"BetaMinus","label":"2.449 (s)"},{"name":"C-16","mass":16,"halfLife":-0.12667939818460122,"decay":"BetaMinus","label":"0.747 (s)"},{"name":"C-17","mass":17,"halfLife":-0.7144426909922262,"decay":"BetaMinus","label":"193 (ms)"},{"name":"C-18","mass":18,"halfLife":-1.0362121726544447,"decay":"BetaMinus","label":"92 (ms)"},{"name":"C-19","mass":19,"halfLife":-1.3353580244438745,"decay":"BetaMinus","label":"46.2 (ms)"},{"name":"C-20","mass":20,"halfLife":-1.7958800173440752,"decay":"BetaMinus","label":"16 (ms)"},{"name":"C-21","mass":21,"halfLife":-1.5228787452803376,"decay":"NucleonEmission","label":"<30 (ms)"},{"name":"C-22","mass":22,"halfLife":-2.207608310501746,"decay":"BetaMinus","label":"6.2 (ms)"}]}}]}},"svpro+":{"open":["Berätta en kul fakta","Starta en quiz","Vilka är alkalimetallerna?","Tyngsta grundämnet?","Balansera Fe + O2 -> Fe2O3"],"greeting":"Hej där! 👋 Jag är din kemikompis. Fråga mig vad som helst om grundämnen!","replies":{"hur många isotoper har kol?":{"text":"### Isotoper av Kol\n15 kända isotoper, varav 2 är stabila.\n• **C-12** — stabil\n• **C-13** — stabil\n• **C-14** — B-, halveringstid 5730 (Years)\n• **C-11** — B+, halveringstid 20.364 (min)\n• **C-10** — B+, halveringstid 19.3009 (s)\n• **C-15** — B-, halveringstid 2.449 (s)\n• **C-16** — B-, halveringstid 0.747 (s)\n• **C-17** — B-, halveringstid 193 (ms)\n…och 7 till.\n\n### Källor\n• Isotoper — grundämnesdata (Kol)","language":"sv","declined":null,"actions":[{"label":"Öppna Kol","target":"Nuclide","args":{"key":"carbon"}}],"cards":[{"kind":"IsotopeDecay","title":"Kol","at":null,"chart":{"low":-21,"high":12,"ticks":[{"at":-21,"label":"0.000001 fs"},{"at":-14,"label":"10 fs"},{"at":-7,"label":"100 ns"},{"at":0,"label":"1 s"},{"at":7,"label":"116 d"}],"isotopes":[{"name":"C-8","mass":8,"halfLife":-20.455931955649724,"decay":"NucleonEmission","label":"3.5×10^−21 (s)"},{"name":"C-9","mass":9,"halfLife":-0.8979094744881633,"decay":"BetaPlusEc","label":"126.5 (ms)"},{"name":"C-10","mass":10,"halfLife":1.2855775606098754,"decay":"BetaPlusEc","label":"19.3009 (s)"},{"name":"C-11","mass":11,"halfLife":3.0870143387489444,"decay":"BetaPlusEc","label":"20.364 (min)"},{"name":"C-12","mass":12,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-13","mass":13,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-14","mass":14,"halfLife":11.257258589052618,"decay":"BetaMinus","label":"5730 (Years)"},{"name":"C-15","mass":15,"halfLife":0.3889887851247141,"decay":"BetaMinus","label":"2.449 (s)"},{"name":"C-16","mass":16,"halfLife":-0.12667939818460122,"decay":"BetaMinus","label":"0.747 (s)"},{"name":"C-17","mass":17,"halfLife":-0.7144426909922262,"decay":"BetaMinus","label":"193 (ms)"},{"name":"C-18","mass":18,"halfLife":-1.0362121726544447,"decay":"BetaMinus","label":"92 (ms)"},{"name":"C-19","mass":19,"halfLife":-1.3353580244438745,"decay":"BetaMinus","label":"46.2 (ms)"},{"name":"C-20","mass":20,"halfLife":-1.7958800173440752,"decay":"BetaMinus","label":"16 (ms)"},{"name":"C-21","mass":21,"halfLife":-1.5228787452803376,"decay":"NucleonEmission","label":"<30 (ms)"},{"name":"C-22","mass":22,"halfLife":-2.207608310501746,"decay":"BetaMinus","label":"6.2 (ms)"}]}}],"cardCode":"IsotopeDecay\u001fcarbon\u001fKol\u001f","tiles":[],"quiz":null,"suggestions":["Användning av Kol","Atommassa för Kol","Är Kol farligt?"],"gainedXP":0,"memory":{"interests":{"carbon":1},"study":{}}}},"quiz":[{"text":"Un quiz de **5 questions** sur 7 éléments. Touche une réponse, ou dis stop pour arrêter.\n\n**Question 1 sur 5.** Quel est le groupe d'éléments de Argon?","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"Un quiz de **5 questions** sur 7 éléments. Touche une réponse, ou dis stop pour arrêter.","verdict":null,"isRight":false,"done":0,"total":5,"correct":0,"xp":0,"question":"Quel est le groupe d'éléments de Argon?","options":["Gaz Noble","Métal de Transition","Lanthanide","Non-métal"],"answer":"Gaz Noble"},"suggestions":["Arrêter le quiz"],"gainedXP":0,"memory":{"interests":{"carbon":1},"study":{}}},{"text":"Pas tout à fait : la réponse était **Gaz Noble**.\n\n**Question 2 sur 5.** Lequel de ces éléments a la densité la plus élevée ?","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Pas tout à fait : la réponse était **Gaz Noble**.","isRight":false,"done":1,"total":5,"correct":0,"xp":0,"question":"Lequel de ces éléments a la densité la plus élevée ?","options":["Argon","Hélium","Radon","Krypton"],"answer":"Radon"},"suggestions":["Arrêter le quiz"],"gainedXP":0,"memory":{"interests":{"carbon":1},"study":{"element_classifications:argon":{"s":0.40255,"d":7.1949,"due":1798666549924,"last":1798580149924,"reps":1,"lapses":1}}}},{"text":"Pas tout à fait : la réponse était **Radon**.\n\n**Question 3 sur 5.** Dans quelle période se trouve Radon ?","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Pas tout à fait : la réponse était **Radon**.","isRight":false,"done":2,"total":5,"correct":0,"xp":0,"question":"Dans quelle période se trouve Radon ?","options":["6","3","1","5"],"answer":"6"},"suggestions":["Arrêter le quiz"],"gainedXP":0,"memory":{"interests":{"carbon":1},"study":{"element_classifications:argon":{"s":0.40255,"d":7.1949,"due":1798666549924,"last":1798580149924,"reps":1,"lapses":1}}}},{"text":"Pas tout à fait : la réponse était **6**.\n\n**Question 4 sur 5.** Lequel de ces éléments a la chaleur de fusion la plus faible ?","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Pas tout à fait : la réponse était **6**.","isRight":false,"done":3,"total":5,"correct":0,"xp":0,"question":"Lequel de ces éléments a la chaleur de fusion la plus faible ?","options":["Radon","Xénon","Hélium","Néon"],"answer":"Hélium"},"suggestions":["Arrêter le quiz"],"gainedXP":0,"memory":{"interests":{"carbon":1},"study":{"element_classifications:argon":{"s":0.40255,"d":7.1949,"due":1798666549924,"last":1798580149924,"reps":1,"lapses":1},"periodic_period:radon":{"s":0.40255,"d":7.1949,"due":1798666549925,"last":1798580149925,"reps":1,"lapses":1}}}},{"text":"Pas tout à fait : la réponse était **Hélium**.\n\n**Question 5 sur 5.** Dans quel groupe se trouve Néon ?","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Pas tout à fait : la réponse était **Hélium**.","isRight":false,"done":4,"total":5,"correct":0,"xp":0,"question":"Dans quel groupe se trouve Néon ?","options":["15","18","12","14"],"answer":"18"},"suggestions":["Arrêter le quiz"],"gainedXP":0,"memory":{"interests":{"carbon":1},"study":{"element_classifications:argon":{"s":0.40255,"d":7.1949,"due":1798666549924,"last":1798580149924,"reps":1,"lapses":1},"periodic_period:radon":{"s":0.40255,"d":7.1949,"due":1798666549925,"last":1798580149925,"reps":1,"lapses":1}}}},{"text":"Pas tout à fait : la réponse était **18**.\n\nQuiz terminé : **0 sur 5** justes, **0 XP** gagnés.","language":"fr","declined":null,"actions":[],"cards":[],"cardCode":null,"tiles":[],"quiz":{"lead":"","verdict":"Pas tout à fait : la réponse était **18**.","isRight":false,"done":5,"total":5,"correct":0,"xp":0,"question":null,"options":[],"answer":"18"},"suggestions":["Raconte-moi une anecdote","Lance un quiz","Quels sont les métaux alcalins ?"],"gainedXP":0,"memory":{"interests":{"carbon":1},"study":{"element_classifications:argon":{"s":0.40255,"d":7.1949,"due":1798666549924,"last":1798580149924,"reps":1,"lapses":1},"periodic_period:radon":{"s":0.40255,"d":7.1949,"due":1798666549925,"last":1798580149925,"reps":1,"lapses":1},"periodic_group:neon":{"s":0.40255,"d":7.1949,"due":1798666549926,"last":1798580149926,"reps":1,"lapses":1}}}}],"ph":["pH för 0,01 M HCl","pH för 0,05 M NaOH","Berätta en kul fakta"],"cards":{"IsotopeDecay\u001fcarbon\u001fKol\u001f":[{"kind":"IsotopeDecay","title":"Kol","at":null,"chart":{"low":-21,"high":12,"ticks":[{"at":-21,"label":"0.000001 fs"},{"at":-14,"label":"10 fs"},{"at":-7,"label":"100 ns"},{"at":0,"label":"1 s"},{"at":7,"label":"116 d"}],"isotopes":[{"name":"C-8","mass":8,"halfLife":-20.455931955649724,"decay":"NucleonEmission","label":"3.5×10^−21 (s)"},{"name":"C-9","mass":9,"halfLife":-0.8979094744881633,"decay":"BetaPlusEc","label":"126.5 (ms)"},{"name":"C-10","mass":10,"halfLife":1.2855775606098754,"decay":"BetaPlusEc","label":"19.3009 (s)"},{"name":"C-11","mass":11,"halfLife":3.0870143387489444,"decay":"BetaPlusEc","label":"20.364 (min)"},{"name":"C-12","mass":12,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-13","mass":13,"halfLife":null,"decay":"Stable","label":"Stable"},{"name":"C-14","mass":14,"halfLife":11.257258589052618,"decay":"BetaMinus","label":"5730 (Years)"},{"name":"C-15","mass":15,"halfLife":0.3889887851247141,"decay":"BetaMinus","label":"2.449 (s)"},{"name":"C-16","mass":16,"halfLife":-0.12667939818460122,"decay":"BetaMinus","label":"0.747 (s)"},{"name":"C-17","mass":17,"halfLife":-0.7144426909922262,"decay":"BetaMinus","label":"193 (ms)"},{"name":"C-18","mass":18,"halfLife":-1.0362121726544447,"decay":"BetaMinus","label":"92 (ms)"},{"name":"C-19","mass":19,"halfLife":-1.3353580244438745,"decay":"BetaMinus","label":"46.2 (ms)"},{"name":"C-20","mass":20,"halfLife":-1.7958800173440752,"decay":"BetaMinus","label":"16 (ms)"},{"name":"C-21","mass":21,"halfLife":-1.5228787452803376,"decay":"NucleonEmission","label":"<30 (ms)"},{"name":"C-22","mass":22,"halfLife":-2.207608310501746,"decay":"BetaMinus","label":"6.2 (ms)"}]}}]}}};
-let language='en',tier='free',turn=-1,interests={};
-const now=()=>RECORDED[(language==='sv'?'sv':'en')+(tier==='pro+'?'pro+':'free')];
-const key=(q)=>q.toLowerCase().replace(/[\u2019\u2018]/g,"'").replace(/\u2192/g,'->').trim();
-const calls={
- start(a){language=a.language;interests=a.interests??{};return {}},setPlan(a){tier=a.tier;return {}},
- open(a){return a.screen==='ph'?now().ph:now().open},setStudy(){return {}},draw({code}){return {cards:RECORDED['enpro+'].cards[code]??[]}},
- suggestions(){return now().open},greeting(){return now().greeting},
- reset(a){turn=-1;return {}},
- ask({question}){const k=key(question);let r;
-  if(k==='quiz me on noble gases')turn=0;else if(turn>=0)turn++;
-  if(turn>=0){r=now().quiz[turn];if(!r.quiz.question)turn=-1}else r=now().replies[k]??now().replies['asdf qwer']??RECORDED.enfree.replies['asdf qwer'];
-  if(k==='tell me about gold')interests.gold=(interests.gold??0)+1;
-  return {...r,memory:{interests,study:{}}}},
+// Generated by tools/port/ai.mjs from the web repository's src/static/ai. Do not edit.
+(() => {
+'use strict';
+const modules = {};
+modules.text = (() => {
+// Ask Atomic, text helpers: the port of the Windows app's Atomic.Core/Text shims (JavaRegex, JavaFormat,
+// UnicodeScripts, MiniMarkdown). The engine came from Kotlin, so its regular expressions and format strings follow
+// Java's rules; these keep them that way in JavaScript.
+
+// ---------- JavaRegex ----------
+// Java's \d \w \s \b are ASCII-only. JavaScript's \d \w \b are too, but \s is Unicode-aware, so every pattern is
+// rewritten as the Windows port rewrites it for .NET.
+const DIGIT = '0-9';
+const WORD = '0-9A-Za-z_';
+const SPACE = ' \\t\\n\\x0B\\f\\r';
+const BOUNDARY = '(?:(?<![0-9A-Za-z_])(?=[0-9A-Za-z_])|(?<=[0-9A-Za-z_])(?![0-9A-Za-z_]))';
+const NOT_BOUNDARY = '(?:(?<=[0-9A-Za-z_])(?=[0-9A-Za-z_])|(?<![0-9A-Za-z_])(?![0-9A-Za-z_]))';
+
+function translateJavaRegex(p) {
+  let out = '';
+  let inClass = false;
+  for (let i = 0; i < p.length; ) {
+    const c = p[i];
+    if (c === '\\' && i + 1 < p.length) {
+      const n = p[i + 1];
+      const rep = {
+        d: inClass ? DIGIT : `[${DIGIT}]`,
+        D: inClass ? `^${DIGIT}` : `[^${DIGIT}]`,
+        w: inClass ? WORD : `[${WORD}]`,
+        W: inClass ? `^${WORD}` : `[^${WORD}]`,
+        s: inClass ? SPACE : `[${SPACE}]`,
+        S: inClass ? `^${SPACE}` : `[^${SPACE}]`,
+        b: inClass ? null : BOUNDARY,
+        B: inClass ? null : NOT_BOUNDARY,
+      }[n];
+      out += rep ?? c + n;
+      i += 2;
+      continue;
+    }
+    if (c === '[' && !inClass) inClass = true;
+    else if (c === ']' && inClass) inClass = false;
+    out += c;
+    i++;
+  }
+  return out;
+}
+
+const cache = new Map();
+/** A Java-semantics regular expression. flags: 'i' (ignore case), 'g', 'u' as in JavaScript. */
+function jre(pattern, flags = '') {
+  const key = flags + '\u0000' + pattern;
+  let re = cache.get(key);
+  if (!re) {
+    re = new RegExp(translateJavaRegex(pattern), flags);
+    cache.set(key, re);
+  }
+  if (re.global || re.sticky) re.lastIndex = 0;
+  return re;
+}
+
+/** The match only when it covers the whole input (Kotlin matchEntire). */
+function matchEntire(re, input) {
+  const g = new RegExp(re.source.startsWith('^') ? re.source : `^(?:${re.source})$`, re.flags.replace('g', ''));
+  const m = g.exec(input);
+  return m && m.index === 0 && m[0].length === input.length ? m : null;
+}
+
+/** Regex.Replace with a .NET-style evaluator: replaces every match. */
+function replaceAll(re, input, fn) {
+  const g = re.global ? re : new RegExp(re.source, re.flags + 'g');
+  g.lastIndex = 0;
+  return input.replace(g, typeof fn === 'function' ? (...a) => fn(a) : fn);
+}
+
+/** Every match of re in input, as exec() results. */
+function matchesOf(re, input) {
+  const g = new RegExp(re.source, re.flags.includes('g') ? re.flags : re.flags + 'g');
+  const out = [];
+  let m;
+  while ((m = g.exec(input))) {
+    out.push(m);
+    if (m[0].length === 0) g.lastIndex++;
+  }
+  return out;
+}
+
+// ---------- JavaFormat ----------
+// Format strings stay byte-identical to the apps' (%1$s, %2$d, %.1f…), as on Windows (porting-notes D2).
+const FLAGS = '-#+ 0,(';
+
+function javaFormat(template, args = [], lang = 'en') {
+  if (!template || !template.includes('%')) return template ?? '';
+  try {
+    return run(template, args, lang);
+  } catch {
+    return template;
+  }
+}
+
+function run(t, args, lang) {
+  let sb = '';
+  let nextImplicit = 0;
+  let i = 0;
+  const isDigit = (ch) => ch >= '0' && ch <= '9';
+  while (i < t.length) {
+    const c = t[i];
+    if (c !== '%') {
+      sb += c;
+      i++;
+      continue;
+    }
+    i++;
+    if (i >= t.length) {
+      sb += '%';
+      break;
+    }
+    if (t[i] === '%') {
+      sb += '%';
+      i++;
+      continue;
+    }
+    if (t[i] === 'n') {
+      sb += '\n';
+      i++;
+      continue;
+    }
+    const start = i;
+    let index = null;
+    let digits = 0;
+    while (i + digits < t.length && isDigit(t[i + digits])) digits++;
+    if (digits > 0 && i + digits < t.length && t[i + digits] === '$') {
+      index = parseInt(t.slice(i, i + digits), 10) - 1;
+      i += digits + 1;
+    }
+    let group = false, left = false, zero = false, plus = false;
+    while (i < t.length && FLAGS.includes(t[i])) {
+      if (t[i] === ',') group = true;
+      else if (t[i] === '-') left = true;
+      else if (t[i] === '0') zero = true;
+      else if (t[i] === '+') plus = true;
+      i++;
+    }
+    let width = 0;
+    while (i < t.length && isDigit(t[i])) width = width * 10 + (t.charCodeAt(i++) - 48);
+    let precision = null;
+    if (i < t.length && t[i] === '.') {
+      i++;
+      let p = 0;
+      while (i < t.length && isDigit(t[i])) p = p * 10 + (t.charCodeAt(i++) - 48);
+      precision = p;
+    }
+    if (i >= t.length) {
+      sb += '%' + t.slice(start);
+      break;
+    }
+    const conv = t[i++];
+    const argIndex = index ?? nextImplicit++;
+    if (argIndex < 0 || argIndex >= args.length) {
+      sb += '%' + t.slice(start, i);
+      continue;
+    }
+    let text = convert(args[argIndex], conv, precision, group, plus);
+    if (width > 0 && text.length < width) text = left ? text.padEnd(width) : text.padStart(width, zero && conv !== 's' ? '0' : ' ');
+    sb += text;
+  }
+  return sb;
+}
+
+const invariant = (v) => (typeof v === 'number' ? numberText(v) : String(v));
+
+/** A number as .NET's invariant ToString() writes it. */
+function numberText(v) {
+  if (!Number.isFinite(v)) return Number.isNaN(v) ? 'NaN' : v > 0 ? '∞' : '-∞';
+  return String(v).replace('e+', 'E+').replace('e-', 'E-');
+}
+
+function convert(value, conv, precision, group, plus) {
+  if (value === null || value === undefined) return 'null';
+  let text;
+  switch (conv) {
+    case 'd':
+      text = typeof value === 'number' ? (group ? Math.trunc(value).toLocaleString('en-US') : String(Math.trunc(value))) : String(value);
+      break;
+    case 'f': {
+      const places = precision ?? 6;
+      text = typeof value === 'number'
+        ? group ? value.toLocaleString('en-US', { minimumFractionDigits: places, maximumFractionDigits: places }) : fixedAwayFromZero(value, places)
+        : String(value);
+      break;
+    }
+    case 'e':
+    case 'E': {
+      const p = precision ?? 6;
+      if (typeof value === 'number') {
+        const [m, e] = value.toExponential(p).split('e');
+        const exp = Number(e);
+        text = `${m}${conv}${exp < 0 ? '-' : '+'}${String(Math.abs(exp)).padStart(3, '0')}`;
+      } else text = String(value);
+      break;
+    }
+    case 'x':
+    case 'X':
+      text = typeof value === 'number' ? value.toString(16) : String(value);
+      if (conv === 'X') text = text.toUpperCase();
+      break;
+    case 'b':
+    case 'B':
+      text = typeof value === 'boolean' ? String(value) : 'true';
+      if (conv === 'B') text = text.toUpperCase();
+      break;
+    case 'S':
+      text = invariant(value).toUpperCase();
+      break;
+    default:
+      text = invariant(value);
+      if (precision !== null && text.length > precision) text = text.slice(0, precision);
+  }
+  if (plus && text.length > 0 && text[0] !== '-') text = '+' + text;
+  return text;
+}
+
+/** .NET's "F" format: rounds half away from zero. */
+function fixedAwayFromZero(v, places) {
+  const f = 10 ** places;
+  const r = Math.sign(v) * Math.round(Math.abs(v) * f + 1e-9 * (Math.abs(v) * f >= 1 ? 1 : 0)) / f;
+  return r.toFixed(places);
+}
+
+// ---------- UnicodeScripts ----------
+// Per UTF-16 code unit, as Java's Character.UnicodeScript.of(char): a lone surrogate is no script.
+const HAN = /^\p{Script=Han}$/u;
+const LATIN = /^\p{Script=Latin}$/u;
+const ARABIC = /^\p{Script=Arabic}$/u;
+const isHan = (c) => HAN.test(c);
+const isLatin = (c) => LATIN.test(c);
+const isArabic = (c) => ARABIC.test(c);
+
+// ---------- Characters, as .NET's char.Is… ----------
+const isLetter = (c) => /^\p{L}$/u.test(c);
+const isDigitChar = (c) => /^\p{Nd}$/u.test(c);
+const isLetterOrDigit = (c) => /^[\p{L}\p{Nd}]$/u.test(c);
+const isWhiteSpace = (c) => /^[\s\u0085]$/u.test(c);
+const isAsciiDigit = (c) => c >= '0' && c <= '9';
+const isUpper = (c) => /^\p{Lu}$/u.test(c);
+const isNonSpacingMark = (c) => /^\p{Mn}$/u.test(c);
+const isPunctuation = (c) => /^\p{P}$/u.test(c);
+const isSymbolChar = (c) => /^\p{S}$/u.test(c);
+
+/** string.Trim(chars) / TrimStart / TrimEnd with a set of characters. */
+function trimChars(s, chars, start = true, end = true) {
+  let a = 0, b = s.length;
+  if (start) while (a < b && chars.includes(s[a])) a++;
+  if (end) while (b > a && chars.includes(s[b - 1])) b--;
+  return s.slice(a, b);
+}
+/** .NET string.Trim() (Unicode white space). */
+const trimWs = (s) => s.replace(/^[\s\u0085]+|[\s\u0085]+$/gu, '');
+
+// ---------- MiniMarkdown ----------
+// The three things the chat renderer understands: "### " headings, "• " bullets and **bold**.
+function parseMarkdown(text) {
+  if (!text) return [];
+  const lines = [];
+  for (const raw of text.replace(/\r\n/g, '\n').replace(/\r/g, '\n').split('\n')) {
+    const line = raw.replace(/\s+$/u, '');
+    if (!line) {
+      lines.push({ block: 'blank', spans: [] });
+      continue;
+    }
+    let block = 'paragraph';
+    let content = line;
+    if (content.startsWith('### ')) {
+      block = 'heading';
+      content = content.slice(4).trimStart();
+    } else if (content.startsWith('• ')) {
+      block = 'bullet';
+      content = content.slice(2).trimStart();
+    }
+    lines.push({ block, spans: spans(content) });
+  }
+  return lines;
+}
+
+function spans(line) {
+  if (!line) return [];
+  const out = [];
+  let plain = '';
+  let index = 0;
+  const flush = () => {
+    if (plain) out.push({ text: plain, bold: false });
+    plain = '';
+  };
+  while (index < line.length) {
+    const open = line.indexOf('**', index);
+    if (open < 0) break;
+    const close = line.indexOf('**', open + 2);
+    if (close < 0) break;
+    const inner = line.slice(open + 2, close);
+    plain += line.slice(index, open);
+    if (!inner) plain += '****';
+    else {
+      flush();
+      out.push({ text: inner, bold: true });
+    }
+    index = close + 2;
+  }
+  if (index < line.length) plain += line.slice(index);
+  flush();
+  return out;
+}
+
+// ---------- Small collection helpers used across the port ----------
+const distinct = (xs, key = (x) => x) => {
+  const seen = new Set();
+  return xs.filter((x) => {
+    const k = key(x);
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
 };
-globalThis.askAtomic=(name,json)=>JSON.stringify(calls[name](JSON.parse(json)));
+/** A stable sort (Array.prototype.sort is stable), returning a copy, like LINQ OrderBy. */
+const orderBy = (xs, ...keys) =>
+  [...xs].sort((a, b) => {
+    for (const k of keys) {
+      const [f, dir] = typeof k === 'function' ? [k, 1] : k;
+      const x = f(a), y = f(b);
+      const c = x < y ? -1 : x > y ? 1 : 0;
+      if (c) return c * dir;
+    }
+    return 0;
+  });
+const desc = (f) => [f, -1];
+/** Ordinal string comparison, as StringComparer.Ordinal. */
+const ordinal = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+/** Math.Round(v, digits, MidpointRounding.AwayFromZero). */
+function roundAway(v, digits = 0) {
+  const f = 10 ** digits;
+  const x = v * f;
+  const r = Math.sign(x) * Math.round(Math.abs(x));
+  // Math.round rounds .5 up, which for |x| is away from zero; correct tiny representation error at .5.
+  return r / f;
+}
+/** Math.Round(v) with .NET's default banker's rounding. */
+function roundEven(v) {
+  const f = Math.floor(v);
+  const d = v - f;
+  if (d > 0.5) return f + 1;
+  if (d < 0.5) return f;
+  return f % 2 === 0 ? f : f + 1;
+}
+const clamp = (v, lo, hi) => Math.min(Math.max(v, lo), hi);
+/** NFD-decomposed lowercase text without combining marks (accent folding). */
+const stripMarks = (s) => s.normalize('NFD').replace(/\p{Mn}/gu, '');
+
+return { translateJavaRegex, jre, matchEntire, replaceAll, matchesOf, javaFormat, numberText, fixedAwayFromZero, isHan, isLatin, isArabic, isLetter, isDigitChar, isLetterOrDigit, isWhiteSpace, isAsciiDigit, isUpper, isNonSpacingMark, isPunctuation, isSymbolChar, trimChars, trimWs, parseMarkdown, distinct, orderBy, desc, ordinal, roundAway, roundEven, clamp, stripMarks };
+})();
+modules.plan = (() => {
+// Ask Atomic: the typed query plan (Windows Atomic.Core/Ai/Engine/QueryPlan.cs, DialogueState.cs, Entitlements.cs).
+// Enums are the C# names as strings; records are plain objects, `with` is a spread.
+
+const Intent = Object.freeze(Object.fromEntries([
+  'PropertyLookup', 'CategoryLookup', 'Comparison', 'Superlative', 'FilterList', 'Aggregate', 'Isotopes', 'Safety',
+  'EmissionSpectrum', 'FormulaMass', 'NuclideCount', 'IsotopeComparison', 'Comparative', 'Neighbour', 'MoleConversion',
+  'UnitConvert', 'BalanceEquation', 'SolutionCalc', 'DecayCalc', 'DatasetLookup', 'Trend', 'Explanation', 'GasLaw',
+  'PhCalc', 'IonConfig', 'EmpiricalFormula', 'Stoichiometry', 'Unknown',
+].map((n) => [n, n])));
+
+const CALCULATIONS = new Set(['FormulaMass', 'MoleConversion', 'BalanceEquation', 'SolutionCalc', 'DecayCalc', 'GasLaw', 'PhCalc', 'IonConfig', 'EmpiricalFormula', 'Stoichiometry']);
+
+const Op = Object.freeze({ Gt: 'Gt', Gte: 'Gte', Lt: 'Lt', Lte: 'Lte', Eq: 'Eq', Between: 'Between' });
+const Aggregation = Object.freeze({ None: 'None', Min: 'Min', Max: 'Max', Avg: 'Avg', Sum: 'Sum', Count: 'Count', Median: 'Median', Range: 'Range' });
+
+// ---------- Entity references ----------
+const Ent = {
+  element: (key) => ({ type: 'Element', key }),
+  datasetRow: (dataset, id) => ({ type: 'DatasetRow', dataset, id }),
+  nuclide: (key, massNumber) => ({ type: 'Nuclide', key, massNumber }),
+};
+
+// ---------- Filters ----------
+const F = {
+  fieldCompare: (fieldId, op, value, high = null) => ({ type: 'FieldCompare', fieldId, op, value, high }),
+  inSeries: (series) => ({ type: 'InSeries', series: new Set(series) }),
+  inBlock: (block) => ({ type: 'InBlock', block }),
+  inPhase: (phase) => ({ type: 'InPhase', phase }),
+  isRadioactive: (radioactive) => ({ type: 'IsRadioactive', radioactive }),
+  inPeriod: (period) => ({ type: 'InPeriod', period }),
+  inGroup: (group) => ({ type: 'InGroup', group }),
+  isMetal: (metal) => ({ type: 'IsMetal', metal }),
+  isSynthetic: (synthetic) => ({ type: 'IsSynthetic', synthetic }),
+  excludes: (keys) => ({ type: 'Excludes', keys: new Set(keys) }),
+};
+
+const METALS = new Set(['AlkaliMetal', 'AlkalineEarthMetal', 'TransitionMetal', 'PostTransitionMetal', 'Lanthanoid', 'Actinide']);
+const NONMETALS = new Set(['ReactiveNonmetal', 'OtherNonmetal', 'NobleGas', 'Halogen']);
+const isMetalSeries = (s) => METALS.has(s);
+const isNonmetalSeries = (s) => NONMETALS.has(s);
+
+function filterMatches(f, element, store) {
+  switch (f.type) {
+    case 'FieldCompare': {
+      const actual = store.quantityIn(element, f.fieldId, f.value.unit);
+      if (!actual) return false;
+      const mid = qMid(actual);
+      switch (f.op) {
+        case 'Gt': return mid > f.value.value;
+        case 'Gte': return mid >= f.value.value;
+        case 'Lt': return mid < f.value.value;
+        case 'Lte': return mid <= f.value.value;
+        case 'Eq': return Math.abs(mid - f.value.value) < 1e-6;
+        case 'Between': return f.high != null && mid >= f.value.value && mid <= f.high;
+      }
+      throw new Error(`unhandled operator ${f.op}`);
+    }
+    case 'InSeries': return f.series.has(element.series);
+    case 'InBlock': return element.block === f.block;
+    case 'InPhase': return element.phase === f.phase;
+    case 'IsRadioactive': return element.radioactive === f.radioactive;
+    case 'InPeriod': return element.period === f.period;
+    case 'InGroup': return element.groupNumber === f.group;
+    case 'IsMetal': return isMetalSeries(element.series) === f.metal;
+    case 'IsSynthetic': return element.synthetic === f.synthetic;
+    case 'Excludes': return !f.keys.has(element.key);
+  }
+  throw new Error(`unhandled filter ${f.type}`);
+}
+
+/** Value equality of two filters (C# records compare by value). */
+function filterEquals(a, b) {
+  if (a === b) return true;
+  if (a.type !== b.type) return false;
+  // A record holding a set compares the set by reference in C#, as here.
+  if (a.type === 'InSeries') return a.series === b.series;
+  if (a.type === 'Excludes') return a.keys === b.keys;
+  return JSON.stringify(a) === JSON.stringify(b);
+}
+
+const qMid = (q) => (q.high != null ? (q.value + q.high) / 2 : q.value);
+const qIsRange = (q) => q.high != null;
+
+const DECLINE_WIRE = {
+  Conversational: 'conversational', NoSuchElement: 'no_such_element', UnbackedConcept: 'unbacked_concept',
+  Narrative: 'narrative', Etymology: 'etymology', UnexplainedWhy: 'unexplained_why', CompoundProperty: 'compound_property',
+  NoMatch: 'no_match', LowConfidence: 'low_confidence', NoResult: 'no_result',
+};
+
+/** QueryPlan(...) with the C# defaults. */
+function plan(intent, o = {}) {
+  return {
+    intent,
+    entities: o.entities ?? [],
+    fieldIds: o.fieldIds ?? [],
+    fieldOrdinal: o.fieldOrdinal ?? null,
+    filters: o.filters ?? [],
+    aggregation: o.aggregation ?? 'None',
+    sortField: o.sortField ?? null,
+    sortDescending: o.sortDescending ?? true,
+    limit: o.limit ?? 1,
+    targetUnit: o.targetUnit ?? null,
+    literal: o.literal ?? null,
+    confidence: o.confidence ?? 0,
+    rawQuery: o.rawQuery ?? '',
+    evidence: o.evidence ?? [],
+    declined: o.declined ?? null,
+    showSteps: o.showSteps ?? false,
+  };
+}
+const withPlan = (p, o) => ({ ...p, ...o });
+const primaryField = (p) => (p.fieldIds.length ? p.fieldIds[0] : null);
+const elementKeys = (p) => p.entities.filter((e) => e.type === 'Element').map((e) => e.key);
+const candidates = (p, store) => store.elements.filter((e) => p.filters.every((f) => filterMatches(f, e, store)));
+
+// ---------- DialogueState ----------
+const MAX_RECENT = 4;
+class DialogueState {
+  constructor() {
+    this.focusElement = null;
+    this.recentElements = [];
+    this.lastFieldIds = [];
+    this.lastPlan = null;
+    this.lastResultKeys = [];
+    this.lastTargetUnit = null;
+    this.activeLanguage = 'en';
+    this.pendingQuizAnswer = null;
+    this._shared = [];
+    this._sharedFor = null;
+  }
+  get sharedFieldIds() {
+    return this._shared;
+  }
+  noteShared(elementKey, fieldIds) {
+    if (elementKey == null) return;
+    if ((elementKey || '').toLowerCase() !== (this._sharedFor || '').toLowerCase() || this._sharedFor == null) {
+      this._shared = [];
+      this._sharedFor = elementKey;
+    }
+    for (const id of fieldIds) if (!this._shared.includes(id)) this._shared.push(id);
+  }
+  hasShared(elementKey, fieldId) {
+    return this._sharedFor != null && elementKey.toLowerCase() === this._sharedFor.toLowerCase() && this._shared.includes(fieldId);
+  }
+  noteAnswer(p, resultKeys) {
+    this.lastPlan = p;
+    if (p.fieldIds.length) this.lastFieldIds = p.fieldIds;
+    if (p.targetUnit != null) this.lastTargetUnit = p.targetUnit;
+    if (!resultKeys.length) return;
+    this.lastResultKeys = resultKeys;
+    this.focusElement = resultKeys[0];
+    if (elementKeys(p).length === 1) this.noteShared(this.focusElement, p.fieldIds);
+    for (let i = resultKeys.length - 1; i >= 0; i--) {
+      this.recentElements = this.recentElements.filter((k) => k !== resultKeys[i]);
+      this.recentElements.unshift(resultKeys[i]);
+    }
+    while (this.recentElements.length > MAX_RECENT) this.recentElements.pop();
+  }
+  /** Several answers were about `keys` together, which "which is denser" then asks between. */
+  noteTogether(keys) {
+    if (keys.length < 2) return;
+    this.lastResultKeys = keys;
+    this.recentElements = [...keys, ...this.recentElements.filter((k) => !keys.includes(k))].slice(0, MAX_RECENT);
+  }
+  copyOf() {
+    const c = new DialogueState();
+    Object.assign(c, {
+      focusElement: this.focusElement, lastFieldIds: this.lastFieldIds, lastPlan: this.lastPlan,
+      lastResultKeys: this.lastResultKeys, lastTargetUnit: this.lastTargetUnit, activeLanguage: this.activeLanguage,
+    });
+    c.recentElements = [...this.recentElements];
+    c._shared = [...this._shared];
+    c._sharedFor = this._sharedFor;
+    return c;
+  }
+  adopt(o) {
+    this.focusElement = o.focusElement;
+    this.recentElements = [...o.recentElements];
+    this.lastFieldIds = o.lastFieldIds;
+    this.lastPlan = o.lastPlan;
+    this.lastResultKeys = o.lastResultKeys;
+    this.lastTargetUnit = o.lastTargetUnit;
+    this._shared = [...o._shared];
+    this._sharedFor = o._sharedFor;
+  }
+  clear() {
+    this.focusElement = null;
+    this.recentElements = [];
+    this.lastFieldIds = [];
+    this.lastPlan = null;
+    this.lastResultKeys = [];
+    this.lastTargetUnit = null;
+    this.pendingQuizAnswer = null;
+    this._shared = [];
+    this._sharedFor = null;
+  }
+}
+
+// ---------- Entitlements ----------
+const TIER_RANK = { Free: 0, Pro: 1, ProPlus: 2 };
+class Entitlements {
+  constructor(isPro = true, isProPlus = true) {
+    this.isPro = isPro;
+    this.isProPlus = isProPlus;
+  }
+  allows(tier) {
+    if (tier === 'Free') return true;
+    if (tier === 'Pro') return this.isPro || this.isProPlus;
+    if (tier === 'ProPlus') return this.isProPlus;
+    throw new Error(`unhandled tier ${tier}`);
+  }
+  allowsField(fieldId) {
+    return this.allows(Entitlements.tierOf(fieldId));
+  }
+  static tierOf(fieldId) {
+    const cut = fieldId.search(/[#@]/);
+    const base = cut < 0 ? fieldId : fieldId.slice(0, cut);
+    return Entitlements.registry?.get(base)?.tier ?? 'Free';
+  }
+  blockingTier(fieldIds) {
+    const blocked = [...fieldIds].map(Entitlements.tierOf).filter((t) => !this.allows(t));
+    if (!blocked.length) return null;
+    return blocked.reduce((a, b) => (TIER_RANK[b] > TIER_RANK[a] ? b : a));
+  }
+  equals(o) {
+    return o && o.isPro === this.isPro && o.isProPlus === this.isProPlus;
+  }
+}
+Entitlements.Full = new Entitlements();
+Entitlements.registry = null; // set by data.js (FieldRegistry.byId), avoiding an import cycle
+const tierRank = (t) => TIER_RANK[t];
+
+return { Intent, CALCULATIONS, Op, Aggregation, Ent, F, isMetalSeries, isNonmetalSeries, filterMatches, filterEquals, qMid, qIsRange, DECLINE_WIRE, plan, withPlan, primaryField, elementKeys, candidates, DialogueState, Entitlements, tierRank };
+})();
+modules.data = (() => {
+// Ask Atomic, the data layer: the port of the Windows app's Atomic.Core/Ai/Data. Every number an answer gives comes
+// from here, parsed from the element data (elements_en.json) and the reference tables.
+const { jre, replaceAll, matchesOf, isLetterOrDigit, isLetter, isAsciiDigit, isUpper, trimChars, roundAway, numberText, orderBy, desc, distinct } = modules.text;
+const { Entitlements, F, filterMatches } = modules.plan;
+
+// ---------- Quantity and FieldValue ----------
+function quantity(value, o = {}) {
+  return {
+    value,
+    high: o.high ?? null,
+    unit: o.unit ?? null,
+    display: o.display ?? '',
+    approximate: o.approximate ?? false,
+    note: o.note ?? null,
+    unitAuthored: o.unitAuthored ?? false,
+  };
+}
+const isRange = (q) => q.high != null;
+const mid = (q) => (q.high != null ? (q.value + q.high) / 2 : q.value);
+
+const FV = {
+  missing: Object.freeze({ kind: 'missing' }),
+  trace: Object.freeze({ kind: 'trace' }),
+  num: (q) => ({ kind: 'num', quantity: q }),
+  text: (raw) => ({ kind: 'text', raw }),
+  enumOf: (canonical, localized) => ({ kind: 'enum', canonical, localized }),
+  struct: (parts) => ({ kind: 'struct', parts }),
+};
+const isMissing = (v) => !v || v.kind === 'missing';
+const asQuantity = (v) => (v && v.kind === 'num' ? v.quantity : null);
+
+// ---------- FieldSpec ----------
+const DeepLinkTarget = Object.freeze(Object.fromEntries([
+  'ElementInfo', 'Nuclide', 'Emission', 'Constants', 'Dictionary', 'Equations', 'Poisson', 'Geology', 'Solubility', 'Ion',
+  'Electrode', 'Ph', 'MolarMassCalc', 'UnitConverter', 'IdealGas', 'ReactionBalancer', 'LearningGames', 'Flashcards',
+  'ResendQuery', 'ProPage', 'ReportQuestion',
+].map((n) => [n, n])));
+
+function fieldSpec(id, jsonKeys, kind, category, labelKey, o = {}) {
+  return {
+    id, jsonKeys, kind, category, labelKey,
+    dimension: o.dimension ?? null,
+    canonicalUnit: o.canonicalUnit ?? null,
+    deepLink: o.deepLink ?? 'ElementInfo',
+    allowsRange: o.allowsRange ?? false,
+    localized: o.localized ?? false,
+    higherIsMore: o.higherIsMore ?? true,
+    ordinalRange: o.ordinalRange ?? null,
+    enumValues: o.enumValues ?? null,
+    sentenceLabelKey: o.sentenceLabelKey ?? null,
+    unitLabelKey: o.unitLabelKey ?? null,
+    surfaceUnit: o.surfaceUnit ?? false,
+    tier: o.tier ?? 'Free',
+  };
+}
+const sentenceLabel = (spec) => spec.sentenceLabelKey ?? spec.labelKey;
+function jsonKeyForOrdinal(spec, ordinal) {
+  if (!spec.ordinalRange) return spec.jsonKeys[0];
+  const [min, max] = spec.ordinalRange;
+  const slot = Math.min(Math.max(ordinal ?? 1, min), max);
+  let stem = spec.jsonKeys[0];
+  if (stem.endsWith('1')) stem = stem.slice(0, -1);
+  return stem + slot;
+}
+function canonicalise(spec, raw) {
+  if (isNullToken(raw)) return null;
+  switch (spec.id) {
+    case 'series': {
+      const s = SeriesCanon.series(raw);
+      return s !== 'Unknown' ? s : null;
+    }
+    case 'block': {
+      const b = SeriesCanon.block(raw);
+      return b !== 'Unknown' ? b : null;
+    }
+    case 'phase': return SeriesCanon.phase(raw);
+    case 'radioactive': return SeriesCanon.radioactive(raw) ? 'YES' : 'NO';
+    default: {
+      const t = raw.trim().toLowerCase();
+      return t.length > 0 ? t : null;
+    }
+  }
+}
+const asScalar = (spec) => (spec.kind === 'Struct' ? { ...spec, kind: 'Numeric' } : spec);
+function displayWithUnit(spec, q, unitLabel) {
+  if (!spec.surfaceUnit || q.unitAuthored) return q.display;
+  let label = null;
+  if (spec.unitLabelKey != null) {
+    try {
+      label = unitLabel(spec.unitLabelKey)?.trim() ?? null;
+    } catch {
+      label = null;
+    }
+  }
+  if (!label || label.startsWith('str:')) return q.display;
+  return q.display + ' ' + label;
+}
+
+// ---------- FieldRegistry ----------
+const DERIVED_PERIOD = '__derived_period';
+const DERIVED_GROUP = '__derived_group';
+const DERIVED_VALENCE = '__derived_valence';
+const DERIVED_SYNTHETIC = '__derived_synthetic';
+const UNIT_UG_PER_L = 'µg/l';
+const UNIT_ATOMS_PER_SI = 'Si=10^6';
+
+const isSynthetic = (z) => z === 43 || z === 61 || z > 92;
+function valenceElectrons(z) {
+  if (z === 2) return 2;
+  const g = groupOf(z);
+  if (g == null) return null;
+  if (g === 1 || g === 2) return g;
+  if (g >= 13 && g <= 18) return g - 10;
+  return null;
+}
+function periodOf(z) {
+  if (z <= 0) return 0;
+  if (z <= 2) return 1;
+  if (z <= 10) return 2;
+  if (z <= 18) return 3;
+  if (z <= 36) return 4;
+  if (z <= 54) return 5;
+  if (z <= 86) return 6;
+  if (z <= 118) return 7;
+  return 0;
+}
+const GROUP_OF_Z = (() => {
+  const g = new Array(119).fill(0);
+  g[1] = 1; g[2] = 18;
+  g[3] = 1; g[4] = 2; g[5] = 13; g[6] = 14; g[7] = 15; g[8] = 16; g[9] = 17; g[10] = 18;
+  g[11] = 1; g[12] = 2; g[13] = 13; g[14] = 14; g[15] = 15; g[16] = 16; g[17] = 17; g[18] = 18;
+  g[19] = 1; g[20] = 2;
+  for (let z = 21; z <= 36; z++) g[z] = z - 18;
+  g[37] = 1; g[38] = 2;
+  for (let z = 39; z <= 54; z++) g[z] = z - 36;
+  g[55] = 1; g[56] = 2; g[71] = 3;
+  for (let z = 72; z <= 86; z++) g[z] = z - 68;
+  g[87] = 1; g[88] = 2; g[103] = 3;
+  for (let z = 104; z <= 118; z++) g[z] = z - 100;
+  return g;
+})();
+const groupOf = (z) => (z >= 0 && z < GROUP_OF_Z.length && GROUP_OF_Z[z] > 0 ? GROUP_OF_Z[z] : null);
+
+const spec = (id, jsonKey, kind, category, labelKey, o = {}) => fieldSpec(id, [jsonKey], kind, category, labelKey, o);
+const multiUnit = (id, keys, labelKey) => fieldSpec(id, keys, 'Numeric', 'Thermo', labelKey, { dimension: 'Temperature', canonicalUnit: 'K' });
+const abundance = (id, jsonKey, labelKey, sentenceLabelKey, o = {}) =>
+  fieldSpec(id, [jsonKey], 'Numeric', 'Abundance', labelKey, {
+    dimension: o.dimension ?? 'Concentration',
+    canonicalUnit: o.canonicalUnit ?? 'mg/kg',
+    sentenceLabelKey,
+    unitLabelKey: o.unitLabelKey ?? 'ai_unit_mg_per_kg',
+    surfaceUnit: true,
+  });
+
+const FIELDS = [
+  spec('name', 'element', 'Text', 'Identity', 'english_name_colon', { localized: true }),
+  spec('symbol', 'short', 'Text', 'Identity', 'symbol_colon'),
+  spec('atomic_number', 'element_atomic_number', 'Numeric', 'Identity', 'atomic_number_label'),
+  spec('description', 'description', 'Text', 'Identity', 'description_colon', { localized: true }),
+  spec('appearance', 'element_appearance', 'Text', 'Identity', 'appearance_colon', { localized: true }),
+  spec('year_discovered', 'element_year', 'Numeric', 'Identity', 'year_discovered_colon'),
+  spec('discovered_by', 'element_discovered_name', 'Text', 'Identity', 'discovered_by_colon'),
+  spec('series', 'element_group', 'Enum', 'Identity', 'group_label', { localized: true }),
+  spec('block', 'element_block', 'Enum', 'Identity', 'block_colon'),
+  spec('period', DERIVED_PERIOD, 'Numeric', 'Identity', 'period_colon'),
+  spec('group_number', DERIVED_GROUP, 'Numeric', 'Identity', 'group_number_colon'),
+  spec('valence_electrons', DERIVED_VALENCE, 'Numeric', 'Atomic', 'valence_electrons_colon'),
+  spec('synthetic', DERIVED_SYNTHETIC, 'Enum', 'Identity', 'synthetic_colon'),
+  spec('phase', 'element_phase', 'Enum', 'Identity', 'phase_stp_colon', { localized: true }),
+  spec('wikilink', 'wikilink', 'Link', 'Identity', 'description_colon'),
+  spec('atomic_mass', 'element_atomicmass', 'Numeric', 'Atomic', 'atomic_mass_colon', { dimension: 'Mass', canonicalUnit: 'u' }),
+  spec('density', 'element_density', 'Numeric', 'Atomic', 'density_colon', { dimension: 'Density', canonicalUnit: 'g/cm³' }),
+  spec('electronegativity', 'element_electronegativty', 'Numeric', 'Atomic', 'electronegativity_colon', { dimension: 'Dimensionless' }),
+  spec('electronegativity_allen', 'electronegativity_allen', 'Numeric', 'Atomic', 'electronegativity_allen_colon', { dimension: 'Dimensionless' }),
+  spec('electron_configuration', 'element_electron_config', 'Text', 'Atomic', 'electron_configuration_colon'),
+  spec('electron_shells', 'element_shells_electrons', 'Text', 'Atomic', 'electron_shell_colon'),
+  spec('electrons', 'element_electrons', 'Numeric', 'Atomic', 'element_electrons'),
+  spec('protons', 'element_protons', 'Numeric', 'Atomic', 'atomic_number_label'),
+  spec('atomic_radius', 'element_atomic_radius', 'Numeric', 'Atomic', 'atomic_radius_calculated_colon', { dimension: 'Length', canonicalUnit: 'pm' }),
+  spec('atomic_radius_empirical', 'element_atomic_radius_e', 'Numeric', 'Atomic', 'atomic_radius_empirical_colon', { dimension: 'Length', canonicalUnit: 'pm' }),
+  spec('covalent_radius', 'element_covalent_radius', 'Numeric', 'Atomic', 'covalent_radius_colon', { dimension: 'Length', canonicalUnit: 'pm' }),
+  spec('van_der_waals_radius', 'element_van_der_waals', 'Numeric', 'Atomic', 'van_der_waals_radius_colon', { dimension: 'Length', canonicalUnit: 'pm' }),
+  spec('electron_affinity', 'electron_affinity', 'Numeric', 'Atomic', 'electron_affinity_colon', { dimension: 'EnergyPerMol', canonicalUnit: 'kJ/mol', tier: 'Pro' }),
+  spec('work_function', 'work_function', 'Numeric', 'Atomic', 'work_function_colon', { dimension: 'Energy', canonicalUnit: 'eV' }),
+  spec('molar_volume', 'molar_volume', 'Numeric', 'Atomic', 'molar_volume_colon', { dimension: 'VolumePerMol', canonicalUnit: 'cm³/mol' }),
+  spec('ion_charge', 'element_ion_charge', 'Text', 'Atomic', 'ion_charge_colon'),
+  spec('oxidation_states', 'oxidation_state_pos', 'Text', 'Atomic', 'oxidation_states_colon'),
+  spec('oxidation_states_negative', 'oxidation_state_neg', 'Text', 'Atomic', 'oxidation_states_colon'),
+  fieldSpec('ionization_energy', Array.from({ length: 30 }, (_, i) => `element_ionization_energy${i + 1}`), 'Numeric', 'Atomic', 'ionization_energies_colon',
+    { dimension: 'Energy', canonicalUnit: 'eV', deepLink: 'Ion', ordinalRange: [1, 30] }),
+  multiUnit('melting_point', ['element_melting_kelvin', 'element_melting_celsius', 'element_melting_fahrenheit'], 'melting_point_colon'),
+  multiUnit('boiling_point', ['element_boiling_kelvin', 'element_boiling_celsius', 'element_boiling_fahrenheit'], 'boiling_point_colon'),
+  multiUnit('sublimation_point', ['element_sublimation_kelvin', 'element_sublimation_celsius', 'element_sublimation_fahrenheit'], 'melting_point_colon'),
+  spec('fusion_heat', 'element_fusion_heat', 'Numeric', 'Thermo', 'fusion_heat_colon', { dimension: 'EnergyPerMol', canonicalUnit: 'kJ/mol' }),
+  spec('vaporization_heat', 'element_vaporization_heat', 'Numeric', 'Thermo', 'vaporization_heat_colon', { dimension: 'EnergyPerMol', canonicalUnit: 'kJ/mol' }),
+  spec('specific_heat_capacity', 'element_specific_heat_capacity', 'Numeric', 'Thermo', 'specific_heat_capacity_colon', { dimension: 'HeatCapacity', canonicalUnit: 'J/(g·K)' }),
+  spec('molar_heat_capacity', 'molar_heat_capacity', 'Numeric', 'Thermo', 'molar_heat_capacity_colon', { dimension: 'HeatCapacity', canonicalUnit: 'J/(mol·K)' }),
+  spec('thermal_conductivity', 'thermal_conductivity', 'Numeric', 'Thermo', 'thermal_conductivity_colon', { dimension: 'Conductivity', canonicalUnit: 'W/(m·K)' }),
+  spec('thermal_expansion', 'thermal_expansion', 'Numeric', 'Thermo', 'thermal_expansion_colon', { dimension: 'Dimensionless', canonicalUnit: 'μm/(m·K)' }),
+  spec('debye_temperature', 'debye_temperature', 'Struct', 'Thermo', 'debye_temperature_room_temperature', { dimension: 'Temperature', canonicalUnit: 'K' }),
+  spec('electrical_type', 'electrical_type', 'Enum', 'Electromagnetic', 'electrical_type_colon', { localized: true }),
+  spec('resistivity', 'resistivity', 'Numeric', 'Electromagnetic', 'electrical_resistivity_colon', { dimension: 'Resistivity', canonicalUnit: 'nΩm' }),
+  spec('magnetic_type', 'magnetic_type', 'Enum', 'Electromagnetic', 'magnetic_type_colon', { localized: true }),
+  spec('superconducting_point', 'superconducting_point', 'Numeric', 'Electromagnetic', 'superconducting_point_colon', { dimension: 'Temperature', canonicalUnit: 'K', allowsRange: true }),
+  spec('curie_point', 'curie_point', 'Numeric', 'Electromagnetic', 'curie_point_colon', { dimension: 'Temperature', canonicalUnit: 'K', tier: 'Pro' }),
+  spec('neel_point', 'neel_point', 'Numeric', 'Electromagnetic', 'neel_point_colon', { dimension: 'Temperature', canonicalUnit: 'K', tier: 'Pro' }),
+  spec('refractive_index', 'refractive_index', 'Numeric', 'Electromagnetic', 'refractive_index_colon', { dimension: 'Dimensionless', allowsRange: true, tier: 'Pro' }),
+  spec('crystal_structure', 'crystal_structure', 'Enum', 'Crystal', 'crystal_structure'),
+  spec('lattice_constants', 'lattice_constants', 'Struct', 'Crystal', 'crystal_structure', { dimension: 'Length', canonicalUnit: 'Å' }),
+  spec('space_group_name', 'space_group_name', 'Text', 'Crystal', 'space_group_name_colon', { tier: 'Pro' }),
+  spec('space_group_number', 'space_group_number', 'Numeric', 'Crystal', 'space_group_number_colon', { tier: 'Pro' }),
+  spec('young_modulus', 'young_modulus', 'Numeric', 'Mechanical', 'element_young_modulus', { dimension: 'Pressure', canonicalUnit: 'GPa', allowsRange: true, tier: 'Pro' }),
+  spec('bulk_modulus', 'bulk_modulus', 'Numeric', 'Mechanical', 'element_bulk_modulus', { dimension: 'Pressure', canonicalUnit: 'GPa', allowsRange: true, tier: 'Pro' }),
+  spec('shear_modulus', 'shear_modulus', 'Numeric', 'Mechanical', 'element_shear_modulus', { dimension: 'Pressure', canonicalUnit: 'GPa', allowsRange: true, tier: 'Pro' }),
+  spec('poisson_ratio', 'poisson_ratio', 'Numeric', 'Mechanical', 'element_poisson_ratio', { dimension: 'Dimensionless', allowsRange: true, deepLink: 'Poisson', tier: 'Pro' }),
+  spec('mohs_hardness', 'mohs_hardness', 'Numeric', 'Mechanical', 'mohs_hardness_colon', { dimension: 'Dimensionless', allowsRange: true, tier: 'Pro' }),
+  spec('vickers_hardness', 'vickers_hardness', 'Numeric', 'Mechanical', 'vickers_hardness_colon', { dimension: 'Pressure', canonicalUnit: 'MPa', allowsRange: true, tier: 'Pro' }),
+  spec('brinell_hardness', 'brinell_hardness', 'Numeric', 'Mechanical', 'brinell_hardness_colon', { dimension: 'Pressure', canonicalUnit: 'MPa', allowsRange: true, tier: 'Pro' }),
+  spec('speed_of_sound_solid', 'speed_of_sound_solid', 'Numeric', 'Mechanical', 'element_speed_sound', { dimension: 'Velocity', canonicalUnit: 'm/s', allowsRange: true, tier: 'Pro' }),
+  spec('speed_of_sound_liquid', 'speed_of_sound_liquid', 'Numeric', 'Mechanical', 'element_speed_sound', { dimension: 'Velocity', canonicalUnit: 'm/s', allowsRange: true, tier: 'Pro' }),
+  spec('speed_of_sound_gas', 'speed_of_sound_gas', 'Numeric', 'Mechanical', 'element_speed_sound', { dimension: 'Velocity', canonicalUnit: 'm/s', allowsRange: true, tier: 'Pro' }),
+  spec('radioactive', 'radioactive', 'Enum', 'Nuclear', 'radioactive_colon'),
+  spec('neutron_cross_section', 'neutron_cross_sectional', 'Numeric', 'Nuclear', 'neutron_cross_sectional_colon', { dimension: 'Area', canonicalUnit: 'b', deepLink: 'Nuclide' }),
+  spec('common_neutrons', 'element_neutron_common', 'Numeric', 'Nuclear', 'isotopes_colon', { deepLink: 'Nuclide', sentenceLabelKey: 'ai_label_neutrons' }),
+  abundance('abundance_earth_crust', 'earth_crust', 'abundance_earth_crust', 'ai_field_abundance_earth_crust'),
+  abundance('abundance_earth_soils', 'earth_soils', 'abundance_earth_soils', 'ai_field_abundance_earth_soils'),
+  abundance('abundance_urban_soils', 'urban_soils', 'abundance_urban_soil', 'ai_field_abundance_urban_soils'),
+  abundance('abundance_sea_water', 'sea_water', 'abundance_sea_water', 'ai_field_abundance_sea_water', { canonicalUnit: UNIT_UG_PER_L, unitLabelKey: 'ai_unit_ug_per_l' }),
+  abundance('abundance_crustal_rocks', 'crustal_rocks', 'abundance_crustal_rocks', 'ai_field_abundance_crustal_rocks'),
+  abundance('abundance_sun', 'sun', 'abundance_sun', 'ai_field_abundance_sun', { dimension: 'Dimensionless', canonicalUnit: UNIT_ATOMS_PER_SI, unitLabelKey: 'ai_unit_atoms_per_si' }),
+  abundance('abundance_solar_system', 'solar_system', 'abundance_solar_system', 'ai_field_abundance_solar_system', { dimension: 'Dimensionless', canonicalUnit: UNIT_ATOMS_PER_SI, unitLabelKey: 'ai_unit_atoms_per_si' }),
+  abundance('abundance_meteorites', 'meteorites', 'abundance_meteorites', 'ai_field_abundance_meteorites'),
+  abundance('abundance_human_body', 'human_body', 'abundance_human_body', 'ai_field_abundance_human_body'),
+  spec('nfpa_health', 'health', 'Numeric', 'Safety', 'ai_field_nfpa_health', { tier: 'Pro' }),
+  spec('nfpa_flammability', 'flammability', 'Numeric', 'Safety', 'ai_field_nfpa_flammability', { tier: 'Pro' }),
+  spec('nfpa_instability', 'instability', 'Numeric', 'Safety', 'ai_field_nfpa_instability', { tier: 'Pro' }),
+  spec('nfpa_special', 'special', 'Text', 'Safety', 'ai_field_nfpa_special', { tier: 'Pro' }),
+  spec('cas_number', 'cas_number', 'Id', 'Ids', 'cas_number_colon'),
+  spec('eg_number', 'eg_number', 'Id', 'Ids', 'eg_number_colon'),
+];
+const FIELD_BY_ID = new Map(FIELDS.map((s) => [s.id, s]));
+const FIELD_BY_JSON_KEY = new Map(FIELDS.flatMap((s) => s.jsonKeys.map((k) => [k, s])));
+const NUMERIC_FIELDS = FIELDS.filter((s) => s.kind === 'Numeric');
+const fieldsInCategory = (c) => FIELDS.filter((s) => s.category === c);
+Entitlements.registry = FIELD_BY_ID;
+
+// ---------- ValueParser ----------
+const NULL_TOKENS = new Set(['', '---', '--', 'n/a', 'none', 'null', '?', '???', 'unknown']);
+const APPROX = ['~', '≈', '<', '>', '≲', '≳'];
+const BRACKET_NOTE = jre('\\[([^\\[\\]]*)]');
+const FORM_PREFIX = jre('^([A-Za-z][A-Za-z0-9]{0,7})\\s*:\\s*');
+const MOLECULE_INFIX = jre('\\((?:Cl|F|H|I|N|O|Br)\\d\\)\\s*');
+const GLUED_UNCERTAINTY = jre('(\\d)\\((\\d+)\\)');
+const SCIENTIFIC = jre('^([+-]?\\d+(?:[.,]\\d+)?)\\s*[×xX*]\\s*10\\s*\\^?\\s*([+\\-−–]?\\d+)');
+const BARE_POWER = jre('^10\\s*\\^\\s*([+\\-−–]?\\d+)');
+const RANGE = jre('^(\\d+(?:\\.\\d+)?)\\s*[-–—]\\s*(\\d+(?:\\.\\d+)?)');
+const LEADING_NUMBER = jre('^([+\\-−]?\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|[+\\-−]?\\d*\\.?\\d+)');
+
+function isNullToken(value) {
+  const t = String(value).trim();
+  if (NULL_TOKENS.has(t.toLowerCase())) return true;
+  if (t.startsWith('---')) {
+    const rest = t.slice(3).trim();
+    return rest.length === 0 || rest[0] === '(' || isLetter(rest[0]);
+  }
+  return false;
+}
+
+function normaliseUnit(raw) {
+  let u = raw.trim().normalize('NFKC').trim();
+  if (!u) return null;
+  if (u.startsWith('(') && u.endsWith(')') && count(u, '(') === count(u, ')')) u = u.slice(1, -1).trim();
+  u = u.replace(/[ \t\n\x0B\f\r]+/g, ' ').replaceAll('^3', '³').replaceAll('^2', '²').replaceAll('^-1', '⁻¹');
+  return u.length ? u : null;
+}
+const count = (s, c) => [...s].filter((x) => x === c).length;
+const unitFrom = (rem, spec) => {
+  const u = normaliseUnit(rem);
+  return u ? { unit: u, authored: true } : { unit: spec.canonicalUnit, authored: false };
+};
+const normaliseSign = (raw) => raw.replace(/[−–—]/g, '-').replaceAll('+', '');
+function parseDouble(s) {
+  const t = String(s).trim();
+  if (!/^[+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?$/.test(t)) return null;
+  return Number(t);
+}
+const parseInt10 = (s) => (/^[+-]?\d+$/.test(s.trim()) ? Number(s.trim()) : null);
+function pow10(e) {
+  let r = 1;
+  for (let i = 0; i < Math.abs(e); i++) r *= 10;
+  return e < 0 ? 1 / r : r;
+}
+const join = (a, b) => (!a ? (!b ? null : b) : !b ? a : a + '; ' + b);
+
+function parseValue(raw, spec) {
+  if (raw === null || raw === undefined) return FV.missing;
+  if (typeof raw === 'number' && Number.isInteger(raw)) return FV.num(quantity(raw, { unit: spec.canonicalUnit, display: String(raw) }));
+  if (typeof raw === 'object') {
+    const parts = {};
+    for (const [k, v] of Object.entries(raw)) {
+      const p = parseValue(v, asScalar(spec));
+      if (p.kind === 'num') parts[k] = p.quantity;
+    }
+    return Object.keys(parts).length === 0 ? FV.missing : FV.struct(parts);
+  }
+  const original = String(raw);
+  let s = original.trim();
+  if (isNullToken(s)) return FV.missing;
+  let extraNote = null;
+  if (s.includes('\n')) {
+    const lines = s.split('\n').map((l) => l.trim()).filter(Boolean);
+    if (lines.length > 1) extraNote = lines.slice(1).join('; ');
+    if (!lines.length) return FV.missing;
+    s = lines[0];
+  }
+  let note = null;
+  const bracket = BRACKET_NOTE.exec(s);
+  if (bracket) {
+    const inner = bracket[1].trim();
+    note = inner.length === 0 ? null : inner;
+    s = replaceAll(BRACKET_NOTE, s, ' ').trim();
+  }
+  const form = FORM_PREFIX.exec(s);
+  if (form) {
+    const candidate = form[1];
+    const rest = s.slice(form[0].length).trimStart();
+    if (rest.length > 0 && (/^\p{Nd}/u.test(rest) || APPROX.includes(rest[0]) || rest[0] === '-')) {
+      note = note == null ? candidate : candidate + ', ' + note;
+      s = rest;
+    }
+  }
+  s = replaceAll(MOLECULE_INFIX, s, '').trim();
+  if (isNullToken(s)) return FV.missing;
+  if (spec.kind === 'Enum') {
+    const c = canonicalise(spec, original.trim());
+    return c == null ? FV.missing : FV.enumOf(c, original.trim());
+  }
+  if (s.toLowerCase() === 'trace') return FV.trace;
+  if (spec.kind === 'Text' || spec.kind === 'Id' || spec.kind === 'Link') return FV.text(original.trim());
+  s = replaceAll(GLUED_UNCERTAINTY, s, (m) => m[1]);
+  let approximate = false;
+  while (s.length > 0 && APPROX.includes(s[0])) {
+    approximate = true;
+    s = s.slice(1).trimStart();
+  }
+  note = join(note, extraNote);
+  const display = original.trim();
+  const sci = SCIENTIFIC.exec(s);
+  if (sci) {
+    const mantissa = parseDouble(sci[1].replace(',', '.'));
+    const exponent = parseInt10(normaliseSign(sci[2]));
+    if (mantissa != null && exponent != null) {
+      const u = unitFrom(s.slice(sci[0].length), spec);
+      return FV.num(quantity(mantissa * pow10(exponent), { unit: u.unit, display, approximate, note, unitAuthored: u.authored }));
+    }
+  }
+  const bare = BARE_POWER.exec(s);
+  if (bare) {
+    const exponent = parseInt10(normaliseSign(bare[1]));
+    if (exponent != null) {
+      const u = unitFrom(s.slice(bare[0].length), spec);
+      return FV.num(quantity(pow10(exponent), { unit: u.unit, display, approximate, note, unitAuthored: u.authored }));
+    }
+  }
+  if (spec.allowsRange) {
+    const r = RANGE.exec(s);
+    if (r) {
+      const lo = parseDouble(r[1]);
+      const hi = parseDouble(r[2]);
+      if (lo != null && hi != null) {
+        const u = unitFrom(s.slice(r[0].length), spec);
+        return FV.num(quantity(lo, { high: hi, unit: u.unit, display, approximate, note, unitAuthored: u.authored }));
+      }
+    }
+  }
+  const lead = LEADING_NUMBER.exec(s);
+  if (lead) {
+    const n = parseDouble(normaliseSign(lead[1]).replaceAll(',', ''));
+    if (n != null) {
+      const rem = s.slice(lead[0].length);
+      const u = rem.trimStart().startsWith('%') ? { unit: '%', authored: true } : unitFrom(rem, spec);
+      return FV.num(quantity(n, { unit: u.unit, display, approximate, note, unitAuthored: u.authored }));
+    }
+  }
+  return FV.text(original.trim());
+}
+
+// ---------- SeriesCanon ----------
+const SERIES_LABEL_KEY = {
+  AlkaliMetal: 'ai_series_alkali_metal_label',
+  AlkalineEarthMetal: 'ai_series_alkaline_earth_label',
+  TransitionMetal: 'ai_series_transition_metal_label',
+  PostTransitionMetal: 'ai_series_transition_metal_label',
+  Metalloid: 'ai_series_metalloid_label',
+  ReactiveNonmetal: 'ai_series_nonmetal_label',
+  OtherNonmetal: 'ai_series_nonmetal_label',
+  NobleGas: 'ai_series_noble_gas_label',
+  Halogen: 'ai_series_halogen_label',
+  Lanthanoid: 'ai_series_lanthanide_label',
+  Actinide: 'ai_series_actinide_label',
+  Unknown: 'ai_series_nonmetal_label',
+};
+const SERIES_IDS = ['AlkaliMetal', 'AlkalineEarthMetal', 'TransitionMetal', 'PostTransitionMetal', 'Metalloid', 'ReactiveNonmetal', 'OtherNonmetal', 'NobleGas', 'Halogen', 'Lanthanoid', 'Actinide', 'Unknown'];
+
+const canonNorm = (raw) => [...raw.toLowerCase().normalize('NFD')].filter(isLetterOrDigit).join('');
+const SeriesCanon = {
+  series(raw) {
+    if (raw == null) return 'Unknown';
+    const k = canonNorm(raw);
+    if (!k) return 'Unknown';
+    if (k.includes('alkalineearth') || k.includes('alkaliearth')) return 'AlkalineEarthMetal';
+    if (k.includes('alkali')) return 'AlkaliMetal';
+    if (k.includes('posttransition')) return 'PostTransitionMetal';
+    if (k.includes('transition')) return 'TransitionMetal';
+    if (k.includes('metalloid') || k.includes('semimetal')) return 'Metalloid';
+    if (k.includes('noblegas') || k.includes('inertgas')) return 'NobleGas';
+    if (k.includes('halogen')) return 'Halogen';
+    if (k.startsWith('lanthan')) return 'Lanthanoid';
+    if (k.startsWith('actin')) return 'Actinide';
+    if (k.includes('reactivenonmetal')) return 'ReactiveNonmetal';
+    if (k.includes('othernonmetal')) return 'OtherNonmetal';
+    if (k.includes('nonmetal')) return 'OtherNonmetal';
+    return 'Unknown';
+  },
+  block(raw) {
+    if (raw == null) return 'Unknown';
+    const k = canonNorm(raw);
+    if (k.startsWith('s')) return 'S';
+    if (k.startsWith('p')) return 'P';
+    if (k.startsWith('d')) return 'D';
+    if (k.startsWith('f')) return 'F';
+    return 'Unknown';
+  },
+  phase(raw) {
+    if (raw == null) return null;
+    const k = canonNorm(raw);
+    return k === 'solid' || k === 'liquid' || k === 'gas' ? k : null;
+  },
+  radioactive: (raw) => raw != null && canonNorm(raw).startsWith('y'),
+};
+
+// ---------- IsotopeParser ----------
+const YEAR = 3.15576e7;
+const UNIT_SECONDS = orderBy([
+  ['nanoseconds', 1e-9], ['nanosecond', 1e-9], ['microseconds', 1e-6], ['microsecond', 1e-6],
+  ['milliseconds', 1e-3], ['millisecond', 1e-3], ['million years', YEAR * 1e6], ['million y', YEAR * 1e6],
+  ['billion years', YEAR * 1e9], ['seconds', 1], ['second', 1], ['minutes', 60], ['minute', 60],
+  ['hours', 3600], ['hour', 3600], ['days', 86400], ['day', 86400], ['years', YEAR], ['year', YEAR],
+  ['ps', 1e-12], ['ns', 1e-9], ['μs', 1e-6], ['µs', 1e-6], ['us', 1e-6], ['ms', 1e-3], ['min', 60], ['hr', 3600],
+  ['s', 1], ['h', 3600], ['d', 86400], ['y', YEAR], ['a', YEAR], ['m', 60],
+], desc((p) => p[0].length));
+const ISO_SCIENTIFIC = jre('([\\d.]+)\\s*[×xX*]\\s*10\\s*\\^?\\s*([+\\-−–]?\\d+)');
+const ISO_LEADING = jre('^\\s*([\\d.]+)');
+const DIGITS_SEPS = jre('[\\d.,]', 'g');
+
+const isStableHalfLife = (h) => {
+  const l = h.trim().toLowerCase();
+  return l.startsWith('stable') || l.startsWith('observationally stable');
+};
+function halfLifeSeconds(raw) {
+  let s = raw.trim();
+  if (!s || isNullToken(s) || isStableHalfLife(s)) return null;
+  s = s.replace(/minu-Tes/gi, 'minutes');
+  s = replaceAll(GLUED_UNCERTAINTY, s, (m) => m[1]);
+  s = s.replace(/[−–]/g, '-');
+  s = trimChars(s, ['~', '≈', '<', '>', ' '], true, false);
+  let magnitude, remainder;
+  const sci = ISO_SCIENTIFIC.exec(s);
+  if (sci) {
+    const mantissa = parseDouble(sci[1]);
+    if (mantissa == null) return null;
+    const e = parseInt10(sci[2].replaceAll('+', ''));
+    if (e == null) return null;
+    magnitude = mantissa * Math.pow(10, e);
+    remainder = s.slice(sci.index + sci[0].length);
+  } else {
+    const m = ISO_LEADING.exec(s);
+    if (!m) return null;
+    const v = parseDouble(m[1]);
+    if (v == null) return null;
+    magnitude = v;
+    remainder = s.slice(m.index + m[0].length);
+  }
+  const f = unitFactor(remainder);
+  return f != null ? magnitude * f : null;
+}
+function unitFactor(rem) {
+  let c = rem.toLowerCase().replaceAll('(', ' ').replaceAll(')', ' ').replaceAll('^', ' ');
+  c = replaceAll(DIGITS_SEPS, c, ' ').trim();
+  if (!c) return null;
+  for (const [t, sec] of UNIT_SECONDS) if (c === t || c.startsWith(t + ' ')) return sec;
+  const sp = c.indexOf(' ');
+  const first = sp < 0 ? c : c.slice(0, sp);
+  for (const [t, sec] of UNIT_SECONDS) if (t === first) return sec;
+  return null;
+}
+const rowStr = (row, k) => (k in row && row[k] != null ? String(row[k]).trim() : null);
+function intOf(row, k) {
+  const s = rowStr(row, k);
+  if (s == null || isNullToken(s)) return null;
+  const digits = [...s].filter(isAsciiDigit).join('');
+  return digits.length ? parseInt(digits, 10) : null;
+}
+function roundedMass(row, k) {
+  const s = rowStr(row, k);
+  if (s == null || isNullToken(s)) return null;
+  const m = parseDouble(s);
+  return m != null && m > 0 ? roundAway(m) : null;
+}
+function parseIsotopes(row) {
+  const out = [];
+  for (let slot = 1; slot <= 42; slot++) {
+    const name = rowStr(row, `iso_${slot}`);
+    if (!name || isNullToken(name)) continue;
+    const half = rowStr(row, `iso_half_${slot}`) ?? '';
+    const decay = rowStr(row, `decay_type_${slot}`);
+    out.push({
+      name,
+      massNumber: intOf(row, `iso_A_${slot}`) ?? roundedMass(row, `iso_mass_${slot}`),
+      decayType: decay != null && !isNullToken(decay) ? decay : null,
+      halfLifeSeconds: halfLifeSeconds(half),
+      halfLifeDisplay: half,
+      stable: isStableHalfLife(half),
+      protons: intOf(row, `iso_Z_${slot}`),
+      neutrons: intOf(row, `iso_N_${slot}`),
+      nucleons: intOf(row, `iso_A_${slot}`),
+    });
+  }
+  return out;
+}
+
+// ---------- UnitConverter ----------
+const ALIASES = {
+  k: 'K', kelvin: 'K', kelvins: 'K', c: '°C', '°c': '°C', celsius: '°C', centigrade: '°C', degc: '°C',
+  f: '°F', '°f': '°F', fahrenheit: '°F', degf: '°F', 'g/cm3': 'g/cm³', 'g/cm^3': 'g/cm³', 'g/cm³': 'g/cm³',
+  'kg/m3': 'kg/m³', 'kg/m^3': 'kg/m³', 'kg/m³': 'kg/m³', u: 'u', amu: 'u', da: 'u', dalton: 'u',
+  pm: 'pm', picometer: 'pm', picometre: 'pm', nm: 'nm', angstrom: 'Å', å: 'Å', a: 'Å',
+  ev: 'eV', 'kj/mol': 'kJ/mol', 'j/mol': 'J/mol', gpa: 'GPa', mpa: 'MPa', pa: 'Pa', kpa: 'kPa',
+  atm: 'atm', atmosphere: 'atm', atmospheres: 'atm', bar: 'bar', mmhg: 'mmHg', torr: 'Torr',
+  'm/s': 'm/s', 'km/h': 'km/h', nωm: 'nΩm', nohmm: 'nΩm', μωm: 'µΩm', µωm: 'µΩm', ωm: 'Ωm',
+  'cm3/mol': 'cm³/mol', 'cm^3/mol': 'cm³/mol', 'cm³/mol': 'cm³/mol', 'mg/kg': 'mg/kg', ppm: 'mg/kg', '%': '%',
+  'μg/l': 'µg/l', 'ug/l': 'µg/l', b: 'b', barn: 'b', barns: 'b',
+  'w/(m·k)': 'W/(m·K)', 'w/(m*k)': 'W/(m·K)', 'w/mk': 'W/(m·K)', 'j/(g·k)': 'J/(g·K)', 'j/(g*k)': 'J/(g·K)',
+  'j/(mol·k)': 'J/(mol·K)', 'j/(mol*k)': 'J/(mol·K)',
+  s: 's', sec: 's', second: 's', seconds: 's', sekund: 's', sekunder: 's', sekunde: 's', sekunden: 's', segundo: 's',
+  segundos: 's', seconde: 's', secondes: 's', secondi: 's', ms: 'ms', millisecond: 'ms', milliseconds: 'ms',
+  us: 'µs', microsecond: 'µs', microseconds: 'µs', ns: 'ns', nanosecond: 'ns', nanoseconds: 'ns',
+  min: 'min', minute: 'min', minutes: 'min', minuter: 'min', minuten: 'min', minuto: 'min', minutos: 'min', minuti: 'min',
+  h: 'h', hr: 'h', hrs: 'h', hour: 'h', hours: 'h', timme: 'h', timmar: 'h', stunde: 'h', stunden: 'h',
+  hora: 'h', horas: 'h', heure: 'h', heures: 'h', ora: 'h', ore: 'h',
+  d: 'd', day: 'd', days: 'd', dag: 'd', dagar: 'd', tag: 'd', tage: 'd', dia: 'd', dias: 'd', jour: 'd',
+  jours: 'd', giorno: 'd', giorni: 'd',
+  yr: 'yr', yrs: 'yr', year: 'yr', years: 'yr', ar: 'yr', år: 'yr', jahr: 'yr', jahre: 'yr', jahren: 'yr',
+  ano: 'yr', anos: 'yr', año: 'yr', años: 'yr', ans: 'yr', annee: 'yr', annees: 'yr', anno: 'yr', anni: 'yr', taon: 'yr',
+  kyr: 'kyr', myr: 'Myr', gyr: 'Gyr',
+  l: 'L', litre: 'L', litres: 'L', liter: 'L', liters: 'L', ml: 'mL', millilitre: 'mL', millilitres: 'mL',
+  milliliter: 'mL', milliliters: 'mL', cc: 'cm³', ul: 'µL', microlitre: 'µL', microliter: 'µL',
+  dm3: 'dm³', 'dm^3': 'dm³', 'dm³': 'dm³', cm3: 'cm³', 'cm^3': 'cm³', 'cm³': 'cm³', m3: 'm³', 'm^3': 'm³', 'm³': 'm³',
+  mole: 'mol', moles: 'mol', moli: 'mol', mols: 'mol', mmol: 'mmol', millimole: 'mmol', millimoles: 'mmol',
+  umol: 'µmol', micromole: 'µmol', micromoles: 'µmol', molar: 'M', 'mol/l': 'M', 'mol/liter': 'M', 'mol/litre': 'M',
+  'moles per litre': 'M', 'moles per liter': 'M', 'mol/dm3': 'mol/dm³', 'mol/m3': 'mol/m³', millimolar: 'mM', micromolar: 'µM',
+};
+const CASE_SENSITIVE = { M: 'M', mM: 'mM', µM: 'µM', μM: 'µM', m: 'm', L: 'L' };
+const FACTORS = {
+  pm: ['Length', 1e-12], Å: ['Length', 1e-10], nm: ['Length', 1e-9], m: ['Length', 1],
+  'g/cm³': ['Density', 1000], 'kg/m³': ['Density', 1], u: ['Mass', 1], eV: ['Energy', 1],
+  'kJ/mol': ['EnergyPerMol', 1], 'J/mol': ['EnergyPerMol', 0.001],
+  Pa: ['Pressure', 1], kPa: ['Pressure', 1e3], MPa: ['Pressure', 1e6], GPa: ['Pressure', 1e9], atm: ['Pressure', 101325],
+  bar: ['Pressure', 1e5], mmHg: ['Pressure', 133.322387415], Torr: ['Pressure', 101325 / 760],
+  'm/s': ['Velocity', 1], 'km/h': ['Velocity', 1 / 3.6], nΩm: ['Resistivity', 1e-9], µΩm: ['Resistivity', 1e-6], Ωm: ['Resistivity', 1],
+  'cm³/mol': ['VolumePerMol', 1], 'mg/kg': ['Concentration', 1], '%': ['Concentration', 10000], b: ['Area', 1],
+  'W/(m·K)': ['Conductivity', 1], 'J/(g·K)': ['HeatCapacity', 1], 'J/(mol·K)': ['HeatCapacity', 1],
+  s: ['Time', 1], ms: ['Time', 1e-3], µs: ['Time', 1e-6], ns: ['Time', 1e-9], min: ['Time', 60], h: ['Time', 3600], d: ['Time', 86400],
+  yr: ['Time', 3.15576e7], kyr: ['Time', 3.15576e10], Myr: ['Time', 3.15576e13], Gyr: ['Time', 3.15576e16],
+  L: ['Volume', 1], mL: ['Volume', 1e-3], µL: ['Volume', 1e-6], 'dm³': ['Volume', 1], 'cm³': ['Volume', 1e-3], 'm³': ['Volume', 1000],
+  mol: ['Amount', 1], mmol: ['Amount', 1e-3], µmol: ['Amount', 1e-6],
+  M: ['Molarity', 1], 'mol/dm³': ['Molarity', 1], mM: ['Molarity', 1e-3], µM: ['Molarity', 1e-6], 'mol/m³': ['Molarity', 1e-3],
+};
+const BRIDGES = { 'Energy>EnergyPerMol': 96.48533212, 'EnergyPerMol>Energy': 1 / 96.48533212 };
+const TEMPS = new Set(['K', '°C', '°F']);
+const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+
+const UnitConverter = {
+  canonical(raw) {
+    if (raw == null) return null;
+    const t = trimChars(raw.normalize('NFKC').trim(), ['(', ')']).trim();
+    if (!t) return null;
+    if (own(CASE_SENSITIVE, t)) return CASE_SENSITIVE[t];
+    const lower = t.toLowerCase();
+    if (own(ALIASES, lower)) return ALIASES[lower];
+    return t;
+  },
+  knownUnit(token) {
+    const c = UnitConverter.canonical(token);
+    if (c == null) return null;
+    return TEMPS.has(c) || own(FACTORS, c) ? c : null;
+  },
+  dimensionOf(unit) {
+    const c = UnitConverter.canonical(unit);
+    if (c == null) return null;
+    if (TEMPS.has(c)) return 'Temperature';
+    return own(FACTORS, c) ? FACTORS[c][0] : null;
+  },
+  convert(value, from, to) {
+    const f = UnitConverter.canonical(from);
+    const t = UnitConverter.canonical(to);
+    if (f == null || t == null) return null;
+    if (f === t) return value;
+    if (TEMPS.has(f) && TEMPS.has(t)) return UnitConverter.convertTemperature(value, f, t);
+    if (!own(FACTORS, f) || !own(FACTORS, t)) return null;
+    if (FACTORS[f][0] !== FACTORS[t][0]) return null;
+    return (value * FACTORS[f][1]) / FACTORS[t][1];
+  },
+  convertAcrossBridges(value, from, to) {
+    const direct = UnitConverter.convert(value, from, to);
+    if (direct != null) return direct;
+    const f = UnitConverter.canonical(from);
+    const t = UnitConverter.canonical(to);
+    if (f == null || t == null) return null;
+    const fd = UnitConverter.dimensionOf(f);
+    const td = UnitConverter.dimensionOf(t);
+    if (fd == null || td == null) return null;
+    const bridge = BRIDGES[`${fd}>${td}`];
+    if (bridge == null || !own(FACTORS, f) || !own(FACTORS, t)) return null;
+    return (value * FACTORS[f][1] * bridge) / FACTORS[t][1];
+  },
+  convertible(from, to) {
+    const fd = UnitConverter.dimensionOf(from);
+    const td = UnitConverter.dimensionOf(to);
+    if (fd == null || td == null) return false;
+    return fd === td || BRIDGES[`${fd}>${td}`] != null;
+  },
+  isBridged(from, to) {
+    const fd = UnitConverter.dimensionOf(from);
+    const td = UnitConverter.dimensionOf(to);
+    if (fd == null || td == null) return false;
+    return fd !== td && BRIDGES[`${fd}>${td}`] != null;
+  },
+  convertTemperature(value, from, to) {
+    const k = from === 'K' ? value : from === '°C' ? value + 273.15 : from === '°F' ? ((value - 32) * 5) / 9 + 273.15 : null;
+    if (k == null) return null;
+    return to === 'K' ? k : to === '°C' ? k - 273.15 : to === '°F' ? ((k - 273.15) * 9) / 5 + 32 : null;
+  },
+  /** Convert(Quantity, to). */
+  convertQuantity(q, to) {
+    const value = UnitConverter.convert(q.value, q.unit, to);
+    if (value == null) return null;
+    const high = q.high != null ? UnitConverter.convert(q.high, q.unit, to) : null;
+    const target = UnitConverter.canonical(to);
+    return { ...q, value, high, unit: target, display: UnitConverter.formatValue(value) + (target == null ? '' : ' ' + target), unitAuthored: target != null };
+  },
+  formatValue(value) {
+    const r = roundAway(value * 100) / 100;
+    return r === Math.floor(r) && Math.abs(r) < 1e15 ? String(Math.trunc(r)) : numberText(r);
+  },
+};
+
+// ---------- KnowledgeStore ----------
+class LocalizedView {
+  constructor(language, elements, datasetTitles = null) {
+    this.language = language;
+    this.elements = elements; // Map key → { name, description, seriesName, appearance, phase, electricalType, magneticType }
+    this.datasetTitles = datasetTitles ?? new Map();
+  }
+  name(key) {
+    return this.elements.get(key)?.name ?? null;
+  }
+  tableNames(dataset) {
+    return this.datasetTitles.get('dataset/' + dataset) ?? [];
+  }
+  datasetTitlesOf(row) {
+    const t = this.datasetTitles.get(row.key);
+    if (t) return t;
+    if (row.dataset === 'ion' || row.dataset === 'electrode') {
+      const n = this.name(row.title.toLowerCase());
+      if (n && n.trim() && n !== row.title) return [n];
+    }
+    return [];
+  }
+  text(key, fieldId) {
+    const e = this.elements.get(key);
+    if (!e) return null;
+    const v = { name: e.name, description: e.description, series: e.seriesName, appearance: e.appearance, phase: e.phase, electrical_type: e.electricalType, magnetic_type: e.magneticType }[fieldId] ?? null;
+    return v != null && v.trim().length > 0 && !isNullToken(v) ? v : null;
+  }
+}
+
+/** The seven display fields of one language's element table. */
+function buildOverlay(language, rows, titles) {
+  const map = new Map();
+  const tx = (r, k) => (r[k] == null ? '' : String(r[k]));
+  for (const [key, r] of Object.entries(rows)) {
+    map.set(key, {
+      name: tx(r, 'element'), description: tx(r, 'description'), seriesName: tx(r, 'element_group'),
+      appearance: tx(r, 'element_appearance'), phase: tx(r, 'element_phase'),
+      electricalType: tx(r, 'electrical_type'), magneticType: tx(r, 'magnetic_type'),
+    });
+  }
+  return new LocalizedView(language, map, titles);
+}
+
+class KnowledgeStore {
+  constructor(elements, coverage) {
+    this.elements = elements;
+    this.byKey = new Map(elements.map((r) => [r.key.toLowerCase(), r]));
+    this.bySymbolMap = new Map();
+    for (const r of elements) if (r.symbol) this.bySymbolMap.set(r.symbol.toLowerCase(), r);
+    this.byAtomicNumber = new Map(elements.map((r) => [r.atomicNumber, r]));
+    this.coverage = coverage;
+  }
+  get size() {
+    return this.elements.length;
+  }
+  element(key) {
+    return key != null ? this.byKey.get(key.toLowerCase()) ?? null : null;
+  }
+  bySymbol(symbol) {
+    return symbol != null ? this.bySymbolMap.get(symbol.toLowerCase()) ?? null : null;
+  }
+  byNumber(z) {
+    return z != null ? this.byAtomicNumber.get(z) ?? null : null;
+  }
+  inSeries(series) {
+    return this.elements.filter((e) => e.series === series);
+  }
+  coverageOf(fieldId) {
+    return this.coverage.get(fieldId) ?? 0;
+  }
+  quantityIn(record, fieldId, targetUnit) {
+    const spec = FIELD_BY_ID.get(fieldId);
+    if (!spec) return null;
+    if (targetUnit != null && spec.jsonKeys.length > 1) {
+      const wanted = UnitConverter.canonical(targetUnit);
+      const stored = asQuantity(record.values.get(`${fieldId}@${wanted}`));
+      if (stored) return stored;
+    }
+    const main = recQuantity(record, fieldId);
+    if (!main) return null;
+    if (targetUnit == null) return main;
+    return UnitConverter.convertQuantity(main, targetUnit) ?? main;
+  }
+
+  /** KnowledgeStore.Build over the English element table ({ key: row }). */
+  static build(rows) {
+    const records = [];
+    const coverage = new Map();
+    const bump = (id) => coverage.set(id, (coverage.get(id) ?? 0) + 1);
+    for (const [key, row] of Object.entries(rows)) {
+      const values = new Map();
+      const raw = (k) => (k in row ? row[k] : null);
+      for (const s of FIELDS) {
+        if (s.ordinalRange) {
+          for (let slot = s.ordinalRange[0]; slot <= s.ordinalRange[1]; slot++) {
+            const p = parseValue(raw(jsonKeyForOrdinal(s, slot)), s);
+            if (!isMissing(p)) values.set(`${s.id}#${slot}`, p);
+          }
+          if (values.has(`${s.id}#1`)) values.set(s.id, values.get(`${s.id}#1`));
+        } else if (s.jsonKeys.length > 1) {
+          let primary = FV.missing;
+          let fallback = FV.missing;
+          for (const jk of s.jsonKeys) {
+            const p = parseValue(raw(jk), s);
+            if (isMissing(p)) continue;
+            const unit = UnitConverter.canonical(asQuantity(p)?.unit ?? null);
+            if (unit != null) values.set(`${s.id}@${unit}`, p);
+            if (unit === s.canonicalUnit) primary = p;
+            if (isMissing(fallback)) fallback = p;
+          }
+          if (isMissing(primary) && !isMissing(fallback)) {
+            const q = asQuantity(fallback);
+            const converted = q && s.canonicalUnit != null ? UnitConverter.convertQuantity(q, s.canonicalUnit) : null;
+            primary = converted ? FV.num(converted) : fallback;
+          }
+          if (!isMissing(primary)) values.set(s.id, primary);
+        } else {
+          const p = parseValue(raw(s.jsonKeys[0]), s);
+          if (!isMissing(p)) values.set(s.id, p);
+        }
+        if (values.has(s.id)) bump(s.id);
+      }
+      const z = Math.trunc(asQuantity(values.get('atomic_number'))?.value ?? 0);
+      const numQ = (v) => quantity(v, { display: String(v) });
+      const period = periodOf(z);
+      if (period > 0) {
+        values.set('period', FV.num(numQ(period)));
+        bump('period');
+      }
+      const group = groupOf(z);
+      if (group != null) {
+        values.set('group_number', FV.num(numQ(group)));
+        bump('group_number');
+      }
+      const valence = valenceElectrons(z);
+      if (valence != null) {
+        values.set('valence_electrons', FV.num(numQ(valence)));
+        bump('valence_electrons');
+      }
+      const syn = isSynthetic(z);
+      values.set('synthetic', FV.enumOf(syn ? 'YES' : 'NO', syn ? 'Synthetic' : 'Naturally occurring'));
+      bump('synthetic');
+      const intV = (id) => {
+        const q = asQuantity(values.get(id));
+        return q ? Math.trunc(q.value) : null;
+      };
+      const special = values.get('nfpa_special');
+      const nfpa = { health: intV('nfpa_health'), flammability: intV('nfpa_flammability'), instability: intV('nfpa_instability'), special: special?.kind === 'text' ? special.raw : null };
+      const txt = (k) => (row[k] == null ? null : String(row[k]));
+      const sym = values.get('symbol');
+      records.push({
+        key,
+        symbol: sym?.kind === 'text' ? sym.raw : '',
+        atomicNumber: z,
+        period: periodOf(z),
+        groupNumber: groupOf(z),
+        series: SeriesCanon.series(txt('element_group')),
+        block: SeriesCanon.block(txt('element_block')),
+        phase: SeriesCanon.phase(txt('element_phase')),
+        radioactive: SeriesCanon.radioactive(txt('radioactive')),
+        values,
+        isotopes: parseIsotopes(row),
+        nfpa: nfpa.health == null && nfpa.flammability == null && nfpa.instability == null && nfpa.special == null ? null : nfpa,
+        get synthetic() {
+          return isSynthetic(this.atomicNumber);
+        },
+        get stableIsotopeCount() {
+          return this.isotopes.filter((i) => i.stable).length;
+        },
+      });
+    }
+    records.sort((a, b) => a.atomicNumber - b.atomicNumber);
+    return new KnowledgeStore(records, coverage);
+  }
+}
+const recValue = (r, id) => r.values.get(id) ?? FV.missing;
+const recQuantity = (r, id) => asQuantity(recValue(r, id));
+
+// ---------- Fraction (exact rationals, 64-bit like C# long with checked overflow) ----------
+const LMAX = (1n << 63n) - 1n;
+const LMIN = -(1n << 63n);
+const chk = (x) => {
+  if (x > LMAX || x < LMIN) throw new RangeError('overflow');
+  return x;
+};
+const babs = (x) => (x < 0n ? -x : x);
+const bgcd = (a, b) => {
+  while (b !== 0n) [a, b] = [b, a % b];
+  return babs(a);
+};
+class Fraction {
+  constructor(num, den) {
+    this.num = num;
+    this.den = den;
+  }
+  static of(n, d = 1n) {
+    n = BigInt(n);
+    d = BigInt(d);
+    if (d === 0n) return null;
+    if (n === LMIN || d === LMIN) return null;
+    if (n === 0n) return Fraction.ZERO;
+    const sign = n < 0n !== d < 0n ? -1n : 1n;
+    const an = babs(n), ad = babs(d);
+    const g = bgcd(an, ad);
+    return new Fraction(sign * (an / g), ad / g);
+  }
+  get isZero() {
+    return this.num === 0n;
+  }
+  add(b) {
+    try {
+      return Fraction.of(chk(chk(this.num * b.den) + chk(b.num * this.den)), chk(this.den * b.den));
+    } catch {
+      return null;
+    }
+  }
+  neg() {
+    return new Fraction(-this.num, this.den);
+  }
+  sub(b) {
+    return this.add(b.neg());
+  }
+  mul(b) {
+    try {
+      return Fraction.of(chk(this.num * b.num), chk(this.den * b.den));
+    } catch {
+      return null;
+    }
+  }
+  div(b) {
+    if (b.isZero) return null;
+    try {
+      return Fraction.of(chk(this.num * b.den), chk(this.den * b.num));
+    } catch {
+      return null;
+    }
+  }
+  toString() {
+    return this.den === 1n ? String(this.num) : `${this.num}/${this.den}`;
+  }
+  static lcm(a, b) {
+    if (a === 0n || b === 0n) return 0n;
+    const g = bgcd(a, b);
+    try {
+      return chk((babs(a) / g) * babs(b));
+    } catch {
+      return null;
+    }
+  }
+}
+Fraction.ZERO = new Fraction(0n, 1n);
+Fraction.ONE = new Fraction(1n, 1n);
+
+// ---------- ChemistryMath ----------
+const AVOGADRO = 6.02214076e23;
+const MOLE_QUANTITY = jre('([\\d.]+)\\s*(?:mol(?:e|es|i|s)?\\b|मोल|مول|摩尔)');
+const SUBSCRIPTS = '₀₁₂₃₄₅₆₇₈₉';
+const STATE_ANNOTATION = jre('\\s*\\((?:s|l|g|aq)\\)\\s*$', 'i');
+const isDigitU = (c) => /^\p{Nd}$/u.test(c);
+const isLowerU = (c) => /^\p{Ll}$/u.test(c);
+
+const ChemistryMath = {
+  stripStateAnnotation: (raw) => replaceAll(STATE_ANNOTATION, raw.trim(), '').trim(),
+  parseFormula(raw, atomicMassOf) {
+    const formula = normaliseFormula(raw);
+    const strict = strictParse(formula, atomicMassOf);
+    if (strict) return strict;
+    if (![...formula].some(isDigitU)) return null;
+    const fixedCase = recapitalise(formula, atomicMassOf);
+    return fixedCase == null ? null : strictParse(fixedCase, atomicMassOf);
+  },
+  elementCounts(raw, isKnownSymbol) {
+    const formula = normaliseFormula(ChemistryMath.stripStateAnnotation(raw));
+    const counts = countAtomsWithHydrates(formula);
+    if (counts && [...counts.keys()].every(isKnownSymbol)) return counts;
+    if (![...formula].some(isDigitU)) return null;
+    const fixedCase = recapitalise(formula, (s) => (isKnownSymbol(s) ? 1 : null));
+    if (fixedCase == null) return null;
+    const re = countAtomsWithHydrates(fixedCase);
+    return re && [...re.keys()].every(isKnownSymbol) ? re : null;
+  },
+  neutronsIn: (a, z) => (a - z >= 0 ? a - z : null),
+  molesToParticles: (m) => m * AVOGADRO,
+  particlesToMoles: (p) => p / AVOGADRO,
+  massToMoles: (g, mm) => (mm > 0 ? g / mm : null),
+};
+function recapitalise(formula, atomicMassOf) {
+  if (!formula) return null;
+  let sb = '';
+  let i = 0;
+  while (i < formula.length) {
+    const c = formula[i];
+    if (isDigitU(c) || c === '(' || c === ')' || c === '·') {
+      sb += c;
+      i++;
+      continue;
+    }
+    if (!isLetter(c)) return null;
+    let two = null;
+    if (i + 1 < formula.length && isLetter(formula[i + 1])) {
+      const pair = formula.substr(i, 2).toLowerCase();
+      two = pair[0].toUpperCase() + pair.slice(1);
+    }
+    const one = c.toUpperCase();
+    if (two != null && atomicMassOf(two) != null) {
+      sb += two;
+      i += 2;
+    } else if (atomicMassOf(one) != null) {
+      sb += one;
+      i++;
+    } else return null;
+  }
+  return sb;
+}
+function readNumber(text, from) {
+  let i = from;
+  while (i < text.length && isAsciiDigit(text[i])) i++;
+  if (i === from) return [null, 0];
+  return [parseInt(text.slice(from, i), 10), i - from];
+}
+const merge = (into, s, n) => into.set(s, (into.get(s) ?? 0) + n);
+function countAtoms(formula) {
+  // A formula may open with a group: (NH4)2SO4, [Co(NH3)6]Cl3.
+  if (!formula || !(isUpper(formula[0]) || formula[0] === '(')) return null;
+  const counts = new Map();
+  const stack = [];
+  let current = counts;
+  let index = 0;
+  let saw = false;
+  while (index < formula.length) {
+    const c = formula[index];
+    if (c === '(') {
+      stack.push(current);
+      current = new Map();
+      index++;
+    } else if (c === ')') {
+      if (!stack.length) return null;
+      index++;
+      const [mult, used] = readNumber(formula, index);
+      index += used;
+      const parent = stack.pop();
+      for (const [s, n] of current) merge(parent, s, n * (mult ?? 1));
+      current = parent;
+    } else if (isUpper(c)) {
+      let symbol = c;
+      index++;
+      if (index < formula.length && isLowerU(formula[index])) symbol += formula[index++];
+      const [n, used] = readNumber(formula, index);
+      index += used;
+      merge(current, symbol, n ?? 1);
+      saw = true;
+    } else return null;
+  }
+  if (!saw || stack.length) return null;
+  return counts;
+}
+function strictParse(formula, atomicMassOf) {
+  const counts = countAtomsWithHydrates(formula);
+  if (!counts) return null;
+  let total = 0;
+  const masses = new Map();
+  for (const [s, n] of counts) {
+    const m = atomicMassOf(s);
+    if (m == null) return null;
+    masses.set(s, m * n);
+    total += m * n;
+  }
+  if (total <= 0) return null;
+  const parts = [...counts].map(([s, n]) => ({ symbol: s, count: n, massContribution: masses.get(s), percent: (masses.get(s) / total) * 100 }));
+  return { formula, molarMass: total, parts };
+}
+function normaliseFormula(raw) {
+  let sb = '';
+  for (const c of raw.trim()) {
+    const sub = SUBSCRIPTS.indexOf(c);
+    if (sub >= 0) sb += String(sub);
+    else if (c === '·' || c === '•' || c === '*') sb += '·';
+    // A complex's square brackets group just as round ones do.
+    else if (c === '[') sb += '(';
+    else if (c === ']') sb += ')';
+    else if (isLetterOrDigit(c) || c === '(' || c === ')') sb += c;
+  }
+  return sb;
+}
+function countAtomsWithHydrates(formula) {
+  const counts = countSegments(formula);
+  // More atoms than the apps' integers hold: not a formula anybody means, there or here.
+  return counts && [...counts.values()].every((n) => n <= 2147483647) ? counts : null;
+}
+function countSegments(formula) {
+  if (!formula.includes('·')) return countAtoms(formula);
+  const total = new Map();
+  for (const seg of formula.split('·')) {
+    if (!seg) return null;
+    const [mult, used] = readNumber(seg, 0);
+    const body = seg.slice(used);
+    if (!body) return null;
+    const counts = countAtoms(body);
+    if (!counts) return null;
+    for (const [s, n] of counts) merge(total, s, n * (mult ?? 1));
+  }
+  return total.size === 0 ? null : total;
+}
+
+// ---------- EquationBalancer ----------
+const ARROW = jre('(?:<->|-{1,2}>|=>|→|⇌|⇄|⟶|(?<![<>=!])=(?![=>]))');
+const PLUS = jre('\\s\\+\\s|\\s\\+|\\+\\s', 'g');
+const LEADING_COEFF = jre('^(\\d+)\\s*(?=[A-Za-z(])');
+const PROSE = /^\p{Ll}+$/u;
+const PUNCT = [',', ';', ':', '?', '!', '.'];
+const allDigits = (s) => s.length > 0 && [...s].every(isDigitU);
+
+const EquationBalancer = {
+  MAX_SPECIES: 12,
+  MAX_COEFFICIENT: 1000,
+  spanOf(raw, isKnownSymbol) {
+    const arrow = ARROW.exec(raw);
+    if (!arrow) return null;
+    const before = matchesOf(/\S+/u, raw.slice(0, arrow.index)).reverse();
+    const after = matchesOf(/\S+/u, raw.slice(arrow.index + arrow[0].length)).map((m) => ({ 0: m[0], index: m.index + arrow.index + arrow[0].length }));
+    const left = walk(before, isKnownSymbol, true);
+    if (!left) return null;
+    const right = walk(after, isKnownSymbol, false);
+    if (!right) return null;
+    return { equation: [...left.tokens].reverse().join(' ') + ' -> ' + right.tokens.join(' '), start: left.edge, end: right.edge };
+  },
+  parse(raw, isKnownSymbol) {
+    const arrow = ARROW.exec(raw);
+    if (!arrow) return { kind: 'NoArrow' };
+    const left = sideOf(raw.slice(0, arrow.index), isKnownSymbol);
+    if (!left) return { kind: 'NotAnEquation' };
+    const right = sideOf(raw.slice(arrow.index + arrow[0].length), isKnownSymbol);
+    if (!right) return { kind: 'NotAnEquation' };
+    if (!left.length || !right.length) return { kind: 'NotAnEquation' };
+    if (left.length + right.length > 12) return { kind: 'TooManySpecies' };
+    return { kind: 'Sides', reactants: left, products: right };
+  },
+  parseEquation(raw, isKnownSymbol) {
+    const p = EquationBalancer.parse(raw, isKnownSymbol);
+    return p.kind === 'Sides' ? { reactants: p.reactants, products: p.products } : null;
+  },
+  balance(reactants, products) {
+    const failed = (reason, detail = null) => ({ kind: 'Failed', reason, detail });
+    if (!reactants.length || !products.length) return failed('ParseFailed');
+    if (reactants.length + products.length > 12) return failed('TooLarge');
+    const species = [...reactants, ...products];
+    const symbols = distinct(species.flatMap((s) => [...s.counts.keys()]));
+    for (const sym of symbols) {
+      if (!reactants.some((s) => s.counts.has(sym)) || !products.some((s) => s.counts.has(sym))) return failed('OneSidedElement', sym);
+    }
+    const matrix = [];
+    for (const sym of symbols) {
+      const row = [];
+      for (let c = 0; c < species.length; c++) {
+        const n = BigInt(species[c].counts.get(sym) ?? 0);
+        row.push(Fraction.of(c < reactants.length ? n : -n));
+      }
+      matrix.push(row);
+    }
+    const pivots = reduce(matrix);
+    if (!pivots) return failed('TooLarge');
+    const pivotCols = new Set(pivots.values());
+    const free = [...species.keys()].filter((c) => !pivotCols.has(c));
+    if (free.length === 0) return failed('NoSolution');
+    if (free.length > 1) return failed('Underdetermined');
+    const fc = free[0];
+    const solution = species.map(() => Fraction.ZERO);
+    solution[fc] = Fraction.ONE;
+    for (const [row, col] of pivots) solution[col] = matrix[row][fc].neg();
+    const ints = toSmallestIntegers(solution);
+    if (!ints) return failed('TooLarge');
+    if (ints.some((v) => v <= 0n)) return failed('NoSolution');
+    if (ints.some((v) => v > 1000n)) return failed('TooLarge');
+    const coeffs = ints.map(Number);
+    const tally = symbols.map((sym) => {
+      let l = 0, r = 0;
+      species.forEach((s, i) => {
+        const atoms = (s.counts.get(sym) ?? 0) * coeffs[i];
+        if (i < reactants.length) l += atoms;
+        else r += atoms;
+      });
+      return { symbol: sym, left: l, right: r };
+    });
+    if (tally.some((t) => t.left !== t.right)) return failed('NoSolution');
+    return {
+      kind: 'Balanced',
+      reactants: reactants.map((s, i) => ({ coefficient: coeffs[i], formula: s.formula })),
+      products: products.map((s, i) => ({ coefficient: coeffs[reactants.length + i], formula: s.formula })),
+      tally,
+    };
+  },
+};
+function walk(tokens, isKnownSymbol, backwards) {
+  const taken = [];
+  let edge = -1;
+  let expectSpecies = true;
+  for (let i = 0; i < tokens.length; i++) {
+    const match = tokens[i];
+    const token = trimChars(match[0], PUNCT);
+    const parts = splitPlus(token);
+    if (backwards) parts.reverse();
+    let stop = false;
+    for (const part of parts) {
+      if (expectSpecies && isSpecies(part, isKnownSymbol)) {
+        taken.push(part);
+        expectSpecies = false;
+      } else if (!expectSpecies && backwards && allDigits(part) && taken[taken.length - 1] !== '+') {
+        taken[taken.length - 1] = part + taken[taken.length - 1];
+      } else if (expectSpecies && !backwards && allDigits(part) && i + 1 < tokens.length && isSpecies(trimChars(tokens[i + 1][0], PUNCT), isKnownSymbol)) {
+        taken.push(part);
+      } else if (!expectSpecies && part === '+') {
+        taken.push(part);
+        expectSpecies = true;
+      } else {
+        stop = true;
+        break;
+      }
+    }
+    if (stop) break;
+    edge = backwards ? match.index : match.index + match[0].length - 1;
+  }
+  const joined = [];
+  for (const t of taken) {
+    if (joined.length && allDigits(joined[joined.length - 1])) joined[joined.length - 1] += t;
+    else joined.push(t);
+  }
+  while (joined.length && (joined[joined.length - 1] === '+' || allDigits(joined[joined.length - 1]))) joined.pop();
+  if (!joined.length || edge < 0) return null;
+  return { edge, tokens: joined };
+}
+function splitPlus(token) {
+  if (token === '+' || token.length < 2 || !token.slice(0, -1).includes('+')) return [token];
+  const out = [];
+  token.split('+').forEach((p, i) => {
+    if (i > 0) out.push('+');
+    out.push(p);
+  });
+  return out.filter((p) => p.length > 0);
+}
+function isSpecies(token, isKnownSymbol) {
+  if (!token || PROSE.test(token)) return false;
+  const cleaned = replaceAll(LEADING_COEFF, ChemistryMath.stripStateAnnotation(token).trim(), '').trim();
+  return cleaned.length > 0 && isUpper(cleaned[0]) && ChemistryMath.elementCounts(cleaned, isKnownSymbol) != null;
+}
+function sideOf(raw, isKnownSymbol) {
+  const species = [];
+  for (const token of raw.split(PLUS)) {
+    const words = token.trim().split(' ').filter(Boolean);
+    const formula = words.length > 1 ? words.filter((w) => !PROSE.test(w)).join(' ') : token;
+    const cleaned = replaceAll(LEADING_COEFF, ChemistryMath.stripStateAnnotation(formula).trim(), '').trim();
+    if (!cleaned) continue;
+    const cands = [cleaned, ...cleaned.split(/[ :]/).map((p) => p.trim())];
+    let parsed = null;
+    for (const c of cands) {
+      if (!c) continue;
+      const counts = ChemistryMath.elementCounts(c, isKnownSymbol);
+      if (counts) {
+        parsed = { formula: c, counts };
+        break;
+      }
+    }
+    if (!parsed) {
+      if (!species.length) continue;
+      return null;
+    }
+    species.push(parsed);
+    if (species.length > 40) return species;
+  }
+  return species;
+}
+function reduce(matrix) {
+  const pivots = new Map();
+  if (!matrix.length) return pivots;
+  const cols = matrix[0].length;
+  let row = 0;
+  for (let col = 0; col < cols; col++) {
+    let pr = -1;
+    for (let r = row; r < matrix.length; r++) if (!matrix[r][col].isZero) { pr = r; break; }
+    if (pr < 0) continue;
+    [matrix[row], matrix[pr]] = [matrix[pr], matrix[row]];
+    const pivot = matrix[row][col];
+    for (let c = 0; c < cols; c++) {
+      const d = matrix[row][c].div(pivot);
+      if (!d) return null;
+      matrix[row][c] = d;
+    }
+    for (let r = 0; r < matrix.length; r++) {
+      if (r === row) continue;
+      const factor = matrix[r][col];
+      if (factor.isZero) continue;
+      for (let c = 0; c < cols; c++) {
+        const p = matrix[row][c].mul(factor);
+        if (!p) return null;
+        const d = matrix[r][c].sub(p);
+        if (!d) return null;
+        matrix[r][c] = d;
+      }
+    }
+    pivots.set(row, col);
+    row++;
+    if (row === matrix.length) break;
+  }
+  return pivots;
+}
+function toSmallestIntegers(solution) {
+  let mult = 1n;
+  for (const f of solution) {
+    const n = Fraction.lcm(mult, f.den);
+    if (n == null) return null;
+    mult = n;
+  }
+  const scaled = [];
+  for (const f of solution) {
+    try {
+      scaled.push(chk(f.num * (mult / f.den)));
+    } catch {
+      return null;
+    }
+  }
+  const divisor = scaled.reduce((a, b) => bgcd(a, b), 0n);
+  if (divisor === 0n) return null;
+  return scaled.map((v) => v / divisor);
+}
+
+// ---------- DecayMath, SolutionMath, ReactivityScale, ElementImages ----------
+const DecayMath = {
+  EFFECTIVELY_GONE: 60,
+  halfLives: (elapsed, half) => (half <= 0 || !Number.isFinite(half) || elapsed < 0 || !Number.isFinite(elapsed) ? null : elapsed / half),
+  fractionRemaining: (n) => Math.pow(2, -n),
+  remaining(initial, elapsed, half) {
+    const n = DecayMath.halfLives(elapsed, half);
+    return n == null ? null : initial * DecayMath.fractionRemaining(n);
+  },
+  elapsedFor(initial, remaining, half) {
+    if (half <= 0 || !Number.isFinite(half) || initial <= 0 || remaining <= 0 || remaining > initial) return null;
+    return (half * Math.log(initial / remaining)) / Math.log(2);
+  },
+  decayConstant: (half) => (half > 0 && Number.isFinite(half) ? Math.log(2) / half : null),
+};
+const SolutionMath = {
+  complete(moles, molarity, litres) {
+    const known = [moles, molarity, litres].filter((v) => v != null);
+    if (known.length < 2 || known.some((v) => v <= 0 || !Number.isFinite(v))) return null;
+    if (moles != null && molarity != null) return { moles, molarity, litres: moles / molarity };
+    if (moles != null && litres != null) return { moles, molarity: moles / litres, litres };
+    if (molarity != null && litres != null) return { moles: molarity * litres, molarity, litres };
+    return null;
+  },
+  massOf: (moles, mm) => (mm > 0 && Number.isFinite(moles) ? moles * mm : null),
+  molesOf: (g, mm) => ChemistryMath.massToMoles(g, mm),
+  dilutionOf(c1, v1, c2, v2) {
+    const known = [c1, v1, c2, v2];
+    if (known.filter((v) => v != null).length !== 3) return null;
+    if (known.filter((v) => v != null).some((v) => v <= 0 || !Number.isFinite(v))) return null;
+    if (c1 == null) return { c1: (c2 * v2) / v1, v1, c2, v2 };
+    if (v1 == null) return { c1, v1: (c2 * v2) / c1, c2, v2 };
+    if (c2 == null) return { c1, v1, c2: (c1 * v1) / v2, v2 };
+    return { c1, v1, c2, v2: (c1 * v1) / c2 };
+  },
+  solventToAdd: (v1, v2) => v2 - v1,
+};
+const ReactivityScale = {
+  of(series, z, key) {
+    const k = key.toLowerCase();
+    if (k === 'fluorine') return 200;
+    if (k === 'caesium' || k === 'cesium' || k === 'francium') return 190;
+    switch (series) {
+      case 'AlkaliMetal': return 100 + z;
+      case 'AlkalineEarthMetal': return 80 + z;
+      case 'Halogen': return 100 - z;
+      case 'NobleGas': return 0;
+      default: return 50;
+    }
+  },
+  ofElement: (e) => ReactivityScale.of(e.series, e.atomicNumber, e.key),
+  moreReactive(l, r) {
+    const a = ReactivityScale.ofElement(l), b = ReactivityScale.ofElement(r);
+    return a === b ? null : a > b ? l : r;
+  },
+};
+const ElementImages = {
+  BASE_URL: 'https://jlindemann.se/atomic/element_images/',
+  urlFor(name) {
+    const n = name?.trim();
+    if (!n || n === '---') return null;
+    return ElementImages.BASE_URL + n[0].toUpperCase() + n.slice(1) + '.jpg';
+  },
+};
+
+// ---------- CalculatorMath: GasLaw, AcidBase, IonConfig, Empirical, Stoichiometry ----------
+const GasLaw = {
+  R: 0.08205736608096,
+  STP_KELVIN: 273.15,
+  STP_ATM: 1,
+  solve(atm, litres, moles, kelvin) {
+    const given = [atm, litres, moles, kelvin].filter((v) => v != null);
+    if (given.length !== 3 || given.some((v) => v <= 0 || !Number.isFinite(v))) return null;
+    const R = GasLaw.R;
+    const sol = (unknown, a, l, n, k) => ({ unknown, atm: a, litres: l, moles: n, kelvin: k, solved: { Pressure: a, Volume: l, Moles: n, Temperature: k }[unknown] });
+    if (atm == null) return sol('Pressure', (moles * R * kelvin) / litres, litres, moles, kelvin);
+    if (litres == null) return sol('Volume', atm, (moles * R * kelvin) / atm, moles, kelvin);
+    if (moles == null) return sol('Moles', atm, litres, (atm * litres) / (R * kelvin), kelvin);
+    return sol('Temperature', atm, litres, moles, (atm * litres) / (moles * R));
+  },
+};
+const STRONG_ACIDS = { HCl: 1, HBr: 1, HI: 1, HNO3: 1, HClO4: 1, HClO3: 1, H2SO4: 2 };
+const STRONG_BASES = { LiOH: 1, NaOH: 1, KOH: 1, RbOH: 1, CsOH: 1, 'Ca(OH)2': 2, 'Sr(OH)2': 2, 'Ba(OH)2': 2 };
+const sameCounts = (a, b) => a != null && a.size === b.size && [...a].every(([k, n]) => b.get(k) === n);
+const AcidBase = {
+  KW: 1e-14,
+  strong(formula, composition) {
+    const target = composition(formula);
+    if (!target) return null;
+    for (const acid of Object.keys(STRONG_ACIDS)) if (sameCounts(composition(acid), target)) return { formula: acid, base: false };
+    for (const b of Object.keys(STRONG_BASES)) if (sameCounts(composition(b), target)) return { formula: b, base: true };
+    return null;
+  },
+  solve(formula, base, molarity) {
+    if (molarity <= 0 || !Number.isFinite(molarity)) return null;
+    const factor = (base ? STRONG_BASES : STRONG_ACIDS)[formula];
+    if (factor == null) return null;
+    const supplied = molarity * factor;
+    const major = (supplied + Math.sqrt(supplied * supplied + 4 * AcidBase.KW)) / 2;
+    const minor = AcidBase.KW / major;
+    const r = base ? { hydrogen: minor, hydroxide: major } : { hydrogen: major, hydroxide: minor };
+    return { formula, molarity, factor, base, ...r, pH: -Math.log10(r.hydrogen), pOH: -Math.log10(r.hydroxide) };
+  },
+};
+const NOBLE = [[2, 'He'], [10, 'Ne'], [18, 'Ar'], [36, 'Kr'], [54, 'Xe'], [86, 'Rn'], [118, 'Og']];
+const FILLING = ['1s', '2s', '2p', '3s', '3p', '4s', '3d', '4p', '5s', '4d', '5p', '6s', '4f', '5d', '6p', '7s', '5f', '6d', '7p'];
+const CAPACITY = { s: 2, p: 6, d: 10, f: 14 };
+const L_ORDER = { s: 0, p: 1, d: 2, f: 3 };
+const SUPERS = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+const superscript = (n) => [...String(n)].map((c) => SUPERS[c.charCodeAt(0) - 48]).join('');
+const subshellText = (s) => `${s.n}${s.l}${superscript(s.electrons)}`;
+const configurationText = (c) => {
+  const parts = [...(c.core == null ? [] : [`[${c.core}]`]), ...c.subshells.map(subshellText)];
+  return parts.length ? parts.join(' ') : '—';
+};
+const IonConfig = {
+  parse: (text) => matchesOf(/(\d)([spdf])\^?(\d+)/, text).map((m) => ({ n: Number(m[1]), l: m[2], electrons: Number(m[3]) })),
+  ion(z, outer, charge) {
+    const subs = IonConfig.parse(outer);
+    if (!subs.length) return null;
+    const fillIndex = (s) => FILLING.indexOf(`${s.n}${s.l}`);
+    const coreZ = z - subs.reduce((a, s) => a + s.electrons, 0);
+    let core = null;
+    if (coreZ !== 0) {
+      const m = NOBLE.find(([nz]) => nz === coreZ);
+      if (!m) return null;
+      core = m[1];
+    }
+    if (charge > 0) {
+      for (let i = 0; i < charge; i++) {
+        const outermost = orderBy(subs.filter((s) => s.electrons > 0), desc((s) => s.n), desc((s) => L_ORDER[s.l]))[0];
+        if (!outermost) return null;
+        subs[subs.indexOf(outermost)] = { ...outermost, electrons: outermost.electrons - 1 };
+      }
+    } else if (charge < 0) {
+      for (let i = 0; i < -charge; i++) {
+        const last = Math.max(...subs.map(fillIndex));
+        const open = orderBy(subs.filter((s) => s.electrons < CAPACITY[s.l]), desc(fillIndex))[0];
+        if (open && fillIndex(open) >= last) subs[subs.indexOf(open)] = { ...open, electrons: open.electrons + 1 };
+        else {
+          if (last + 1 >= FILLING.length) return null;
+          const next = FILLING[last + 1];
+          subs.push({ n: Number(next[0]), l: next[1], electrons: 1 });
+        }
+      }
+    }
+    const remaining = subs.filter((s) => s.electrons > 0);
+    const total = coreZ + remaining.reduce((a, s) => a + s.electrons, 0);
+    const noble = NOBLE.find(([nz]) => nz === total)?.[1];
+    return noble ? { core: noble, subshells: [], isoelectronicWith: noble } : { core, subshells: remaining, isoelectronicWith: null };
+  },
+  ionLabel(symbol, charge) {
+    const size = Math.abs(charge);
+    return symbol + (size === 1 ? '' : superscript(size)) + (charge > 0 ? '⁺' : '⁻');
+  },
+};
+const Empirical = {
+  TOLERANCE: 0.1,
+  MAX_MULTIPLIER: 8,
+  MOLAR_MASS_TOLERANCE: 0.02,
+  format: (counts) => [...counts].map(([s, n]) => (n === 1 ? s : s + n)).join(''),
+  hill(symbols) {
+    const all = [...symbols];
+    const byOrd = (xs) => [...xs].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
+    if (!all.includes('C')) return byOrd(all);
+    const order = ['C'];
+    if (all.includes('H')) order.push('H');
+    order.push(...byOrd(all.filter((s) => s !== 'C' && s !== 'H')));
+    return order;
+  },
+  massOf(counts, atomicMassOf) {
+    let t = 0;
+    for (const [s, n] of counts) {
+      const am = atomicMassOf(s);
+      if (am == null) return null;
+      t += am * n;
+    }
+    return t;
+  },
+  fromMasses(masses, atomicMassOf, molarMass = null) {
+    if (masses.size < 2 || [...masses.values()].some((m) => m <= 0 || !Number.isFinite(m))) return null;
+    const atomic = new Map();
+    for (const s of masses.keys()) {
+      const am = atomicMassOf(s);
+      if (am == null) return null;
+      atomic.set(s, am);
+    }
+    const moles = new Map([...masses].map(([k, v]) => [k, v / atomic.get(k)]));
+    const smallest = Math.min(...moles.values());
+    const ratios = new Map([...moles].map(([k, v]) => [k, v / smallest]));
+    let multiplier = 0;
+    for (let k = 1; k <= 8; k++) {
+      if ([...ratios.values()].every((r) => Math.abs(r * k - roundAway(r * k)) <= 0.1)) {
+        multiplier = k;
+        break;
+      }
+    }
+    if (multiplier === 0) return null;
+    const order = Empirical.hill(masses.keys());
+    const counts = new Map(order.map((s) => [s, roundAway(ratios.get(s) * multiplier)]));
+    const rows = order.map((s) => ({ symbol: s, mass: masses.get(s), atomicMass: atomic.get(s), moles: moles.get(s), ratio: ratios.get(s), count: counts.get(s) }));
+    const mass = Empirical.massOf(counts, (s) => atomic.get(s) ?? null);
+    if (mass == null) return null;
+    return { counts, empiricalMass: mass, rows, multiplier, from: null, divisor: 1, molecularFormula: molarMass != null ? Empirical.molecularOf(counts, mass, molarMass) : null };
+  },
+  fromFormula(formula, counts, atomicMassOf) {
+    if (!counts.size || [...counts.values()].some((n) => n <= 0)) return null;
+    const g = (a, b) => (b === 0 ? a : g(b, a % b));
+    const divisor = [...counts.values()].reduce(g);
+    const reduced = new Map([...counts].map(([s, n]) => [s, n / divisor]));
+    const mass = Empirical.massOf(reduced, atomicMassOf);
+    if (mass == null) return null;
+    return { counts: reduced, empiricalMass: mass, rows: [], multiplier: 1, from: formula, divisor, molecularFormula: null };
+  },
+  molecularOf(counts, empiricalMass, molarMass) {
+    if (molarMass <= 0 || empiricalMass <= 0) return null;
+    const factor = roundAway(molarMass / empiricalMass);
+    if (factor < 1 || Math.abs(molarMass / (empiricalMass * factor) - 1) > 0.02) return null;
+    const m = new Map([...counts].map(([s, n]) => [s, n * factor]));
+    return { factor, counts: m, molarMass, formula: Empirical.format(m) };
+  },
+};
+const Stoichiometry = {
+  equation(lines) {
+    const side = (r) => lines.filter((l) => l.reactant === r).map((l) => (l.coefficient === 1 ? '' : String(l.coefficient)) + l.formula).join(' + ');
+    return side(true) + ' → ' + side(false);
+  },
+  solve(lines, givens) {
+    if (!lines.length || !givens.length) return null;
+    if (givens.some((g) => g.index < 0 || g.index >= lines.length || g.moles <= 0 || !Number.isFinite(g.moles))) return null;
+    if (new Set(givens.map((g) => g.index)).size !== givens.length) return null;
+    const reactants = givens.filter((g) => lines[g.index].reactant);
+    const deciding = reactants.length ? reactants : [...givens];
+    let first = deciding[0];
+    for (const g of deciding) if (g.moles / lines[g.index].coefficient < first.moles / lines[first.index].coefficient) first = g;
+    const extent = first.moles / lines[first.index].coefficient;
+    const limiting = reactants.length >= 2 ? first.index : null;
+    const amounts = lines.map((l, i) => ({ index: i, moles: extent * l.coefficient, grams: extent * l.coefficient * l.molarMass }));
+    const leftovers = [];
+    for (const g of reactants.filter((x) => x.index !== first.index)) {
+      const left = g.moles - extent * lines[g.index].coefficient;
+      if (left > 1e-9) leftovers.push({ index: g.index, moles: left, grams: left * lines[g.index].molarMass });
+    }
+    return { lines, givens, extent, limiting, amounts, leftovers, equation: Stoichiometry.equation(lines) };
+  },
+};
+
+// ---------- DataFacts ----------
+const DATA_FACT_FIELDS = ['density', 'melting_point', 'boiling_point', 'electronegativity', 'atomic_radius', 'ionization_energy', 'thermal_conductivity', 'specific_heat_capacity', 'fusion_heat', 'vaporization_heat'];
+class DataFacts {
+  constructor(store) {
+    this.rankings = DATA_FACT_FIELDS.map((fieldId) => ({
+      fieldId,
+      ranked: orderBy(
+        store.elements.filter((e) => e.atomicNumber >= 1 && e.atomicNumber <= 100).map((e) => ({ element: e, value: recQuantity(e, fieldId) })).filter((p) => p.value && !isRange(p.value)),
+        desc((p) => mid(p.value)),
+        (p) => p.element.atomicNumber,
+      ),
+    })).filter((r) => r.ranked.length >= 20);
+  }
+  extremes() {
+    return this.rankings.flatMap((r) => {
+      const top = r.ranked[0];
+      const lowest = mid(r.ranked[r.ranked.length - 1].value);
+      const bottom = orderBy(r.ranked.filter((p) => mid(p.value) === lowest), (p) => p.element.atomicNumber)[0];
+      return [
+        { elementKey: top.element.key, fieldId: r.fieldId, rank: 1, of: r.ranked.length, highest: true, quantity: top.value },
+        { elementKey: bottom.element.key, fieldId: r.fieldId, rank: 1, of: r.ranked.length, highest: false, quantity: bottom.value },
+      ];
+    });
+  }
+  forElement(key) {
+    const all = this.rankings.flatMap((r) => {
+      const at = r.ranked.findIndex((p) => p.element.key === key);
+      return at < 0 ? [] : [
+        { elementKey: key, fieldId: r.fieldId, rank: at + 1, of: r.ranked.length, highest: true, quantity: r.ranked[at].value },
+        { elementKey: key, fieldId: r.fieldId, rank: r.ranked.length - at, of: r.ranked.length, highest: false, quantity: r.ranked[at].value },
+      ];
+    }).filter((f) => f.rank <= 3);
+    return orderBy(all, (f) => f.rank, (f) => DATA_FACT_FIELDS.indexOf(f.fieldId))[0] ?? null;
+  }
+  forDay(day) {
+    const all = this.extremes();
+    return all.length ? all[((day % all.length) + all.length) % all.length] : null;
+  }
+  static render(fact, strings, names) {
+    const loc = names?.name(fact.elementKey);
+    const name = loc ? loc : fact.elementKey[0].toUpperCase() + fact.elementKey.slice(1);
+    const spec = FIELD_BY_ID.get(fact.fieldId);
+    const value = spec ? displayWithUnit(spec, fact.quantity, (k) => strings.get(k)) : fact.quantity.display;
+    const label = fieldLabelText(fact.fieldId, strings);
+    return fact.rank === 1
+      ? strings.get(fact.highest ? 'ai_fact_data_highest' : 'ai_fact_data_lowest', name, label, fact.of, value)
+      : strings.get(fact.highest ? 'ai_fact_data_rank_high' : 'ai_fact_data_rank_low', name, fact.rank, fact.of, label, value);
+  }
+}
+function fieldLabelText(fieldId, strings) {
+  const s = FIELD_BY_ID.get(fieldId);
+  if (!s) return fieldId.replaceAll('_', ' ');
+  let label = strings.get(sentenceLabel(s));
+  if (label != null && label.startsWith('str:')) label = null;
+  label ??= strings.get(s.labelKey);
+  const text = label == null || label.startsWith('str:') ? fieldId.replaceAll('_', ' ') : label.replaceAll(':', '').replaceAll('：', '').trim();
+  return strings.language === 'de' ? text : text.toLowerCase();
+}
+
+// ---------- Explanations ----------
+/**
+ * Words a question can be asked with or without, dropped before two questions are compared. "Why" and "how" stay, and
+ * so does "it": "what is its density" asks about the element before, not what density is.
+ */
+const QUESTION_FILLERS = new Set(('s re t a an the of is are was were be do does did to in on at for and or what whats which who whom ' +
+  'when where can could would should will shall may might must i me my you your we our there here so then as by with from into about tell explain ' +
+  'describe please mean means meaning meant definition define exactly actually simply basically simple word words term terms give some any know want hey ok have has').split(' '));
+const QUESTION_WORDS = new Map(Object.entries({
+  dont: 'don', doesnt: 'doesn', isnt: 'isn',
+  aluminum: 'aluminium', sulphur: 'sulfur', cesium: 'caesium', colour: 'color', colored: 'color', coloured: 'color', gases: 'gas', batteries: 'battery',
+  different: 'difference', differ: 'difference', differs: 'difference', vs: 'difference', versus: 'difference', compare: 'difference', compared: 'difference',
+  skillnad: 'difference', skillnaden: 'difference', comparison: 'difference', distinguish: 'difference', distinction: 'difference', differentiate: 'difference',
+  calculated: 'calculate', find: 'calculate', determine: 'calculate', compute: 'calculate', work: 'calculate', figure: 'calculate',
+}));
+/**
+ * What a question asks, as a set of its meaningful words, so that "What's the difference between ionic and covalent
+ * bonds?" and "ionic vs covalent bond" are one question. words: the question split into words, folded; stopwords:
+ * the language's own, or null for English.
+ */
+function questionWords(words, stopwords) {
+  const out = new Set();
+  for (const word of words) {
+    if (QUESTION_FILLERS.has(word) || (stopwords && stopwords.has(word))) continue;
+    let w = QUESTION_WORDS.get(word) ?? word;
+    if (w === word && !stopwords) {
+      if (w.length > 3 && w.endsWith('s') && !w.endsWith('ss')) w = w.slice(0, -1);
+      w = w.replaceAll('isation', 'ization');
+      w = QUESTION_WORDS.get(w) ?? w;
+    }
+    out.add(w);
+  }
+  if (out.has('difference')) for (const w of ['between', 'mellan', 'how']) out.delete(w);
+  if (out.has('calculate')) for (const w of ['how', 'out']) out.delete(w);
+  return out;
+}
+const sameWords = (a, b) => a.size === b.size && [...a].every((w) => b.has(w));
+
+const EXPL_FAMILY = { atomic_radius_empirical: 'atomic_radius', covalent_radius: 'atomic_radius', van_der_waals_radius: 'atomic_radius', electronegativity_allen: 'electronegativity' };
+class Explanations {
+  /** read(text, stopwords): the words of a question, as questionWords takes them. */
+  constructor(all, read = () => [], stopwords = null) {
+    this.all = all;
+    this.read = read;
+    this.stopwords = stopwords;
+    this.byKeyMap = new Map(all.map((e) => [e.key, e]));
+    // The reader's own wordings and the English ones, each read by its own language's rules.
+    this.asked = all.flatMap((e) => [
+      ...e.questions.map((q) => ({ e, english: stopwords == null, words: questionWords(read(q), stopwords) })),
+      ...e.englishQuestions.map((q) => ({ e, english: true, words: questionWords(read(q), null) })),
+    ]).filter((a) => a.words.size > 0);
+  }
+  /** The explanation that lists `message` as one of its questions, word order, fillers and plurals aside. */
+  forQuestion(message) {
+    const words = this.read(message);
+    if (words.length === 0 || words.length > 20) return null;
+    const own = questionWords(words, this.stopwords), english = questionWords(words, null);
+    return this.asked.find((a) => sameWords(a.words, a.english ? english : own))?.e ?? null;
+  }
+  /** Whether the reader's own language lists `message` as a question, not only English for it. */
+  listsInOwnWords(message) {
+    const words = this.read(message);
+    if (words.length === 0 || words.length > 20) return false;
+    const own = questionWords(words, this.stopwords);
+    return this.asked.some((a) => (this.stopwords == null || !a.english) && sameWords(a.words, own));
+  }
+  /** What to ask after `key`: the first question of each explanation it names, in the reader's language. */
+  nextQuestions(key) {
+    return (this.byKey(key)?.next ?? []).map((k) => this.byKey(k)?.questions[0]).filter(Boolean);
+  }
+  byKey(key) {
+    return this.byKeyMap.get(key) ?? null;
+  }
+  forTopic(normalized) {
+    let best = null, bestLength = -1;
+    for (const e of this.all) {
+      for (const parts of e.topics) {
+        if (!parts.every((p) => normalized.includes(p))) continue;
+        const len = parts.reduce((a, p) => a + p.length, 0);
+        if (len > bestLength) {
+          best = e;
+          bestLength = len;
+        }
+      }
+    }
+    return best;
+  }
+  forTrend(fieldId, scope) {
+    const family = EXPL_FAMILY[fieldId] ?? fieldId;
+    const cands = this.all.filter((e) => e.fieldId === family);
+    return cands.find((e) => e.scope === scope) ?? (scope == null ? cands[0] ?? null : null);
+  }
+  /**
+   * Explanations.Parse(spec, texts, english, language); normalize is TextMatching.NormalizeForLookup, read splits a
+   * question into words and stopwords are the language's own, null for English.
+   */
+  static parse(spec, texts, english, language, normalize, read = () => [], stopwords = null) {
+    const list = (cell, sep) => (cell ?? '').split(sep).map((p) => p.trim()).filter(Boolean);
+    const lines = (t) => (t ?? '').split('\n').map((l) => l.replace(/\r+$/, '')).filter((l) => l.trim() && !l.startsWith('#') && !l.startsWith('key\t')).map((l) => l.split('\t'));
+    const rows = (t) => {
+      const m = new Map();
+      for (const cells of lines(t)) {
+        const topics = (cells.length > 2 ? cells[2] : '').split('|').map((p) => p.trim()).filter(Boolean)
+          .map((phrase) => phrase.split('+').map((part) => normalize(part.trim())).filter(Boolean));
+        m.set(cells[0], { topics, text: (cells.length > 3 ? cells[3] : '').trim().replaceAll('\\n', '\n'), questions: list(cells[4], '|') });
+      }
+      return m;
+    };
+    const local = rows(texts);
+    const fallback = rows(english);
+    const cell = (cells, i) => (cells.length > i && cells[i].trim() ? cells[i] : null);
+    const out = [];
+    for (const cells of lines(spec)) {
+      const key = cells[0] ?? '';
+      if (!key.trim()) continue;
+      const row = local.get(key);
+      const fb = fallback.get(key);
+      const own = row && row.text.trim() ? row : null;
+      const text = own?.text ?? fb?.text;
+      if (text == null) continue;
+      const topics = distinct([...(row?.topics ?? []), ...(fb?.topics ?? [])], (t) => t.join('+'));
+      const scopeCell = cell(cells, 2);
+      const scope = scopeCell ? ['Group', 'Period', 'Table'].find((s) => s.toLowerCase() === scopeCell.toLowerCase()) ?? null : null;
+      const cardCell = cell(cells, 3);
+      const isEnglish = language === 'en';
+      out.push({
+        key, fieldId: cell(cells, 1), scope, card: cardCell ? explanationCard(cardCell) : null, text, language: own ? language : 'en', topics,
+        about: cell(cells, 4)?.trim() ?? null, next: list(cells[5], ','), row: cell(cells, 6)?.trim() ?? null,
+        questions: (isEnglish ? fb?.questions : own?.questions) ?? [], englishQuestions: isEnglish ? [] : fb?.questions ?? [],
+      });
+    }
+    return new Explanations(out, read, language === 'en' ? null : stopwords ?? new Set());
+  }
+}
+Explanations.EMPTY = new Explanations([]);
+const PICTURES = { shells: 'ElectronShell', crystal: 'CrystalStructure', isotopes: 'IsotopeDecay', hazard: 'NfpaDiamond', emission: 'EmissionSpectrum' };
+function explanationCard(specText) {
+  const parts = specText.trim().split(':');
+  if (PICTURES[parts[0]]) return parts.length > 1 ? { type: 'Picture', kind: PICTURES[parts[0]], elementKey: parts[1] } : null;
+  if (parts[0] === 'ionization') return parts.length > 1 ? { type: 'Ionization', elementKey: parts[1] } : null;
+  if (parts[0] === 'trend') {
+    if (parts.length < 3) return null;
+    const fieldId = parts[1];
+    if (parts[2] === 'table') return { type: 'Trend', fieldId, filter: null };
+    const kv = parts[2].split('=');
+    if (kv.length !== 2) return null;
+    let filter = null;
+    if (kv[0] === 'group' && /^-?\d+$/.test(kv[1])) filter = F.inGroup(Number(kv[1]));
+    else if (kv[0] === 'period' && /^-?\d+$/.test(kv[1])) filter = F.inPeriod(Number(kv[1]));
+    else if (kv[0] === 'series') {
+      const s = SERIES_IDS.find((x) => x.toLowerCase() === kv[1].toLowerCase());
+      if (s) filter = F.inSeries([s]);
+    }
+    return filter ? { type: 'Trend', fieldId, filter } : null;
+  }
+  return null;
+}
+
+// ---------- DatasetIndex ----------
+const Datasets = {
+  Dictionary: 'dictionary', Equation: 'equation', Constant: 'constant', Poisson: 'poisson', Geology: 'geology', Ion: 'ion',
+  Indicator: 'indicator', Electrode: 'electrode', Solubility: 'solubility', Unit: 'unit', Alloy: 'alloy',
+};
+Datasets.All = ['dictionary', 'equation', 'constant', 'poisson', 'geology', 'ion', 'indicator', 'electrode', 'solubility', 'unit', 'alloy'];
+const ANION_NAMES = {
+  'F^-': 'fluoride', 'Cl^-': 'chloride', 'Br^-': 'bromide', 'I^-': 'iodide', 'OH^-': 'hydroxide', 'S^2-': 'sulfide sulphide',
+  'SO4^2-': 'sulfate sulphate', 'CO3^2-': 'carbonate', 'NO3^-': 'nitrate', 'PO4^3-': 'phosphate', 'CrO4^2-': 'chromate',
+  'CH3CO2^-': 'acetate', 'SO3^2-': 'sulfite sulphite', 'SiO3^2-': 'silicate',
+};
+const solubilityWord = (code) => ({ S: 'soluble', Ss: 'slightly soluble', I: 'insoluble' }[code] ?? code);
+
+function slug(text) {
+  const d = text.normalize('NFKD').replace(/[\p{Mn}\p{Mc}\p{Me}]/gu, '');
+  const s = d.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  return s.length ? s : 'row';
+}
+/** "0.##########" */
+const numText = (v) => {
+  const r = Math.round(v * 1e10) / 1e10;
+  return numberText(r).includes('E') ? r.toFixed(10).replace(/\.?0+$/, '') : numberText(r);
+};
+
+class DatasetIndex {
+  constructor(rows) {
+    const seen = new Map();
+    this.rows = rows.map((row) => {
+      const natural = row.dataset === 'unit' ? row.id : row.title;
+      const key = row.dataset + '/' + slug(natural);
+      const n = (seen.get(key) ?? 0) + 1;
+      seen.set(key, n);
+      return { ...row, key: n === 1 ? key : `${key}#${n}` };
+    });
+    this.byDataset = new Map();
+    for (const r of this.rows) {
+      if (!this.byDataset.has(r.dataset)) this.byDataset.set(r.dataset, []);
+      this.byDataset.get(r.dataset).push(r);
+    }
+    this.byKeyMap = new Map(this.rows.map((r) => [r.key, r]));
+  }
+  inDataset(name) {
+    return this.byDataset.get(name) ?? [];
+  }
+  row(dataset, id) {
+    return this.inDataset(dataset).find((r) => r.id.toLowerCase() === id.toLowerCase()) ?? null;
+  }
+  byKey(key) {
+    return this.byKeyMap.get(key) ?? null;
+  }
+  static parseTitles(text) {
+    const out = new Map();
+    if (!text || !text.trim()) return out;
+    for (const line of text.split('\n')) {
+      if (!line.trim() || line.startsWith('#') || line.startsWith('key\t')) continue;
+      const cells = line.replace(/\r+$/, '').split('\t');
+      const forms = (cells.length > 1 ? cells[1] : '').split('|').map((f) => f.trim()).filter(Boolean);
+      if (forms.length) out.set(cells[0], forms);
+    }
+    return out;
+  }
+  /** DatasetIndex.Build from the reference tables (data/tables/*.json, as the build ships them). */
+  static build(t, elementName = null) {
+    const rows = [];
+    const row = (o) => rows.push({ numericValue: null, unit: null, link: null, key: '', ...o });
+    for (const d of t.dictionary) row({ dataset: 'dictionary', id: d.heading, title: d.heading, body: `${d.heading} ${d.category} ${d.text}`, detail: d.text, deepLink: 'Dictionary', link: d.wiki });
+    for (const e of t.equations) {
+      const detail = e.description.trim() ? e.description : `${e.title} — ${e.category}`;
+      row({ dataset: 'equation', id: e.title, title: e.title, body: `${e.title} ${e.category} formula equation ${e.description}`, detail, deepLink: 'Equations' });
+    }
+    const hasUnit = (u) => u.trim().length > 0 && u !== '-';
+    for (const c of t.constants) {
+      let detail = c.value;
+      if (hasUnit(c.unit)) detail += ' ' + c.unit;
+      if (c.info.trim()) detail += ' — ' + c.info;
+      row({ dataset: 'constant', id: c.name, title: c.name, body: `${c.name} ${c.category} ${c.info} ${c.unit}`, detail, deepLink: 'Constants', numericValue: parseDouble(c.value.replaceAll(',', '')), unit: hasUnit(c.unit) ? c.unit : null });
+    }
+    const poissonNames = new Map();
+    for (const p of t.poisson) {
+      const k = p.name.toLowerCase();
+      const seen = poissonNames.get(k) ?? 0;
+      poissonNames.set(k, seen + 1);
+      const id = seen === 0 ? p.name : `${p.name} (${numText(p.start)}–${numText(p.end)})`;
+      row({ dataset: 'poisson', id, title: p.name, body: `${p.name} ${p.type} poisson ratio`, detail: `${numText(p.start)} – ${numText(p.end)} (${p.type})`, deepLink: 'Poisson', numericValue: (p.start + p.end) / 2 });
+    }
+    for (const g of t.geology) row({ dataset: 'geology', id: g.name, title: g.name, body: `${g.name} ${g.type} ${g.group} ${g.color} ${g.streak} ${g.crystal} ${g.luster}`, detail: `${g.group} · ${g.color} · Mohs ${g.hardness} · ${g.luster}`, deepLink: 'Geology' });
+    for (const i of t.ions) row({ dataset: 'ion', id: i.name, title: i.name, body: `${i.name} ${i.symbol} ionization energy`, detail: `${i.count} ionization energy values`, deepLink: 'Ion', numericValue: i.count });
+    for (const ind of t.indicators) {
+      const title = ind.name.replaceAll('_', ' ');
+      row({
+        dataset: 'indicator', id: ind.name, title,
+        body: `${title} ph indicator ph range colour color turn turns changes ${ind.acidColor} ${ind.neutralColor} ${ind.alkaliColor}`,
+        detail: `Acid ${ind.acid}: ${ind.acidColor} · Neutral ${ind.neutral}: ${ind.neutralColor} · Alkali ${ind.alkali}: ${ind.alkaliColor}`,
+        deepLink: 'Ph',
+      });
+    }
+    for (const s of t.series) {
+      const name = elementName?.(s.elementKey) ?? s.elementKey[0].toUpperCase() + s.elementKey.slice(1);
+      row({ dataset: 'electrode', id: s.symbol, title: name, body: `${name} ${s.symbol} ${s.charge} standard electrode potential reduction potential electrochemical series`, detail: `${s.charge}: ${numText(s.voltage)} V`, deepLink: 'Electrode', numericValue: s.voltage, unit: 'V' });
+    }
+    for (const col of t.solubility.columns) {
+      const pairs = t.solubility.anions.map((anion, i) => ({ anion, code: col.values[i] })).filter((p) => p.code != null && p.code.trim() && p.code !== '---');
+      row({
+        dataset: 'solubility', id: col.cation, title: col.cation,
+        body: `${col.cation} solubility soluble insoluble dissolve water ` + pairs.map((p) => `${p.anion} ${ANION_NAMES[p.anion] ?? ''}`).join(' '),
+        detail: pairs.map((p) => `${p.anion} ${solubilityWord(p.code)}`).join(' · '),
+        deepLink: 'Solubility',
+      });
+    }
+    for (const a of t.alloys) row({ dataset: 'alloy', id: a.name, title: a.name, body: `${a.name} alloy ${a.base} ${a.composition} ${a.description}`, detail: `${a.composition}. ${a.description}`, deepLink: 'ElementInfo', link: a.wiki });
+    for (const { category, units } of t.units) {
+      const baseUnit = units.find((u) => u.factor === 1)?.name ?? '';
+      for (const u of units) {
+        row({
+          dataset: 'unit', id: `${category}/${u.name}`, title: u.name, body: `${u.name} ${category} unit conversion ${baseUnit}`,
+          detail: category === 'Temperature' ? category : `1 ${u.name} = ${numText(u.factor)} (base ${category} unit)`,
+          deepLink: 'UnitConverter', numericValue: u.factor,
+        });
+      }
+    }
+    return new DatasetIndex(rows);
+  }
+}
+
+
+
+return { filterMatches, quantity, isRange, mid, FV, isMissing, asQuantity, DeepLinkTarget, sentenceLabel, jsonKeyForOrdinal, canonicalise, asScalar, displayWithUnit, DERIVED_PERIOD, DERIVED_GROUP, DERIVED_VALENCE, DERIVED_SYNTHETIC, UNIT_UG_PER_L, UNIT_ATOMS_PER_SI, isSynthetic, valenceElectrons, periodOf, groupOf, FIELDS, FIELD_BY_ID, FIELD_BY_JSON_KEY, NUMERIC_FIELDS, fieldsInCategory, isNullToken, normaliseUnit, parseDouble, parseValue, SERIES_LABEL_KEY, SERIES_IDS, SeriesCanon, isStableHalfLife, halfLifeSeconds, parseIsotopes, UnitConverter, LocalizedView, buildOverlay, KnowledgeStore, recValue, recQuantity, bgcd, Fraction, AVOGADRO, MOLE_QUANTITY, ChemistryMath, ARROW, EquationBalancer, DecayMath, SolutionMath, ReactivityScale, ElementImages, GasLaw, AcidBase, subshellText, configurationText, IonConfig, Empirical, Stoichiometry, DATA_FACT_FIELDS, DataFacts, questionWords, Explanations, Datasets, solubilityWord, slug, numText, DatasetIndex };
+})();
+modules.lexicon = (() => {
+// Generated by scripts/import-ai.mjs from the Windows app's Atomic.Core/Ai/Nlu/Lexicon.g.cs, which is generated from
+// Android's Kotlin. Do not edit by hand, and do not "fix" the spelling: every entry is already lowercased and stripped
+// of Latin diacritics, the shape the tokenizer produces. Re-run the script when the apps change.
+
+const GREATER = ["greater than", "more than", "higher than", "above", "over", "exceeds", "exceeding", "at least", "higher temperature than", "hotter than", "at a higher temperature than", "storre an", "mer an", "hogre an", "over", "minst", "grosser als", "mehr als", "hoher als", "uber", "mindestens", "mas de", "mayor que", "superior a", "por encima de", "plus de", "superieur a", "au-dessus de", "plus grand que", "piu di", "maggiore di", "superiore a", "sopra", "mais de", "maior que", "superior a", "acima de", "meer as", "groter as", "bo", "higit sa", "mas mataas sa", "lampas sa", "se adhik", "se jyada", "se zyada", "se ziyada", "se barh", "以上", "大于", "超过", "高于", "多于", "sopra", "al di sopra di", "acima de", "encima de", "por encima de", "bo", "sa itaas ng", "से ऊपर", "سے اوپر", "以上", "高于", "超过", "से अधिक", "से ज्यादा", "سے زیادہ", "سے بڑھ کر"];
+
+const LESS = ["less than", "lower than", "below", "under", "beneath", "at most", "smaller than", "lower temperature than", "colder than", "at a lower temperature than", "mindre an", "lagre an", "under", "hogst", "weniger als", "kleiner als", "niedriger als", "unter", "hochstens", "menos de", "menor que", "inferior a", "por debajo de", "moins de", "inferieur a", "en dessous de", "plus petit que", "meno di", "minore di", "inferiore a", "sotto", "menos de", "menor que", "inferior a", "abaixo de", "minder as", "kleiner as", "onder", "mas mababa sa", "kulang sa", "se kam", "se kam", "se chota", "以下", "小于", "低于", "少于", "sotto", "al di sotto di", "abaixo de", "debajo de", "por debajo de", "onder", "sa ibaba ng", "से नीचे", "سے نیچے", "以下", "低于"];
+
+const MOST = ["most", "highest", "largest", "greatest", "maximum", "max", "biggest", "heaviest", "densest", "hardest", "strongest", "hottest", "top", "best", "greatest of all", "bast", "am besten", "beste", "mejor", "meilleur", "migliore", "melhor", "pinakamahusay", "सबसे अच्छा", "بہترین", "最好", "最佳", "mest", "hogst", "storst", "tyngst", "tatast", "hardast", "starkast", "hetast", "meiste", "hochste", "grosste", "schwerste", "dichteste", "harteste", "mas", "mayor", "maximo", "mas alto", "mas pesado", "mas denso", "mas duro", "plus", "maximal", "le plus", "plus eleve", "plus lourd", "plus dense", "plus dur", "piu", "massimo", "piu alto", "piu pesante", "piu denso", "piu duro", "maior", "maximo", "mais alto", "mais pesado", "mais denso", "meeste", "hoogste", "grootste", "swaarste", "digste", "pinaka", "pinakamataas", "pinakamabigat", "pinakamalaki", "pinakamadensidad", "pinakadensidad", "pinakamadense", "pinakamainit", "pinakamatigas", "sabse adhik", "sabse jyada", "sabse bhari", "uchchatam", "sab se ziyada", "sab se bara", "सबसे", "सबसे अधिक", "सबसे ज्यादा", "सबसे भारी", "سب سے", "سب سے زیادہ", "سب سے بڑا", "最高", "最大", "最重", "最密", "最硬", "最强", "第二大", "第三大", "第二高", "第三高", "第二重", "第三重", "更", "最", "pinaka", "زیادہ", "سب سے", "अधिक", "सबसे"];
+
+const LEAST = ["least", "lowest", "smallest", "minimum", "min", "lightest", "softest", "weakest", "coldest", "sparsest", "rarest", "thinnest", "minst", "lagst", "lattast", "mjukast", "svagast", "kallast", "ovanligast", "wenigste", "niedrigste", "kleinste", "leichteste", "weichste", "kalteste", "menor", "minimo", "mas bajo", "mas ligero", "mas blando", "menos", "moins", "minimal", "le moins", "plus bas", "plus leger", "plus doux", "minimo", "piu basso", "piu leggero", "piu morbido", "meno", "menor", "minimo", "mais baixo", "mais leve", "mais macio", "minste", "laagste", "kleinste", "ligste", "sagste", "pinakamababa", "pinakamagaan", "pinakamaliit", "sabse kam", "sabse halka", "nyunatam", "sab se kam", "sab se halka", "सबसे कम", "सबसे हल्का", "سب سے کم", "سب سے ہلکا", "最低", "最小", "最轻", "最软", "最弱"];
+
+const THAN_WORDS = ["than", "an", "som", "als", "que", "che", "do que", "kaysa", "se", "比", "se", "سے", "में", "kaysa sa", "dan", "से", "er as", "ter as", "der as"];
+
+const AVERAGE = ["average", "mean", "avg", "genomsnitt", "medel", "medelvarde", "durchschnitt", "mittelwert", "durchschnittlich", "promedio", "media", "moyenne", "moyen", "media", "medio", "media", "medio", "gemiddelde", "karaniwan", "average", "ausat", "aosat", "平均", "اوسط", "औसत", "平均"];
+
+const SUM = ["sum", "total", "combined", "altogether", "summa", "totalt", "sammanlagt", "summe", "gesamt", "insgesamt", "suma", "total", "somme", "total", "somma", "totale", "soma", "total", "som", "totaal", "kabuuan", "kabuuang", "yog", "kul", "总和", "总计", "合计", "gesamte", "gesamten", "totale", "totala", "totalt", "कुल", "کل", "总"];
+
+const COUNT = ["how many", "count", "number of", "how much", "hur manga", "antal", "antalet", "wie viele", "anzahl", "cuantos", "cuantas", "numero de", "cantidad", "combien", "nombre de", "quanti", "quante", "numero di", "quantos", "quantas", "numero de", "hoeveel", "aantal", "ilan", "bilang ng", "kitne", "kitni", "sankhya", "kitne", "tadad", "多少", "几个", "数量", "कितनه9", "کتنے", "cuantos hay", "combien y en a", "有多少", "کتنے", "کتنی", "کتنا", "کितने", "कितने", "कितनी", "有多少", "多少个", "ilang", "gaano karami"];
+
+const ELEMENT_WORDS = ["element", "elements", "grundamne", "grundamnen", "element", "elemente", "elemento", "elementos", "elemenceptif", "elementi", "elemente", "तत्व", "عنصر", "元素", "عناصر", "عنصر", "तत्व", "तत्वों", "元素"];
+
+const BETWEEN_WORDS = ["between", "from", "in the range", "mellan", "zwischen", "entre", "entre", "tra", "fra", "tussen", "sa pagitan", "के बीच", "کے درمیان", "之间"];
+
+const RANGE_JOINERS = ["and", "to", "och", "till", "und", "bis", "y", "a", "et", "e", "en", "至", "和", "at", "और", "اور", "到", "ate", "hasta", "fino a"];
+
+const NEGATIONS = ["not ", "non-", "non ", "aren't", "arent", "isn't", "isnt", "except", "excluding", "inte ", "icke-", "nicht ", "kein", "no ", "non ", "nao ", "nie ", "hindi ", "नहीं", "نہیں", "不", "非"];
+
+const RANK_ORDINALS = new Map([
+  ["second", 2],
+  ["2nd", 2],
+  ["andra", 2],
+  ["zweit", 2],
+  ["segundo", 2],
+  ["deuxieme", 2],
+  ["third", 3],
+  ["3rd", 3],
+  ["tredje", 3],
+  ["dritt", 3],
+  ["tercer", 3],
+  ["troisieme", 3],
+  ["fourth", 4],
+  ["4th", 4],
+  ["fjarde", 4],
+  ["viert", 4],
+  ["cuarto", 4],
+  ["fifth", 5],
+  ["5th", 5],
+  ["femte", 5],
+  ["funft", 5],
+  ["quinto", 5],
+  ["sixth", 6],
+  ["6th", 6],
+  ["seventh", 7],
+  ["7th", 7],
+  ["eighth", 8],
+  ["8th", 8],
+  ["ninth", 9],
+  ["9th", 9],
+  ["tenth", 10],
+  ["10th", 10],
+  ["zweitdichteste", 2],
+  ["zweitgrosste", 2],
+  ["zweithochste", 2],
+  ["zweitschwerste", 2],
+  ["第二", 2],
+  ["第三", 3],
+  ["第四", 4],
+  ["第五", 5],
+  ["segunda", 2],
+  ["seconda", 2],
+  ["segundo elemento", 2],
+  ["tweede", 2],
+  ["pangalawa", 2],
+  ["pangalawang", 2],
+  ["दूसरा", 2],
+  ["दूसरे", 2],
+  ["دوسرا", 2],
+  ["دوسرے", 2],
+]);
+
+const SAME_AS_WORDS = ["same group as", "same column as", "same family as", "same period as", "same row as", "samma grupp som", "samma period som", "gleiche gruppe wie", "gleiche periode wie", "mismo grupo que", "mismo periodo que", "meme groupe que", "meme periode que", "stesso gruppo di", "mesmo grupo que", "同一族", "同一周期", "gleichen gruppe wie", "gleichen periode wie", "stesso gruppo del", "stesso gruppo dell", "stesso periodo del", "dieselfde groep as", "dieselfde periode as", "parehong grupo ng", "parehong periodo ng", "समान समूह", "उसी समूह", "समान आवर्त", "ہی گروپ", "اسی گروپ", "ہی دور", "in that group", "in that period", "in the same group", "in the same period", "else is in", "i den gruppen", "i samma grupp", "in dieser gruppe", "en ese grupo", "dans ce groupe", "in quel gruppo", "nesse grupo", "in daardie groep", "sa grupong iyon", "उस समूह में", "اس گروپ میں", "在那一族"];
+
+const SET_DIMENSIONS = new Map([
+  ["group", "group"],
+  ["column", "group"],
+  ["grupp", "group"],
+  ["gruppe", "group"],
+  ["grupo", "group"],
+  ["groupe", "group"],
+  ["gruppo", "group"],
+  ["groep", "group"],
+  ["grupong", "group"],
+  ["समूह", "group"],
+  ["گروپ", "group"],
+  ["族", "group"],
+  ["period", "period"],
+  ["row", "period"],
+  ["periode", "period"],
+  ["periodo", "period"],
+  ["आवर्त", "period"],
+  ["دور", "period"],
+  ["周期", "period"],
+  ["block", "block"],
+  ["bloque", "block"],
+  ["bloc", "block"],
+  ["blocco", "block"],
+  ["bloco", "block"],
+  ["blok", "block"],
+  ["ब्लॉक", "block"],
+  ["بلاک", "block"],
+  ["区", "block"],
+  ["family", "series"],
+  ["series", "series"],
+  ["familj", "series"],
+  ["serie", "series"],
+  ["familie", "series"],
+  ["familia", "series"],
+  ["famille", "series"],
+  ["famiglia", "series"],
+  ["pamilya", "series"],
+  ["परिवार", "series"],
+  ["خاندان", "series"],
+  ["系列", "series"],
+]);
+
+const SET_DETERMINERS = ["in that", "in this", "in its", "in the same", "of that", "of its", "of the same", "from that", "from its", "rest of that", "rest of its", "share its", "i den", "i denna", "i samma", "i dess", "av samma", "inom samma", "resten av", "in dieser", "in diesem", "in derselben", "in demselben", "in der gleichen", "im gleichen", "im selben", "in seiner", "in seinem", "aus dieser", "aus derselben", "aus der gleichen", "en ese", "en este", "en esa", "en esta", "en su", "en el mismo", "en la misma", "de su", "del mismo", "de la misma", "de ese", "de este", "resto de su", "resto del", "dans ce", "dans cette", "dans son", "dans sa", "dans le meme", "dans la meme", "de son", "de sa", "du meme", "de la meme", "de ce", "reste de son", "in quel", "in quella", "in questo", "in questa", "nel suo", "nella sua", "nello stesso", "nella stessa", "del suo", "della sua", "dello stesso", "della stessa", "di quel", "nesse", "nessa", "neste", "nesta", "no seu", "na sua", "no mesmo", "na mesma", "do seu", "da sua", "do mesmo", "da mesma", "desse", "dessa", "in daardie", "in hierdie", "in sy", "in dieselfde", "van sy", "van dieselfde", "van daardie", "sa parehong", "sa kanyang", "ng parehong", "ng kanyang", "उस", "उसी", "इसके", "इसी", "इस", "اس", "اسی", "اس کے", "那一", "同一", "这一", "这个", "那个", "它的", "该"];
+
+const OTHER_WORDS = ["else", "other", "others", "rest", "mer", "andra", "annat", "ovriga", "resten", "noch", "andere", "anderen", "ubrigen", "mas", "otro", "otros", "otra", "otras", "resto", "demas", "autre", "autres", "reste", "altri", "altre", "altro", "outro", "outros", "outra", "outras", "mais", "ander", "res", "nog", "iba", "ibang", "natitira", "और", "अन्य", "बाकी", "اور", "دوسرے", "باقی", "其他", "其余", "别的", "还有"];
+
+const PLURAL_SERIES_WORDS = new Set(["noble gases", "adelgaser", "adelgaserna", "edelgase", "edelgasen", "edelgasse", "gases nobles", "gases nobres", "gas nobili", "gaz nobles", "mga noble gas", "उत्कृष्ट गैसें", "उत्कृष्ट गैसों", "نیک گیسیں", "نیک گیسوں", "惰性气体", "稀有气体", "halogens", "halogener", "halogene", "halogenes", "alogeni", "halogenos", "halogenios", "हैलोजन", "ہیلوجن", "卤素", "alkali metals", "alkalimetalle", "alkalimetaller", "alkalimetallerna", "alkalimetale", "metales alcalinos", "metaux alcalins", "metalli alcalini", "metais alcalinos", "mga alkali metal", "क्षार धातुओं", "الکلی دھاتوں", "碱金属", "alkaline earth metals", "transition metals", "oorgangsmetale", "metalli di transizione", "metais de transicao", "metaux de transition", "过渡金属", "lanthanides", "lanthanoids", "actinides", "metalloids", "nonmetals", "non-metals"]);
+
+const DATASET_TOPIC_CUES = ["electrode potential", "reduction potential", "oxidation potential", "standard potential", "half cell", "half-cell", "solubility", "soluble", "insoluble", "dissolves in", "dissolve in", "elektrodpotential", "reduktionspotential", "loslighet", "losligt", "loslig", "elektrodenpotential", "loslichkeit", "loslich", "potencial de electrodo", "solubilidad", "soluble", "potentiel d electrode", "solubilite", "soluble", "potenziale di elettrodo", "solubilita", "solubile", "potencial de eletrodo", "solubilidade", "soluvel", "elektrodepotensiaal", "oplosbaarheid", "natutunaw sa tubig", "solubility ng", "घुलनशीलता", "इलेक्ट्रोड विभव", "حل پذیری", "الیکٹروڈ پوٹینشل", "溶解度", "电极电位", "标准电极电势"];
+
+const STOPWORDS = new Map([
+  ["en", ["a", "an", "the", "of", "in", "on", "at", "to", "for", "from", "by", "with", "about", "and", "or", "as", "into", "than", "that", "this", "these", "those", "it", "its", "is", "are", "was", "were", "be", "been", "do", "does", "did", "has", "have", "had", "can", "could", "would", "will", "should", "may", "might", "what", "which", "who", "whom", "whose", "how", "why", "when", "where", "much", "many", "some", "any", "i", "me", "my", "you", "your", "we", "us", "our", "tell", "show", "give", "explain", "describe", "define", "definition", "meaning", "mean", "know", "like", "want", "please", "value", "s", "made", "make", "consist", "consists", "use", "used", "uses", "more", "else", "other", "others", "again", "also", "another", "next", "continue", "further", "anything", "something", "convert"]],
+  ["sv", ["en", "ett", "den", "det", "de", "och", "eller", "i", "pa", "av", "till", "for", "fran", "med", "om", "som", "an", "att", "ar", "var", "vara", "har", "hade", "kan", "skulle", "vad", "vilken", "vilket", "vilka", "vem", "hur", "varfor", "nar", "var", "mycket", "manga", "jag", "mig", "du", "dig", "vi", "oss", "beratta", "visa", "ge", "forklara", "beskriv", "definiera", "betyder", "betydelse", "vill", "veta", "snalla", "varde", "finns", "mer", "gjort", "gjord", "gjorda", "anvands", "anvander", "mera", "annat", "andra", "igen", "ocksa", "nasta", "fortsatt", "nagot", "nat", "omvandla", "konvertera"]],
+  ["de", ["der", "die", "das", "den", "dem", "des", "ein", "eine", "einen", "einem", "einer", "und", "oder", "in", "im", "an", "am", "auf", "zu", "zum", "zur", "von", "vom", "mit", "fur", "uber", "als", "es", "ist", "sind", "war", "wird", "wurde", "hat", "haben", "kann", "konnen", "was", "welche", "welcher", "welches", "wer", "wie", "warum", "wann", "wo", "viel", "viele", "ich", "mir", "mich", "du", "dir", "wir", "erzahl", "erzahle", "zeig", "zeige", "gib", "erklar", "erklare", "beschreibe", "definiere", "bedeutet", "bedeutung", "mochte", "mochtest", "wissen", "bitte", "wert", "gemacht", "besteht", "verwendet", "benutzt", "mehr", "weiter", "andere", "anderes", "nochmal", "noch", "auch", "nachste", "etwas", "umrechnen", "umwandeln", "rechne"]],
+  ["es", ["el", "la", "los", "las", "un", "una", "unos", "unas", "de", "del", "al", "en", "a", "con", "por", "para", "sobre", "y", "o", "que", "como", "se", "es", "son", "fue", "era", "esta", "estan", "tiene", "tienen", "ha", "puede", "cual", "cuales", "quien", "cuanto", "cuanta", "cuantos", "cuantas", "por que", "cuando", "donde", "mi", "me", "yo", "tu", "te", "nos", "dime", "habla", "hablame", "muestra", "muestrame", "dame", "explica", "explicame", "describe", "define", "significa", "significado", "quiero", "saber", "gustaria", "favor", "valor", "hecho", "usa", "usan", "uso", "usado", "mas", "otro", "otra", "otros", "otras", "tambien", "siguiente", "continua", "sigue", "algo", "convertir", "convierte", "convierta"]],
+  ["fr", ["le", "la", "les", "l", "un", "une", "des", "du", "de", "d", "au", "aux", "en", "dans", "sur", "avec", "par", "pour", "et", "ou", "que", "qu", "qui", "quoi", "est", "sont", "etait", "a", "ont", "peut", "il", "elle", "c", "ce", "cette", "quel", "quelle", "quels", "quelles", "comment", "pourquoi", "quand", "combien", "je", "me", "moi", "vous", "tu", "nous", "dis", "dites", "parle", "parlez", "montre", "montrez", "donne", "explique", "expliquez", "decris", "definis", "signifie", "signification", "veux", "voudrais", "savoir", "plait", "valeur", "fait", "faite", "utilise", "sert", "plus", "autre", "autres", "encore", "aussi", "suivant", "continue", "quelque", "chose", "convertir", "convertis", "convertissez"]],
+  ["it", ["il", "lo", "la", "i", "gli", "le", "l", "un", "uno", "una", "di", "del", "della", "dei", "delle", "nel", "nella", "a", "al", "alla", "da", "in", "con", "per", "su", "dell", "nell", "all", "dall", "sull", "e", "o", "che", "come", "si", "e", "sono", "era", "fu", "ha", "hanno", "puo", "qual", "quale", "quali", "chi", "quanto", "quanti", "perche", "quando", "dove", "mi", "me", "io", "tu", "ti", "noi", "dimmi", "parlami", "mostra", "mostrami", "dammi", "spiega", "spiegami", "descrivi", "definisci", "significa", "significato", "voglio", "vorrei", "sapere", "favore", "valore", "fatto", "fatta", "usa", "usato", "uso", "usare", "piu", "altro", "altra", "altri", "ancora", "anche", "prossimo", "continua", "qualcosa", "convertire", "converti", "convertisci"]],
+  ["pt", ["o", "a", "os", "as", "um", "uma", "de", "do", "da", "dos", "das", "em", "no", "na", "nos", "nas", "ao", "com", "por", "para", "sobre", "e", "ou", "que", "como", "se", "e", "sao", "foi", "era", "tem", "pode", "qual", "quais", "quem", "quanto", "quantos", "por que", "quando", "onde", "me", "eu", "voce", "nos", "diga", "fale", "fala", "mostre", "de", "explique", "descreva", "defina", "significa", "significado", "quero", "gostaria", "saber", "favor", "valor", "feito", "feita", "usa", "usado", "uso", "mais", "outro", "outra", "outros", "tambem", "proximo", "continue", "algo", "converter", "converta", "converte"]],
+  ["af", ["die", "n", "en", "of", "in", "op", "aan", "na", "van", "vir", "met", "oor", "as", "is", "was", "het", "kan", "sal", "wat", "watter", "wie", "hoe", "hoekom", "waarom", "wanneer", "waar", "hoeveel", "baie", "ek", "my", "jy", "jou", "ons", "vertel", "wys", "gee", "verduidelik", "beskryf", "definieer", "beteken", "betekenis", "wil", "weet", "asseblief", "waarde", "dit", "gemaak", "gebruik", "word", "meer", "ander", "weer", "ook", "volgende", "nog", "iets", "omskakel", "omsit"]],
+  ["fil", ["ang", "ng", "sa", "si", "ni", "mga", "ay", "at", "o", "na", "ba", "may", "isang", "ano", "alin", "sino", "paano", "bakit", "kailan", "saan", "ilan", "gaano", "ko", "ako", "akin", "mo", "ikaw", "iyo", "natin", "namin", "sabihin", "ipakita", "ibigay", "ipaliwanag", "ilarawan", "kahulugan", "ibig", "sabihin", "gusto", "malaman", "alam", "pakiusap", "halaga", "tungkol", "nito", "nga", "po", "gawa", "ginagamit", "gamit", "pa", "iba", "ulit", "din", "rin", "susunod", "higit", "i-convert", "convert", "palitan"]],
+  ["hi", ["का", "की", "के", "को", "में", "से", "पर", "और", "या", "है", "हैं", "था", "थी", "थे", "एक", "यह", "वह", "जो", "कि", "भी", "क्या", "कौन", "कौनसा", "कौन सा", "कैसे", "क्यों", "कब", "कहाँ", "कितना", "कितने", "कितनी", "मैं", "मुझे", "मेरा", "आप", "आपका", "हम", "बताओ", "बताइए", "बताएं", "दिखाओ", "दिखाइए", "समझाइए", "समझाओ", "परिभाषा", "मतलब", "अर्थ", "चाहता", "चाहती", "चाहते", "जानना", "कृपया", "मान", "बारे", "बना", "बनता", "उपयोग", "इस्तेमाल", "ज़्यादा", "अधिक", "दूसरा", "दूसरे", "फिर", "अगला", "कुछ", "बदलें", "बदलो", "रूपांतरित"]],
+  ["ur", ["کا", "کی", "کے", "کو", "میں", "سے", "پر", "اور", "یا", "ہے", "ہیں", "تھا", "تھی", "تھے", "ایک", "یہ", "وہ", "جو", "کہ", "بھی", "کیا", "کون", "کونسا", "کون سا", "کیسے", "کیوں", "کب", "کہاں", "کتنا", "کتنے", "کتنی", "میں", "مجھے", "میرا", "آپ", "آپکا", "ہم", "بتائیں", "بتاؤ", "دکھائیں", "دکھاؤ", "سمجھائیں", "تعریف", "مطلب", "معنی", "چاہتا", "چاہتی", "چاہتے", "جاننا", "براہ", "کرم", "قدر", "بارے", "بنا", "بنتا", "استعمال", "مزید", "زیادہ", "دوسرا", "دوسرے", "پھر", "اگلا", "کچھ", "تبدیل"]],
+  ["zh", ["的", "是", "了", "吗", "呢", "吧", "在", "和", "与", "或", "有", "这", "那", "一个", "什么", "哪个", "哪些", "谁", "怎么", "怎样", "如何", "为什么", "什么时候", "哪里", "多少", "几", "我", "你", "您", "我们", "请", "告诉", "显示", "给", "解释", "描述", "定义", "意思", "意味着", "想", "知道", "关于", "一下", "值", "做", "制成", "用", "使用", "更多", "其他", "别的", "还", "再", "也", "下一个", "换算", "转换", "转成", "换成"]],
+]);
+
+const DATASET_GLOSS = new Map([
+  ["stal", "steel"],
+  ["stahl", "steel"],
+  ["acero", "steel"],
+  ["acier", "steel"],
+  ["acciaio", "steel"],
+  ["aco", "steel"],
+  ["staal", "steel"],
+  ["asero", "steel"],
+  ["इस्पात", "steel"],
+  ["فولاد", "steel"],
+  ["钢", "steel"],
+  ["massing", "brass"],
+  ["messing", "brass"],
+  ["laton", "brass"],
+  ["laiton", "brass"],
+  ["ottone", "brass"],
+  ["latao", "brass"],
+  ["黄铜", "brass"],
+  ["brons", "bronze"],
+  ["bronze", "bronze"],
+  ["bronce", "bronze"],
+  ["bronzo", "bronze"],
+  ["青铜", "bronze"],
+  ["elektronens massa", "electron mass"],
+  ["elektronmassa", "electron mass"],
+  ["elektronenmasse", "electron mass"],
+  ["masa del electron", "electron mass"],
+  ["masse de l electron", "electron mass"],
+  ["massa dell elettrone", "electron mass"],
+  ["massa do eletron", "electron mass"],
+  ["elektronmassa se", "electron mass"],
+  ["इलेक्ट्रॉन द्रव्यमान", "electron mass"],
+  ["الیکٹران کی کمیت", "electron mass"],
+  ["电子质量", "electron mass"],
+  ["protonens massa", "proton mass"],
+  ["protonenmasse", "proton mass"],
+  ["质子质量", "proton mass"],
+  ["ljusets hastighet", "speed of light"],
+  ["lichtgeschwindigkeit", "speed of light"],
+  ["velocidad de la luz", "speed of light"],
+  ["vitesse de la lumiere", "speed of light"],
+  ["velocita della luce", "speed of light"],
+  ["velocidade da luz", "speed of light"],
+  ["光速", "speed of light"],
+  ["gaskonstanten", "gas constant"],
+  ["allmanna gaskonstanten", "gas constant"],
+  ["constante des gaz", "gas constant"],
+  ["constante de los gases", "gas constant"],
+  ["气体常数", "gas constant"],
+  ["avogadros tal", "avogadro"],
+  ["avogadro zahl", "avogadro"],
+  ["numero de avogadro", "avogadro"],
+  ["阿伏伽德罗常数", "avogadro"],
+  ["konstante", "constant"],
+  ["konstanten", "constant"],
+  ["konstant", "constant"],
+  ["costante", "constant"],
+  ["costanti", "constant"],
+  ["konstanta", "constant"],
+  ["स्थिरांक", "constant"],
+  ["مستقل", "constant"],
+  ["常数", "constant"],
+  ["常量", "constant"],
+  ["formel", "formula"],
+  ["formeln", "formula"],
+  ["formule", "formula"],
+  ["formulas", "formula"],
+  ["pormula", "formula"],
+  ["सूत्र", "formula"],
+  ["फ़ॉर्मूला", "formula"],
+  ["فارمولا", "formula"],
+  ["公式", "formula"],
+  ["gleichung", "equation"],
+  ["ekvation", "equation"],
+  ["ekvationen", "equation"],
+  ["ecuacion", "equation"],
+  ["equazione", "equation"],
+  ["equacao", "equation"],
+  ["vergelyking", "equation"],
+  ["ekwasyon", "equation"],
+  ["समीकरण", "equation"],
+  ["مساوات", "equation"],
+  ["方程", "equation"],
+  ["方程式", "equation"],
+]);
+
+const MEDIAN = ["median", "mediane", "mediana", "medianen", "mediaan", "中位数", "中位", "माध्यिका", "وسطی"];
+
+const COMPOUND_HEADS = ["varde", "temperatur", "skillnad", "wert", "unterschied", "differenz", "waarde", "temperatuur", "verskil"];
+
+const SUPERLATIVE_STEMS = new Map([
+  ["hard", "hardest"],
+  ["sag", "softest"],
+  ["lig", "lightest"],
+  ["swaar", "heaviest"],
+  ["dig", "densest"],
+  ["warm", "hottest"],
+  ["elektronegatief", "most electronegative"],
+  ["matigas", "hardest"],
+  ["malambot", "softest"],
+  ["mabigat", "heaviest"],
+  ["siksik", "densest"],
+  ["masiksik", "densest"],
+  ["mainit", "hottest"],
+  ["densidad", "densest"],
+  ["madensidad", "densest"],
+]);
+
+const NEVER_CORRECTED = ["nice", "cool", "great", "awesome", "amazing", "wonderful", "interesting", "really", "wow", "thanks", "thank", "hello", "goodbye", "love", "good", "fine", "okay", "haha", "lol", "tack", "hej", "bra", "danke", "hallo", "gracias", "hola", "merci", "bonjour", "grazie", "ciao", "obrigado", "obrigada", "dankie", "salamat", "kumusta", "shukriya", "namaste"];
+
+const WHICH = ["which", "what", "list", "show me", "find", "all", "vilka", "vilket", "lista", "visa", "alla", "welche", "welches", "liste", "zeige", "alle", "cuales", "cual", "lista", "muestra", "todos", "quels", "quelles", "liste", "montre", "tous", "quali", "quale", "elenco", "mostra", "tutti", "quais", "qual", "lista", "mostre", "todos", "watter", "lys", "wys", "alle", "alin", "aling", "ipakita", "lahat", "kaun", "kaunse", "suchi", "sabhi", "kaun", "konsa", "fehrist", "tamam", "कौन", "कौन सा", "कौन से", "कौनसा", "کون", "کون سا", "کونسا", "哪些", "哪个", "列出", "全部", "所有", "وسطی", "माध्यिका", "中位数", "que elemento", "que elementos", "کس عنصر", "کن عناصر", "فہرست", "सूची", "elenca", "elencare", "ilista", "lys", "liste", "listar", "liste die", "auflisten", "mostrami", "enumera"];
+
+const SELECTIVE = ["which", "whichever", "vilket", "vilken", "vilka", "welches", "welche", "welcher", "quel", "quelle", "lequel", "cual", "cuales", "quale", "quali", "qual", "quais", "watter", "alin", "aling", "kaun", "kaunsa", "konsa", "कौन", "कौन सा", "कौन से", "کون", "کون سا", "哪个", "哪种", "哪一个", "que elemento", "que elementos", "کس عنصر", "کن عناصر"];
+
+const SERIES_WORDS = new Map([
+  ["gaz nobles", ["NobleGas"]],
+  ["gaz noble", ["NobleGas"]],
+  ["edelgasse", ["NobleGas"]],
+  ["noble gas", ["NobleGas"]],
+  ["mga noble gas", ["NobleGas"]],
+  ["उत्कृष्ट गैस", ["NobleGas"]],
+  ["उत्कृष्ट गैसें", ["NobleGas"]],
+  ["نیک گیس", ["NobleGas"]],
+  ["نیک گیسیں", ["NobleGas"]],
+  ["oorgangsmetale", ["TransitionMetal"]],
+  ["metalli di transizione", ["TransitionMetal"]],
+  ["metais de transicao", ["TransitionMetal"]],
+  ["transition metals", ["TransitionMetal"]],
+  ["संक्रमण धातु", ["TransitionMetal"]],
+  ["منتقلی دھات", ["TransitionMetal"]],
+  ["过渡金属", ["TransitionMetal"]],
+  ["alkali metal", ["AlkaliMetal"]],
+  ["alkali metals", ["AlkaliMetal"]],
+  ["alkalimetall", ["AlkaliMetal"]],
+  ["alkalimetalle", ["AlkaliMetal"]],
+  ["alkaline earth", ["AlkalineEarthMetal"]],
+  ["alkaline earth metal", ["AlkalineEarthMetal"]],
+  ["alkaline earth metals", ["AlkalineEarthMetal"]],
+  ["jordalkalimetall", ["AlkalineEarthMetal"]],
+  ["transition metal", ["TransitionMetal"]],
+  ["transition metals", ["TransitionMetal"]],
+  ["overgangsmetall", ["TransitionMetal"]],
+  ["ubergangsmetall", ["TransitionMetal"]],
+  ["metal de transicion", ["TransitionMetal"]],
+  ["metaux de transition", ["TransitionMetal"]],
+  ["过渡金属", ["TransitionMetal"]],
+  ["post-transition metal", ["PostTransitionMetal"]],
+  ["post transition metal", ["PostTransitionMetal"]],
+  ["metalloid", ["Metalloid"]],
+  ["metalloids", ["Metalloid"]],
+  ["halbmetall", ["Metalloid"]],
+  ["noble gas", ["NobleGas"]],
+  ["noble gases", ["NobleGas"]],
+  ["adelgas", ["NobleGas"]],
+  ["adelgaser", ["NobleGas"]],
+  ["adelgaserna", ["NobleGas"]],
+  ["edelgas", ["NobleGas"]],
+  ["edelgase", ["NobleGas"]],
+  ["edelgasen", ["NobleGas"]],
+  ["edelgasse", ["NobleGas"]],
+  ["gas noble", ["NobleGas"]],
+  ["惰性气体", ["NobleGas"]],
+  ["稀有气体", ["NobleGas"]],
+  ["halogen", ["Halogen"]],
+  ["halogens", ["Halogen"]],
+  ["halogener", ["Halogen"]],
+  ["halogene", ["Halogen"]],
+  ["卤素", ["Halogen"]],
+  ["镧系", ["Lanthanoid"]],
+  ["镧系元素", ["Lanthanoid"]],
+  ["锕系", ["Actinide"]],
+  ["lantanidi", ["Lanthanoid"]],
+  ["lantanidos", ["Lanthanoid"]],
+  ["lantanideos", ["Lanthanoid"]],
+  ["lanthanoide", ["Lanthanoid"]],
+  ["lanthanides", ["Lanthanoid"]],
+  ["lantaniderna", ["Lanthanoid"]],
+  ["lantaniede", ["Lanthanoid"]],
+  ["लैंथेनाइड", ["Lanthanoid"]],
+  ["لینتھانائیڈ", ["Lanthanoid"]],
+  ["lanthanide", ["Lanthanoid"]],
+  ["lanthanides", ["Lanthanoid"]],
+  ["lanthanoid", ["Lanthanoid"]],
+  ["lanthanoids", ["Lanthanoid"]],
+  ["lantanid", ["Lanthanoid"]],
+  ["actinide", ["Actinide"]],
+  ["actinides", ["Actinide"]],
+  ["aktinid", ["Actinide"]],
+  ["gases nobles", ["NobleGas"]],
+  ["gases nobres", ["NobleGas"]],
+  ["gas nobili", ["NobleGas"]],
+  ["gas nobile", ["NobleGas"]],
+  ["gaz nobles", ["NobleGas"]],
+  ["alogeni", ["Halogen"]],
+  ["alogeno", ["Halogen"]],
+  ["halogenos", ["Halogen"]],
+  ["halogeno", ["Halogen"]],
+  ["halogenios", ["Halogen"]],
+  ["halogenes", ["Halogen"]],
+  ["हैलोजन", ["Halogen"]],
+  ["ہیلوجن", ["Halogen"]],
+  ["alkalimetaller", ["AlkaliMetal"]],
+  ["alkalimetallerna", ["AlkaliMetal"]],
+  ["alkalimetalle", ["AlkaliMetal"]],
+  ["alkalimetale", ["AlkaliMetal"]],
+  ["metales alcalinos", ["AlkaliMetal"]],
+  ["metal alcalino", ["AlkaliMetal"]],
+  ["metaux alcalins", ["AlkaliMetal"]],
+  ["metal alcalin", ["AlkaliMetal"]],
+  ["metalli alcalini", ["AlkaliMetal"]],
+  ["metallo alcalino", ["AlkaliMetal"]],
+  ["metais alcalinos", ["AlkaliMetal"]],
+  ["alkali metal", ["AlkaliMetal"]],
+  ["mga alkali metal", ["AlkaliMetal"]],
+  ["क्षार धातु", ["AlkaliMetal"]],
+  ["क्षार धातुओं", ["AlkaliMetal"]],
+  ["الکلی دھات", ["AlkaliMetal"]],
+  ["الکلی دھاتوں", ["AlkaliMetal"]],
+  ["碱金属", ["AlkaliMetal"]],
+  ["उत्कृष्ट गैसों", ["NobleGas"]],
+  ["نیک گیسوں", ["NobleGas"]],
+  ["nonmetal", ["ReactiveNonmetal", "OtherNonmetal"]],
+  ["nonmetals", ["ReactiveNonmetal", "OtherNonmetal"]],
+  ["non-metal", ["ReactiveNonmetal", "OtherNonmetal"]],
+  ["non-metals", ["ReactiveNonmetal", "OtherNonmetal"]],
+  ["ickemetall", ["ReactiveNonmetal", "OtherNonmetal"]],
+  ["nichtmetall", ["ReactiveNonmetal", "OtherNonmetal"]],
+  ["非金属", ["ReactiveNonmetal", "OtherNonmetal"]],
+]);
+
+const DEFER_TO_PERSONALITY = ["quiz", "test me", "ask me", "play a game", "lets play", "let s play", "game", "fragesport", "fraga mig", "testa mig", "ge mig en fraga", "spel", "spela", "quiz mich", "teste mich", "spiel", "spielen", "interroge moi", "hazme una pregunta", "pregunta", "juego", "gioco", "jogo", "测验", "游戏", "quizmo", "toets", "pagsusulit", "hello", "hi there", "hey", "good morning", "good afternoon", "good evening", "thanks", "thank you", "bye", "goodbye", "see you", "hej", "hejsan", "god morgon", "tack", "hej da", "hallo", "guten morgen", "guten tag", "danke", "tschuss", "auf wiedersehen", "bonjour", "merci", "au revoir", "hola", "gracias", "adios", "ciao", "grazie", "ola", "obrigado", "goeie more", "dankie", "kumusta", "salamat", "namaste", "dhanyavaad", "salam", "shukriya", "你好", "谢谢", "再见", "joke", "fun fact", "tell me a fact", "give me a fact", "something interesting", "surprise me", "what can you do", "help me", "who are you", "what do you do", "what are you able", "how can you help", "what can i ask", "what can you help", "how to use", "how do i use", "what features", "capabilities", "vad kan du gora", "vad kan du hjalpa", "vilka funktioner", "hur anvander jag", "was kannst du", "wobei kannst du", "welche funktionen", "wie benutze ich", "que puedes hacer", "en que puedes ayudar", "que funciones", "como se usa", "que peux-tu faire", "que sais-tu faire", "quelles fonctionnalites", "cosa sai fare", "cosa puoi fare", "quali funzioni", "come si usa", "o que voce pode fazer", "quais funcoes", "como usar", "wat kan jy doen", "watter funksies", "hoe gebruik ek", "ano ang kaya mong gawin", "ano ang magagawa mo", "paano gamitin", "क्या कर सकते हो", "आप क्या कर सकते हैं", "कौन सी सुविधाएं", "कैसे उपयोग करें", "کیا کر سکتے ہو", "آپ کیا کر سکتے ہیں", "کون سی خصوصیات", "کیسے استعمال", "你能做什么", "你会做什么", "你可以做什么", "有哪些功能", "怎么使用", "skamt", "kul fakta", "roligt", "beratta nagot intressant", "vad kan du gora", "hjalp", "witz", "spass", "was kannst du", "hilfe", "blague", "chiste", "barzelletta", "piada", "grap", "笑话", "有趣"];
+
+const NARRATIVE_INTENTS = ["used for", "use of", "uses of", "usage", "used in", "used to", "application", "applications", "what is it for", "good for", "anvandning", "anvands", "anvander", "anvandningsomraden", "verwendung", "verwendet", "wofur wird", "anwendung", "utilisation", "utilise", "sert a", "usage", "uso", "usos", "se usa", "utiliza", "para que sirve", "serve", "utilizzo", "usato", "gebruik", "ginagamit", "upyog", "istemal", "用途", "用于", "biological role", "in the body", "for the body", "essential for life", "biologisk roll", "i kroppen", "biologische rolle", "role biologique", "papel biologico", "ruolo biologico", "生物作用", "name come from", "come from", "named after", "why is it called", "origin of the name", "etymology", "varifran kommer namnet", "namnet kommer", "varfor kallas", "uppkallad efter", "woher kommt der name", "benannt nach", "warum heisst", "origine du nom", "origen del nombre", "origine del nome", "名字的由来", "come from", "comes from", "came from", "origin of the name", "name origin", "etymology", "etymologically", "named after", "why is it called", "where does the name", "etymologi", "namnets ursprung", "uppkallad efter", "herkunft des namens", "etymologie", "etimologia", "origen del nombre"];
+
+const DISCOURSE_MARKERS = ["furthermore", "additionally", "in addition", "moreover", "besides", "next", "sen", "sedan", "dessutom", "vidare", "darefter", "ausserdem", "zusatzlich", "weiterhin", "danach", "de plus", "en outre", "ensuite", "puis", "ademas", "adicionalmente", "luego", "despues", "inoltre", "poi", "alem disso", "depois", "verder", "bukod pa", "iske alawa", "此外", "另外", "然后"];
+
+const UNBACKED_CONCEPTS = ["reactive", "reactivity", "reaktiv", "reaktivitet", "reaktivaste", "reaktivitat", "reactivo", "reactividad", "reactif", "reactivite", "reattivo", "reattivita", "reativo", "reatividade", "reaktief", "reaktibo", "活泼", "反应性", "react", "reaction", "reagera", "reaktion", "reagieren", "reagir", "reaccionar", "reagire", "reazione", "reaccion", "reaction", "प्रतिक्रिया", "अभिक्रिया", "radd-e-amal", "反应", "fanying", "reaksyon", "similar", "liknar", "liknande", "ahnlich", "similaire", "parecido", "simile", "semelhante", "soortgelyk", "katulad", "समान", "相似"];
+
+const CATEGORY_WORDS = new Map([
+  ["thermal", "Thermo"],
+  ["thermodynamic", "Thermo"],
+  ["heat", "Thermo"],
+  ["termisk", "Thermo"],
+  ["termodynamisk", "Thermo"],
+  ["thermisch", "Thermo"],
+  ["termico", "Thermo"],
+  ["thermique", "Thermo"],
+  ["热", "Thermo"],
+  ["electromagnetic", "Electromagnetic"],
+  ["magnetic properties", "Electromagnetic"],
+  ["electrical properties", "Electromagnetic"],
+  ["elektromagnetisk", "Electromagnetic"],
+  ["elektromagnetisch", "Electromagnetic"],
+  ["electromagnetico", "Electromagnetic"],
+  ["电磁", "Electromagnetic"],
+  ["mechanical", "Mechanical"],
+  ["elastic", "Mechanical"],
+  ["mekanisk", "Mechanical"],
+  ["mechanisch", "Mechanical"],
+  ["mecanico", "Mechanical"],
+  ["mecanique", "Mechanical"],
+  ["机械", "Mechanical"],
+  ["mecanicas", "Mechanical"],
+  ["mecanicos", "Mechanical"],
+  ["meccaniche", "Mechanical"],
+  ["meccanico", "Mechanical"],
+  ["meganiese", "Mechanical"],
+  ["mekanikal", "Mechanical"],
+  ["यांत्रिक", "Mechanical"],
+  ["میکانکی", "Mechanical"],
+  ["identity", "Identity"],
+  ["identification", "Identity"],
+  ["identitet", "Identity"],
+  ["identitat", "Identity"],
+  ["identidad", "Identity"],
+  ["identite", "Identity"],
+  ["identita", "Identity"],
+  ["identidade", "Identity"],
+  ["पहचान", "Identity"],
+  ["شناخت", "Identity"],
+  ["身份", "Identity"],
+  ["atomic properties", "Atomic"],
+  ["atomara", "Atomic"],
+  ["atomare", "Atomic"],
+  ["原子性质", "Atomic"],
+  ["crystal properties", "Crystal"],
+  ["nuclear properties", "Nuclear"],
+  ["crystallographic", "Crystal"],
+  ["kristallografisk", "Crystal"],
+  ["abundance", "Abundance"],
+  ["where is it found", "Abundance"],
+  ["where is", "Abundance"],
+  ["where does", "Abundance"],
+  ["where can", "Abundance"],
+  ["how common", "Abundance"],
+  ["how abundant", "Abundance"],
+  ["occur", "Abundance"],
+  ["forekomst", "Abundance"],
+  ["var finns", "Abundance"],
+  ["vart finns", "Abundance"],
+  ["hur vanligt", "Abundance"],
+  ["vorkommen", "Abundance"],
+  ["wo kommt", "Abundance"],
+  ["wo findet", "Abundance"],
+  ["abundancia", "Abundance"],
+  ["donde se encuentra", "Abundance"],
+  ["abondance", "Abundance"],
+  ["ou trouve", "Abundance"],
+  ["onde se encontra", "Abundance"],
+  ["dove si trova", "Abundance"],
+  ["丰度", "Abundance"],
+  ["encontrado", "Abundance"],
+  ["encontrada", "Abundance"],
+  ["कहाँ मिलता", "Abundance"],
+  ["कहां मिलता", "Abundance"],
+  ["کہاں پایا", "Abundance"],
+  ["在哪里找到", "Abundance"],
+  ["哪里找到", "Abundance"],
+  ["waar kom", "Abundance"],
+  ["saan matatagpuan", "Abundance"],
+  ["matatagpuan", "Abundance"],
+  ["propiedades termicas", "Thermo"],
+  ["proprieta termiche", "Thermo"],
+  ["propriedades termicas", "Thermo"],
+  ["termiese eienskappe", "Thermo"],
+  ["thermal properties", "Thermo"],
+  ["तापीय गुण", "Thermo"],
+  ["حرارتی خصوصیات", "Thermo"],
+  ["热学性质", "Thermo"],
+]);
+
+const OVERVIEW_WORDS = ["tell me about", "what is", "who is", "describe", "overview", "summary", "explain", "beratta om", "beratta om", "vad ar", "erzahl mir", "was ist", "beschreibe", "hablame de", "que es", "parle moi de", "qu est ce que", "parlami di", "cos e", "fale sobre", "o que e", "vertel my van", "wat is", "sabihin mo sa akin", "batao", "bataye", "介绍", "是什么"];
+
+const ISOTOPE_WORDS = ["isotope", "isotopes", "half life", "half-life", "halflife", "nuclide", "decay", "isotop", "isotoper", "halveringstid", "sonderfall", "isotope", "halbwertszeit", "zerfall", "isotopo", "isotopos", "vida media", "desintegracion", "isotope", "demi-vie", "desintegration", "isotopi", "tempo di dimezzamento", "decadimento", "isotopos", "meia-vida", "decaimento", "isotoop", "halfleeftyd", "isotopo", "kalahating buhay", "समस्थानिक", "अर्ध आयु", "ہم جا", "ہم جاء", "آاइسوٹوپ", "نصف زندگی", "同位素", "半衰期", "衰变", "how long does", "how long is", "how long do", "how long will", "hur lange", "wie lange", "combien de temps", "cuanto dura", "quanto dura", "quanto tempo", "hoe lank", "gaano katagal", "कितने समय", "کتنی دیر", "能持续多久", "stable", "unstable", "stability", "decays", "stabil", "stabilt", "instabil", "sonderfallt", "zerfallt", "estable", "stabile", "isotopi", "isotopo", "isotopos", "isotopen", "isotope", "समस्थानिक", "آئسوٹوپ", "同位素"];
+
+const SAFETY_WORDS = ["safe", "safety", "danger", "dangerous", "hazard", "hazardous", "toxic", "toxicity", "poisonous", "harmful", "nfpa", "flammable", "corrosive", "saker", "sakerhet", "farlig", "fara", "giftig", "brandfarlig", "sicher", "sicherheit", "gefahrlich", "gefahr", "giftig", "entzundlich", "seguro", "seguridad", "peligroso", "peligro", "toxico", "inflamable", "sur", "securite", "dangereux", "danger", "toxique", "inflammable", "sicuro", "sicurezza", "pericoloso", "pericolo", "tossico", "infiammabile", "seguro", "seguranca", "perigoso", "perigo", "toxico", "inflamavel", "veilig", "gevaarlik", "giftig", "ligtas", "mapanganib", "nakakalason", "खतरनाक", "जहरीला", "सुरक्षित", "خطرناک", "زہریلا", "محفوظ", "危险", "有毒", "安全", "易燃", "risk", "risks", "risker", "riesgo", "riesgos", "risiko", "risque", "rischio", "risco", "风险", "危险", "有毒", "安全吗", "خطرناک", "زہریلا", "farligt", "gefahrliche", "pericoloso", "pericolosa", "perigoso", "perigosa", "gevaarlik", "delikado", "mapanganib", "खतरनाक", "خطرناک", "危险吗", "有毒吗"];
+
+const SPECTRUM_WORDS = ["emission spectrum", "emission spectra", "emission line", "emission lines", "spectral line", "spectral lines", "spectrum", "spectra", "emissionsspektrum", "emissionslinjer", "spektrallinjer", "spektrum", "emissionsspektren", "spektrallinien", "spektrallinien", "espectro de emision", "lineas espectrales", "espectro", "spectre d emission", "raies spectrales", "spectre", "spettro di emissione", "righe spettrali", "spettro", "espectro de emissao", "linhas espectrais", "emissiespektrum", "spektraallyne", "espektro ng emisyon", "mga linya ng spektrum", "उत्सर्जन स्पेक्ट्रम", "स्पेक्ट्रम", "वर्णक्रम", "اخراجی طیف", "طیف", "طیفی لکیریں", "发射光谱", "光谱", "谱线"];
+
+const MOLAR_MASS_WORDS = ["molar mass", "molecular mass", "molecular weight", "formula mass", "formula weight", "molmassa", "molmasse", "molare masse", "massa molare", "masa molar", "masse molaire", "massa molar", "molere massa", "molar na masa", "मोलर द्रव्यमान", "مولر ماس", "摩尔质量"];
+
+const COMPOSITION_WORDS = ["percentage composition", "percent composition", "composition of", "mass percent", "percentage of", "made up of", "sammansattning", "zusammensetzung", "composicion", "composition", "composizione", "composicao", "samestelling", "komposisyon", "संघटन", "ترکیب", "组成", "百分比组成", "percent by mass", "percentage by mass", "mass percentage", "mass fraction", "masshalt", "massprocent", "viktprocent", "massenanteil", "massenprozent", "porcentaje en masa", "pourcentage massique", "pourcentage en masse", "percentuale in massa", "porcentagem em massa", "percentagem em massa", "massapercentage", "massaprocent", "porsyento ayon sa masa", "द्रव्यमान प्रतिशत", "کمیتی فیصد", "质量分数", "质量百分比"];
+
+const EMPIRICAL_WORDS = ["empirical formula", "simplest formula", "empirisk formel", "enklaste formel", "empirische formel", "verhaltnisformel", "formula empirica", "formule empirique", "formula minima", "empirische formule", "empirikal na pormula", "pinakasimpleng pormula", "मूलानुपाती सूत्र", "आनुभविक सूत्र", "تجربی فارمولا", "سادہ ترین فارمولا", "最简式", "实验式"];
+
+const MOLECULAR_FORMULA_WORDS = ["molecular formula", "molekylformel", "summenformel", "molekularformel", "formula molecular", "formule moleculaire", "formula molecolare", "molecuulformule", "molekular na pormula", "आण्विक सूत्र", "आणविक सूत्र", "سالمی فارمولا", "分子式"];
+
+const NEUTRON_WORDS = ["neutron", "neutrons", "neutroner", "neutronen", "neutrones", "neutroni", "neutroes", "neutrone", "न्यूट्रॉन", "نیوٹران", "中子"];
+
+const MOLE_WORDS = ["mole", "moles", "mol", "avogadro", "atoms in", "particles", "molekyler", "teilchen", "moles", "molecole", "मोल", "مول", "摩尔", "阿伏伽德罗", "moli", "mols", "mole di", "atomi in", "atomos em", "atome in", "atoms are in", "atoms are there in", "molecules are in", "molecules are there in", "atomer finns", "atomer i", "atomer ar det i"];
+
+const COMMON_COMPOUNDS = new Map([
+  ["water", "H2O"],
+  ["vatten", "H2O"],
+  ["wasser", "H2O"],
+  ["agua", "H2O"],
+  ["eau", "H2O"],
+  ["acqua", "H2O"],
+  ["tubig", "H2O"],
+  ["पानी", "H2O"],
+  ["پانی", "H2O"],
+  ["水", "H2O"],
+  ["carbon dioxide", "CO2"],
+  ["koldioxid", "CO2"],
+  ["kohlendioxid", "CO2"],
+  ["kohlenstoffdioxid", "CO2"],
+  ["dioxido de carbono", "CO2"],
+  ["dioxyde de carbone", "CO2"],
+  ["anidride carbonica", "CO2"],
+  ["biossido di carbonio", "CO2"],
+  ["koolstofdioksied", "CO2"],
+  ["कार्बन डाइऑक्साइड", "CO2"],
+  ["کاربن ڈائی آکسائیڈ", "CO2"],
+  ["二氧化碳", "CO2"],
+  ["carbon monoxide", "CO"],
+  ["kolmonoxid", "CO"],
+  ["kohlenmonoxid", "CO"],
+  ["kohlenstoffmonoxid", "CO"],
+  ["monoxido de carbono", "CO"],
+  ["monoxyde de carbone", "CO"],
+  ["monossido di carbonio", "CO"],
+  ["koolstofmonoksied", "CO"],
+  ["一氧化碳", "CO"],
+  ["sulfur dioxide", "SO2"],
+  ["sulphur dioxide", "SO2"],
+  ["svaveldioxid", "SO2"],
+  ["schwefeldioxid", "SO2"],
+  ["二氧化硫", "SO2"],
+  ["nitrogen dioxide", "NO2"],
+  ["kvavedioxid", "NO2"],
+  ["stickstoffdioxid", "NO2"],
+  ["二氧化氮", "NO2"],
+  ["hydrogen peroxide", "H2O2"],
+  ["vateperoxid", "H2O2"],
+  ["wasserstoffperoxid", "H2O2"],
+  ["peroxido de hidrogeno", "H2O2"],
+  ["peroxyde d hydrogene", "H2O2"],
+  ["perossido di idrogeno", "H2O2"],
+  ["peroxido de hidrogenio", "H2O2"],
+  ["过氧化氢", "H2O2"],
+  ["table salt", "NaCl"],
+  ["salt", "NaCl"],
+  ["koksalt", "NaCl"],
+  ["bordssalt", "NaCl"],
+  ["kochsalz", "NaCl"],
+  ["speisesalz", "NaCl"],
+  ["sal de mesa", "NaCl"],
+  ["sel de table", "NaCl"],
+  ["sale da cucina", "NaCl"],
+  ["sal de cozinha", "NaCl"],
+  ["tafelsout", "NaCl"],
+  ["食盐", "NaCl"],
+  ["baking soda", "NaHCO3"],
+  ["bakpulver", "NaHCO3"],
+  ["natron", "NaHCO3"],
+  ["bicarbonato de sodio", "NaHCO3"],
+  ["bicarbonate de soude", "NaHCO3"],
+  ["bicarbonato di sodio", "NaHCO3"],
+  ["sodium bicarbonate", "NaHCO3"],
+  ["小苏打", "NaHCO3"],
+  ["sulfuric acid", "H2SO4"],
+  ["sulphuric acid", "H2SO4"],
+  ["svavelsyra", "H2SO4"],
+  ["schwefelsaure", "H2SO4"],
+  ["acido sulfurico", "H2SO4"],
+  ["acide sulfurique", "H2SO4"],
+  ["acido solforico", "H2SO4"],
+  ["swaelsuur", "H2SO4"],
+  ["nitric acid", "HNO3"],
+  ["salpetersyra", "HNO3"],
+  ["salpetersaure", "HNO3"],
+  ["acido nitrico", "HNO3"],
+  ["acide nitrique", "HNO3"],
+  ["硝酸", "HNO3"],
+  ["hydrochloric acid", "HCl"],
+  ["saltsyra", "HCl"],
+  ["salzsaure", "HCl"],
+  ["acido clorhidrico", "HCl"],
+  ["acide chlorhydrique", "HCl"],
+  ["acido cloridrico", "HCl"],
+  ["soutsuur", "HCl"],
+  ["盐酸", "HCl"],
+  ["ammonia", "NH3"],
+  ["ammoniak", "NH3"],
+  ["amoniaco", "NH3"],
+  ["ammoniac", "NH3"],
+  ["ammoniaca", "NH3"],
+  ["amonia", "NH3"],
+  ["氨", "NH3"],
+  ["methane", "CH4"],
+  ["metan", "CH4"],
+  ["methan", "CH4"],
+  ["metano", "CH4"],
+  ["metaan", "CH4"],
+  ["甲烷", "CH4"],
+  ["ethanol", "C2H6O"],
+  ["etanol", "C2H6O"],
+  ["etanolo", "C2H6O"],
+  ["乙醇", "C2H6O"],
+  ["glucose", "C6H12O6"],
+  ["glukos", "C6H12O6"],
+  ["glucosa", "C6H12O6"],
+  ["glucosio", "C6H12O6"],
+  ["glicose", "C6H12O6"],
+  ["glukose", "C6H12O6"],
+  ["葡萄糖", "C6H12O6"],
+  ["sucrose", "C12H22O11"],
+  ["sackaros", "C12H22O11"],
+  ["saccharose", "C12H22O11"],
+  ["sacarosa", "C12H22O11"],
+  ["saccarosio", "C12H22O11"],
+  ["sacarose", "C12H22O11"],
+  ["蔗糖", "C12H22O11"],
+]);
+
+const ANION_NAMES = new Map([
+  ["chloride", "Cl^-"],
+  ["klorid", "Cl^-"],
+  ["chlorid", "Cl^-"],
+  ["chloried", "Cl^-"],
+  ["cloruro", "Cl^-"],
+  ["chlorure", "Cl^-"],
+  ["cloreto", "Cl^-"],
+  ["klorido", "Cl^-"],
+  ["क्लोराइड", "Cl^-"],
+  ["کلورائیڈ", "Cl^-"],
+  ["氯化", "Cl^-"],
+  ["bromide", "Br^-"],
+  ["bromid", "Br^-"],
+  ["bromied", "Br^-"],
+  ["bromuro", "Br^-"],
+  ["bromure", "Br^-"],
+  ["brometo", "Br^-"],
+  ["bromido", "Br^-"],
+  ["ब्रोमाइड", "Br^-"],
+  ["برومائیڈ", "Br^-"],
+  ["溴化", "Br^-"],
+  ["iodide", "I^-"],
+  ["jodid", "I^-"],
+  ["iodid", "I^-"],
+  ["jodied", "I^-"],
+  ["yoduro", "I^-"],
+  ["iodure", "I^-"],
+  ["ioduro", "I^-"],
+  ["iodeto", "I^-"],
+  ["iodido", "I^-"],
+  ["आयोडाइड", "I^-"],
+  ["آیوڈائیڈ", "I^-"],
+  ["碘化", "I^-"],
+  ["fluoride", "F^-"],
+  ["fluorid", "F^-"],
+  ["fluoried", "F^-"],
+  ["fluoruro", "F^-"],
+  ["fluorure", "F^-"],
+  ["fluoreto", "F^-"],
+  ["fluorido", "F^-"],
+  ["फ्लोराइड", "F^-"],
+  ["فلورائیڈ", "F^-"],
+  ["氟化", "F^-"],
+  ["oxide", "O^2-"],
+  ["oxid", "O^2-"],
+  ["oksied", "O^2-"],
+  ["oxido", "O^2-"],
+  ["oxyde", "O^2-"],
+  ["ossido", "O^2-"],
+  ["oksido", "O^2-"],
+  ["ऑक्साइड", "O^2-"],
+  ["آکسائیڈ", "O^2-"],
+  ["氧化", "O^2-"],
+  ["sulfide", "S^2-"],
+  ["sulphide", "S^2-"],
+  ["sulfid", "S^2-"],
+  ["sulfied", "S^2-"],
+  ["sulfuro", "S^2-"],
+  ["sulfure", "S^2-"],
+  ["solfuro", "S^2-"],
+  ["sulfeto", "S^2-"],
+  ["sulpido", "S^2-"],
+  ["सल्फाइड", "S^2-"],
+  ["سلفائیڈ", "S^2-"],
+  ["硫化", "S^2-"],
+  ["hydroxide", "OH^-"],
+  ["hydroxid", "OH^-"],
+  ["hidroksied", "OH^-"],
+  ["hidroxido", "OH^-"],
+  ["hydroxyde", "OH^-"],
+  ["idrossido", "OH^-"],
+  ["haydroksayd", "OH^-"],
+  ["हाइड्रॉक्साइड", "OH^-"],
+  ["ہائیڈرو آکسائیڈ", "OH^-"],
+  ["氢氧化", "OH^-"],
+  ["sulfate", "SO4^2-"],
+  ["sulphate", "SO4^2-"],
+  ["sulfat", "SO4^2-"],
+  ["sulfaat", "SO4^2-"],
+  ["sulfato", "SO4^2-"],
+  ["solfato", "SO4^2-"],
+  ["sulpate", "SO4^2-"],
+  ["सल्फेट", "SO4^2-"],
+  ["سلفیٹ", "SO4^2-"],
+  ["硫酸", "SO4^2-"],
+  ["sulfite", "SO3^2-"],
+  ["sulphite", "SO3^2-"],
+  ["sulfit", "SO3^2-"],
+  ["sulfiet", "SO3^2-"],
+  ["sulfito", "SO3^2-"],
+  ["solfito", "SO3^2-"],
+  ["सल्फाइट", "SO3^2-"],
+  ["سلفائٹ", "SO3^2-"],
+  ["亚硫酸", "SO3^2-"],
+  ["carbonate", "CO3^2-"],
+  ["karbonat", "CO3^2-"],
+  ["carbonat", "CO3^2-"],
+  ["karbonaat", "CO3^2-"],
+  ["carbonato", "CO3^2-"],
+  ["karbonato", "CO3^2-"],
+  ["कार्बोनेट", "CO3^2-"],
+  ["کاربونیٹ", "CO3^2-"],
+  ["碳酸", "CO3^2-"],
+  ["nitrate", "NO3^-"],
+  ["nitrat", "NO3^-"],
+  ["nitraat", "NO3^-"],
+  ["nitrato", "NO3^-"],
+  ["नाइट्रेट", "NO3^-"],
+  ["نائٹریٹ", "NO3^-"],
+  ["硝酸", "NO3^-"],
+  ["phosphate", "PO4^3-"],
+  ["fosfat", "PO4^3-"],
+  ["phosphat", "PO4^3-"],
+  ["fosfaat", "PO4^3-"],
+  ["fosfato", "PO4^3-"],
+  ["pospeyt", "PO4^3-"],
+  ["फॉस्फेट", "PO4^3-"],
+  ["فاسفیٹ", "PO4^3-"],
+  ["磷酸", "PO4^3-"],
+  ["chromate", "CrO4^2-"],
+  ["kromat", "CrO4^2-"],
+  ["chromat", "CrO4^2-"],
+  ["chromaat", "CrO4^2-"],
+  ["cromato", "CrO4^2-"],
+  ["铬酸", "CrO4^2-"],
+  ["acetate", "CH3CO2^-"],
+  ["acetat", "CH3CO2^-"],
+  ["asetaat", "CH3CO2^-"],
+  ["acetato", "CH3CO2^-"],
+  ["asetat", "CH3CO2^-"],
+  ["एसीटेट", "CH3CO2^-"],
+  ["ایسیٹیٹ", "CH3CO2^-"],
+  ["乙酸", "CH3CO2^-"],
+  ["醋酸", "CH3CO2^-"],
+  ["silicate", "SiO3^2-"],
+  ["silikat", "SiO3^2-"],
+  ["silikaat", "SiO3^2-"],
+  ["silicato", "SiO3^2-"],
+  ["सिलिकेट", "SiO3^2-"],
+  ["سلیکیٹ", "SiO3^2-"],
+  ["硅酸", "SiO3^2-"],
+]);
+
+const COMPOUND_CONNECTORS = ["de", "d", "di", "do", "da"];
+
+const CATION_CHARGES = new Map([
+  ["hydrogen", "1"],
+  ["lithium", "1"],
+  ["sodium", "1"],
+  ["potassium", "1"],
+  ["rubidium", "1"],
+  ["caesium", "1"],
+  ["silver", "1"],
+  ["beryllium", "2"],
+  ["magnesium", "2"],
+  ["calcium", "2"],
+  ["strontium", "2"],
+  ["barium", "2"],
+  ["zinc", "2"],
+  ["cadmium", "2"],
+  ["nickel", "2"],
+  ["copper", "2"],
+  ["lead", "2"],
+  ["cobalt", "2"],
+  ["mercury", "2"],
+  ["aluminium", "3"],
+]);
+
+const AMMONIUM_NAMES = ["ammonium", "amonio", "ammonio", "amonyum", "अमोनियम", "امونیم", "铵"];
+
+const FORMULA_WORDS = ["formula", "chemical formula", "formel", "kemisk formel", "chemische formel", "formula quimica", "formule", "formule chimique", "formula chimica", "formula quimica", "chemiese formule", "pormula", "सूत्र", "فارمولا", "化学式", "分子式"];
+
+const SOLUBILITY_WORDS = ["soluble", "solubility", "insoluble", "dissolve", "dissolves", "loslig", "losligt", "losliga", "loslighet", "olosligt", "loslich", "loslichkeit", "unloslich", "solubilidad", "solubilite", "solubile", "solubilita", "insolubile", "soluvel", "solubilidade", "insoluvel", "oplosbaar", "oplosbaarheid", "natutunaw", "घुलनशील", "घुलनशीलता", "حل پذیر", "溶解", "可溶", "难溶", "不溶"];
+
+/** What a mole question says when it asks for a mass rather than a count. */
+const MASS_WORDS = ["mass", "gram", "grams", "weigh", "weight", "massa", "vikt", "vager", "gewicht", "masse", "gramm", "gramos", "gramas", "grammes", "grammi", "peso", "poids", "gramme", "timbang", "द्रव्यमान", "ग्राम", "وزن", "گرام", "质量", "克"];
+
+const WHY_WORDS = ["why", "how come", "explain", "reason", "varfor", "forklara", "warum", "wieso", "erklare", "por que", "porque", "explica", "pourquoi", "explique", "perche", "spiega", "por que", "explique", "hoekom", "waarom", "verduidelik", "bakit", "ipaliwanag", "क्यों", "समझाओ", "کیوں", "وضاحت", "为什么", "解释"];
+
+const DEFINITION_FRAMES = ["what is a", "what is an", "what are", "what is the", "define", "definition of", "vad ar en", "vad ar ett", "vad ar", "was ist ein", "was ist eine", "was ist", "que es un", "que es una", "que es", "qu est ce qu", "cos e un", "cos e", "o que e", "wat is n", "wat is", "ano ang", "क्या है", "کیا ہے", "什么是", "是什么", "qu'est-ce que", "qu'est ce que", "qu est ce que", "qu'est-ce qu", "c'est quoi"];
+
+const EXPLANATION_TOPICS = new Map([
+  ["atomic radius", "Periodic trend: atomic radius"],
+  ["atomic size", "Periodic trend: atomic radius"],
+  ["ionization energy", "Periodic trend: ionization energy"],
+  ["ionisation energy", "Periodic trend: ionization energy"],
+  ["electronegativity", "Periodic trend: electronegativity"],
+  ["electronegative", "Periodic trend: electronegativity"],
+  ["reactive", "Periodic trend: reactivity"],
+  ["reactivity", "Periodic trend: reactivity"],
+  ["metallic character", "Metallic character"],
+  ["alkali metal", "Alkali metal"],
+  ["noble gas", "Noble gas"],
+  ["inert", "Noble gas"],
+  ["halogen", "Halogen"],
+  ["transition metal", "Transition metal"],
+  ["lanthanide", "Lanthanide"],
+  ["actinide", "Actinide"],
+  ["4s", "Aufbau principle"],
+  ["3d", "Aufbau principle"],
+  ["aufbau", "Aufbau principle"],
+  ["hund", "Hund's rule"],
+  ["pauli", "Pauli exclusion principle"],
+  ["electron configuration unusual", "Anomalous electron configuration"],
+  ["configuration unusual", "Anomalous electron configuration"],
+  ["chromium", "Anomalous electron configuration"],
+  ["synthetic", "Synthetic element"],
+  ["valence electron", "Valence electrons"],
+  ["oxidation state", "Oxidation state"],
+  ["mass number", "Mass number"],
+  ["atomic number", "Atomic number"],
+  ["atomic mass", "Atomic mass"],
+  ["masstal", "Mass number"],
+  ["massenzahl", "Mass number"],
+  ["numero de masa", "Mass number"],
+  ["nombre de masse", "Mass number"],
+  ["numero di massa", "Mass number"],
+  ["numero de massa", "Mass number"],
+  ["质量数", "Mass number"],
+  ["atomnummer", "Atomic number"],
+  ["ordnungszahl", "Atomic number"],
+  ["numero atomico", "Atomic number"],
+  ["numero atomique", "Atomic number"],
+  ["原子序数", "Atomic number"],
+  ["atommassa", "Atomic mass"],
+  ["atommasse", "Atomic mass"],
+  ["masa atomica", "Atomic mass"],
+  ["massa atomica", "Atomic mass"],
+  ["masse atomique", "Atomic mass"],
+  ["原子质量", "Atomic mass"],
+  ["elektronegativitet", "Periodic trend: electronegativity"],
+  ["elektronegativitat", "Periodic trend: electronegativity"],
+  ["electronegatividad", "Periodic trend: electronegativity"],
+  ["electronegativite", "Periodic trend: electronegativity"],
+  ["elettronegativita", "Periodic trend: electronegativity"],
+  ["eletronegatividade", "Periodic trend: electronegativity"],
+  ["电负性", "Periodic trend: electronegativity"],
+  ["atomradie", "Periodic trend: atomic radius"],
+  ["atomradius", "Periodic trend: atomic radius"],
+  ["radio atomico", "Periodic trend: atomic radius"],
+  ["rayon atomique", "Periodic trend: atomic radius"],
+  ["raggio atomico", "Periodic trend: atomic radius"],
+  ["原子半径", "Periodic trend: atomic radius"],
+  ["joniseringsenergi", "Periodic trend: ionization energy"],
+  ["ionisierungsenergie", "Periodic trend: ionization energy"],
+  ["energia de ionizacion", "Periodic trend: ionization energy"],
+  ["energie d ionisation", "Periodic trend: ionization energy"],
+  ["电离能", "Periodic trend: ionization energy"],
+  ["isotop", "Isotope"],
+  ["isotope", "Isotope"],
+  ["isotopo", "Isotope"],
+  ["同位素", "Isotope"],
+  ["adelgas", "Noble gas"],
+  ["edelgas", "Noble gas"],
+  ["gas noble", "Noble gas"],
+  ["gaz noble", "Noble gas"],
+  ["惰性气体", "Noble gas"],
+  ["halogen", "Halogen"],
+  ["halogene", "Halogen"],
+  ["halogeno", "Halogen"],
+  ["卤素", "Halogen"],
+  ["alkalimetall", "Alkali metal"],
+  ["metal alcalino", "Alkali metal"],
+  ["metal alcalin", "Alkali metal"],
+  ["碱金属", "Alkali metal"],
+  ["overgangsmetall", "Transition metal"],
+  ["ubergangsmetall", "Transition metal"],
+  ["metal de transicion", "Transition metal"],
+  ["过渡金属", "Transition metal"],
+  ["oxidationstal", "Oxidation state"],
+  ["oxidationszahl", "Oxidation state"],
+  ["estado de oxidacion", "Oxidation state"],
+  ["氧化态", "Oxidation state"],
+  ["valenselektron", "Valence electrons"],
+  ["valenzelektron", "Valence electrons"],
+  ["electron de valencia", "Valence electrons"],
+  ["价电子", "Valence electrons"],
+  ["elektronkonfiguration", "Anomalous electron configuration"],
+  ["elektronenkonfiguration", "Anomalous electron configuration"],
+]);
+
+const COMPARATIVE_ADJECTIVES = new Map([
+  ["denser", ["density", true]],
+  ["more dense", ["density", true]],
+  ["less dense", ["density", false]],
+  ["lighter", ["density", false]],
+  ["heavier", ["atomic_mass", true]],
+  ["more massive", ["atomic_mass", true]],
+  ["harder", ["mohs_hardness", true]],
+  ["softer", ["mohs_hardness", false]],
+  ["hotter", ["melting_point", true]],
+  ["more electronegative", ["electronegativity", true]],
+  ["less electronegative", ["electronegativity", false]],
+  ["bigger", ["atomic_radius", true]],
+  ["larger", ["atomic_radius", true]],
+  ["smaller", ["atomic_radius", false]],
+  ["storre", ["atomic_radius", true]],
+  ["grosser", ["atomic_radius", true]],
+  ["tatare", ["density", true]],
+  ["tyngre", ["atomic_mass", true]],
+  ["lattare", ["density", false]],
+  ["dichter", ["density", true]],
+  ["schwerer", ["atomic_mass", true]],
+  ["leichter", ["density", false]],
+  ["mas denso", ["density", true]],
+  ["mas pesado", ["atomic_mass", true]],
+  ["plus dense", ["density", true]],
+  ["piu denso", ["density", true]],
+  ["piu densi", ["density", true]],
+  ["mais denso", ["density", true]],
+  ["mais densos", ["density", true]],
+  ["mas densos", ["density", true]],
+  ["plus denses", ["density", true]],
+  ["mas madensidad", ["density", true]],
+  ["plus lourd", ["atomic_mass", true]],
+  ["更重", ["atomic_mass", true]],
+  ["更密", ["density", true]],
+  ["tatare", ["density", true]],
+  ["dichter", ["density", true]],
+  ["digter", ["density", true]],
+  ["tyngre", ["atomic_mass", true]],
+  ["schwerer", ["atomic_mass", true]],
+  ["swaarder", ["atomic_mass", true]],
+  ["lattare", ["density", false]],
+  ["leichter", ["density", false]],
+  ["重", ["atomic_mass", true]],
+  ["轻", ["density", false]],
+  ["piu pesante", ["atomic_mass", true]],
+  ["mais pesado", ["atomic_mass", true]],
+  ["mais pesada", ["atomic_mass", true]],
+  ["mas mabigat", ["atomic_mass", true]],
+  ["melts first", ["melting_point", false]],
+  ["melts sooner", ["melting_point", false]],
+  ["melts last", ["melting_point", true]],
+  ["boils first", ["boiling_point", false]],
+  ["boils last", ["boiling_point", true]],
+  ["conducts heat better", ["thermal_conductivity", true]],
+  ["conducts heat best", ["thermal_conductivity", true]],
+  ["conducts electricity better", ["electrical_conductivity", true]],
+  ["piu leggero", ["density", false]],
+  ["mais leve", ["density", false]],
+  ["mas magaan", ["density", false]],
+  ["swaarder", ["atomic_mass", true]],
+  ["digter", ["density", true]],
+]);
+
+/**
+ * The words of `language` a listed question is compared without (Explanations.forQuestion). "Why", "how many" and "it"
+ * say too much to drop: "how many elements are there" is not "what is an element".
+ */
+const questionStopwords = (language) => {
+  if (language === 'en') return null;
+  const kept = new Set([...WHY_WORDS, ...ANAPHORS, ...COUNT].flatMap((phrase) => phrase.split(' ')));
+  return new Set((STOPWORDS.get(language) ?? []).filter((w) => !kept.has(w)));
+};
+
+const YESNO_OPENERS = ["is ", "are ", "does ", "do ", "can ", "has ", "have ", "ar ", "har ", "kan ", "ist ", "sind ", "hat ", "kann ", "es ", "son ", "tiene ", "est ", "sont ", "sono ", "è ", "é ", "是", "有", "能"];
+
+const WHICH_OF_TWO = ["which is", "which one is", "which has", "which of", "who is", "vilken ar", "vilket ar", "welche ist", "welches ist", "cual es", "quel est", "quale e", "qual e", "watter is", "alin ang", "कौन सा", "کون سا", "哪个", "how does that compare", "how does it compare", "how do they compare", "hur star sig", "wie schneidet", "comment se compare", "como se compara", "come si confronta", "hoe vergelyk", "如何比较"];
+
+const BY_HOW_MUCH = ["how much", "how many times", "what factor", "ratio of", "difference between", "hur mycket", "hur manga ganger", "wie viel", "um wie viel", "cuanto", "combien", "quanto", "quanto mais", "hoeveel", "gaano", "कितना", "کتنا", "多少倍", "相差"];
+
+const NEIGHBOUR_WORDS = new Map([
+  ["comes after", 1],
+  ["come after", 1],
+  ["after", 1],
+  ["next after", 1],
+  ["follows", 1],
+  ["next element", 1],
+  ["comes before", -1],
+  ["come before", -1],
+  ["before", -1],
+  ["precedes", -1],
+  ["kommer efter", 1],
+  ["kommer fore", -1],
+  ["kommt nach", 1],
+  ["kommt vor", -1],
+  ["despues de", 1],
+  ["antes de", -1],
+  ["apres", 1],
+  ["avant", -1],
+  ["dopo", 1],
+  ["prima di", -1],
+  ["prima del", -1],
+  ["prima dell", -1],
+  ["之后", 1],
+  ["之前", -1],
+  ["depois de", 1],
+  ["depois do", 1],
+  ["vem depois", 1],
+  ["antes do", -1],
+  ["vem antes", -1],
+  ["kom na", 1],
+  ["kom voor", -1],
+  ["kasunod ng", 1],
+  ["kasunod na", 1],
+  ["nauna sa", -1],
+  ["bago ang", -1],
+  ["के बाद", 1],
+  ["से पहले", -1],
+  ["کے بعد", 1],
+  ["سے پہلے", -1],
+]);
+
+const COMPARE = ["compare", "versus", "vs", "difference between", "denser than", "heavier than", "jamfor", "mot", "skillnad mellan", "vergleiche", "gegen", "gegenuber", "unterschied zwischen", "compara", "contra", "diferencia entre", "compare", "contre", "difference entre", "confronta", "contro", "differenza tra", "compare", "contra", "diferenca entre", "vergelyk", "teen", "ihambing", "kumpara", "tulna", "antar", "moazna", "farq", "比较", "对比", "区别", "比较", "对比", "比一比"];
+
+const METAL_WORDS = ["metal", "metals", "metall", "metaller", "metalle", "metales", "metaux", "metalli", "metais", "metaal", "metale", "金属"];
+
+const BLOCK_WORDS = new Map([
+  ["s-block", "S"],
+  ["s block", "S"],
+  ["p-block", "P"],
+  ["p block", "P"],
+  ["d-block", "D"],
+  ["d block", "D"],
+  ["f-block", "F"],
+  ["f block", "F"],
+]);
+
+const PHASE_WORDS = new Map([
+  ["solid", "solid"],
+  ["fast", "solid"],
+  ["fest", "solid"],
+  ["solido", "solid"],
+  ["solide", "solid"],
+  ["solido", "solid"],
+  ["vast", "solid"],
+  ["固体", "solid"],
+  ["liquid", "liquid"],
+  ["flytande", "liquid"],
+  ["flussig", "liquid"],
+  ["liquido", "liquid"],
+  ["liquide", "liquid"],
+  ["vloeistof", "liquid"],
+  ["液体", "liquid"],
+  ["gas", "gas"],
+  ["gases", "gas"],
+  ["gasses", "gas"],
+  ["gaseous", "gas"],
+  ["gasformig", "gas"],
+  ["gasformigt", "gas"],
+  ["gaser", "gas"],
+  ["gase", "gas"],
+  ["gaseoso", "gas"],
+  ["gazeux", "gas"],
+  ["gassoso", "gas"],
+  ["气体", "gas"],
+  ["solids", "solid"],
+  ["liquids", "liquid"],
+  ["gasse", "gas"],
+  ["gaz", "gas"],
+  ["gases", "gas"],
+  ["गैस", "gas"],
+  ["گیس", "gas"],
+  ["vloeibaar", "liquid"],
+  ["द्रव", "liquid"],
+  ["مائع", "liquid"],
+  ["vaste", "solid"],
+  ["ठोस", "solid"],
+  ["ٹھوس", "solid"],
+]);
+
+const NATURAL_WORDS = ["naturally occurring", "natural", "occurs naturally", "occur naturally", "found in nature", "occur in nature", "exist in nature", "non-synthetic", "naturligt", "naturlig", "naturlich", "natural", "naturel", "naturale", "natuurlik", "natural", "प्राकृतिक", "قدرتی", "天然"];
+
+const HAS_VALUE_WORDS = ["have a", "have an", "have any", "has a", "has an", "have data", "have values", "recorded", "known", "measured", "listed", "har ett", "har en", "har nagot", "haben ein", "haben einen", "ont un", "ont une", "tienen un", "tienen una", "hanno un", "tem um", "het n"];
+
+const PLURAL_ANAPHORS = ["their", "them", "these", "those", "both", "all three", "each of them", "the two", "deras", "dem", "bada", "de tva", "ihre", "ihnen", "beide", "leurs", "eux", "les deux", "sus", "ambos", "los dos", "loro", "entrambi", "seus", "ambos os", "他们", "两者", "suas", "le loro", "as suas", "os seus", "sus dos", "i loro", "hul", "hulle", "kanilang", "nila", "उनके", "उनकी", "ان کے", "ان کی", "它们的", "两者", "die beiden", "die twee", "i due", "os dois", "as duas", "ang dalawa", "de tvaa", "दोनों", "دونوں", "这两个", "这两种", "两个"];
+
+const WHAT_ABOUT_FRAMES = ["what about", "how about", "and what about", "hur ar det med", "vad sags om", "was ist mit", "wie sieht es mit", "und wie ist es mit", "que hay de", "y que hay de", "qu en est il de", "et pour", "che mi dici di", "e per quanto riguarda", "e quanto a", "e sobre", "wat van", "hoe lyk dit met", "paano naman", "kumusta naman", "के बारे में", "کے بارے میں", "呢"];
+
+const MARGIN_WORDS = ["by how much", "how much more", "how much bigger", "how much larger", "what is the difference", "the difference", "how big is the gap", "hur mycket", "hur stor ar skillnaden", "skillnaden", "um wie viel", "der unterschied", "de combien", "la difference", "por cuanto", "la diferencia", "di quanto", "la differenza", "por quanto", "a diferenca", "hoeveel meer", "hoeveel groter", "die verskil", "gaano kalaki ang pagkakaiba", "pagkakaiba", "gaano kalaki", "कितना अधिक", "कितना ज्यादा", "अंतर", "کتنا زیادہ", "فرق", "相差", "相差多少", "差多少"];
+
+const TREND_WORDS = ["trend", "trends", "across", "down group", "down the group", "down a group", "vary", "varies", "variation", "change across", "change down", "changes across", "changes down", "trenden", "genom perioden", "over perioden", "nedat i gruppen", "varierar", "forandras", "verlauf", "entlang", "uber die periode", "in der gruppe nach unten", "variiert", "andert sich", "tendance", "evolution", "a travers", "le long de", "en descendant", "varie", "tendencia", "a lo largo", "a traves", "al bajar", "evolucion", "tendenza", "andamento", "lungo il", "lungo la", "attraverso", "scendendo", "ao longo", "atraves", "descendo", "evolucao", "tendens", "neiging", "oor die periode", "deur die periode", "af in die groep", "wissel", "verander", "takbo", "pababa sa grupo", "nagbabago", "प्रवृत्ति", "रुझान", "बदलता", "बदलती", "رجحان", "رحجان", "تبدیلی", "趋势", "变化", "规律"];
+
+const EXPLAIN_DOWN_WORDS = ["down a group", "down the group", "down group", "down a column", "going down", "in a group", "in the group", "nedat i en grupp", "nedat i gruppen", "i en grupp", "i gruppen", "in einer gruppe", "in der gruppe", "nach unten", "dans un groupe", "dans le groupe", "en descendant", "vers le bas", "le long du groupe", "le long d un groupe", "le long dun groupe", "en un grupo", "en el grupo", "al bajar", "in un gruppo", "nel gruppo", "scendendo", "em um grupo", "num grupo", "no grupo", "descendo", "in 'n groep", "in n groep", "in die groep", "af in", "sa isang grupo", "sa grupo", "pababa", "समूह में", "گروپ میں", "同族", "族中", "从上到下"];
+
+const EXPLAIN_ACROSS_WORDS = ["across a period", "across the period", "across period", "across a row", "left to right", "in a period", "in the period", "over en period", "over perioden", "i en period", "i perioden", "fran vanster till hoger", "in einer periode", "in der periode", "von links nach rechts", "uber die periode", "dans une periode", "dans la periode", "de gauche a droite", "le long", "en un periodo", "en el periodo", "de izquierda a derecha", "in un periodo", "nel periodo", "da sinistra a destra", "em um periodo", "num periodo", "no periodo", "da esquerda para a direita", "oor 'n periode", "oor n periode", "in die periode", "van links na regs", "sa isang period", "sa period", "mula kaliwa pakanan", "आवर्त में", "बाएँ से दाएँ", "دور میں", "بائیں سے دائیں", "同周期", "周期中", "从左到右"];
+
+const GAS_LAW_WORDS = ["ideal gas", "gas law", "pv=nrt", "pv = nrt", "gaslagen", "allmanna gaslagen", "idealgas", "ideales gas", "gasgesetz", "gaz parfait", "loi des gaz", "gas ideal", "ley de los gases", "gas ideale", "legge dei gas", "lei dos gases", "ideale gas", "gaswet", "batas ng gas", "आदर्श गैस", "गैस नियम", "مثالی گیس", "گیس کا قانون", "理想气体", "气体定律", "pressure", "tryck", "trycket", "druck", "pression", "presion", "pressione", "pressao", "druk", "presyon", "दाब", "دباؤ", "压强", "压力"];
+
+const STP_WORDS = ["stp", "standard temperature and pressure", "normalforhallanden", "normbedingungen", "cntp", "tpn", "condiciones normales", "condizioni normali", "condicoes normais", "standaardtemperatuur en druk", "मानक ताप और दाब", "معیاری درجہ حرارت اور دباؤ", "标准状况", "标准状态"];
+
+const CONFIGURATION_WORDS = ["configuration", "config", "konfiguration", "konfigurasie", "configuracion", "configurazione", "configuracao", "kumpigurasyon", "विन्यास", "ترتیب", "排布", "构型"];
+
+const HEATMAP_WORDS = ["heat map", "heatmap", "map of", "across the periodic table", "over the periodic table", "on the periodic table", "across the table", "varmekarta", "over periodiska systemet", "i periodiska systemet", "warmekarte", "im periodensystem", "uber das periodensystem", "carte de chaleur", "dans le tableau periodique", "sur le tableau periodique", "mapa de calor", "en la tabla periodica", "mappa di calore", "nella tavola periodica", "na tabela periodica", "hittekaart", "oor die periodieke tabel", "sa periodic table", "sa buong periodic table", "हीट मैप", "आवर्त सारणी में", "आवर्त सारणी पर", "ہیٹ میپ", "دوری جدول میں", "热图", "热力图", "周期表上"];
+
+const STEPS_WORDS = ["step by step", "show the steps", "show steps", "show me the steps", "show the working", "show your working", "show your work", "show the calculation", "how did you calculate", "steg for steg", "visa stegen", "visa utrakningen", "hur raknade du", "schritt fur schritt", "zeig die schritte", "zeige die schritte", "zeig den rechenweg", "rechenweg", "etape par etape", "montre les etapes", "montre le calcul", "paso a paso", "muestra los pasos", "muestra el calculo", "passo dopo passo", "passo per passo", "mostra i passaggi", "mostra il calcolo", "passo a passo", "mostre os passos", "mostra os passos", "mostre o calculo", "stap vir stap", "wys die stappe", "wys die berekening", "hakbang-hakbang", "ipakita ang mga hakbang", "ipakita ang solusyon", "चरण दर चरण", "चरण दिखाएँ", "चरण दिखाओ", "مرحلہ وار", "مراحل دکھائیں", "一步一步", "逐步", "显示步骤", "计算过程"];
+
+const DISCOVERY_WORDS = ["discovered", "discover", "discovery", "found", "identified", "isolated", "upptackt", "upptackte", "upptacktes", "entdeckt", "entdeckte", "gefunden", "decouvert", "decouverte", "descubierto", "descubrio", "scoperto", "scoperta", "descoberto", "descobriu", "ontdek", "natuklasan", "nakatuklas", "tuklas", "खोज", "खोजा", "दریافت", "دریافت", "发现", "发现了"];
+
+const WHEN_WORDS = ["when", "nar", "wann", "quand", "cuando", "quando", "wanneer", "kailan", "what year", "vilket ar", "welches jahr", "कब", "کب", "什么时候", "何时", "哪一年", "किस वर्ष", "کس سال"];
+
+const WHO_WORDS = ["who", "vem", "wer", "qui", "quien", "chi", "quem", "sino", "kaun", "kon", "किसने", "किसके", "کس نے", "谁"];
+
+const MECHANISM_FRAMES = ["how does", "how do ", "how did", "how is it that", "how come", "how would", "what happens when", "what happens if", "what would happen", "what causes", "explain why", "explain how", "reason for", "the reason", "account for", "hur kommer det sig", "hur gar det till", "vad hander nar", "vad hander om", "varfor ar det", "wie kommt es", "was passiert wenn", "wieso", "warum ist", "comment se fait", "que se passe", "pourquoi est", "por que ocurre", "que pasa cuando", "come mai", "cosa succede", "o que acontece"];
+
+const ETYMOLOGY_INTENTS = ["come from", "comes from", "came from", "origin of the name", "name origin", "etymology", "etymologically", "named after", "why is it called", "where does the name", "etymologi", "namnets ursprung", "uppkallad efter", "varifran kommer namnet", "herkunft des namens", "benannt nach", "etymologie", "etimologia", "origen del nombre"];
+
+const ANAPHORS = ["it", "its", "that", "this", "they", "the same", "den", "det", "dess", "denna", "detta", "es", "ihr", "dessen", "il", "elle", "son", "sa", "lo", "la", "su", "esse", "questo", "dit", "sy", "ito", "nito", "iyon", "esso", "essa", "seus", "suas", "sus", "leurs", "यह", "इस", "इसके", "इनके", "اس", "اس کے", "ان کے", "یہ", "它", "它们", "它的", "sua", "seu", "suo", "suoi", "ses", "seine", "seiner", "sein", "sy se", "kanya", "kanyang"];
+
+const AMBIGUOUS_DEGREE = ["more", "less", "plus", "mas", "mas", "mais", "piu", "piu", "meer", "更", "अधिक", "ज्यादा", "زیادہ"];
+
+const PHASE_EXEMPT_PHRASES = ["gas constant", "ideal gas law", "gas law", "natural gas", "greenhouse gas", "gaskonstant", "allmanna gaslagen", "idealgaslagen", "gaskonstante", "ideales gasgesetz", "gasgesetz", "constante des gaz", "loi des gaz", "constante de los gases", "ley de los gases", "costante dei gas", "legge dei gas", "constante dos gases", "lei dos gases", "气体常数", "理想气体定律", "gaz noble", "gaz nobles", "gases nobles", "gases nobres", "gas nobili", "gas nobile", "edelgas", "edelgase", "edelgasse", "adelgas", "adelgaser", "noble gas", "noble gases", "mga noble gas", "उत्कृष्ट गैस", "उत्कृष्ट गैसें", "उत्कृष्ट गैसों", "نیک گیس", "نیک گیسیں", "نیک گیسوں"];
+
+const SYNTHETIC_WORDS = ["synthetic", "man-made", "manmade", "artificial", "artificially", "syntetisk", "konstgjord", "synthetisch", "kunstlich", "sintetico", "artificial", "synthetique", "artificiel", "sintetico", "artificiale", "sinteties", "sintetiko", "कृत्रिम", "مصنوعی", "人造", "合成", "syntetiska", "sinteticos", "sinteticas", "sintetica", "synthetiques", "synthetique", "sintetici", "sintetiche", "kunstliche", "kunstlich", "sintetiese"];
+
+const RADIOACTIVE_WORDS = ["radioactive", "radioaktiv", "radioaktivt", "radiactivo", "radioactif", "radioattivo", "radioativo", "radioaktief", "radyoaktibo", "rediyoaktiv", "放射性", "radioaktiva", "radioaktive", "radioaktiven", "radiactivos", "radiactivas", "radioactifs", "radioactives", "radioattivi", "radioattive", "radioativos", "radioativas", "radioaktiewe", "रेडियोधर्मी", "تابکار", "radiactivo", "radiactivos", "radiactiva", "radiactivas"];
+
+const ORDINALS = new Map([
+  ["first", 1],
+  ["1st", 1],
+  ["forsta", 1],
+  ["erste", 1],
+  ["primero", 1],
+  ["premier", 1],
+  ["primo", 1],
+  ["第一", 1],
+  ["premiere", 1],
+  ["primeira", 1],
+  ["prima energia", 1],
+  ["eerste", 1],
+  ["पहली", 1],
+  ["पहला", 1],
+  ["پہلی", 1],
+  ["پہلا", 1],
+  ["second", 2],
+  ["2nd", 2],
+  ["andra", 2],
+  ["zweite", 2],
+  ["segundo", 2],
+  ["deuxieme", 2],
+  ["secondo", 2],
+  ["第二", 2],
+  ["third", 3],
+  ["3rd", 3],
+  ["tredje", 3],
+  ["dritte", 3],
+  ["tercero", 3],
+  ["troisieme", 3],
+  ["terzo", 3],
+  ["第三", 3],
+  ["fourth", 4],
+  ["4th", 4],
+  ["fjarde", 4],
+  ["vierte", 4],
+  ["cuarto", 4],
+  ["quatrieme", 4],
+  ["quarto", 4],
+  ["fifth", 5],
+  ["5th", 5],
+  ["femte", 5],
+  ["funfte", 5],
+  ["quinto", 5],
+  ["cinquieme", 5],
+]);
+
+const UNIT_PREPOSITIONS = ["in", "as", "to", "i", "als", "en", "com", "em", "用", "以", "में", "میں", "sa", "till", "a", "para", "zu", "nach", "auf", "su", "naar", "vers", "verso", "na", "成", "为", "到", "换算成", "में बदलें", "میں"];
+
+const UNIT_WORDS = new Map([
+  ["kelvin", "K"],
+  ["k", "K"],
+  ["celsius", "°C"],
+  ["centigrade", "°C"],
+  ["c", "°C"],
+  ["fahrenheit", "°F"],
+  ["f", "°F"],
+  ["सेल्सियस", "°C"],
+  ["फारेनहाइट", "°F"],
+  ["केल्विन", "K"],
+  ["سیلسیس", "°C"],
+  ["فارن ہائیٹ", "°F"],
+  ["کیلون", "K"],
+  ["摄氏度", "°C"],
+  ["华氏度", "°F"],
+  ["开尔文", "K"],
+  ["grader celsius", "°C"],
+  ["grad celsius", "°C"],
+  ["°f", "°F"],
+  ["°c", "°C"],
+  ["gram per cubic centimetre", "g/cm³"],
+  ["g/cm3", "g/cm³"],
+  ["g/cm³", "g/cm³"],
+  ["kilograms per cubic metre", "kg/m³"],
+  ["kg/m3", "kg/m³"],
+  ["kg/m³", "kg/m³"],
+  ["picometre", "pm"],
+  ["picometer", "pm"],
+  ["pm", "pm"],
+  ["angstrom", "Å"],
+  ["gigapascal", "GPa"],
+  ["gpa", "GPa"],
+  ["megapascal", "MPa"],
+  ["mpa", "MPa"],
+  ["electronvolt", "eV"],
+  ["ev", "eV"],
+  ["kilojoule per mole", "kJ/mol"],
+  ["kj/mol", "kJ/mol"],
+  ["second", "s"],
+  ["seconds", "s"],
+  ["minute", "min"],
+  ["minutes", "min"],
+  ["hour", "h"],
+  ["hours", "h"],
+  ["day", "d"],
+  ["days", "d"],
+  ["year", "yr"],
+  ["years", "yr"],
+  ["litre", "L"],
+  ["litres", "L"],
+  ["liter", "L"],
+  ["liters", "L"],
+  ["millilitre", "mL"],
+  ["millilitres", "mL"],
+  ["milliliter", "mL"],
+  ["milliliters", "mL"],
+  ["mole", "mol"],
+  ["moles", "mol"],
+  ["millimole", "mmol"],
+  ["millimoles", "mmol"],
+  ["molar", "M"],
+  ["millimolar", "mM"],
+]);
+
+const SCRIPT_UNIT_WORDS = new Map([
+  ["सेकंड", "s"],
+  ["मिनट", "min"],
+  ["घंटे", "h"],
+  ["घंटा", "h"],
+  ["दिन", "d"],
+  ["साल", "yr"],
+  ["वर्ष", "yr"],
+  ["سیکنڈ", "s"],
+  ["منٹ", "min"],
+  ["گھنٹے", "h"],
+  ["دن", "d"],
+  ["سال", "yr"],
+  ["秒", "s"],
+  ["分钟", "min"],
+  ["小时", "h"],
+  ["天", "d"],
+  ["年", "yr"],
+  ["लीटर", "L"],
+  ["मिलीलीटर", "mL"],
+  ["لیٹر", "L"],
+  ["ملی لیٹر", "mL"],
+  ["升", "L"],
+  ["毫升", "mL"],
+  ["मोल", "mol"],
+  ["मोलर", "M"],
+  ["مول", "mol"],
+  ["مولر", "M"],
+  ["摩尔", "mol"],
+  ["摩尔每升", "M"],
+]);
+
+const BALANCE_WORDS = ["balance", "balanced", "balancing", "balansera", "balansera formeln", "ausgleichen", "ausgleich", "gleiche aus", "equilibrar", "balancear", "ajustar", "equilibrer", "equilibrez", "bilanciare", "bilancia", "balanseer", "timbangin", "balansehin", "संतुलित", "संतुलन", "متوازن", "توازن", "配平", "平衡"];
+
+const SOLUTION_WORDS = ["solution", "molarity", "molar concentration", "concentration", "concentrated", "losning", "molaritet", "koncentration", "losung", "molaritat", "konzentration", "solucion", "molaridad", "concentracion", "disolucion", "solution", "molarite", "concentration", "soluzione", "molarita", "concentrazione", "solucao", "molaridade", "concentracao", "oplossing", "molariteit", "konsentrasie", "solusyon", "konsentrasyon", "विलयन", "घोल", "मोलरता", "सांद्रता", "محلول", "مولرتا", "ارتکاز", "溶液", "摩尔浓度", "浓度"];
+
+const DILUTION_WORDS = ["dilute", "diluted", "dilution", "water down", "spada", "spadning", "utspadd", "verdunnen", "verdunnung", "diluir", "dilucion", "diluida", "diluer", "dilution", "diluire", "diluizione", "diluicao", "verdun", "lawin", "palabnawin", "तनुकरण", "पतला", "تخفیف", "پتلا", "稀释"];
+
+const REMAINS_WORDS = ["remain", "remains", "remaining", "left", "left over", "is left", "kvar", "aterstar", "blir kvar", "ubrig", "bleibt ubrig", "verbleibt", "queda", "quedan", "restante", "sobra", "reste", "restant", "il reste", "rimane", "rimanente", "resta", "resta", "restante", "sobra", "oor", "bly oor", "natitira", "matitira", "बचेगा", "बचता", "शेष", "باقی", "بچے گا", "剩下", "剩余", "还剩"];
+
+const APP_FEATURE_WORDS = new Map([
+  ["nuclide_table", ["nuclide", "nuclides", "table of nuclides", "isotope table", "chart of nuclides", "nuklid", "nuklider", "nuklidkarta", "nuklidkarte", "nuclido", "nuclidos", "nucleide", "nuclide", "nuclidi", "nuclideo", "nuklied", "न्यूक्लाइड", "نیوکلائیڈ", "核素", "核素表"]],
+  ["emission_spectrum", ["emission spectrum", "emission spectra", "spectral line", "spectrum viewer", "emissionsspektrum", "spektrum", "espectro de emision", "espectro", "spectre d emission", "spettro di emissione", "espectro de emissao", "emissiespektrum", "spektro", "उत्सर्जन स्पेक्ट्रम", "اخراجی طیف", "发射光谱", "光谱"]],
+  ["flashcards", ["flashcard", "flashcards", "flash card", "study card", "flashkort", "lernkarten", "karteikarten", "tarjetas", "fichas", "cartes memoire", "flashcard", "carte", "cartoes", "flitskaarte", "फ्लैशकार्ड", "فلیش کارڈ", "抽认卡", "记忆卡"]],
+  ["achievements", ["achievement", "achievements", "badge", "badges", "trophy", "prestation", "prestationer", "erfolge", "abzeichen", "logros", "insignias", "succes", "obiettivi", "conquistas", "prestasies", "tagumpay", "उपलब्धि", "کامیابی", "成就", "徽章"]],
+  ["molar_mass", ["molar mass calculator", "molar mass tool", "mass calculator", "formula calculator", "molmassa", "molmassenrechner", "calculadora de masa molar", "calculateur de masse molaire", "calcolatore di massa molare", "calculadora de massa molar", "molmassa sakrekenaar", "मोलर द्रव्यमान कैलकुलेटर", "مولر ماس کیلکولیٹر", "摩尔质量计算器"]],
+  ["unit_converter", ["unit converter", "convert units", "conversion tool", "enhetsomvandlare", "einheitenumrechner", "conversor de unidades", "convertisseur d unites", "convertitore di unita", "conversor de unidades", "eenheidsomskakelaar", "unit converter", "इकाई परिवर्तक", "یونٹ کنورٹر", "单位换算", "单位转换"]],
+  ["ideal_gas", ["ideal gas", "gas law", "pv nrt", "ideal gas", "idealgas", "gaslag", "gasgesetz", "gas ideal", "ley de los gases", "gaz parfait", "gas perfetto", "gas ideal", "ideale gas", "आदर्श गैस", "مثالی گیس", "理想气体"]],
+  ["reaction_balancer", ["reaction balancer", "balance reactions", "chemical reactions tool", "reaktionsbalanserare", "reaktionsgleichung", "balanceador de reacciones", "equilibreur de reactions", "bilanciatore di reazioni", "balanceador de reacoes", "reaksiebalanseerder", "अभिक्रिया संतुलक", "تعاملات کا توازن", "反应配平", "配平"]],
+  ["capabilities", ["what can you do", "what do you do", "your features", "help me", "vad kan du", "vad kan du gora", "was kannst du", "deine funktionen", "que puedes hacer", "que sabes hacer", "que peux tu faire", "cosa puoi fare", "o que voce pode fazer", "wat kan jy doen", "ano ang kaya mo", "तुम क्या कर सकते हो", "آپ کیا کر سکتے ہیں", "你能做什么", "你会什么"]],
+]);
+
+return { GREATER, LESS, MOST, LEAST, THAN_WORDS, AVERAGE, SUM, COUNT, ELEMENT_WORDS, BETWEEN_WORDS, RANGE_JOINERS, NEGATIONS, RANK_ORDINALS, SAME_AS_WORDS, SET_DIMENSIONS, SET_DETERMINERS, OTHER_WORDS, PLURAL_SERIES_WORDS, DATASET_TOPIC_CUES, STOPWORDS, DATASET_GLOSS, MEDIAN, COMPOUND_HEADS, SUPERLATIVE_STEMS, NEVER_CORRECTED, WHICH, SELECTIVE, SERIES_WORDS, DEFER_TO_PERSONALITY, NARRATIVE_INTENTS, DISCOURSE_MARKERS, UNBACKED_CONCEPTS, CATEGORY_WORDS, OVERVIEW_WORDS, ISOTOPE_WORDS, SAFETY_WORDS, SPECTRUM_WORDS, MOLAR_MASS_WORDS, COMPOSITION_WORDS, EMPIRICAL_WORDS, MOLECULAR_FORMULA_WORDS, NEUTRON_WORDS, MOLE_WORDS, COMMON_COMPOUNDS, ANION_NAMES, COMPOUND_CONNECTORS, CATION_CHARGES, AMMONIUM_NAMES, FORMULA_WORDS, SOLUBILITY_WORDS, MASS_WORDS, WHY_WORDS, DEFINITION_FRAMES, EXPLANATION_TOPICS, COMPARATIVE_ADJECTIVES, questionStopwords, YESNO_OPENERS, WHICH_OF_TWO, BY_HOW_MUCH, NEIGHBOUR_WORDS, COMPARE, METAL_WORDS, BLOCK_WORDS, PHASE_WORDS, NATURAL_WORDS, HAS_VALUE_WORDS, PLURAL_ANAPHORS, WHAT_ABOUT_FRAMES, MARGIN_WORDS, TREND_WORDS, EXPLAIN_DOWN_WORDS, EXPLAIN_ACROSS_WORDS, GAS_LAW_WORDS, STP_WORDS, CONFIGURATION_WORDS, HEATMAP_WORDS, STEPS_WORDS, DISCOVERY_WORDS, WHEN_WORDS, WHO_WORDS, MECHANISM_FRAMES, ETYMOLOGY_INTENTS, ANAPHORS, AMBIGUOUS_DEGREE, PHASE_EXEMPT_PHRASES, SYNTHETIC_WORDS, RADIOACTIVE_WORDS, ORDINALS, UNIT_PREPOSITIONS, UNIT_WORDS, SCRIPT_UNIT_WORDS, BALANCE_WORDS, SOLUTION_WORDS, DILUTION_WORDS, REMAINS_WORDS, APP_FEATURE_WORDS };
+})();
+modules.retrieval = (() => {
+// Ask Atomic, retrieval: the port of the Windows app's Atomic.Core/Ai/Retrieval (Tokenizer, TextMatching, Bm25Index,
+// EntityResolver, HybridRetriever) and Text/FuzzyMatch. Strings are walked by UTF-16 code unit, as C# does.
+const { jre, isHan, isLatin, isArabic, isLetter, isLetterOrDigit, orderBy, desc, distinct, ordinal } = modules.text;
+const { recValue } = modules.data;
+const Lexicon = modules.lexicon;
+
+const units = (s) => s.split('');
+const isCombining = (c) => /^[\p{Mn}\p{Mc}\p{Me}]$/u.test(c);
+const isNsm = (c) => /^\p{Mn}$/u.test(c);
+const isDigitU = (c) => /^\p{Nd}$/u.test(c);
+
+// ---------- Tokenizer ----------
+const LATIN_SUFFIXES = ['es', 'en', 'er', 's', 'e'];
+const ARABIC_FOLD = { 'ي': 'ی', 'ك': 'ک', 'ه': 'ہ', 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا' };
+const isArabicDiacritic = (c) => (c >= 'ً' && c <= 'ْ') || c === 'ٰ' || c === '‌' || c === 'ـ';
+
+const Tokenizer = {
+  tokenize(text, language = 'en') {
+    const tokens = [];
+    if (!text || !text.trim()) return tokens;
+    let buffer = '';
+    let han = '';
+    const flushLatin = () => {
+      if (buffer) emitAlphabetic(buffer, language, tokens);
+      buffer = '';
+    };
+    const flushHan = () => {
+      if (!han) return;
+      for (const c of units(han)) tokens.push(c);
+      for (let i = 0; i < han.length - 1; i++) tokens.push(han.substr(i, 2));
+      han = '';
+    };
+    for (const c of units(Tokenizer.normalize(text))) {
+      if (isHan(c)) {
+        flushLatin();
+        han += c;
+      } else if (isLetterOrDigit(c) || isCombining(c)) {
+        flushHan();
+        buffer += c;
+      } else {
+        flushHan();
+        flushLatin();
+      }
+    }
+    flushHan();
+    flushLatin();
+    return tokens;
+  },
+  normalize(text) {
+    const d = text.normalize('NFKC').toLowerCase().normalize('NFD');
+    let sb = '';
+    let lastLatin = false;
+    for (const c of units(d)) {
+      if (isArabicDiacritic(c)) continue;
+      if (isNsm(c)) {
+        if (lastLatin) continue;
+        sb += c;
+        continue;
+      }
+      lastLatin = isLatin(c);
+      sb += c;
+    }
+    return sb;
+  },
+  foldLatinSuffix(token) {
+    if (token.length <= 5) return token;
+    if (units(token).some(isDigitU)) return token;
+    for (const s of LATIN_SUFFIXES) if (token.length - s.length >= 4 && token.endsWith(s)) return token.slice(0, -s.length);
+    return token;
+  },
+  isHan: (c) => isHan(c),
+  isUnspacedScript: (t) => units(t).some(isHan),
+};
+function emitAlphabetic(token, language, into) {
+  if (!token) return;
+  const cleaned = units(token).some(isArabic) ? units(token).filter((c) => !isArabicDiacritic(c)).map((c) => ARABIC_FOLD[c] ?? c).join('') : token;
+  if (!cleaned) return;
+  into.push(cleaned);
+  const folded = Tokenizer.foldLatinSuffix(cleaned, language);
+  if (folded !== cleaned) into.push(folded);
+}
+
+// ---------- TextMatching ----------
+const TOKEN_SPLIT = /[^\p{L}\p{M}0-9]+/u;
+const WORD_SPLIT = /[^\p{L}0-9]+/u;
+const charAt = (s, i) => (i >= 0 && i < s.length ? s[i] : null);
+const isWordChar = (c) => c != null && (isLetterOrDigit(c) || c === '_' || isCombining(c));
+
+const TextMatching = {
+  normalizeForLookup(text) {
+    const nfd = text.toLowerCase().replaceAll('ß', 'ss').normalize('NFD');
+    let sb = '';
+    let base = null;
+    for (const ch of units(nfd)) {
+      if (isCombining(ch)) {
+        if (base == null || !(isLetter(base) && isLatin(base))) sb += ch;
+      } else {
+        base = ch;
+        sb += ch;
+      }
+    }
+    return sb.normalize('NFC');
+  },
+  splitQueryTokens: (q) => q.split(TOKEN_SPLIT).map((t) => t.trim()).filter(Boolean),
+  hasKeyword(query, keywords) {
+    const lq = query.toLowerCase();
+    for (const k of keywords) if (TextMatching.containsWord(lq, k)) return true;
+    const words = lq.split(WORD_SPLIT).filter((w) => w.length > 3);
+    for (const w of words) {
+      for (const k of keywords) {
+        const th = k.length > 8 ? 2 : k.length > 3 ? 1 : 0;
+        for (const part of k.split(' ')) if (part.length > 3 && TextMatching.levenshtein(w, part) <= th) return true;
+      }
+    }
+    return false;
+  },
+  containsToken(raw, normalized, token) {
+    if (!token || !token.trim()) return false;
+    return TextMatching.containsWord(raw, token) || TextMatching.containsWord(normalized, token);
+  },
+  /** Element matches in the order the question names them; the resolver finds the longest names first. */
+  inAskedOrder(query, matches) {
+    if (matches.length < 2) return matches;
+    const raw = query.toLowerCase();
+    const normalized = TextMatching.normalizeForLookup(query);
+    const at = (m) => {
+      const surface = m.matched.toLowerCase();
+      const word = TextMatching.wordIndex(normalized, TextMatching.normalizeForLookup(surface));
+      if (word >= 0) return word;
+      const typed = TextMatching.wordIndex(raw, surface);
+      if (typed >= 0) return typed;
+      const inside = normalized.indexOf(TextMatching.normalizeForLookup(surface));
+      return inside >= 0 ? inside : Number.MAX_SAFE_INTEGER;
+    };
+    return orderBy(matches.map((m) => [m, at(m)]), (x) => x[1]).map((x) => x[0]);
+  },
+  /** Where `needle` stands in `hay` as a word of its own, or -1. */
+  wordIndex(hay, needle) {
+    if (needle.length === 0) return -1;
+    if (TextMatching.isHanText(needle)) return hay.indexOf(needle);
+    let i = hay.indexOf(needle);
+    while (i >= 0) {
+      if (!isWordChar(charAt(hay, i - 1)) && !isWordChar(charAt(hay, i + needle.length))) return i;
+      i = hay.indexOf(needle, i + 1);
+    }
+    return -1;
+  },
+  containsWord(hay, needle) {
+    if (needle.length === 0 || needle.length > hay.length) return false;
+    if (TextMatching.isHanText(needle)) return hay.includes(needle);
+    let i = hay.indexOf(needle);
+    while (i >= 0) {
+      if (!isWordChar(charAt(hay, i - 1)) && !isWordChar(charAt(hay, i + needle.length))) return true;
+      i = hay.indexOf(needle, i + 1);
+    }
+    return false;
+  },
+  isHanText(text) {
+    let saw = false;
+    for (const c of units(text)) {
+      if (!isLetter(c)) continue;
+      if (!isHan(c)) return false;
+      saw = true;
+    }
+    return saw;
+  },
+  levenshtein(a, b) {
+    let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+    let cur = new Array(b.length + 1).fill(0);
+    for (let i = 1; i <= a.length; i++) {
+      cur[0] = i;
+      for (let j = 1; j <= b.length; j++) {
+        const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+      }
+      [prev, cur] = [cur, prev];
+    }
+    return prev[b.length];
+  },
+  similarity(a, b) {
+    const longest = Math.max(a.length, b.length);
+    return longest === 0 ? 1 : 1 - TextMatching.levenshtein(a, b) / longest;
+  },
+};
+
+// ---------- FuzzyMatch (Text/FuzzyMatch.cs) ----------
+const AFFIRMATIVES = new Set([
+  'yes', 'sure', 'ok', 'okay', 'yep', 'yeah', 'absolutely', 'please', 'do it', 'more', 'next', 'tell me more', 'something else',
+  'anything else', 'other', 'another', 'ja', 'visst', 'okej', 'garna', 'absolut', 'snalla', 'gor det', 'mer', 'nasta',
+  'beratta mer', 'annat', 'nagot annat', 'nat annat', 'vidare', 'jawohl', 'sicher', 'gerne', 'bitte', 'mehr', 'erzahl mir mehr',
+  'erzahlen sie mir mehr', 'oui', 'bien sur', "d'accord", "s'il vous plait", 'plus', "dis-m'en plus", "dites-m'en plus",
+  'si', 'claro', 'por supuesto', 'por favor', 'mas', 'cuentame mas', 'cuenteme mas', 'sim', 'com certeza', 'mais',
+  'conta-me mais', 'me conte mais', 'हाँ', 'ज़रूर', 'ठीक है', 'ji', 'ha', 'zaroor', 'thik hai', 'aur', 'zhada',
+  'mujhe aur batao', 'mujhe aur batayein', 'mazeed', 'mazeed batayein', '是', '是的', '当然', '好的', 'shi', 'shide',
+  'dangran', 'haode', 'geng duo', 'jixu', '更多', '继续', '告诉我更多', '多跟我说说', 'oo', 'sige', 'oo naman',
+  'walang anuman', 'pa', 'dagdag', 'magkwento ka pa', 'sabihin mo pa', 'ancora', 'di piu', 'altro', 'continua', 'dimmi di piu',
+  'mi dica di piu', 'vertel my meer', 'sekerlik', 'asseblief',
+]);
+const FuzzyMatch = {
+  levenshtein: (a, b) => TextMatching.levenshtein(a, b),
+  hasKeyword: (q, k) => TextMatching.hasKeyword(q, k),
+  isAffirmative(query) {
+    if (!query || !query.trim()) return false;
+    const lower = query.trim().toLowerCase();
+    const n = TextMatching.normalizeForLookup(query);
+    for (const w of AFFIRMATIVES) if (TextMatching.containsToken(lower, n, w)) return true;
+    return false;
+  },
+};
+
+// ---------- Bm25Index ----------
+const BRACKETED = /\([^)]*\)/g;
+const NON_WORD = /[^\p{L}\p{M}\p{N}]+/u;
+const LOOSE_ENDINGS = ['es', 'en', 'er', 's', 'e'];
+
+class Bm25Index {
+  constructor(documents, language = 'en', k1 = 1.2, b = 0.6) {
+    this.language = language;
+    this.k1 = k1;
+    this.b = b;
+    this.ids = [];
+    this.titles = [];
+    this.titleVariants = [];
+    this.titleWords = [];
+    this.titleTerms = [];
+    this.lengths = [];
+    this.postings = new Map();
+    let total = 0;
+    documents.forEach((doc, di) => {
+      this.ids.push(doc.id);
+      this.titles.push(doc.title);
+      const all = [doc.title, ...(doc.altTitles ?? [])];
+      this.titleVariants.push(all.map((t) => new Set(Tokenizer.tokenize(t, language))));
+      this.titleTerms.push(new Set(this.titleVariants[di].flatMap((v) => [...v])));
+      this.titleWords.push(all.map((t) => t.replace(BRACKETED, ' ').split(NON_WORD).filter(Boolean).map((w) => new Set(Tokenizer.tokenize(w, language))).filter((f) => f.size > 0)));
+      const tokens = Tokenizer.tokenize(`${doc.title} ${doc.body}`, language);
+      this.lengths.push(tokens.length);
+      total += tokens.length;
+      for (const t of tokens) {
+        let bucket = this.postings.get(t);
+        if (!bucket) this.postings.set(t, (bucket = new Map()));
+        bucket.set(di, (bucket.get(di) ?? 0) + 1);
+      }
+    });
+    this.averageLength = documents.length === 0 ? 0 : total / documents.length;
+  }
+  get size() {
+    return this.ids.length;
+  }
+  idf(df) {
+    return Math.log(1 + (this.size - df + 0.5) / (df + 0.5));
+  }
+  documentFrequency(term) {
+    return this.postings.get(term)?.size ?? 0;
+  }
+  norm(di) {
+    return 1 - this.b + this.b * (this.lengths[di] / Math.max(this.averageLength, 1));
+  }
+  search(query, limit = 5, prefixFilter = null) {
+    const tokens = Tokenizer.tokenize(query, this.language);
+    if (!tokens.length || !this.size) return [];
+    const scores = new Map();
+    for (const t of distinct(tokens)) {
+      const bucket = this.postings.get(t);
+      if (!bucket) continue;
+      const idf = this.idf(bucket.size);
+      if (idf <= 0) continue;
+      for (const [di, f] of bucket) {
+        if (prefixFilter != null && !this.ids[di].startsWith(prefixFilter)) continue;
+        const c = (idf * f * (this.k1 + 1)) / (f + this.k1 * this.norm(di));
+        scores.set(di, (scores.get(di) ?? 0) + c);
+      }
+    }
+    return orderBy([...scores], desc((e) => e[1])).slice(0, limit).map(([di, s]) => ({ id: this.ids[di], title: this.titles[di], score: s }));
+  }
+  searchNormalized(query, limit = 5, prefixFilter = null) {
+    const hits = this.search(query, limit, prefixFilter);
+    if (!hits.length) return hits;
+    const top = hits[0].score;
+    if (top <= 0) return hits;
+    return hits.map((h) => ({ ...h, score: h.score / top }));
+  }
+  maxIdf(forms) {
+    let best = null;
+    for (const f of forms) {
+      const df = this.documentFrequency(f);
+      if (df === 0) continue;
+      const v = this.idf(df);
+      if (best == null || v > best) best = v;
+    }
+    return best;
+  }
+  contentWords(query, stop) {
+    const words = [];
+    const seen = new Set();
+    for (const word of query.split(/\s+/u)) {
+      const forms = distinct(Tokenizer.tokenize(word, this.language)).filter((f) => !stop.has(f) && !seen.has(f) && !units(f).some(isDigitU));
+      if (!forms.length) continue;
+      for (const f of forms) seen.add(f);
+      let stem = forms[0];
+      for (const f of forms) if (f.length < stem.length) stem = f;
+      if (!forms.every((f) => f.startsWith(stem))) {
+        for (const f of forms.filter((x) => !this.isStraddlingBigram(x, stop))) words.push([f]);
+        continue;
+      }
+      const looser = forms.flatMap((f) => LOOSE_ENDINGS.filter((e) => f.endsWith(e) && f.length - e.length >= 4).map((e) => f.slice(0, -e.length)));
+      words.push(distinct([...forms, ...looser]));
+    }
+    return words;
+  }
+  isStraddlingBigram(term, stop) {
+    return term.length === 2 && units(term).every(isHan) && units(term).some((c) => stop.has(c)) && this.documentFrequency(term) === 0;
+  }
+  coverage(query, stopwords, accept) {
+    const stop = new Set([...stopwords].flatMap((w) => Tokenizer.tokenize(w, this.language)));
+    const groups = this.contentWords(query, stop);
+    if (!groups.length || !this.size) return [];
+    const strict = new Set(Tokenizer.tokenize(query, this.language));
+    const weights = groups.map((forms) => this.maxIdf(forms.filter((f) => strict.has(f))) ?? this.maxIdf(forms) ?? this.idf(0));
+    const total = weights.reduce((a, b) => a + b, 0);
+    if (total <= 0) return [];
+    const covered = new Map(), inTitle = new Map(), bm25 = new Map();
+    const add = (m, k, v) => m.set(k, (m.get(k) ?? 0) + v);
+    groups.forEach((g, gi) => {
+      const w = weights[gi];
+      const inDoc = new Set(), inDocTitle = new Set();
+      for (const term of g) {
+        const bucket = this.postings.get(term);
+        if (!bucket) continue;
+        for (const [di, f] of bucket) {
+          if (!accept(this.ids[di])) continue;
+          inDoc.add(di);
+          if (this.titleTerms[di].has(term)) inDocTitle.add(di);
+          add(bm25, di, (w * f * (this.k1 + 1)) / (f + this.k1 * this.norm(di)));
+        }
+      }
+      for (const di of inDoc) add(covered, di, w);
+      for (const di of inDocTitle) add(inTitle, di, w);
+    });
+    const termSet = new Set(groups.flat());
+    return [...covered].map(([di, v]) => {
+      const precisions = this.titleVariants[di].map((variant) => {
+        const title = [...variant].filter((t) => !stop.has(t));
+        const tw = title.reduce((a, t) => a + this.idf(this.documentFrequency(t)), 0);
+        const named = title.filter((t) => termSet.has(t)).reduce((a, t) => a + this.idf(this.documentFrequency(t)), 0);
+        return tw > 0 ? named / tw : 0;
+      });
+      return {
+        id: this.ids[di],
+        title: this.titles[di],
+        coverage: v / total,
+        titleRecall: (inTitle.get(di) ?? 0) / total,
+        titlePrecision: precisions.length ? Math.max(...precisions) : 0,
+        bm25: bm25.get(di) ?? 0,
+        words: groups.length,
+        namesTitle: this.titleWords[di].some((wording) => {
+          const content = wording.filter((forms) => [...forms].some((f) => !stop.has(f)));
+          return content.length > 0 && content.every((forms) => [...forms].some((f) => termSet.has(f)));
+        }),
+      };
+    });
+  }
+  mentionsUnknownTerm(query, minimumLength = 4) {
+    return Tokenizer.tokenize(query, this.language).some((t) => t.length >= minimumLength && !units(t).some(isDigitU) && this.documentFrequency(t) === 0);
+  }
+  sharesTermWithTitle(query, title) {
+    const tt = new Set(Tokenizer.tokenize(title, this.language));
+    return Tokenizer.tokenize(query, this.language).some((t) => t.length >= 3 && tt.has(t));
+  }
+}
+
+// ---------- EntityResolver ----------
+const SYMBOL_BLOCKLIST = new Set(['poisson', 'planck', 'boltzmann', 'celsius', 'fahrenheit', 'kelvin', 'newton', 'pascal', 'faraday', 'curie', 'avogadro', 'coulomb', 'joule', 'watt', 'volt']);
+const NATIVE_SYNONYMS = [
+  ['iron', [['ur', 'لوہا']]],
+  ['arsenic', [['ur', 'سنکھیا'], ['hi', 'संखिया']]],
+  ['copper', [['ur', 'تانبا'], ['hi', 'तांबा']]],
+  ['sulfur', [['ur', 'گندھک'], ['hi', 'गंधक']]],
+  ['mercury', [['ur', 'پارہ'], ['hi', 'पारा']]],
+  ['zinc', [['ur', 'جست'], ['hi', 'जस्ता']]],
+  ['silver', [['hi', 'रजत']]],
+  ['gold', [['hi', 'स्वर्ण']]],
+];
+const MOLE_FRAMES = ['mole', 'moles', 'moli', 'mols', 'mol ', ' mol', 'avogadro', 'मोल', 'مول', '摩尔'];
+const ELEMENT_NUMBER_FRAMES = ['element', 'atomic number', 'number', 'grundämne', 'atomnummer', 'ordnungszahl', 'número atómico', 'numéro atomique', 'numero atomico', 'número atômico', 'परमाणु', 'جوہری', '原子序数', 'atoomgetal', 'atomikong'];
+const HAN_PARTICLES = new Set(units('示的是有和與与在中了嗎吗呢把被為为之或及而就都也很多少個个比較较危險险更最種种元素熔點点密度沸重輕轻致些哪幾几以上下大小於于同位放射性質质'));
+const COMPOUND_HEADS = ['atom', 'atomen', 'atomer', 'atomet', 'atoms', 'atome', 'atomes', 'karna', 'karnan', 'karnor', 'kern', 'kerne', 'kerns', 'gas', 'gasen', 'gaser', 'molekyl', 'molekyler', 'molekul', 'molekule'];
+const NAME_EXEMPT_PHRASES = ['radio atomico', 'radio ionico', 'radio covalente', 'radio de van der waals', 'radio nuclear', 'radio metalico'];
+const SYNCOPE_VOWELS = new Set(units('aeiouy'));
+const SMALL_NUMBER = jre('\\b(\\d{1,3})\\b');
+const WHITESPACE = jre('\\s+');
+const COMMON_WORDS = {
+  en: ['in', 'as', 'at', 'be', 'he', 'am', 'i', 'no', 'ar'],
+  sv: ['ar', 'i', 'se', 'ne', 'na', 'be', 'es'],
+  de: ['as', 'be', 'er', 'es', 'in', 'se', 'am', 'zu', 'an', 'um', 'du', 'so', 'da'],
+  fr: ['au', 'as', 'y', 'la', 'ca', 'ce', 'es', 'en', 'de', 'le', 'un', 'et', 'il', 'se', 'ne'],
+  es: ['y', 'la', 'ca', 'se', 'no', 'si', 'as', 'es', 'de', 'el', 'en', 'un', 'al', 'su', 'lo', 'ya'],
+  it: ['i', 'la', 'se', 'si', 'ne', 'in', 'di', 'il', 'ed', 'un', 'ad', 'al', 'lo', 'su', 'ma'],
+  hi: ['se', 'ne', 'na', 'pa', 'ka', 'ki', 'ke', 'ko', 'jo', 'to', 'ab', 'vo', 'hi'],
+  pt: ['o', 'as', 'os', 'se', 'em', 'um', 'ou', 'ao', 'do', 'da'],
+  af: ['na', 'te', 'op', 'in', 'om', 'by', 'sy', 'as', 'hy', 'is'],
+  fil: ['ng', 'sa', 'na', 'at', 'ay', 'ko', 'mo', 'ba', 'ka', 'pa'],
+};
+COMMON_WORDS.ur = COMMON_WORDS.hi;
+
+const byLenThenOrd = (entries) => orderBy(entries, desc((e) => e[0].length), [(e) => e[0], 1]);
+const LATIN_ANIONS = byLenThenOrd([...Lexicon.ANION_NAMES].filter(([k]) => k.length >= 4 && /^[a-z]+$/.test(k)));
+const HAN_ANIONS = byLenThenOrd([...Lexicon.ANION_NAMES].filter(([k]) => TextMatching.isHanText(k)));
+const MOLECULES = byLenThenOrd([...Lexicon.COMMON_COMPOUNDS]);
+const AMMONIUM = new Set(Lexicon.AMMONIUM_NAMES);
+const CONNECTORS = new Set(Lexicon.COMPOUND_CONNECTORS);
+
+const romanCharge = (w) => ({ ii: 2, iii: 3, iv: 4 }[w] ?? null);
+function ionOf(code) {
+  const caret = code.indexOf('^');
+  const digits = units(code.slice(caret + 1)).filter(isDigitU).join('');
+  return [code.slice(0, caret), digits ? parseInt(digits, 10) : 1];
+}
+const isMonatomic = (f) => units(f).filter((c) => /^\p{Lu}$/u.test(c)).length === 1 && !units(f).some(isDigitU);
+const gcd = (a, b) => (b === 0 ? a : gcd(b, a % b));
+function composeSalt(cation, cc, anion, ac) {
+  const d = gcd(cc, ac);
+  const part = (f, n) => (n === 1 ? f : isMonatomic(f) ? f + n : `(${f})${n}`);
+  return part(cation, ac / d) + part(anion, cc / d);
+}
+/** The formulas of the salts a cation of the solubility table forms: "Ag^+" with every anion it has a name for. */
+function saltsOf(cationCode) {
+  const [cation, cc] = ionOf(cationCode);
+  return distinct([...Lexicon.ANION_NAMES.values()]).map((code) => {
+    const [anion, ac] = ionOf(code);
+    return composeSalt(cation, cc, anion, ac);
+  });
+}
+function salt(surface, cation, anionCode) {
+  const [anion, anionCharge] = ionOf(anionCode);
+  if (cation.key === 'hydrogen' && !isMonatomic(anion)) return null;
+  const formula = cation.charge != null ? composeSalt(cation.formula, cation.charge, anion, anionCharge) : null;
+  const code = cation.charge == null ? null : cation.charge === 1 ? `${cation.formula}^+` : `${cation.formula}^${cation.charge}+`;
+  return { surface, formula, cation: code };
+}
+const knownCharge = (key) => {
+  const c = Lexicon.CATION_CHARGES.get(key);
+  return c != null && /^[+-]?\d+$/.test(c) ? parseInt(c, 10) : null;
+};
+
+class EntityResolver {
+  /** aliases: Map surface → [{ surface, key, language, kind: 'Name'|'Symbol'|'Number' }] */
+  constructor(aliases, activeLanguage = 'en') {
+    this.aliases = aliases;
+    this.activeLanguage = activeLanguage;
+    this.byLengthDescending = orderBy([...aliases.values()].flat(), desc((a) => a.surface.length));
+    this.singleHanElements = new Set([...aliases].filter(([k, v]) => k.length === 1 && isHan(k) && v.some((a) => a.kind === 'Name')).map(([k]) => k));
+    this._lastScan = null;
+    this._symbols = null;
+  }
+  nameWords() {
+    const names = new Map();
+    for (const a of [...this.aliases.values()].flat()) if (a.kind === 'Name' && !a.surface.includes(' ')) names.set(a.surface, a.key);
+    return names;
+  }
+  resolveAll(query, limit = 4) {
+    const scan = this.scanCompounds(query);
+    return this.resolveElements(scan.compounds.length ? scan.remainder : query, limit);
+  }
+  resolveElements(query, limit) {
+    const raw = query.toLowerCase();
+    const normalized = TextMatching.normalizeForLookup(query);
+    const words = TextMatching.splitQueryTokens(normalized);
+    const found = new Map();
+    const order = [];
+    const number = atomicNumberIn(raw);
+    if (number != null) {
+      const text = String(number);
+      const alias = this.aliases.get(text)?.find((a) => a.kind === 'Number');
+      if (alias) {
+        found.set(alias.key, { key: alias.key, score: 1, matched: text });
+        order.push(alias.key);
+      }
+    }
+    for (const alias of this.byLengthDescending) {
+      if (found.size >= limit) break;
+      if (found.has(alias.key)) continue;
+      if (!this.matches(alias, raw, normalized, words, query)) continue;
+      found.set(alias.key, { key: alias.key, score: scoreOf(alias), matched: alias.surface });
+      order.push(alias.key);
+    }
+    if (found.size === 0) {
+      const fuzzy = this.fuzzyMatch(words);
+      if (fuzzy) {
+        found.set(fuzzy.key, fuzzy);
+        order.push(fuzzy.key);
+      }
+    }
+    return orderBy(order.map((k) => found.get(k)), desc((m) => m.score)).slice(0, limit);
+  }
+  outOfRangeElementNumber(query) {
+    const m = SMALL_NUMBER.exec(query);
+    if (!m) return null;
+    if (m.index > 0 && query[m.index - 1] === '-') return null;
+    const n = parseInt(m[1], 10);
+    if (n >= 1 && n <= 118) return null;
+    const lower = query.toLowerCase();
+    return ELEMENT_NUMBER_FRAMES.some((f) => lower.includes(f)) ? n : null;
+  }
+  resolve(query) {
+    return this.resolveAll(query, 1)[0] ?? null;
+  }
+  scanCompounds(query) {
+    if (this._lastScan && this._lastScan.query === query) return this._lastScan.scan;
+    const scan = this.scan(query);
+    this._lastScan = { query, scan };
+    return scan;
+  }
+  scan(query) {
+    const tokens = query.split(WHITESPACE).filter(Boolean);
+    const words = [];
+    const origin = [];
+    tokens.forEach((t, i) => {
+      for (const p of TextMatching.splitQueryTokens(TextMatching.normalizeForLookup(t))) {
+        words.push(p);
+        origin.push(i);
+      }
+    });
+    const claimed = new Set();
+    const hanClaims = new Map();
+    const found = [];
+    const claim = (a, b) => {
+      for (let k = a; k <= b; k++) claimed.add(k);
+    };
+    const free = (a, b) => {
+      if (a < 0 || b >= words.length) return false;
+      for (let k = a; k <= b; k++) if (claimed.has(k)) return false;
+      return true;
+    };
+    const at = (k) => (k >= 0 && k < words.length ? words[k] : null);
+    const claimHan = (token, surface) => {
+      if (!hanClaims.has(token)) hanClaims.set(token, []);
+      hanClaims.get(token).push(surface);
+    };
+    for (let k = 0; k < words.length; k++) {
+      if (claimed.has(k)) continue;
+      const word = words[k];
+      const anion = !TextMatching.isHanText(word) ? Lexicon.ANION_NAMES.get(word) : undefined;
+      if (anion !== undefined) {
+        const roman = romanCharge(at(k - 1));
+        const before = roman != null ? k - 2 : k - 1;
+        const cation = this.cationAt(at(before), roman);
+        if (cation && free(before, k)) {
+          const s = salt(word, cation, anion);
+          if (s) {
+            found.push(s);
+            claim(before, k);
+          }
+        }
+        const connector = at(k + 1);
+        if (!claimed.has(k) && connector != null && CONNECTORS.has(connector)) {
+          const romanAfter = romanCharge(at(k + 3));
+          const end = romanAfter != null ? k + 3 : k + 2;
+          const after = this.cationAt(at(k + 2), romanAfter);
+          if (after && free(k, end)) {
+            const s2 = salt(word, after, anion);
+            if (s2) {
+              found.push(s2);
+              claim(k, end);
+            }
+          }
+        }
+      }
+      if (claimed.has(k)) continue;
+      if (TextMatching.isHanText(word)) {
+        for (const [surface, match] of this.hanSalts(word)) {
+          found.push(match);
+          claimHan(origin[k], surface);
+        }
+        continue;
+      }
+      const joined = this.joinedSalt(word);
+      if (joined) {
+        found.push(joined);
+        claim(k, k);
+      }
+    }
+    const blankOut = (text, surfaces) => surfaces.reduce((t, s) => t.replaceAll(s, ' '), text);
+    for (const [name, formula] of MOLECULES) {
+      if (TextMatching.isHanText(name)) {
+        for (let k = 0; k < words.length; k++) {
+          if (claimed.has(k)) continue;
+          const taken = hanClaims.get(origin[k]);
+          const rest = taken ? blankOut(words[k], taken) : words[k];
+          if (!rest.includes(name)) continue;
+          found.push({ surface: name, formula, cation: null });
+          claimHan(origin[k], name);
+        }
+        continue;
+      }
+      const parts = name.split(' ');
+      let a = 0;
+      while (a + parts.length <= words.length) {
+        if (free(a, a + parts.length - 1) && parts.every((p, j) => words[a + j] === p)) {
+          found.push({ surface: name, formula, cation: null });
+          claim(a, a + parts.length - 1);
+          a += parts.length;
+        } else a++;
+      }
+    }
+    if (!found.length) return { compounds: [], remainder: query };
+    const blanked = new Set([...claimed].map((k) => origin[k]));
+    const remainder = tokens.map((t, i) => (blanked.has(i) ? ' ' : hanClaims.has(i) ? blankOut(t, hanClaims.get(i)) : t)).join(' ');
+    return { compounds: found, remainder };
+  }
+  cationAt(word, stated) {
+    if (word == null) return null;
+    if (AMMONIUM.has(word)) return { formula: 'NH4', charge: 1, key: 'ammonium' };
+    const list = this.aliases.get(word);
+    if (!list) return null;
+    const alias = list.find((a) => a.kind === 'Name');
+    const symbol = alias ? this.symbolOf(alias.key) : null;
+    if (!alias || symbol == null) return null;
+    return { formula: symbol, charge: stated ?? knownCharge(alias.key), key: alias.key };
+  }
+  joinedSalt(word) {
+    for (const [name, anion] of LATIN_ANIONS) {
+      const at = word.indexOf(name, 1);
+      if (at <= 0 || word.length - at - name.length > 3) continue;
+      const cation = this.cationAt(word.slice(0, at), null);
+      if (!cation) continue;
+      return salt(word, cation, anion);
+    }
+    return null;
+  }
+  hanSalts(word) {
+    const out = [];
+    let text = word;
+    for (const [prefix, anion] of HAN_ANIONS) {
+      let at = text.indexOf(prefix);
+      while (at >= 0) {
+        const nextAt = at + prefix.length;
+        const next = nextAt < text.length ? text[nextAt] : null;
+        let cation = null;
+        if (next != null) {
+          if (AMMONIUM.has(next)) cation = { formula: 'NH4', charge: 1, key: 'ammonium' };
+          else {
+            const alias = this.aliases.get(next)?.find((a) => a.kind === 'Name' && a.language === 'zh');
+            const symbol = alias ? this.symbolOf(alias.key) : null;
+            if (alias && symbol != null) cation = { formula: symbol, charge: knownCharge(alias.key), key: alias.key };
+          }
+        }
+        if (cation) {
+          const surface = prefix + next;
+          const s = salt(surface, cation, anion);
+          if (s) out.push([surface, s]);
+          text = text.slice(0, at) + ' '.repeat(surface.length) + text.slice(at + surface.length);
+        }
+        at = text.indexOf(prefix, at + 1);
+      }
+    }
+    return out;
+  }
+  symbolOf(key) {
+    if (!this._symbols) {
+      this._symbols = new Map();
+      for (const a of [...this.aliases.values()].flat()) {
+        if (a.kind !== 'Symbol' || this._symbols.has(a.key)) continue;
+        this._symbols.set(a.key, a.surface[0].toUpperCase() + a.surface.slice(1));
+      }
+    }
+    return this._symbols.get(key) ?? null;
+  }
+  detectLanguage(query, active) {
+    const lower = query.toLowerCase();
+    const normalized = TextMatching.normalizeForLookup(query);
+    const scores = new Map();
+    for (const word of TextMatching.splitQueryTokens(lower)) {
+      const folded = TextMatching.normalizeForLookup(word);
+      const matches = this.aliases.get(folded) ?? this.aliases.get(word);
+      if (!matches) continue;
+      scoreLanguages(matches, scores, active);
+    }
+    if (scores.size === 0) {
+      for (const [surface, matches] of this.aliases) {
+        if (!TextMatching.containsToken(lower, normalized, surface)) continue;
+        scoreLanguages(matches, scores, active);
+      }
+    }
+    if (scores.size === 0) return active;
+    const best = Math.max(...scores.values());
+    const leaders = [...scores].filter(([, v]) => v === best).map(([k]) => k);
+    if (leaders.some((l) => l.toLowerCase() === active.toLowerCase())) return active;
+    leaders.sort(ordinal);
+    return leaders.find((l) => l !== 'en') ?? leaders[0];
+  }
+  matches(alias, rawQuery, normalizedQuery, words, originalQuery) {
+    const surface = alias.surface;
+    if (!surface || !surface.trim()) return false;
+    if (SYMBOL_BLOCKLIST.has(surface)) return false;
+    if (alias.kind === 'Number') return false;
+    if (alias.kind === 'Name' && NAME_EXEMPT_PHRASES.some((p) => p.includes(surface) && normalizedQuery.includes(p))) return false;
+    if (alias.kind === 'Symbol') {
+      if (EntityResolver.isCommonWordCollision(surface, normalizedQuery, words, this.activeLanguage)) return false;
+      if (surface.length <= 2 && words.length > 2 && !appearsAsSymbol(surface, originalQuery)) return false;
+      if ([...SYMBOL_BLOCKLIST].some((b) => b.includes(surface) && normalizedQuery.includes(b))) return false;
+    }
+    if (Tokenizer.isUnspacedScript(surface)) return this.matchesUnspaced(surface, originalQuery);
+    const foreign = alias.language !== this.activeLanguage && alias.language !== 'en';
+    if (foreign && alias.kind === 'Name' && surface.length < 3) return false;
+    if (TextMatching.containsToken(rawQuery, normalizedQuery, surface)) return true;
+    if (foreign) return false;
+    return matchesInflected(surface, words);
+  }
+  matchesUnspaced(surface, query) {
+    const t = query.trim();
+    if (t === surface) return true;
+    let i = t.indexOf(surface);
+    while (i >= 0) {
+      const before = i > 0 ? t[i - 1] : null;
+      const after = i + surface.length < t.length ? t[i + surface.length] : null;
+      const absorbed = this.isCompounding(before) || this.isCompounding(after);
+      if (!absorbed || surface.length > 1) return true;
+      i = t.indexOf(surface, i + 1);
+    }
+    return false;
+  }
+  isCompounding(c) {
+    return c != null && isHan(c) && !HAN_PARTICLES.has(c) && !this.singleHanElements.has(c);
+  }
+  fuzzyMatch(words) {
+    if (!words.length || words.length > 2) return null;
+    let best = null;
+    for (const word of words) {
+      if (word.length < 4) continue;
+      if (FuzzyMatch.isAffirmative(word)) continue;
+      const th = word.length > 6 ? 2 : 1;
+      for (const a of this.byLengthDescending) {
+        if (a.kind !== 'Name') continue;
+        if (Math.abs(a.surface.length - word.length) > th) continue;
+        const d = TextMatching.levenshtein(word, a.surface);
+        if (d > th) continue;
+        const score = 0.5 - d * 0.1;
+        if (!best || score > best.score) best = { key: a.key, score, matched: a.surface };
+      }
+    }
+    return best;
+  }
+  static isCommonWordCollision(token, lowerQuery, queryWords, language) {
+    if (token.length > 2) return false;
+    const isCommon = (COMMON_WORDS[language] ?? []).includes(token);
+    return isCommon && queryWords.length > 1 && !lowerQuery.includes('symbol');
+  }
+  /** tables: [[language, { key: [name, symbol, atomicNumber] }]] in AvailableLanguages order. */
+  static buildAliases(tables) {
+    const aliases = new Map();
+    const put = (surface, alias) => {
+      if (!surface || !surface.trim()) return;
+      let list = aliases.get(surface);
+      if (!list) aliases.set(surface, (list = []));
+      if (!list.some((a) => a.key === alias.key && a.kind === alias.kind && a.language === alias.language)) list.push(alias);
+    };
+    for (const [key, native] of NATIVE_SYNONYMS) {
+      for (const [language, surface] of native) {
+        const n = TextMatching.normalizeForLookup(surface);
+        put(n, { surface: n, key, language, kind: 'Name' });
+      }
+    }
+    for (const [language, rows] of tables) {
+      for (const [key, [name, symbol, number]] of Object.entries(rows)) {
+        const nn = TextMatching.normalizeForLookup(name);
+        put(nn, { surface: nn, key, language, kind: 'Name' });
+        const ln = name.toLowerCase();
+        put(ln, { surface: ln, key, language, kind: 'Name' });
+        if (symbol && symbol.trim()) {
+          const ls = symbol.toLowerCase();
+          put(ls, { surface: ls, key, language, kind: 'Symbol' });
+        }
+        if (number && number.trim()) put(number, { surface: number, key, language, kind: 'Number' });
+      }
+    }
+    return aliases;
+  }
+}
+function scoreLanguages(matches, scores, active) {
+  let only = null;
+  for (const a of matches) {
+    if (a.kind !== 'Name') continue;
+    if (a.language !== active && a.surface.length < 3 && !Tokenizer.isUnspacedScript(a.surface)) continue;
+    if (only == null) {
+      only = a.language;
+      continue;
+    }
+    if (only !== a.language) return;
+  }
+  if (only == null) return;
+  scores.set(only, (scores.get(only) ?? 0) + 1);
+}
+function syncopated(surface) {
+  if (surface.length < 5) return null;
+  const v = surface.length - 2;
+  if (!SYNCOPE_VOWELS.has(surface[v])) return null;
+  if (SYNCOPE_VOWELS.has(surface[surface.length - 1])) return null;
+  if (SYNCOPE_VOWELS.has(surface[v - 1])) return null;
+  return surface.slice(0, v) + surface.slice(v + 1);
+}
+function appearsAsSymbol(surface, q) {
+  if (!units(q).some((c) => /^\p{Ll}$/u.test(c))) return false;
+  const expected = surface[0].toUpperCase() + surface.slice(1);
+  let from = 0;
+  for (;;) {
+    const at = q.indexOf(expected, from);
+    if (at < 0) return false;
+    const before = at > 0 ? q[at - 1] : null;
+    const after = at + expected.length < q.length ? q[at + expected.length] : null;
+    if ((before == null || !isLetterOrDigit(before)) && before !== '°' && (after == null || !isLetterOrDigit(after))) return true;
+    from = at + 1;
+  }
+}
+function matchesInflected(surface, words) {
+  if (surface.length < 3) return false;
+  if (words.some((w) => w.length > surface.length && w.length - surface.length <= 3 && w.startsWith(surface))) return true;
+  if (words.some((w) => COMPOUND_HEADS.some((h) => w === surface + h))) return true;
+  const short = syncopated(surface);
+  if (short != null && words.some((w) => w.length > short.length && w.length - short.length <= 3 && w.startsWith(short))) return true;
+  if (units(surface).every((c) => !isLetter(c) || isLatin(c))) return false;
+  return words.some((w) => Math.abs(w.length - surface.length) <= 1 && TextMatching.levenshtein(w, surface) <= 1 && sharesStem(w, surface));
+}
+function sharesStem(word, surface) {
+  const stem = Math.min(word.length, surface.length) - 1;
+  if (stem < 3) return false;
+  return word.slice(0, stem) === surface.slice(0, stem);
+}
+const scoreOf = (a) => (a.kind === 'Number' ? 1 : a.kind === 'Name' ? 0.9 + Math.min(a.surface.length, 10) / 200 : a.kind === 'Symbol' ? 0.7 : 0);
+function atomicNumberIn(query) {
+  if (MOLE_FRAMES.some((f) => query.includes(f))) return null;
+  const m = SMALL_NUMBER.exec(query);
+  if (!m) return null;
+  if (m.index > 0 && query[m.index - 1] === '-') return null;
+  const n = parseInt(m[1], 10);
+  if (n < 1 || n > 118) return null;
+  const framed = ELEMENT_NUMBER_FRAMES.some((f) => query.includes(f));
+  const short = query.trim().split(WHITESPACE).length <= 3;
+  return framed || short ? n : null;
+}
+
+// ---------- HybridRetriever ----------
+const RetrievalWeights = { STRUCTURED: 1, LEXICAL: 0.55, FUZZY: 0.25, MIN_ANSWERABLE: 0.3 };
+const SYMBOL_HEAD = jre('^([A-Z][a-z]?)(?:\\^|\\d|\\s*$|\\s)');
+
+class HybridRetriever {
+  constructor(store, datasets, index, entities, localized) {
+    Object.assign(this, { store, datasets, index, entities, localized });
+  }
+  mentionsUnknownTopic(q) {
+    return this.index.mentionsUnknownTerm(q);
+  }
+  datasetCoverage(q, stopwords) {
+    return this.index.coverage(q, stopwords, (id) => !id.startsWith('element:'));
+  }
+  looksRelevant(q, hit) {
+    return this.index.sharesTermWithTitle(q, hit.title);
+  }
+  search(query, limit = 5) {
+    const fused = new Map();
+    const order = [];
+    for (const m of this.entities.resolveAll(query, limit)) {
+      const title = this.localized?.name(m.key) ?? m.key;
+      const id = `element:${m.key}`;
+      fused.set(id, { ref: { type: 'Element', key: m.key }, title, score: RetrievalWeights.STRUCTURED * m.score, structured: m.score, lexical: 0 });
+      order.push(id);
+    }
+    for (const hit of this.index.searchNormalized(query, limit * 2)) {
+      const ref = refOf(hit.id);
+      if (!ref) continue;
+      const lexical = RetrievalWeights.LEXICAL * hit.score;
+      const existing = fused.get(hit.id);
+      if (existing) fused.set(hit.id, { ...existing, score: existing.score + lexical, lexical: hit.score });
+      else {
+        fused.set(hit.id, { ref, title: hit.title, score: lexical, structured: 0, lexical: hit.score });
+        order.push(hit.id);
+      }
+    }
+    return orderBy(order.map((id) => fused.get(id)), desc((h) => h.score)).slice(0, limit);
+  }
+  best(query) {
+    const top = this.search(query, 1)[0];
+    return top && top.score >= RetrievalWeights.MIN_ANSWERABLE ? top : null;
+  }
+  static buildCorpus(store, datasets, localized) {
+    const docs = [];
+    for (const e of store.elements) {
+      const view = localized?.elements.get(e.key) ?? null;
+      const name = view?.name ?? e.key;
+      let body = `${name} ${e.key} ${e.symbol} ${e.atomicNumber} `;
+      if (view) body += `${view.description} ${view.seriesName} ${view.appearance} ${view.phase} ${view.electricalType} ${view.magneticType} `;
+      body += `${e.series} ${e.block} block `;
+      const disc = recValue(e, 'discovered_by');
+      if (disc.kind === 'text') body += disc.raw + ' ';
+      const crystal = recValue(e, 'crystal_structure');
+      if (crystal.kind === 'enum') body += crystal.localized;
+      docs.push({ id: `element:${e.key}`, title: name, body });
+    }
+    for (const row of datasets.rows) {
+      const translated = localized?.datasetTitlesOf(row) ?? [];
+      const tableNames = localized?.tableNames(row.dataset) ?? [];
+      docs.push({ id: `${row.dataset}:${row.id}`, title: row.title, altTitles: translated, body: row.body + elementGloss(row, store, localized) + ' ' + translated.join(' ') + ' ' + tableNames.join(' ') });
+    }
+    return docs;
+  }
+}
+function refOf(id) {
+  const sep = id.indexOf(':');
+  if (sep < 0) return null;
+  const kind = id.slice(0, sep);
+  const rest = id.slice(sep + 1);
+  return kind === 'element' ? { type: 'Element', key: rest } : { type: 'Dataset', name: kind, id: rest };
+}
+function elementGloss(row, store, localized) {
+  const m = SYMBOL_HEAD.exec(row.title.trim());
+  if (!m) return '';
+  const e = store.bySymbol(m[1]);
+  if (!e) return '';
+  return ` ${e.key} ${localized?.name(e.key) ?? ''}`;
+}
+
+return { Tokenizer, TextMatching, FuzzyMatch, Bm25Index, NAME_EXEMPT_PHRASES, composeSalt, saltsOf, EntityResolver, RetrievalWeights, HybridRetriever };
+})();
+modules.fieldaliases = (() => {
+// Generated by scripts/import-ai.mjs from the Windows app's Atomic.Core/Ai/Nlu/FieldAliases.g.cs, which is generated from
+// Android's Kotlin. Do not edit by hand, and do not "fix" the spelling: every entry is already lowercased and stripped
+// of Latin diacritics, the shape the tokenizer produces. Re-run the script when the apps change.
+
+const SPLIT_FRAMES = [[["speed", "sound", "gas"], "speed_of_sound_gas"], [["speed", "sound", "liquid"], "speed_of_sound_liquid"], [["leder", "varme"], "thermal_conductivity"], [["leder", "el"], "electrical_conductivity"], [["leitet", "warme"], "thermal_conductivity"], [["geleiden", "warmte"], "thermal_conductivity"], [["conduce", "calor"], "thermal_conductivity"], [["conduit", "chaleur"], "thermal_conductivity"], [["conduce", "calore"], "thermal_conductivity"], [["conduz", "calor"], "thermal_conductivity"]];
+
+const PRIORITY_ALIASES = [["group", "group_number"], ["grupp", "group_number"], ["gruppe", "group_number"], ["grupo", "group_number"], ["groupe", "group_number"], ["gruppo", "group_number"], ["groep", "group_number"], ["समूह", "group_number"], ["گروپ", "group_number"], ["哪一族", "group_number"], ["哪族", "group_number"], ["第几族", "group_number"], ["valenselektroner", "valence_electrons"], ["valenselektron", "valence_electrons"], ["valenselektrone", "valence_electrons"], ["valenzelektronen", "valence_electrons"], ["valenzelektron", "valence_electrons"], ["electrones de valencia", "valence_electrons"], ["electrons de valence", "valence_electrons"], ["elettroni di valenza", "valence_electrons"], ["eletrons de valencia", "valence_electrons"], ["elektrons van valensie", "valence_electrons"], ["valence electron", "valence_electrons"], ["संयोजी इलेक्ट्रॉन", "valence_electrons"], ["ویلنس الیکٹران", "valence_electrons"], ["价电子", "valence_electrons"], ["elektronkonfiguration", "electron_configuration"], ["elektronenkonfiguration", "electron_configuration"], ["elektronkonfigurasie", "electron_configuration"], ["configuracion electronica", "electron_configuration"], ["configuration electronique", "electron_configuration"], ["configurazione elettronica", "electron_configuration"], ["configuracao eletronica", "electron_configuration"], ["इलेक्ट्रॉन विन्यास", "electron_configuration"], ["الیکٹران ترتیب", "electron_configuration"], ["电子排布", "electron_configuration"], ["电子构型", "electron_configuration"]];
+
+const VALUE_WORD_ALIASES = [["liquid", "phase"], ["gaseous", "phase"], ["vatska", "phase"], ["flytande", "phase"], ["flussig", "phase"], ["liquide", "phase"], ["liquido", "phase"], ["conductor", "electrical_type"], ["semiconductor", "electrical_type"], ["insulator", "electrical_type"], ["halvledare", "electrical_type"], ["halbleiter", "electrical_type"], ["man made", "synthetic"], ["manmade", "synthetic"], ["artificial", "synthetic"], ["konstgjord", "synthetic"], ["kunstlich", "synthetic"], ["artificiel", "synthetic"], ["artificiale", "synthetic"], ["conducts heat", "thermal_conductivity"], ["conduct heat", "thermal_conductivity"], ["heat conduction", "thermal_conductivity"], ["leder varme", "thermal_conductivity"], ["varmeledning", "thermal_conductivity"], ["leitet warme", "thermal_conductivity"], ["conducts electricity", "electrical_conductivity"], ["how long", "half_life"], ["lasts", "half_life"], ["hur lange", "half_life"], ["جوہری وزن", "atomic_mass"], ["کثیف", "density"], ["simbolo", "symbol"], ["simbool", "symbol"], ["symbole", "symbol"], ["प्रतीक", "symbol"], ["علامت", "symbol"], ["符号", "symbol"], ["pesante", "atomic_mass"], ["pesado", "atomic_mass"], ["mabigat", "atomic_mass"], ["pinakamabigat", "atomic_mass"], ["pinakamagaan", "density"], ["pinakadensidad", "density"], ["pinakamadensidad", "density"], ["pinakamainit", "melting_point"], ["swaarste", "atomic_mass"], ["भारी", "atomic_mass"], ["भारीपन", "atomic_mass"], ["भारी कौन", "atomic_mass"], ["भारी कौन सा", "atomic_mass"], ["بھاری", "atomic_mass"], ["重", "atomic_mass"], ["denso", "density"], ["densa", "density"], ["densidade", "density"], ["madensidad", "density"], ["digtheid", "density"], ["digste", "density"], ["घना", "density"], ["कثیف", "density"], ["致密", "density"], ["جوہری عدد", "atomic_number"], ["परमाणु क्रमांक", "atomic_number"], ["परमाणु संख्या", "atomic_number"], ["原子序数", "atomic_number"], ["نقطہ پگھلاؤ", "melting_point"], ["गलनांक", "melting_point"], ["पिघलते", "melting_point"], ["पिघलने", "melting_point"], ["پگھلتے", "melting_point"], ["熔化", "melting_point"], ["熔点", "melting_point"], ["نقطہ ابال", "boiling_point"], ["क्वथनांक", "boiling_point"], ["沸点", "boiling_point"], ["کثافت", "density"], ["घनत्व", "density"], ["密度", "density"], ["جوہری وزن", "atomic_mass"], ["परमाणु द्रव्यमान", "atomic_mass"], ["原子量", "atomic_mass"], ["摩尔质量", "atomic_mass"]];
+
+const COGNATES = [["densidad", "density"], ["densidade", "density"], ["densita", "density"], ["densite", "density"], ["dichte", "density"], ["densitet", "density"], ["digtheid", "density"], ["घनत्व", "density"], ["کثافت", "density"], ["密度", "density"], ["masa atomica", "atomic_mass"], ["atommassa", "atomic_mass"], ["atommasse", "atomic_mass"], ["massa atomica", "atomic_mass"], ["punto de fusion", "melting_point"], ["smaltpunkt", "melting_point"], ["schmelzpunkt", "melting_point"], ["point de fusion", "melting_point"], ["ponto de fusao", "melting_point"], ["punto di fusione", "melting_point"], ["smeltpunt", "melting_point"], ["熔点", "melting_point"], ["punto de ebullicion", "boiling_point"], ["kokpunkt", "boiling_point"], ["siedepunkt", "boiling_point"], ["point d ebullition", "boiling_point"], ["kookpunt", "boiling_point"], ["沸点", "boiling_point"], ["schmelztemperatur", "melting_point"], ["siedetemperatur", "boiling_point"], ["tathet", "density"], ["punto ng pagkatunaw", "melting_point"], ["punto ng pagkulo", "boiling_point"], ["electronegatividad", "electronegativity"], ["elektronegativitet", "electronegativity"], ["elektronegativitat", "electronegativity"], ["electronegativite", "electronegativity"], ["elettronegativita", "electronegativity"], ["电负性", "electronegativity"], ["numero atomico", "atomic_number"], ["atomnummer", "atomic_number"], ["atomnumret", "atomic_number"], ["atomnumren", "atomic_number"], ["ordnungszahl", "atomic_number"], ["numero atomique", "atomic_number"], ["原子序数", "atomic_number"], ["upptackte", "discovered_by"], ["upptackt av", "discovered_by"], ["entdeckt", "discovered_by"], ["entdecker", "discovered_by"], ["decouvert", "discovered_by"], ["descubierto", "discovered_by"], ["descubridor", "discovered_by"], ["scoperto", "discovered_by"], ["descoberto", "discovered_by"], ["ontdek", "discovered_by"], ["khoj", "discovered_by"], ["发现者", "discovered_by"], ["upptacktes", "year_discovered"], ["entdeckt wurde", "year_discovered"], ["ano de descubrimiento", "year_discovered"], ["发现年份", "year_discovered"], ["utseende", "appearance"], ["aussehen", "appearance"], ["apariencia", "appearance"], ["aspetto", "appearance"], ["aparencia", "appearance"], ["外观", "appearance"], ["poissons tal", "poisson_ratio"], ["poissontal", "poisson_ratio"], ["poissonzahl", "poisson_ratio"], ["querkontraktionszahl", "poisson_ratio"], ["coefficient de poisson", "poisson_ratio"], ["coeficiente de poisson", "poisson_ratio"], ["modulo di poisson", "poisson_ratio"], ["coeficiente de poisson", "poisson_ratio"], ["泊松比", "poisson_ratio"], ["earth soils", "abundance_earth_soils"], ["in soil", "abundance_earth_soils"], ["urban soils", "abundance_urban_soils"], ["urban soil", "abundance_urban_soils"], ["sea water", "abundance_sea_water"], ["seawater", "abundance_sea_water"], ["crustal rocks", "abundance_crustal_rocks"], ["solar system", "abundance_solar_system"], ["meteorites", "abundance_meteorites"], ["human body", "abundance_human_body"], ["in the body", "abundance_human_body"], ["earth crust", "abundance_earth_crust"], ["earths crust", "abundance_earth_crust"], ["crust", "abundance_earth_crust"], ["jordskorpa", "abundance_earth_crust"], ["for grundamne", "series"], ["for slags grundamne", "series"], ["havsvatten", "abundance_sea_water"], ["jordskorpan", "abundance_earth_crust"], ["solsystemet", "abundance_solar_system"], ["meteoriter", "abundance_meteorites"], ["erdkruste", "abundance_earth_crust"], ["meerwasser", "abundance_sea_water"], ["group of elements", "series"], ["grundamnesgrupp", "series"], ["elementgrupp", "series"], ["elementgruppe", "series"], ["allen electronegativity", "electronegativity_allen"], ["electronegativity allen", "electronegativity_allen"], ["empirical atomic radius", "atomic_radius_empirical"], ["atomic radius empirical", "atomic_radius_empirical"], ["negative oxidation", "oxidation_states_negative"], ["electrons arranged", "electron_configuration"], ["electron arrangement", "electron_configuration"], ["elektroner ordnade", "electron_configuration"], ["speed of sound in liquid", "speed_of_sound_liquid"], ["liquid speed of sound", "speed_of_sound_liquid"], ["speed of sound in gas", "speed_of_sound_gas"], ["gas speed of sound", "speed_of_sound_gas"], ["heat of fusion", "fusion_heat"], ["fusion heat", "fusion_heat"], ["heat of vaporization", "vaporization_heat"], ["heat of vaporisation", "vaporization_heat"], ["vaporization heat", "vaporization_heat"], ["specific heat", "specific_heat_capacity"], ["molar heat", "molar_heat_capacity"], ["conduct heat", "thermal_conductivity"], ["conducts heat", "thermal_conductivity"], ["घना", "density"], ["घनत्व", "density"], ["कثیف", "density"], ["کثافت", "density"], ["परमाणु संख्या", "atomic_number"], ["जوہری نمبر", "atomic_number"], ["جوہری نمبر", "atomic_number"], ["परमाणु द्रव्यमान", "atomic_mass"], ["جوہری وزن", "atomic_mass"], ["गलनांक", "melting_point"], ["نقطہ پگھلاؤ", "melting_point"], ["क्वथनांक", "boiling_point"], ["समस्थानिक", "isotopes"], ["جوہری کمیت", "atomic_mass"], ["ہم جا", "isotopes"], ["ہم جاء", "isotopes"], ["farg", "appearance"], ["ser ut", "appearance"], ["utseende", "appearance"], ["aussehen", "appearance"], ["farbe", "appearance"], ["color", "appearance"], ["fas", "phase"], ["elektrisk typ", "electrical_type"], ["magnetisk typ", "magnetic_type"], ["manniskokroppen", "abundance_human_body"], ["kroppen", "abundance_human_body"], ["dense", "density"], ["tat", "density"], ["tatt", "density"], ["densi", "density"], ["densos", "density"], ["densas", "density"], ["kadensidad", "density"], ["madensidad", "density"], ["घने", "density"], ["dicht", "density"], ["denso", "density"], ["densa", "density"], ["electronegative", "electronegativity"], ["elektronegativ", "electronegativity"], ["elektronegativt", "electronegativity"], ["electronegativo", "electronegativity"], ["lattice", "crystal_structure"], ["gitter", "crystal_structure"], ["kristallgitter", "crystal_structure"], ["reticolo", "crystal_structure"], ["neutrons", "common_neutrons"], ["neutron count", "common_neutrons"], ["atomradie", "atomic_radius"], ["atomradius", "atomic_radius"], ["radio atomico", "atomic_radius"], ["rayon atomique", "atomic_radius"], ["raggio atomico", "atomic_radius"], ["raio atomico", "atomic_radius"], ["joniseringsenergi", "ionization_energy"], ["ionisierungsenergie", "ionization_energy"], ["energia de ionizacion", "ionization_energy"], ["energie d ionisation", "ionization_energy"], ["energia di ionizzazione", "ionization_energy"], ["varmeledningsformaga", "thermal_conductivity"], ["varmeledning", "thermal_conductivity"], ["warmeleitfahigkeit", "thermal_conductivity"], ["conductividad termica", "thermal_conductivity"], ["conductivite thermique", "thermal_conductivity"], ["conducibilita termica", "thermal_conductivity"], ["condutividade termica", "thermal_conductivity"], ["resistivitet", "resistivity"], ["resistividad", "resistivity"], ["resistivite", "resistivity"], ["resistivita", "resistivity"], ["hardhet", "mohs_hardness"], ["harte", "mohs_hardness"], ["dureza", "mohs_hardness"], ["durete", "mohs_hardness"], ["durezza", "mohs_hardness"], ["oxidationstal", "oxidation_states"], ["oxidationszahl", "oxidation_states"], ["estado de oxidacion", "oxidation_states"], ["etat d oxydation", "oxidation_states"], ["protoner", "protons"], ["protonen", "protons"], ["protones", "protons"], ["elektroner", "electrons"], ["elektronen", "electrons"], ["electrones", "electrons"], ["neutroner", "common_neutrons"], ["neutronen", "common_neutrons"], ["amnesgrupp", "series"], ["grupo de elementos", "series"], ["group", "group_number"], ["grupp", "group_number"], ["gruppe", "group_number"], ["smalter", "melting_point"], ["smalta", "melting_point"], ["schmilzt", "melting_point"], ["schmelzen", "melting_point"], ["fond", "melting_point"], ["funde", "melting_point"], ["fonde", "melting_point"], ["fondono", "melting_point"], ["smelt", "melting_point"], ["smeltend", "melting_point"], ["natutunaw", "melting_point"], ["matunaw", "melting_point"], ["tunaw", "melting_point"], ["derretem", "melting_point"], ["fundem", "melting_point"], ["kokar", "boiling_point"], ["kocht", "boiling_point"], ["bout", "boiling_point"], ["hierve", "boiling_point"], ["bolle", "boiling_point"], ["sieden", "boiling_point"], ["siedet", "boiling_point"], ["bouillent", "boiling_point"], ["bouillir", "boiling_point"], ["bollono", "boiling_point"], ["bollire", "boiling_point"], ["fervem", "boiling_point"], ["ferve", "boiling_point"], ["kook", "boiling_point"], ["kumukulo", "boiling_point"], ["उबलते", "boiling_point"], ["उबलना", "boiling_point"], ["ابلتے", "boiling_point"], ["ابلنا", "boiling_point"], ["energia de ionizacao", "ionization_energy"], ["ionisasie energie", "ionization_energy"], ["ionisasie-energie", "ionization_energy"], ["आयनन ऊर्जा", "ionization_energy"], ["آئنائزیشن انرجی", "ionization_energy"], ["电离能", "ionization_energy"], ["vager", "atomic_mass"], ["wiegt", "atomic_mass"], ["pesa", "atomic_mass"], ["leder varme", "thermal_conductivity"], ["leitet warme", "thermal_conductivity"], ["tillstand", "phase"], ["aggregatzustand", "phase"], ["zustand", "phase"], ["estado fisico", "phase"], ["stato fisico", "phase"], ["状态", "phase"], ["hart", "mohs_hardness"], ["harde", "mohs_hardness"], ["hardheid", "mohs_hardness"], ["katigas", "mohs_hardness"], ["duro", "mohs_hardness"], ["dura", "mohs_hardness"], ["dur", "mohs_hardness"], ["कठोर", "mohs_hardness"], ["कठोरता", "mohs_hardness"], ["سخت", "mohs_hardness"], ["سختی", "mohs_hardness"], ["硬度", "mohs_hardness"], ["hur ser", "appearance"], ["wie sieht", "appearance"], ["hoe lyk", "appearance"], ["como se ve", "appearance"], ["quoi ressemble", "appearance"], ["che aspetto", "appearance"], ["hitsura", "appearance"], ["दिखता", "appearance"], ["दिखते", "appearance"], ["دکھتا", "appearance"], ["样子", "appearance"], ["etat physique", "phase"], ["toestand", "phase"], ["aggregasietoestand", "phase"], ["अवस्था", "phase"], ["حالت", "phase"], ["atoomradius", "atomic_radius"], ["atomikong radius", "atomic_radius"], ["परमाणु त्रिज्या", "atomic_radius"], ["त्रिज्या", "atomic_radius"], ["جوہری رداس", "atomic_radius"], ["رداس", "atomic_radius"], ["原子半径", "atomic_radius"], ["geleidingsvermoe", "thermal_conductivity"], ["termiese geleidingsvermoe", "thermal_conductivity"], ["तापीय चालकता", "thermal_conductivity"], ["चालकता", "thermal_conductivity"], ["حرارتی موصلیت", "thermal_conductivity"], ["موصلیت", "thermal_conductivity"], ["导热系数", "thermal_conductivity"], ["热导率", "thermal_conductivity"], ["oksidasietoestande", "oxidation_states"], ["estados de oxidacion", "oxidation_states"], ["estados de oxidacao", "oxidation_states"], ["stati di ossidazione", "oxidation_states"], ["etats d oxydation", "oxidation_states"], ["ऑक्सीकरण", "oxidation_states"], ["آکسیڈیشن", "oxidation_states"], ["氧化态", "oxidation_states"], ["आवर्त", "period"], ["دور", "period"], ["周期", "period"], ["protoni", "protons"], ["protone", "protons"], ["proton", "protons"], ["protoes", "protons"], ["प्रोटॉन", "protons"], ["پروٹون", "protons"], ["质子", "protons"], ["elektronegatibiti", "electronegativity"], ["elektronegatiwiteit", "electronegativity"], ["विद्युत ऋणात्मकता", "electronegativity"], ["برقی منفیت", "electronegativity"], ["atoomgetal", "atomic_number"], ["جوہری عدد", "atomic_number"], ["atoommassa", "atomic_mass"]];
+
+const COLLOQUIAL = [["how heavy", "atomic_mass"], ["atomic weight", "atomic_mass"], ["mass number", "atomic_mass"], ["how dense", "density"], ["how hot", "melting_point"], ["melts at", "melting_point"], ["melting", "melting_point"], ["melt", "melting_point"], ["melts", "melting_point"], ["boils at", "boiling_point"], ["boiling", "boiling_point"], ["boil", "boiling_point"], ["boils", "boiling_point"], ["dense", "density"], ["heavy", "atomic_mass"], ["hard", "mohs_hardness"], ["how big", "atomic_radius"], ["size", "atomic_radius"], ["radius", "atomic_radius"], ["how hard", "mohs_hardness"], ["hardness", "mohs_hardness"], ["conducts heat", "thermal_conductivity"], ["heat conduction", "thermal_conductivity"], ["conducts electricity", "electrical_type"], ["conductivity", "thermal_conductivity"], ["resistance", "resistivity"], ["magnetism", "magnetic_type"], ["magnetic", "magnetic_type"], ["electron config", "electron_configuration"], ["configuration", "electron_configuration"], ["shells", "electron_shells"], ["valence electrons", "valence_electrons"], ["valence electron", "valence_electrons"], ["outer electrons", "valence_electrons"], ["outermost electrons", "valence_electrons"], ["valence", "valence_electrons"], ["abundance", "abundance_earth_crust"], ["in the crust", "abundance_earth_crust"], ["in seawater", "abundance_sea_water"], ["in the sun", "abundance_sun"], ["in the universe", "abundance_solar_system"], ["in the cosmos", "abundance_solar_system"], ["universe", "abundance_solar_system"], ["conduct electricity", "electrical_type"], ["conducts heat", "thermal_conductivity"], ["electrical conductor", "electrical_type"], ["in the human body", "abundance_human_body"], ["in the body", "abundance_human_body"], ["discovered", "year_discovered"], ["who discovered", "discovered_by"], ["when discovered", "year_discovered"], ["what does it look like", "appearance"], ["look like", "appearance"], ["looks like", "appearance"], ["appearance", "appearance"], ["colour", "appearance"], ["color", "appearance"], ["state of matter", "phase"], ["oxidation state", "oxidation_states"], ["oxidation number", "oxidation_states"], ["valency", "oxidation_states"], ["period", "period"], ["row", "period"], ["group number", "group_number"], ["column", "group_number"], ["stiffness", "young_modulus"], ["elasticity", "young_modulus"], ["speed of sound", "speed_of_sound_solid"], ["crystal", "crystal_structure"], ["structure", "crystal_structure"], ["space group", "space_group_name"], ["half life", "common_neutrons"], ["cas", "cas_number"], ["family", "series"], ["category", "series"], ["group", "series"]];
+
+return { SPLIT_FRAMES, PRIORITY_ALIASES, VALUE_WORD_ALIASES, COGNATES, COLLOQUIAL };
+})();
+modules.nlu = (() => {
+// Ask Atomic, language understanding: the port of the Windows app's Atomic.Core/Ai/Nlu (FieldResolver,
+// OperatorExtractor, QuantityScanner, ClauseSplitter, Morphology, Speller, LanguageDetector, Arbiter). The planner
+// itself is in planner.js.
+const { jre, replaceAll, matchesOf, isHan, isLatin, isLetter, isAsciiDigit, orderBy, desc, distinct, ordinal, clamp, trimChars, numberText } = modules.text;
+const { FIELDS, FIELD_BY_ID, UnitConverter, quantity, parseDouble } = modules.data;
+const { F, filterEquals, elementKeys } = modules.plan;
+const { TextMatching, Tokenizer, FuzzyMatch } = modules.retrieval;
+const Lexicon = modules.lexicon;
+const FieldAliases = modules.fieldaliases;
+
+const units = (s) => s.split('');
+const isDigitU = (c) => /^\p{Nd}$/u.test(c);
+const isMark = (c) => /^[\p{Mn}\p{Mc}\p{Me}]$/u.test(c);
+const minimumLength = (alias) => (units(alias).some(isHan) ? 2 : 3);
+const isSyncopeVowel = (c) => 'aeiouy'.includes(c);
+
+// ---------- FieldResolver ----------
+class FieldResolver {
+  constructor(strings) {
+    this.strings = strings;
+    this._aliases = null;
+  }
+  get aliasesByLength() {
+    if (!this._aliases) {
+      this._aliases = orderBy([...this.buildAliases()], desc((e) => e[0].length));
+      this._aliasKeys = new Set(this._aliases.map((e) => e[0]));
+      this._single = [...this._aliasKeys].filter((a) => !a.includes(' ') && a.length >= 5);
+    }
+    return this._aliases;
+  }
+  get aliasKeys() {
+    this.aliasesByLength;
+    return this._aliasKeys;
+  }
+  resolveAll(query, limit = 3) {
+    const normalized = TextMatching.normalizeForLookup(query);
+    const found = new Map();
+    const order = [];
+    const discovery = discoveryField(normalized);
+    if (discovery && FIELD_BY_ID.has(discovery)) {
+      found.set(discovery, { spec: FIELD_BY_ID.get(discovery), score: 0.95, matched: 'discovery' });
+      order.push(discovery);
+    }
+    for (const [words, fieldId] of FieldAliases.SPLIT_FRAMES) {
+      if (found.size >= limit) break;
+      if (found.has(fieldId)) continue;
+      if (words.some((w) => !TextMatching.containsWord(normalized, w))) continue;
+      const spec = FIELD_BY_ID.get(fieldId);
+      if (!spec) continue;
+      found.set(fieldId, { spec, score: 0.9, matched: words.join(' ') });
+      order.push(fieldId);
+    }
+    for (const [alias, fieldId] of this.aliasesByLength) {
+      if (found.size >= limit) break;
+      if (found.has(fieldId)) continue;
+      if (!mentionsAlias(normalized, alias)) continue;
+      const spec = FIELD_BY_ID.get(fieldId);
+      if (!spec) continue;
+      found.set(fieldId, { spec, score: 0.6 + Math.min(alias.length, 20) / 50, matched: alias });
+      order.push(fieldId);
+    }
+    return orderBy(order.map((id) => found.get(id)), desc((m) => m.score)).slice(0, limit);
+  }
+  resolve(query) {
+    return this.resolveAll(query, 1)[0] ?? null;
+  }
+  aliasWords() {
+    const words = new Map();
+    for (const [alias, fieldId] of this.aliasesByLength) {
+      for (const w of alias.split(' ')) {
+        if (!w) continue;
+        if (!words.has(w)) words.set(w, new Set());
+        words.get(w).add(fieldId);
+      }
+    }
+    return words;
+  }
+  isFieldWord(word) {
+    return word.length >= minimumLength(word) && this.aliasKeys.has(word);
+  }
+  knowsWord(word) {
+    if (this.isFieldWord(word)) return true;
+    if (word.length < 5) return false;
+    this.aliasesByLength;
+    return this._single.some((a) => inflects(word, a, false));
+  }
+  buildAliases() {
+    const map = new Map();
+    const add = (alias, fieldId) => {
+      const key = TextMatching.normalizeForLookup(alias).trim();
+      if (key.length < minimumLength(key)) return;
+      if (!map.has(key)) map.set(key, fieldId);
+    };
+    for (const [a, f] of FieldAliases.PRIORITY_ALIASES) add(a, f);
+    for (const spec of FIELDS) {
+      const label = this.strings.getOrNull(spec.labelKey);
+      if (label == null) continue;
+      const cleaned = label.replaceAll(':', '').replaceAll('：', '').trim();
+      if (cleaned && !cleaned.startsWith('str:')) add(cleaned, spec.id);
+    }
+    for (const [a, f] of FieldAliases.COLLOQUIAL) add(a, f);
+    for (const [a, f] of FieldAliases.VALUE_WORD_ALIASES) add(a, f);
+    for (const [a, f] of FieldAliases.COGNATES) add(a, f);
+    for (const spec of FIELDS) {
+      add(spec.id.replaceAll('_', ' '), spec.id);
+      add(spec.id, spec.id);
+    }
+    return map;
+  }
+}
+function discoveryField(n) {
+  if (!Lexicon.DISCOVERY_WORDS.some((w) => TextMatching.containsWord(n, w))) return null;
+  if (Lexicon.WHEN_WORDS.some((w) => TextMatching.containsWord(n, w))) return 'year_discovered';
+  if (Lexicon.WHO_WORDS.some((w) => TextMatching.containsWord(n, w))) return 'discovered_by';
+  return null;
+}
+function mentionsAlias(nq, alias) {
+  if (alias.length < minimumLength(alias)) return false;
+  if (TextMatching.containsToken(nq, nq, alias)) return true;
+  if (alias.includes(' ')) return mentionsInflectedPhrase(nq, alias);
+  if (alias.length < 5) return false;
+  return TextMatching.splitQueryTokens(nq).some((w) => inflects(w, alias));
+}
+function inflects(word, alias, compounds = true) {
+  if (word.length > alias.length && word.length - alias.length <= 3 && word.startsWith(alias)) return true;
+  if (alias.endsWith('y') && word === alias.slice(0, -1) + 'ies') return true;
+  if (compounds && alias.length >= 7) {
+    const at = word.lastIndexOf(alias);
+    if (at >= 4 && word.length - (at + alias.length) <= 3) return true;
+  }
+  const s = syncopate(alias);
+  if (s == null) return false;
+  return word.length > s.length && word.length - s.length <= 3 && word.startsWith(s);
+}
+function syncopate(alias) {
+  if (alias.length < 5) return null;
+  const v = alias.length - 2;
+  if (!isSyncopeVowel(alias[v]) || isSyncopeVowel(alias[alias.length - 1]) || isSyncopeVowel(alias[v - 1])) return null;
+  return alias.slice(0, v) + alias.slice(v + 1);
+}
+function mentionsInflectedPhrase(nq, alias) {
+  const parts = alias.split(' ').filter(Boolean);
+  if (parts.length < 2) return false;
+  const words = TextMatching.splitQueryTokens(nq);
+  for (let s = 0; s <= words.length - parts.length; s++) {
+    const win = words.slice(s, s + parts.length);
+    if (inflectsAt(win, parts, parts.length - 1) || inflectsAt(win, parts, 0)) return true;
+  }
+  return false;
+}
+function inflectsAt(win, parts, index) {
+  const stem = parts[index];
+  if (stem.length < 4) return false;
+  for (let i = 0; i < parts.length; i++) if (i !== index && win[i] !== parts[i]) return false;
+  const actual = win[index];
+  return actual.length >= stem.length && actual.length - stem.length <= 3 && actual.startsWith(stem);
+}
+
+// ---------- QuantityScanner ----------
+const NUMBER_WITH_UNIT_Q = jre('(-?\\d+(?:[.,]\\d+)?(?:\\s*[×x*]\\s*10\\s*\\^?\\s*-?\\d+)?)\\s*(°?[\\p{L}µμÅ°³²Ω]+[0-9³²]*(?:\\s*/\\s*[\\p{L}³²·()]+[0-9³²]*)?)?', 'gu');
+const NUMBER_THEN_SCRIPT = jre('(-?\\d+(?:[.,]\\d+)?)\\s*([^\\s\\d]{1,8})', 'gu');
+const SCRIPT_UNITS_BY_LENGTH = orderBy([...Lexicon.SCRIPT_UNIT_WORDS], desc((e) => e[0].length));
+const TOKEN_PATTERN = jre('[^\\s,;()]+', 'g');
+const NUMBER_PATTERN = jre('^-?\\d+(?:[.,]\\d+)?$');
+const SCIENTIFIC_NOTATION = jre('^(-?[\\d.]+)[×x*]10\\^?(-?\\d+)$');
+
+function numberOf(raw) {
+  const text = raw.replaceAll(',', '.').replaceAll(' ', '');
+  const e = SCIENTIFIC_NOTATION.exec(text);
+  if (e) {
+    const m = parseDouble(e[1]);
+    if (m == null || !/^-?\d+$/.test(e[2])) return null;
+    return m * Math.pow(10, Number(e[2]));
+  }
+  return parseDouble(text);
+}
+const QuantityScanner = {
+  scan(raw) {
+    const found = new Map();
+    for (const m of matchesOf(NUMBER_WITH_UNIT_Q, raw)) {
+      const unitToken = m[2] ?? '';
+      if (!unitToken.trim()) continue;
+      const value = numberOf(m[1]);
+      if (value == null) continue;
+      const unit = UnitConverter.knownUnit(unitToken);
+      if (unit == null) continue;
+      const dimension = UnitConverter.dimensionOf(unit);
+      if (dimension == null) continue;
+      found.set(m.index, { value, unit, dimension, start: m.index, length: m[0].length, end: m.index + m[0].length });
+    }
+    for (const m of matchesOf(NUMBER_THEN_SCRIPT, raw)) {
+      if (found.has(m.index)) continue;
+      const value = numberOf(m[1]);
+      if (value == null) continue;
+      const tail = m[2];
+      const unit = SCRIPT_UNITS_BY_LENGTH.find(([k]) => tail.startsWith(k))?.[1];
+      if (unit == null) continue;
+      const dimension = UnitConverter.dimensionOf(unit);
+      if (dimension == null) continue;
+      found.set(m.index, { value, unit, dimension, start: m.index, length: m[0].length, end: m.index + m[0].length });
+    }
+    return orderBy([...found.values()], (q) => q.start);
+  },
+  inUnit: (q, target) => UnitConverter.convert(q.value, q.unit, target),
+  of: (raw, dim) => QuantityScanner.scan(raw).filter((q) => q.dimension === dim),
+  firstOf: (raw, dim) => QuantityScanner.of(raw, dim)[0] ?? null,
+  targetUnit(raw) {
+    const tokens = matchesOf(TOKEN_PATTERN, raw).map((m) => m[0]);
+    const isSource = (i) => i - 1 >= 0 && NUMBER_PATTERN.test(tokens[i - 1]);
+    const unitAt = (i) => {
+      const t = tokens[i];
+      if (NUMBER_PATTERN.test(t)) return null;
+      const known = UnitConverter.knownUnit(t);
+      if (known != null) return known;
+      if (Lexicon.SCRIPT_UNIT_WORDS.has(t)) return Lexicon.SCRIPT_UNIT_WORDS.get(t);
+      return Lexicon.UNIT_WORDS.get(t.toLowerCase()) ?? null;
+    };
+    const isPrep = (i) => i >= 0 && i < tokens.length && Lexicon.UNIT_PREPOSITIONS.includes(tokens[i].toLowerCase());
+    for (let i = 0; i < tokens.length; i++) {
+      if (isSource(i)) continue;
+      const u = unitAt(i);
+      if (u != null && isPrep(i - 1)) return u;
+    }
+    for (let i = 0; i < tokens.length; i++) {
+      if (isSource(i)) continue;
+      const u = unitAt(i);
+      if (u != null && isPrep(i + 1)) return u;
+    }
+    return null;
+  },
+};
+
+// ---------- ClauseSplitter ----------
+const CONJUNCTIONS = ['. ', '? ', '! ', ' and ', ' and, ', ' also ', ' plus ', ' och ', ' samt ', ' und ', ' sowie ', ' y ', ' e ', ' et ', ' en ', ' और ', ' اور ', ' 和 ', ' 并且 ', ' at ', '以及', '还有'];
+const CLAUSE_OPENERS = [
+  'how', 'what', 'which', 'why', 'when', 'where', 'who', 'is', 'are', 'does', 'do', 'can', 'tell me', 'show me', 'list', 'give me',
+  'hur', 'vad', 'vilka', 'vilket', 'varfor', 'ar', 'visa', 'beratta', 'wie', 'was', 'welche', 'warum', 'ist', 'sind', 'zeige',
+  'como', 'que', 'cual', 'por que', 'es', 'muestra', 'comment', 'quel', 'quelle', 'pourquoi', 'est', 'montre',
+  'come', 'cosa', 'quale', 'perche', 'quanto', 'hoe', 'wat', 'watter', 'paano', 'ano', 'alin',
+  'कैसे', 'क्या', 'कौन', 'کیسے', 'کیا', '如何', '什么', '哪个', 'qual', 'इसका', 'इसकी', 'इनका', 'इनकी', 'उसका', 'उसकी', '它的', '它们的',
+];
+const PROTECTED = ['between', 'from', 'compare', 'difference between', 'vs', 'versus'];
+const LEADING_CONNECTIVES = new Set([...Lexicon.DISCOURSE_MARKERS, 'and', 'also', 'plus', 'och', 'und', 'y', 'et', 'e', 'please', 'then']);
+const PROPERTY_LINKERS = new Set(['of', 'for', 'in', 'av', 'for', 'hos', 'von', 'des', 'der', 'vom', 'de', 'del', 'de la', 'du', 'di', 'dell', 'do', 'da', 'ng', 'ka', 'ki', 'का', 'की', 'کا', 'کی', '的']);
+/** What ends a sentence. After a question mark anything may follow: "The density of gold? And silver?" */
+const QUESTION_ENDS = ['? ', '؟ ', '？'];
+const SENTENCE_ENDS = ['. ', '! ', '; ', '\n', '۔ ', '। ', '。', '！', '；'];
+/** Words that open a question of its own wherever they stand, where "is" and "que" may go on with the one before. */
+const QUESTION_OPENERS = [
+  'how', 'what', 'why', 'tell me', 'show', 'list', 'give me', 'explain', 'describe', 'define', 'compare', 'convert', 'calculate', 'balance',
+  'hur', 'vad', 'varfor', 'visa', 'beratta', 'forklara', 'jamfor', 'wie', 'was', 'warum', 'zeig', 'zeige', 'erklare', 'vergleiche',
+  'como', 'cual', 'por que', 'muestra', 'explica', 'compara', 'comment', 'quel', 'quelle', 'quels', 'quelles', 'pourquoi', 'montre', 'explique',
+  'cosa', 'qual e', 'perche', 'mostra', 'spiega', 'qual', 'quais', 'mostre', 'hoe', 'wat', 'watter', 'hoekom', 'waarom', 'wys',
+  'paano', 'ano ang', 'bakit', 'ipakita', 'कैसे', 'क्यों', 'کیسے', 'کیوں', '如何', '为什么', '什么', '怎么',
+];
+/** These open a question after "and", but after a comma they may as well go on about what was said: "gold, which is". */
+const RELATIVE_OPENERS = [
+  'which', 'when', 'where', 'who', 'vilka', 'vilket', 'vilken', 'nar', 'var', 'vem', 'welche', 'welcher', 'welches', 'wann', 'wo', 'wer',
+  'cuando', 'donde', 'quien', 'quand', 'qui', 'quando', 'dove', 'chi', 'quale', 'quali', 'onde', 'quem', 'wanneer', 'kailan', 'sino', 'alin',
+];
+const LIST_MARK = /^(?:[-–•*]|\d{1,2}[.)])\s+/;
+const hasHan = (t) => units(t).some(isHan);
+/** `text` as the lookups read it, letter for letter, so that a place in it is the same place in the text. */
+const aligned = (text) => units(text).map((c) => {
+  const n = TextMatching.normalizeForLookup(c);
+  return n.length === 1 ? n : c;
+}).join('');
+const opensWith = (n, openers) => openers.some((o) => n === o || n.startsWith(o + ' ') || (hasHan(o) && n.startsWith(o)));
+
+const ClauseSplitter = {
+  /** The questions in `query`, or null when it is one. */
+  split(query) {
+    const all = ClauseSplitter.sentences(query).flatMap((s) => ClauseSplitter.clauses(s));
+    return all.length > 1 ? all : null;
+  },
+  /** The parts that are questions of their own beyond doubt: sentences, and what follows "and what is". */
+  sentences: (query) => cutAll(query, true),
+  /** The parts of a sentence that "and" seems to join: "tell me about gold and the density of silver". */
+  clauses: (query) => cutAll(query, false),
+  /** Whether `text` puts a question or asks for something, rather than telling something. */
+  asks(text) {
+    const n = TextMatching.normalizeForLookup(text.trim());
+    return /[?？؟]$/.test(n) || opensWith(n, CLAUSE_OPENERS) || opensWith(n, QUESTION_OPENERS) || opensWith(n, RELATIVE_OPENERS) || Lexicon.DEFINITION_FRAMES.some((f) => n.includes(f));
+  },
+};
+function cutAll(query, firm) {
+  const parts = [];
+  let rest = query.trim().replace(LIST_MARK, '');
+  for (;;) {
+    const cut = cutOnce(rest, firm);
+    parts.push(cut ? cut[0] : rest);
+    if (!cut) return parts.filter((p) => p.trim());
+    rest = cut[1];
+  }
+}
+/** What stands before and after the first place where a new question begins, or null. */
+function cutOnce(query, firm) {
+  const text = aligned(query);
+  const least = hasHan(query) ? 4 : 8;
+  for (const [mark, at] of occurrences(text, firm ? [...QUESTION_ENDS, ...SENTENCE_ENDS, ', ', '，', ...CONJUNCTIONS] : CONJUNCTIONS)) {
+    const asked = QUESTION_ENDS.includes(mark);
+    const head = query.slice(0, asked ? at + 1 : at).trim();
+    const tail = query.slice(at + mark.length).trim();
+    const floor = asked || mark === '\n' ? 2 : least;
+    if (head.length < floor || tail.length < floor) continue;
+    const [asksFor, stripped] = withoutConnectives(tail.replace(LIST_MARK, ''));
+    if (!asksFor.trim()) continue;
+    const n = TextMatching.normalizeForLookup(asksFor);
+    if (!(firm ? startsAQuestion(mark, head, tail, n, stripped) : joinsAQuestion(head, n, stripped))) continue;
+    return [head, asksFor];
+  }
+  return null;
+}
+function startsAQuestion(mark, head, tail, n, stripped) {
+  if (QUESTION_ENDS.includes(mark)) return true;
+  const opens = opensWith(n, CLAUSE_OPENERS) || opensWith(n, QUESTION_OPENERS) || opensWith(n, RELATIVE_OPENERS);
+  // A line that only wraps goes on with the one before.
+  if (mark === '\n') return opens || LIST_MARK.test(tail) || /[.:;!。：！]$/.test(head);
+  if (SENTENCE_ENDS.includes(mark)) return opens || hasHan(n) || readsAsAsk(n, stripped);
+  if (!ClauseSplitter.asks(head)) return false;
+  const comma = mark === ', ' || mark === '，';
+  return opensWith(n, QUESTION_OPENERS) || (!comma && opensWith(n, RELATIVE_OPENERS));
+}
+function joinsAQuestion(head, n, stripped) {
+  const before = TextMatching.normalizeForLookup(head);
+  if (PROTECTED.some((p) => TextMatching.containsWord(before, p))) return false;
+  return opensWith(n, CLAUSE_OPENERS) || readsAsAsk(n, stripped);
+}
+/** "additionally, how dense is it" without its first word, and whether there was one. */
+function withoutConnectives(text) {
+  let rest = text;
+  let stripped = false;
+  for (;;) {
+    let end = rest.search(/[ ,]/);
+    if (end < 0) end = rest.length;
+    const first = trimChars(TextMatching.normalizeForLookup(rest.slice(0, end)), [',']);
+    if (!LEADING_CONNECTIVES.has(first)) return [rest, stripped];
+    rest = trimChars(rest.slice(end), [' ', ','], true, false);
+    stripped = true;
+  }
+}
+function occurrences(text, marks) {
+  const found = [];
+  for (const mark of distinct(marks)) {
+    for (let at = text.indexOf(mark); at >= 0; at = text.indexOf(mark, at + 1)) found.push([mark, at]);
+  }
+  return orderBy(found, (f) => f[1]);
+}
+function readsAsAsk(tn, lenient) {
+  const tokens = TextMatching.splitQueryTokens(tn);
+  if (lenient) return tokens.length >= 2;
+  if (tokens.length < 3) return false;
+  const linkerAt = tokens.findIndex((t) => PROPERTY_LINKERS.has(t));
+  return linkerAt > 0 && linkerAt < tokens.length - 1;
+}
+
+// ---------- OperatorExtractor ----------
+const NUMBER_WITH_UNIT = jre('(-?\\d+(?:[.,]\\d+)?)\\s*(°?[a-zA-Zµμ°/³²Ω]+(?:/[a-zA-Z·()]+)?)?', 'g');
+const TOP_N_PATTERN = jre('\\b(?:top|first|best|de|die|los|les|i|as)?\\s*(\\d{1,3})\\s*(?=\\p{L})', 'u');
+const EXPLICIT_TOP_N = jre('\\btop\\s+(\\d{1,3})\\b');
+const NUMBER_AFTER_WORD = jre('^\\D{0,2}(\\d{1,2})');
+const NUMBER_BEFORE_WORD = jre('(\\d{1,2})\\D{0,2}$');
+const SERIES_WORDS_BY_LENGTH = orderBy([...Lexicon.SERIES_WORDS], desc((e) => e[0].length));
+const UNIT_WORDS_BY_LENGTH = orderBy([...Lexicon.UNIT_WORDS], desc((e) => e[0].length));
+const RANK_ORDINALS_BY_LENGTH = orderBy([...Lexicon.RANK_ORDINALS], desc((e) => e[0].length));
+const DEGREE_MARKERS = [...Lexicon.MOST, ...Lexicon.LEAST];
+const MULTI_WORD_DEGREE = DEGREE_MARKERS.filter((m) => m.includes(' '));
+const PERIOD_WORDS = ['period', 'periode', 'periodo', 'row', 'rad', 'rangee', 'fila', 'zeile', 'hang', 'पंक्ति', 'आवर्त', '周期', 'dor', 'دور', 'panahon', 'periodo'];
+const GROUP_WORDS = ['group', 'grupp', 'gruppe', 'groupe', 'grupo', 'gruppo', 'column', 'kolumn', 'spalte', 'colonne', 'columna', 'colonna', 'kolom', 'hanay', 'hilera', 'समूह', '族', 'gurooh', 'groep', 'گروپ', 'pangkat'];
+const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const PERIOD_OR_GROUP_RE = new RegExp(`(?:${[...PERIOD_WORDS, ...GROUP_WORDS].map(escapeRe).join('|')})\\s*\\d{1,2}|\\d{1,2}\\s*(?:${[...PERIOD_WORDS, ...GROUP_WORDS].map(escapeRe).join('|')})`, 'g');
+
+function mentions(query, phrase) {
+  if (!phrase || !phrase.trim()) return false;
+  return phrase.includes(' ') || units(phrase).some((c) => c.charCodeAt(0) > 0x2000) ? query.includes(phrase) : TextMatching.containsWord(query, phrase);
+}
+function mentionsFamily(query, phrase) {
+  if (mentions(query, phrase)) return true;
+  if (phrase.length < 5 || phrase.includes(' ')) return false;
+  return TextMatching.splitQueryTokens(query).some((w) => w.length > phrase.length && w.length - phrase.length <= 4 && w.startsWith(phrase));
+}
+const longestMatch = (q, phrases) => phrases.reduce((best, p) => (mentions(q, p) && (best == null || p.length > best.length) ? p : best), null);
+function firstMention(q, phrases) {
+  let best = null, bestAt = Infinity;
+  for (const p of phrases) {
+    if (!mentionsFamily(q, p)) continue;
+    const at = q.indexOf(p);
+    if (at >= bestAt) continue;
+    bestAt = at;
+    best = p;
+  }
+  return best;
+}
+const subAfter = (t, d) => {
+  const at = t.indexOf(d);
+  return at < 0 ? t : t.slice(at + d.length);
+};
+const subBefore = (t, d) => {
+  const at = t.indexOf(d);
+  return at < 0 ? t : t.slice(0, at);
+};
+const subAfterLast = (t, c) => {
+  const at = t.lastIndexOf(c);
+  return at < 0 ? t : t.slice(at + 1);
+};
+const unitOfRaw = (raw) => (Lexicon.UNIT_WORDS.has(raw.toLowerCase()) ? Lexicon.UNIT_WORDS.get(raw.toLowerCase()) : UnitConverter.canonical(raw));
+function quantityOf(m) {
+  const value = parseDouble(m[1].replace(',', '.'));
+  if (value == null) return null;
+  const rawUnit = m[2] ?? '';
+  const unit = rawUnit.trim() ? unitOfRaw(rawUnit) : null;
+  return quantity(value, { unit, display: m[0].trim() });
+}
+function numberBefore(q, phrase) {
+  const at = q.indexOf(phrase);
+  if (at <= 0) return null;
+  const ms = matchesOf(NUMBER_WITH_UNIT, q.slice(0, at));
+  return ms.length ? quantityOf(ms[ms.length - 1]) : null;
+}
+function numberAfter(q, phrase) {
+  const at = q.indexOf(phrase);
+  if (at < 0) return null;
+  const m = matchesOf(NUMBER_WITH_UNIT, q.slice(at + phrase.length))[0];
+  return m ? quantityOf(m) : null;
+}
+function marksDegree(q, marker) {
+  if (marker.includes(' ')) return q.includes(marker);
+  if (mentionsFamily(q, marker)) return true;
+  if (marker.length < 5) return false;
+  return TextMatching.splitQueryTokens(q).some((t) => t.length > marker.length && t.endsWith(marker));
+}
+function marksStatistic(q, marker) {
+  if (mentionsFamily(q, marker)) return true;
+  if (marker.length < 5 || marker.includes(' ')) return false;
+  return TextMatching.splitQueryTokens(q).some((t) => t.length > marker.length && t.startsWith(marker));
+}
+function carriesComparisonParticle(q) {
+  let masked = q;
+  for (const m of MULTI_WORD_DEGREE) masked = masked.replaceAll(m, ' '.repeat(m.length));
+  let degreeAt = null;
+  for (const m of DEGREE_MARKERS) {
+    if (!marksDegree(q, m)) continue;
+    const at = q.indexOf(m);
+    if (at < 0) continue;
+    if (degreeAt == null || at < degreeAt) degreeAt = at;
+  }
+  for (const p of Lexicon.THAN_WORDS) {
+    if (!mentions(masked, p)) continue;
+    if (degreeAt == null) return true;
+    if (degreeAt <= masked.length && masked.indexOf(p, degreeAt) >= 0) return true;
+  }
+  return false;
+}
+function invert(f) {
+  if (f.type === 'IsRadioactive') return F.isRadioactive(!f.radioactive);
+  if (f.type === 'IsSynthetic') return F.isSynthetic(!f.synthetic);
+  if (f.type === 'IsMetal') return F.isMetal(!f.metal);
+  return f;
+}
+const numStr = (v) => numberText(Math.round(v * 1e10) / 1e10);
+function joinedPairIn(text) {
+  let best = null, bestAt = Infinity;
+  for (const j of Lexicon.RANGE_JOINERS) {
+    const spaced = text.indexOf(` ${j} `);
+    const present = spaced >= 0 || (Tokenizer.isUnspacedScript(j) && text.includes(j));
+    if (!present) continue;
+    const at = spaced >= 0 ? spaced : text.indexOf(j);
+    if (at >= bestAt) continue;
+    bestAt = at;
+    best = j;
+  }
+  return best;
+}
+function rangeOf(q) {
+  const opener = Lexicon.BETWEEN_WORDS.find((w) => mentions(q, w));
+  if (opener == null) return null;
+  const after = subAfter(q, opener);
+  const before = subBefore(q, opener);
+  const tail = joinedPairIn(after) != null ? after : before;
+  const joiner = joinedPairIn(tail);
+  if (joiner == null) return null;
+  const sep = tail.includes(` ${joiner} `) ? ` ${joiner} ` : joiner;
+  const low = matchesOf(NUMBER_WITH_UNIT, subBefore(tail, sep))[0];
+  const high = matchesOf(NUMBER_WITH_UNIT, subAfter(tail, sep))[0];
+  if (!low || !high) return null;
+  const lv = parseDouble(low[1].replace(',', '.'));
+  const hv = parseDouble(high[1].replace(',', '.'));
+  if (lv == null || hv == null) return null;
+  const rawUnit = (high[2] ?? '').trim() ? high[2] : (low[2] ?? '').trim() ? low[2] : null;
+  const unit = rawUnit != null ? unitOfRaw(rawUnit) : null;
+  return { low: quantity(Math.min(lv, hv), { unit, display: `${numStr(lv)}–${numStr(hv)}` }), high: Math.max(lv, hv) };
+}
+const hasSuperlative = (q) => Lexicon.MOST.some((m) => mentions(q, m)) || Lexicon.LEAST.some((m) => mentions(q, m));
+function rankOrdinal(q) {
+  if (!hasSuperlative(q)) return null;
+  for (const [w, n] of RANK_ORDINALS_BY_LENGTH) if (mentions(q, w)) return n;
+  return null;
+}
+function topN(q) {
+  const ex = EXPLICIT_TOP_N.exec(q);
+  if (ex) return clamp(parseInt(ex[1], 10), 1, 118);
+  if (!hasSuperlative(q)) return null;
+  const m = TOP_N_PATTERN.exec(q.replace(PERIOD_OR_GROUP_RE, ' '));
+  if (!m) return null;
+  const n = parseInt(m[1], 10);
+  return n >= 2 && n <= 118 ? n : null;
+}
+function targetUnitOf(q) {
+  for (const [word, unit] of UNIT_WORDS_BY_LENGTH) {
+    if (word.length < 2) continue;
+    if (!mentions(q, word)) continue;
+    const at = q.indexOf(word);
+    const before = subAfterLast(q.slice(0, at).trimEnd(), ' ');
+    const after = subBefore(q.slice(at + word.length).trimStart(), ' ');
+    if (Lexicon.UNIT_PREPOSITIONS.includes(before) || Lexicon.UNIT_PREPOSITIONS.includes(after) || word.length > 6) return unit;
+  }
+  return null;
+}
+function ordinalOf(q) {
+  for (const [w, n] of Lexicon.ORDINALS) if (mentions(q, w)) return n;
+  return null;
+}
+function numberNear(q, words) {
+  for (const w of words) {
+    const at = q.indexOf(w);
+    if (at < 0) continue;
+    const a = NUMBER_AFTER_WORD.exec(q.slice(at + w.length));
+    if (a) return parseInt(a[1], 10);
+    const b = NUMBER_BEFORE_WORD.exec(q.slice(0, at));
+    if (b) return parseInt(b[1], 10);
+  }
+  return null;
+}
+function periodOrGroup(q) {
+  const found = []; // both, for "the element in group 17 and period 4"
+  const p = numberNear(q, PERIOD_WORDS);
+  if (p != null && p >= 1 && p <= 7) found.push(F.inPeriod(p));
+  const g = numberNear(q, GROUP_WORDS);
+  if (g != null && g >= 1 && g <= 18) found.push(F.inGroup(g));
+  return found;
+}
+
+function hasOperatorEvidence(o) {
+  return o.comparators.length > 0 || o.subsetFilters.length > 0 || o.aggregation !== 'None' || o.superlativeDescending != null || o.topN != null || o.targetUnit != null || o.range != null;
+}
+const emptyOperators = () => ({ comparators: [], subsetFilters: [], aggregation: 'None', superlativeDescending: null, topN: null, targetUnit: null, ordinal: null, isListQuestion: false, range: null, rankOrdinal: null });
+
+const OperatorExtractor = {
+  extract(rawQuery) {
+    const q = TextMatching.normalizeForLookup(rawQuery);
+    const comparators = [];
+    const subsets = [];
+    const greater = longestMatch(q, Lexicon.GREATER);
+    const less = longestMatch(q, Lexicon.LESS);
+    if (greater != null) {
+      const gt = numberAfter(q, greater) ?? numberBefore(q, greater);
+      if (gt) comparators.push(['Gt', gt]);
+    }
+    if (less != null) {
+      const lt = numberBefore(q, less) ?? numberAfter(q, less);
+      if (lt) comparators.push(['Lt', lt]);
+    }
+    const series = new Set();
+    let remaining = q;
+    for (const [word, ids] of SERIES_WORDS_BY_LENGTH) {
+      if (!mentionsFamily(remaining, word)) continue;
+      for (const id of ids) series.add(id);
+      remaining = remaining.replaceAll(word, ' ');
+    }
+    if (series.size) subsets.push(F.inSeries(series));
+    else if (Lexicon.METAL_WORDS.some((w) => mentions(q, w))) subsets.push(F.isMetal(true));
+    for (const [word, block] of Lexicon.BLOCK_WORDS) {
+      if (!mentions(q, word)) continue;
+      subsets.push(F.inBlock(block));
+      break;
+    }
+    for (const p of Lexicon.PHASE_EXEMPT_PHRASES) if (remaining.includes(p)) remaining = remaining.replaceAll(p, ' ');
+    for (const [word, phase] of Lexicon.PHASE_WORDS) {
+      if (!mentions(remaining, word)) continue;
+      subsets.push(F.inPhase(phase));
+      break;
+    }
+    if (Lexicon.RADIOACTIVE_WORDS.some((w) => mentions(q, w))) subsets.push(F.isRadioactive(true));
+    if (Lexicon.NATURAL_WORDS.some((w) => mentions(q, w))) subsets.push(F.isSynthetic(false));
+    else if (Lexicon.SYNTHETIC_WORDS.some((w) => mentions(q, w))) subsets.push(F.isSynthetic(true));
+    const structural = periodOrGroup(q);
+    subsets.push(...structural);
+    let aggregation = 'None';
+    if (Lexicon.MEDIAN.some((m) => marksStatistic(q, m))) aggregation = 'Median';
+    else if (Lexicon.AVERAGE.some((m) => marksStatistic(q, m))) aggregation = 'Avg';
+    else if (Lexicon.SUM.some((m) => mentionsFamily(q, m))) aggregation = 'Sum';
+    // "Elements named after countries" counts nothing.
+    else if (Lexicon.COUNT.some((m) => mentionsFamily(q.replaceAll('countr', ' '), m))) aggregation = 'Count';
+    const particle = carriesComparisonParticle(q);
+    const most = !particle && Lexicon.MOST.some((m) => marksDegree(q, m));
+    const least = !particle && Lexicon.LEAST.some((m) => marksDegree(q, m));
+    let descending;
+    if (least && !most) descending = false;
+    else if (most && !least) descending = true;
+    else if (most && least) {
+      const lm = firstMention(q, Lexicon.LEAST);
+      const mm = firstMention(q, Lexicon.MOST);
+      const la = q.indexOf(lm), ma = q.indexOf(mm);
+      descending = la !== ma ? la > ma : lm.length <= mm.length;
+    } else descending = null;
+    const negated = Lexicon.NEGATIONS.some((n) => (n.endsWith(' ') ? TextMatching.containsWord(q, n.trim()) : q.includes(n)));
+    return {
+      comparators,
+      subsetFilters: negated ? subsets.map(invert) : subsets,
+      aggregation,
+      superlativeDescending: descending,
+      topN: topN(q),
+      targetUnit: targetUnitOf(q),
+      ordinal: ordinalOf(q),
+      isListQuestion: Lexicon.WHICH.some((w) => q.startsWith(w + ' ') || mentions(q, w)) || [...Lexicon.PLURAL_SERIES_WORDS].some((w) => q.includes(w)),
+      range: rangeOf(q),
+      rankOrdinal: rankOrdinal(q),
+    };
+  },
+};
+
+// ---------- Morphology ----------
+const STATISTICS = new Set([...Lexicon.AVERAGE, ...Lexicon.MEDIAN, ...Lexicon.SUM].filter((w) => !w.includes(' ') && w.length >= 4));
+const CLOSERS = orderBy([...STATISTICS, ...Lexicon.COMPOUND_HEADS], desc((w) => w.length));
+const MARKERS = new Set([...Lexicon.MOST, ...Lexicon.LEAST]);
+class Morphology {
+  constructor(fields) {
+    this.fields = fields;
+  }
+  expand(query) {
+    return query.replace(/\S+/gu, (t) => this.rewrite(t) ?? t);
+  }
+  rewrite(token) {
+    const start = units(token).findIndex(isLetter);
+    if (start < 0) return null;
+    let end = -1;
+    for (let i = token.length - 1; i >= 0; i--) if (isLetter(token[i])) { end = i; break; }
+    const core = token.slice(start, end + 1);
+    if (units(core).some((c) => !isLetter(c) && c !== '-')) return null;
+    const folded = TextMatching.normalizeForLookup(core);
+    const r = this.pinaka(folded) ?? this.superlativeSuffix(folded) ?? this.decompound(folded);
+    return r == null ? null : token.slice(0, start) + r + token.slice(end + 1);
+  }
+  pinaka(word) {
+    if (!word.startsWith('pinaka') || this.fields.isFieldWord(word)) return null;
+    let body = word.slice(6);
+    if (body.startsWith('-')) body = body.slice(1);
+    if (!body) return null;
+    const stems = [body];
+    if (body.endsWith('ng')) stems.push(body.slice(0, -2), body.slice(0, -1));
+    for (const stem of stems) {
+      const whole = 'pinaka' + stem;
+      if (whole !== word && (MARKERS.has(whole) || this.fields.isFieldWord(whole))) return whole;
+      if (Lexicon.SUPERLATIVE_STEMS.has(stem)) return Lexicon.SUPERLATIVE_STEMS.get(stem);
+      if (this.fields.isFieldWord(stem)) return `most ${stem}`;
+    }
+    return null;
+  }
+  superlativeSuffix(word) {
+    if (!word.endsWith('ste') || word.length <= 5 || this.fields.isFieldWord(word)) return null;
+    const stem = word.slice(0, -3);
+    if (Lexicon.SUPERLATIVE_STEMS.has(stem)) return Lexicon.SUPERLATIVE_STEMS.get(stem);
+    return stem.length >= 4 && !MARKERS.has(word) && this.fields.isFieldWord(stem) ? `most ${stem}` : null;
+  }
+  decompound(word) {
+    if (word.length < 8 || !units(word).every(isLetter) || this.isWord(word)) return null;
+    for (let split = word.length - 4; split >= 4; split--) {
+      const first = word.slice(0, split);
+      if (!(this.fields.isFieldWord(first) || STATISTICS.has(first))) continue;
+      for (const link of ['', 's']) {
+        if (word.substr(split, link.length) !== link) continue;
+        const rest = word.slice(split + link.length);
+        if (rest.length >= 4 && this.isWord(rest)) return `${first} ${rest}`;
+      }
+    }
+    return null;
+  }
+  isWord(part) {
+    return this.fields.knowsWord(part) || CLOSERS.some((c) => part.startsWith(c) && part.length - c.length <= 3);
+  }
+}
+
+// ---------- Speller ----------
+const isLatinLetter = (c) => (c >= 'a' && c <= 'z') || isLatin(c);
+class Speller {
+  constructor(senses, known) {
+    this.senses = senses; // Map word → Set
+    this.protected = new Set([...known, ...senses.keys()]);
+    this.byLength = new Map();
+    for (const k of senses.keys()) {
+      if (!this.byLength.has(k.length)) this.byLength.set(k.length, []);
+      this.byLength.get(k.length).push(k);
+    }
+  }
+  correct(query) {
+    return query.replace(/\p{L}+/gu, (w) => this.correction(w) ?? w);
+  }
+  correction(word) {
+    const folded = TextMatching.normalizeForLookup(word);
+    if (folded.length < 4 || !units(folded).every(isLatinLetter)) return null;
+    if (this.protected.has(folded) || FuzzyMatch.isAffirmative(folded)) return null;
+    const max = folded.length >= 8 ? 2 : 1;
+    let best = Infinity;
+    let nearest = [];
+    for (let len = folded.length - max; len <= folded.length + max; len++) {
+      for (const c of this.byLength.get(len) ?? []) {
+        const d = Speller.distance(folded, c, max);
+        if (d > max || d > best) continue;
+        if (d < best) {
+          best = d;
+          nearest = [];
+        }
+        nearest.push(c);
+      }
+    }
+    if (!nearest.length) return null;
+    let shared = [...this.senses.get(nearest[0])];
+    for (const c of nearest.slice(1)) shared = shared.filter((s) => this.senses.get(c).has(s));
+    return shared.length ? [...nearest].sort(ordinal)[0] : null;
+  }
+  static distance(a, b, limit) {
+    if (Math.abs(a.length - b.length) > limit) return limit + 1;
+    const rows = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
+    for (let i = 0; i <= a.length; i++) rows[i][0] = i;
+    for (let j = 0; j <= b.length; j++) rows[0][j] = j;
+    for (let i = 1; i <= a.length; i++) {
+      let rowMin = Infinity;
+      for (let j = 1; j <= b.length; j++) {
+        const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+        let d = Math.min(rows[i - 1][j] + 1, rows[i][j - 1] + 1, rows[i - 1][j - 1] + cost);
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d = Math.min(d, rows[i - 2][j - 2] + 1);
+        rows[i][j] = d;
+        rowMin = Math.min(rowMin, d);
+      }
+      if (rowMin > limit) return limit + 1;
+    }
+    return rows[a.length][b.length];
+  }
+  static build(elementNames, fieldWords) {
+    const senses = new Map();
+    const add = (word, sense) => {
+      if (word.length < 4 || !units(word).every(isLatinLetter)) return;
+      if (!senses.has(word)) senses.set(word, new Set());
+      senses.get(word).add(sense);
+    };
+    const addPhrases = (phrases, sense) => {
+      for (const p of phrases) for (const w of p.split(' ')) add(w, sense);
+    };
+    for (const [name, key] of elementNames) add(name, 'element:' + key);
+    for (const [word, ids] of fieldWords) for (const id of ids) add(word, 'field:' + id);
+    addPhrases(Lexicon.MOST, 'most');
+    addPhrases(Lexicon.LEAST, 'least');
+    addPhrases(Lexicon.AVERAGE, 'average');
+    addPhrases(Lexicon.MEDIAN, 'median');
+    addPhrases(Lexicon.SUM, 'sum');
+    addPhrases(Lexicon.COUNT, 'count');
+    addPhrases(Lexicon.METAL_WORDS, 'metal');
+    for (const [word, ids] of Lexicon.SERIES_WORDS) addPhrases([word], 'series:' + [...ids].sort(ordinal).join(','));
+    for (const [word, phase] of Lexicon.PHASE_WORDS) addPhrases([word], 'phase:' + phase);
+    const known = new Set();
+    for (const list of Lexicon.STOPWORDS.values()) for (const e of list) for (const w of e.split(' ')) known.add(w);
+    for (const e of Lexicon.DEFER_TO_PERSONALITY) for (const w of e.split(' ')) known.add(w);
+    for (const w of Lexicon.NEVER_CORRECTED) known.add(w);
+    for (const w of known) senses.delete(w);
+    return new Speller(senses, known);
+  }
+}
+
+// ---------- LanguageDetector ----------
+const FORMULA = /(?<![\p{L}\p{N}])(?:[A-Z][a-z]?[0-9]*|[()][0-9]*)+(?![\p{L}\p{N}])/gu;
+const UNIT_SET = new Set([...Lexicon.UNIT_WORDS.keys()].filter((k) => !k.includes(' ')));
+const withoutFormulas = (t) => t.replace(FORMULA, (m) => (units(m).some(isAsciiDigit) || units(m).filter((c) => c >= 'A' && c <= 'Z').length >= 2 ? ' '.repeat(m.length) : m));
+const bare = (l) => {
+  const d = l.indexOf('-');
+  return d > 0 ? l.slice(0, d) : l;
+};
+class LanguageDetector {
+  constructor(counts, totals) {
+    this.counts = counts; // Map lang → Map trigram → count
+    this.vocabulary = new Set();
+    for (const t of counts.values()) for (const k of t.keys()) this.vocabulary.add(k);
+    this.languages = [...counts.keys()].sort(ordinal);
+    this.denominators = new Map(this.languages.map((l) => [l, Math.log((totals.get(l) ?? 0) + this.vocabulary.size)]));
+  }
+  scores(message) {
+    const total = new Map();
+    let anyKnown = false;
+    for (const word of LanguageDetector.words(message)) {
+      const known = word.filter((t) => this.vocabulary.has(t));
+      if (!known.length) continue;
+      anyKnown = true;
+      const likelihood = new Map();
+      for (const lang of this.languages) {
+        const table = this.counts.get(lang);
+        const den = this.denominators.get(lang);
+        let sum = 0;
+        for (const t of known) sum += Math.log((table.get(t) ?? 0) + 1) - den;
+        likelihood.set(lang, sum);
+      }
+      const best = Math.max(...likelihood.values());
+      for (const [lang, ll] of likelihood) total.set(lang, (total.get(lang) ?? 0) + Math.max(ll - best, -16));
+    }
+    return anyKnown ? total : new Map();
+  }
+  detect(message, active, byElementNames) {
+    if (LanguageDetector.wordCount(message) < 2) return byElementNames(message, active);
+    const scores = this.scores(message);
+    if (!scores.size) return byElementNames(message, active);
+    const ranked = orderBy([...scores], desc((e) => e[1]), [(e) => e[0], 1]);
+    let choice = ranked[0][0];
+    if (ranked.length > 1 && ranked[0][1] - ranked[1][1] < 1) {
+      const named = byElementNames(message, active);
+      if (named === ranked[1][0]) choice = named;
+    }
+    if (bare(choice).toLowerCase() === bare(active).toLowerCase()) return active;
+    if (!scores.has(bare(active))) return choice;
+    return scores.get(choice) - scores.get(bare(active)) >= 13 ? choice : active;
+  }
+  static words(text) {
+    const out = [];
+    let word = '';
+    const flush = () => {
+      if (!word) return;
+      const padded = ' ' + word + ' ';
+      if (!UNIT_SET.has(word)) out.push(Array.from({ length: padded.length - 2 }, (_, i) => padded.substr(i, 3)));
+      word = '';
+    };
+    for (const c of units(withoutFormulas(text.normalize('NFKC')))) {
+      if (isHan(c)) {
+        flush();
+        word += c;
+        flush();
+      } else if (isLetter(c) || isMark(c)) word += c.toLowerCase();
+      else flush();
+    }
+    flush();
+    return out;
+  }
+  static wordCount(text) {
+    let words = 0, inWord = false;
+    for (const c of units(withoutFormulas(text.normalize('NFKC')))) {
+      if (isHan(c)) {
+        words++;
+        inWord = false;
+      } else if (isLetter(c) || isMark(c)) {
+        if (!inWord) words++;
+        inWord = true;
+      } else inWord = false;
+    }
+    return words;
+  }
+  static parse(text) {
+    if (!text || !text.trim()) return null;
+    const counts = new Map();
+    const totals = new Map();
+    for (const line of text.split('\n')) {
+      if (!line.trim() || line.startsWith('#') || line.startsWith('lang\t')) continue;
+      const cells = line.replace(/\r+$/, '').split('\t');
+      if (cells.length < 3 || !/^\d+$/.test(cells[2])) continue;
+      const n = parseInt(cells[2], 10);
+      if (cells[1] === '*') totals.set(cells[0], n);
+      else {
+        if (!counts.has(cells[0])) counts.set(cells[0], new Map());
+        counts.get(cells[0]).set(cells[1].replaceAll('_', ' '), n);
+      }
+    }
+    return counts.size === 0 ? null : new LanguageDetector(counts, totals);
+  }
+}
+
+// ---------- Arbiter ----------
+const BRANCHES = [
+  'DeferToPersonality', 'OutOfRangeElement', 'UnbackedExplanation', 'UnbackedConcept', 'CountOfAllElements', 'Calculation',
+  'ShowSteps', 'SetOfAnElement', 'UnitConvert', 'Compound', 'NarrativeDecline', 'EtymologyDecline', 'Explanation',
+  'ComparativeAgainstFocus', 'ComparativeOverPrevious', 'PeriphrasticComparative', 'DirectComparative', 'Aggregate',
+  'SuperlativeOrFilteredList', 'Trend', 'SubsetList', 'FieldCoverageList', 'CompareWithFocus', 'Neighbour', 'Alloy',
+  'SelectiveComparison', 'Comparison', 'Isotopes', 'Safety', 'EmissionSpectrum', 'CategoryLookup', 'PropertyLookup',
+  'DatasetRow', 'NoMatch',
+];
+const branchIndex = (b) => BRANCHES.indexOf(b);
+const proposalScore = (p) => p.uses.size;
+const Arbiter = {
+  preempts: (b) => branchIndex(b) <= branchIndex('Explanation'),
+  byOrder: (ps) => (ps.length ? ps.reduce((a, p) => (branchIndex(p.branch) < branchIndex(a.branch) ? p : a)) : null),
+  pick(ps) {
+    let best = Arbiter.byOrder(ps);
+    if (!best) return null;
+    if (Arbiter.preempts(best.branch)) return best;
+    for (const p of ps) {
+      if (proposalScore(p) > proposalScore(best) || (proposalScore(p) === proposalScore(best) && branchIndex(p.branch) < branchIndex(best.branch))) best = p;
+    }
+    return best;
+  },
+  uses(plan, said, cues) {
+    const uses = new Set();
+    if (said) {
+      for (const k of elementKeys(plan).filter((k) => said.elements.has(k))) uses.add(`element ${k}`);
+      for (const f of [...plan.fieldIds, plan.sortField].filter((x) => x != null && said.fields.has(x))) uses.add(`field ${f}`);
+      const stated = plan.filters.filter((f) => !said.inheritedFilters.some((g) => filterEquals(f, g)));
+      stated.forEach((f, i) => uses.add(`filter ${i + 1}`));
+      if (plan.aggregation !== 'None' && said.statistic) uses.add('statistic');
+      if (plan.targetUnit != null && plan.targetUnit === said.unit) uses.add('unit');
+    }
+    for (const c of cues) uses.add(c);
+    return uses;
+  },
+};
+
+return { FieldResolver, QuantityScanner, ClauseSplitter, mentions, mentionsFamily, hasOperatorEvidence, emptyOperators, OperatorExtractor, Morphology, Speller, LanguageDetector, BRANCHES, Arbiter };
+})();
+modules.planner = (() => {
+// Ask Atomic, the query planner: the port of the Windows app's Atomic.Core/Ai/Nlu/QueryPlanner.cs and
+// QueryPlanner.Support.cs. Every branch proposes a typed plan; the Arbiter picks one.
+const { jre, matchesOf, isHan, orderBy, desc, distinct, numberText, trimChars } = modules.text;
+const { FIELD_BY_ID, fieldsInCategory, ChemistryMath, MOLE_QUANTITY, EquationBalancer, ARROW, AcidBase, isMissing, recValue, recQuantity, parseDouble } = modules.data;
+const { plan, withPlan, Ent, F, CALCULATIONS, elementKeys : keysOf } = modules.plan;
+const { TextMatching, Tokenizer, saltsOf } = modules.retrieval;
+const { OperatorExtractor, QuantityScanner, Morphology, Speller, Arbiter, hasOperatorEvidence } = modules.nlu;
+const Lexicon = modules.lexicon;
+
+const units = (s) => s.split('');
+const isDigitU = (c) => /^\p{Nd}$/u.test(c);
+
+const CONFIDENCE_THRESHOLD = 0.7;
+const MIN_DATASET_COVERAGE = 0.75;
+const DEFAULT_LIST_LIMIT = 10;
+const DEFAULT_ISOTOPE_LIMIT = 8;
+const TREND_PREFIX = 'Periodic trend: ';
+const STRUCTURAL_FIELDS = new Set(['atomic_number', 'period', 'group_number', 'protons', 'electrons']);
+const DIMENSION_FIELDS = { group: 'group_number', period: 'period', block: 'block', series: 'series' };
+const CRUST_SIBLINGS = { abundance_earth_crust: 'abundance_crustal_rocks', abundance_crustal_rocks: 'abundance_earth_crust' };
+const FAMILY_WORDS = ['properties', 'egenskaper', 'eigenschaften', 'propriedades', 'propiedades', 'proprietes', 'proprieta', 'eienskappe', 'katangian', 'गुण', 'خواص', '性质'];
+const RESERVOIR_WORDS = [
+  'crust', 'soil', 'urban', 'sea water', 'seawater', 'ocean', 'rock', 'sun', 'solar', 'meteorite', 'human body', 'in the body',
+  'jordskorpan', 'jord', 'havsvatten', 'berg', 'solen', 'solsystem', 'meteoriter', 'manniskokroppen', 'kroppen',
+  'erdkruste', 'boden', 'meerwasser', 'gestein', 'sonne', 'sonnensystem', 'meteoriten', 'korper', 'corteza', 'agua de mar', 'cuerpo',
+  'croute', 'eau de mer', 'corps', '地壳', '海水', '人体',
+];
+const UNCOMPARABLE_ASPECTS = ['reactivity', 'reactive', 'application', 'applications', 'uses', 'used for'];
+const DEFAULT_COMPARISON_FIELDS = ['atomic_number', 'atomic_mass', 'density', 'melting_point', 'electronegativity'];
+const IMPLICIT_SUPERLATIVES = [
+  ['tat', 'density'], ['tatt', 'density'], ['piu denso', 'density'], ['mais denso', 'density'], ['densidad', 'density'],
+  ['pinakadensidad', 'density'], ['ghana', 'density'], ['kasif', 'density'], ['elektronegativt', 'electronegativity'],
+  ['elektronegativ', 'electronegativity'], ['densest', 'density'], ['heaviest', 'atomic_mass'], ['lightest', 'atomic_mass'],
+  ['hardest', 'mohs_hardness'], ['softest', 'mohs_hardness'], ['hottest', 'melting_point'], ['tatast', 'density'],
+  ['tyngst', 'atomic_mass'], ['lattast', 'atomic_mass'], ['dichteste', 'density'], ['schwerste', 'atomic_mass'],
+  ['mas denso', 'density'], ['mas pesado', 'atomic_mass'], ['plus dense', 'density'], ['plus lourd', 'atomic_mass'],
+  ['最密', 'density'], ['最重', 'atomic_mass'],
+];
+
+const NUCLIDE = jre('([\\p{L}\\p{M}]{1,20})\\s*[-\\s]\\s*(\\d{1,3})', 'gu');
+const GRAMS = jre('([\\d.]+)\\s*(?:g|gram|grams|gm|gramm|gramme|grammes)\\b', 'g');
+const FORMULA = jre('\\b([A-Za-z][A-Za-z0-9()]{1,15})\\b', 'g');
+const MOLAR_MASS_GIVEN = /(\d+(?:[.,]\d+)?)\s*g\s*\/\s*mol/iu;
+const NUMBER_AFTER = /(\d+(?:[.,]\d+)?)/u;
+const ELEMENT_AMOUNT = /(\d+(?:[.,]\d+)?)\s*(?:%|g(?![\p{L}/])|grams?(?![\p{L}])|gramm(?![\p{L}])|grammes?(?![\p{L}])|gramos?(?![\p{L}])|grammi(?![\p{L}])|gramas?(?![\p{L}]))/gu;
+const ELEMENT_THEN_PERCENT = /([\p{L}\p{M}]+)\s*[:=]?\s*(\d+(?:[.,]\d+)?)\s*%/gu;
+const SPECIES_AMOUNT = /(\d+(?:[.,]\d+)?)\s*(g(?![\p{L}/])|grams?(?![\p{L}])|gramm(?![\p{L}])|grammes?(?![\p{L}])|gramos?(?![\p{L}])|grammi(?![\p{L}])|gramas?(?![\p{L}])|mol(?:es|s|i)?(?![\p{L}/]))/giu;
+const WORD_PATTERN = /[\p{L}\p{M}]+/gu;
+const TOKEN_PATTERN = /\S+/gu;
+const SYMBOL_PATTERN = /^[A-Z][a-z]?$/;
+const SUPERSCRIPT_DIGITS = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+const ION_CHARGE_AFTER = jre('(?<![A-Za-z])([A-Z][a-z]?)\\s?\\^?([1-7]|[¹²³⁴⁵⁶⁷])?\\s?([+⁺]|[-−⁻])(?![A-Za-z0-9>])');
+const ION_SIGN_FIRST = jre('(?<![A-Za-z])([A-Z][a-z]?)([+\\-−])([1-7])(?![A-Za-z0-9])');
+const WHITESPACE = jre('\\s+');
+
+const COMPARATIVE_ADJ_BY_LENGTH = orderBy([...Lexicon.COMPARATIVE_ADJECTIVES], desc((e) => e[0].length));
+const NEIGHBOUR_WORDS_BY_LENGTH = orderBy([...Lexicon.NEIGHBOUR_WORDS], desc((e) => e[0].length));
+const CATEGORY_WORDS_BY_LENGTH = orderBy([...Lexicon.CATEGORY_WORDS], desc((e) => e[0].length));
+const EXPLANATION_TOPICS_BY_LENGTH = orderBy([...Lexicon.EXPLANATION_TOPICS], desc((e) => e[0].length));
+
+const decimal = (t) => parseDouble(t.replace(',', '.'));
+const regexEscape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+function mentionsAny(normalized, phrases) {
+  for (const p of phrases) {
+    if (p.includes(' ') || units(p).some((c) => c.charCodeAt(0) > 0x2000)) {
+      if (normalized.includes(p)) return true;
+      continue;
+    }
+    if (TextMatching.containsWord(normalized, p)) return true;
+    if (p.length < 5) continue;
+    if (TextMatching.splitQueryTokens(normalized).some((w) => w.length > p.length && w.length - p.length <= 3 && w.startsWith(p))) return true;
+  }
+  return false;
+}
+const longestComparativeAdjective = (n) => COMPARATIVE_ADJ_BY_LENGTH.find(([k]) => TextMatching.containsWord(n, k)) ?? null;
+function neighbourDirection(n) {
+  for (const [w, d] of NEIGHBOUR_WORDS_BY_LENGTH) if (n.includes(w)) return d;
+  return null;
+}
+function categoryIn(n) {
+  for (const [w, c] of CATEGORY_WORDS_BY_LENGTH) if (n.includes(w)) return c;
+  return null;
+}
+function inferSortField(raw) {
+  const q = TextMatching.normalizeForLookup(raw);
+  for (const [w, f] of IMPLICIT_SUPERLATIVES) if (q.includes(w)) return f;
+  return null;
+}
+const unsupportedAspects = (n) => UNCOMPARABLE_ASPECTS.filter((a) => n.includes(a));
+const asksWhy = (n) => Lexicon.WHY_WORDS.some((w) => n.startsWith(w + ' ') || n.includes(' ' + w + ' ') || (units(w).some((c) => c > ' ') && n.includes(w)));
+const carriesADegreeWord = (n) => mentionsAny(n, Lexicon.AMBIGUOUS_DEGREE);
+const asksForAFamily = (n) => FAMILY_WORDS.some((w) => n.includes(w));
+const abundanceFamilyQuestion = (n) => categoryIn(n) === 'Abundance' && !RESERVOIR_WORDS.some((w) => n.includes(w));
+const readsAsFollowUp = (n, limit = 5) => n.trim().split(WHITESPACE).filter(Boolean).length <= limit;
+const asksWhatAbout = (n) => Lexicon.WHAT_ABOUT_FRAMES.some((f) => n.includes(f));
+const namesOneSubject = (n) => !Lexicon.PLURAL_ANAPHORS.some((a) => TextMatching.containsWord(n, a)) && Lexicon.ANAPHORS.some((a) => TextMatching.containsWord(n, a));
+const asksForIsotopes = (n) => Lexicon.ISOTOPE_WORDS.some((w) => TextMatching.containsWord(n, w));
+function namesOnlyAFamily(n, ops, hasElement) {
+  if (hasElement) return false;
+  if (Lexicon.ANAPHORS.some((a) => TextMatching.containsWord(n, a))) return false;
+  if (!ops.subsetFilters.length) return false;
+  if (ops.aggregation !== 'None' || ops.superlativeDescending != null) return false;
+  // "Elements in period 4": a group or a period by its number needs the word for elements beside it.
+  const numbered = ops.subsetFilters.some((f) => f.type === 'InGroup' || f.type === 'InPeriod') && mentionsAny(n, Lexicon.ELEMENT_WORDS);
+  return TextMatching.splitQueryTokens(n).filter((t) => t.trim()).length <= (numbered ? 8 : 3);
+}
+function previousPair(state) {
+  if (state.lastResultKeys.length >= 2) return state.lastResultKeys;
+  const recent = state.recentElements.slice(0, 2);
+  return recent.length === 2 ? recent : null;
+}
+const numericFieldOrNull = (id) => (id != null && FIELD_BY_ID.get(id)?.kind === 'Numeric' ? id : null);
+const decline = (rawQuery, reason) => plan('Unknown', { confidence: 0, rawQuery, declined: reason });
+const namesACompareVerb = (n) => Lexicon.COMPARE.some((w) => n.includes(w) && ![...Lexicon.COMPARATIVE_ADJECTIVES.keys()].some((a) => w.includes(a)));
+const margin = (p) => (p.limit === 3 ? ['margin'] : []);
+const dimensionOf = (word) => [...Lexicon.SET_DIMENSIONS].find(([k]) => word.startsWith(k) && word.length - k.length <= 3)?.[1] ?? null;
+function setDimension(n) {
+  const words = TextMatching.splitQueryTokens(n);
+  for (const det of Lexicon.SET_DETERMINERS) {
+    if (units(det).some(isHan)) {
+      for (const [name, dim] of Lexicon.SET_DIMENSIONS) if (n.includes(det + name)) return dim;
+      continue;
+    }
+    const parts = det.split(' ');
+    for (let at = 0; at <= words.length - parts.length - 1; at++) {
+      if (parts.every((p, i) => words[at + i] === p)) {
+        const found = dimensionOf(words[at + parts.length]);
+        if (found != null) return found;
+      }
+    }
+  }
+  if (!Lexicon.SAME_AS_WORDS.some((w) => n.includes(w))) return null;
+  return words.map(dimensionOf).find((d) => d != null) ?? [...Lexicon.SET_DIMENSIONS].find(([k]) => k.length <= 2 && n.includes(k))?.[1] ?? 'group';
+}
+function setFilter(dim, ref) {
+  switch (dim) {
+    case 'group': return ref.groupNumber != null ? F.inGroup(ref.groupNumber) : F.inSeries([ref.series]);
+    case 'period': return F.inPeriod(ref.period);
+    case 'block': return F.inBlock(ref.block);
+    case 'series': return F.inSeries([ref.series]);
+    default: return null;
+  }
+}
+const longEnoughForDataset = (n) => (Tokenizer.isUnspacedScript(n) ? units(n).filter(isHan).length >= 4 : TextMatching.splitQueryTokens(n).length >= 3);
+function datasetQuery(normalized) {
+  let text = normalized;
+  for (const [phrase, english] of Lexicon.DATASET_GLOSS) {
+    if (!TextMatching.containsWord(text, phrase)) continue;
+    text = units(phrase).some((c) => c > ' ')
+      ? text.replaceAll(phrase, ` ${english} `)
+      : text.replace(new RegExp(`(?<![\\p{L}\\p{N}])${regexEscape(phrase)}(?![\\p{L}\\p{N}])`, 'gu'), english.replace(/\$/g, '$$$$'));
+  }
+  return text;
+}
+function withDatasetGloss(raw, normalized) {
+  const glosses = distinct([...Lexicon.DATASET_GLOSS].filter(([k]) => TextMatching.containsWord(normalized, k)).map(([, v]) => v));
+  return glosses.length === 0 ? raw : raw + ' ' + glosses.join(' ');
+}
+function ionIn(raw) {
+  const after = ION_CHARGE_AFTER.exec(raw);
+  if (after) {
+    const digits = units(after[2] ?? '').map((c) => {
+      const i = SUPERSCRIPT_DIGITS.indexOf(c);
+      return i >= 0 ? String(i) : c;
+    }).join('');
+    const size = /^\d+$/.test(digits) ? parseInt(digits, 10) : 1;
+    const sign = after[3] === '+' || after[3] === '⁺' ? 1 : -1;
+    return { symbol: after[1], charge: sign * size };
+  }
+  const first = ION_SIGN_FIRST.exec(raw);
+  if (first) return { symbol: first[1], charge: (first[2] === '+' ? 1 : -1) * parseInt(first[3], 10) };
+  return null;
+}
+
+class QueryPlanner {
+  constructor(store, datasets, entities, fields, retriever, explanations = null) {
+    Object.assign(this, { store, datasets, entities, fields, retriever });
+    this.explanations = explanations ?? { forTopic: () => null, forTrend: () => null, byKey: () => null, all: [] };
+    this.morphology = new Morphology(fields);
+    this._speller = null;
+  }
+  get speller() {
+    return (this._speller ??= Speller.build(this.entities.nameWords(), this.fields.aliasWords()));
+  }
+  get threshold() {
+    return CONFIDENCE_THRESHOLD;
+  }
+  atomicMassOf = (symbol) => recQuantity(this.store.bySymbol(symbol) ?? { values: new Map() }, 'atomic_mass')?.value ?? null;
+
+  /** The explanation that lists `query` as one of its questions: an answer written for the question itself. */
+  listedPlan(query) {
+    const ex = this.explanations.forQuestion?.(query);
+    if (!ex) return null;
+    // A term the app's tables define too is answered from its row, and the explanation says more about it.
+    const row = ex.row != null ? this.datasets.byKey(ex.row) : null;
+    if (row) return plan('DatasetLookup', { entities: [Ent.datasetRow(row.dataset, row.id)], literal: ex.key, confidence: 0.95, rawQuery: query, evidence: [`question of ${ex.key}`] });
+    const about = ex.about != null && this.store.element(ex.about) ? [Ent.element(ex.about)] : [];
+    return plan('Explanation', { entities: about, literal: ex.key, confidence: 0.95, rawQuery: query, evidence: [`question of ${ex.key}`] });
+  }
+
+  plan(query, state) {
+    const listed = this.listedPlan(query);
+    if (listed) return listed;
+    const p = this.planWords(query, state);
+    if (p.declined !== 'NoMatch') return p;
+    const corrected = this.speller.correct(query);
+    if (corrected === query) return p;
+    const second = this.planWords(corrected, state);
+    const answered = second.intent !== 'Unknown' && second.intent !== 'DatasetLookup' && second.confidence >= CONFIDENCE_THRESHOLD;
+    return answered ? withPlan(second, { evidence: [...second.evidence, 'spelling: ' + corrected] }) : p;
+  }
+  planWords(query, state) {
+    return Arbiter.pick(this.proposals(query, state)).plan;
+  }
+
+  proposals(query, state) {
+    const proposals = [];
+    let said = null;
+    const propose = (branch, p, cues = []) => proposals.push({ branch, plan: withPlan(p, { evidence: [...p.evidence] }), uses: Arbiter.uses(p, said, cues) });
+    const rawQuery = this.morphology.expand(query);
+    const normalized = TextMatching.normalizeForLookup(rawQuery);
+
+    this.earlyDecline(rawQuery, normalized, state, (b, p) => propose(b, p));
+
+    const asksForSteps = mentionsAny(normalized, Lexicon.STEPS_WORDS);
+    const calculation = this.calculationPlan(rawQuery, normalized);
+    if (calculation) propose('Calculation', asksForSteps ? withPlan(calculation, { showSteps: true }) : calculation);
+    if (asksForSteps && state.lastPlan && CALCULATIONS.has(state.lastPlan.intent)) {
+      propose('ShowSteps', withPlan(state.lastPlan, { showSteps: true, evidence: [...state.lastPlan.evidence, 'steps of the previous answer'] }));
+    }
+
+    let operators = OperatorExtractor.extract(rawQuery);
+    let elementMatches = this.entities.resolveAll(rawQuery, 4);
+    let fieldMatches = this.fields.resolveAll(rawQuery, 3);
+    const evidence = [];
+    // The 4 of "period 4" is the period, not beryllium.
+    const setNumbers = operators.subsetFilters.map((f) => (f.type === 'InPeriod' ? f.period : f.type === 'InGroup' ? f.group : null)).filter((x) => x != null);
+    elementMatches = elementMatches.filter((m) => !setNumbers.some((x) => m.matched === String(x)));
+
+    const dimension = setDimension(normalized);
+    const referenceKey = dimension != null ? elementMatches[0]?.key ?? state.focusElement : null;
+    const reference = referenceKey != null ? this.store.element(referenceKey) : null;
+    const sf = reference ? setFilter(dimension, reference) : null;
+    if (sf) {
+      const asksForMembers = operators.superlativeDescending == null && operators.topN == null && operators.aggregation === 'None' && operators.comparators.length === 0 && operators.range == null;
+      const excludes = (asksForMembers || operators.aggregation === 'Count') && mentionsAny(normalized, Lexicon.OTHER_WORDS);
+      const filters = [sf];
+      if (excludes) filters.push(F.excludes([reference.key]));
+      evidence.push(`${dimension} of ${reference.key}` + (excludes ? ', without it' : ''));
+      operators = { ...operators, subsetFilters: [...operators.subsetFilters, ...filters] };
+      elementMatches = elementMatches.filter((m) => m.key !== reference.key);
+      fieldMatches = fieldMatches.filter((m) => m.spec.id !== DIMENSION_FIELDS[dimension]);
+      if (asksForMembers) {
+        propose('SetOfAnElement', plan('FilterList', { fieldIds: fieldMatches.map((m) => m.spec.id), filters: operators.subsetFilters, limit: DEFAULT_LIST_LIMIT, confidence: 0.85, rawQuery, evidence }));
+      }
+    }
+
+    const conversion = this.unitConvertPlan(rawQuery, operators);
+    if (conversion) propose('UnitConvert', conversion);
+
+    if (elementMatches.length === 0) {
+      const compounds = this.entities.scanCompounds(rawQuery).compounds.filter((c) => !fieldMatches.some((f) => TextMatching.containsWord(TextMatching.normalizeForLookup(f.matched), c.surface)));
+      // "Is NaCl soluble in water" is about the salt, not about the water.
+      const salt = mentionsAny(normalized, Lexicon.SOLUBILITY_WORDS) ? [this.writtenCompound(rawQuery), ...compounds].find((c) => c?.cation != null) : null;
+      const compound = salt ?? compounds[0];
+      if (compound) {
+        const cp = this.compoundPlan(rawQuery, normalized, compound, fieldMatches.length > 0);
+        if (cp) propose('Compound', cp);
+      } else if (fieldMatches.length === 0) {
+        // "What is H2SO4": the compound is written instead of named.
+        const written = this.writtenCompound(rawQuery);
+        const cp = written ? this.compoundPlan(rawQuery, normalized, written, false, rawQuery.replaceAll(written.formula, ' ')) : null;
+        if (cp) propose('Compound', cp);
+      }
+    }
+    if (fieldMatches.length === 0 && Lexicon.NARRATIVE_INTENTS.some((w) => normalized.includes(w))) propose('NarrativeDecline', decline(rawQuery, 'Narrative'));
+    if (Lexicon.ETYMOLOGY_INTENTS.some((w) => normalized.includes(w))) propose('EtymologyDecline', decline(rawQuery, 'Etymology'));
+
+    const carriesOperator = operators.aggregation !== 'None' || operators.superlativeDescending != null || operators.comparators.length > 0 || operators.topN != null || operators.range != null;
+    const continuesAThread = elementMatches.length === 0 && state.focusElement != null && readsAsFollowUp(normalized);
+    const whyWithAnAnswer = carriesOperator && asksWhy(normalized) && this.explanationFor(rawQuery, normalized) != null;
+    if (this.asksHowItWorks(normalized) || (!carriesOperator && !continuesAThread) || whyWithAnAnswer) {
+      const ex = this.explanationPlan(rawQuery, normalized, elementMatches.length > 0);
+      if (ex) propose('Explanation', ex);
+    }
+
+    // A comparison is of the elements in the order asked: "is tin denser than tungsten" is about tin.
+    let elementKeys = TextMatching.inAskedOrder(rawQuery, elementMatches).map((m) => m.key);
+    let fieldIds = fieldMatches.map((m) => m.spec.id);
+    const rangesOverTable = operators.superlativeDescending != null || operators.topN != null || (operators.aggregation !== 'None' && fieldMatches.length === 0) || (operators.subsetFilters.length > 0 && operators.isListQuestion) || namesOnlyAFamily(normalized, operators, elementMatches.length > 0);
+
+    let contributedNothing = false;
+    if (elementKeys.length === 0 && !rangesOverTable) {
+      const plural = Lexicon.PLURAL_ANAPHORS.some((a) => TextMatching.containsWord(normalized, a));
+      const previousSet = previousPair(state);
+      if (plural && previousSet && !asksForIsotopes(normalized)) {
+        elementKeys = [...previousSet];
+        evidence.push(`inherited ${previousSet.length} elements`);
+      } else if ((fieldIds.length > 0 || this.continuesTheThread(normalized)) && state.focusElement != null && !this.asksForADefinition(normalized)) {
+        elementKeys = [state.focusElement];
+        evidence.push(`inherited element ${state.focusElement}`);
+        contributedNothing = fieldIds.length === 0 && !hasOperatorEvidence(operators) && operators.ordinal == null && operators.rankOrdinal == null && !operators.isListQuestion;
+      }
+    }
+    const statesItsOwnPredicate = elementKeys.length > 0 && operators.subsetFilters.length > 0;
+    const elliptical = this.continuesTheThread(normalized) && !statesItsOwnPredicate && (elementKeys.length > 0 || operators.superlativeDescending != null || operators.aggregation !== 'None');
+    if (fieldIds.length === 0 && state.lastFieldIds.length > 0 && elliptical && !contributedNothing) {
+      fieldIds = [...state.lastFieldIds];
+      evidence.push(`inherited field ${fieldIds[0]}`);
+    }
+
+    let subsetFilters = operators.subsetFilters;
+    if (subsetFilters.length === 0) {
+      const previous = state.lastPlan?.filters ?? [];
+      const wantsASet = operators.aggregation !== 'None' || operators.superlativeDescending != null;
+      if (previous.length > 0 && elementKeys.length === 0 && wantsASet && readsAsFollowUp(normalized)) {
+        evidence.push(`inherited ${previous.length} filter(s)`);
+        subsetFilters = previous;
+      } else subsetFilters = [];
+    }
+    const comparatorFilters = fieldIds.length > 0 ? operators.comparators.map(([op, v]) => F.fieldCompare(fieldIds[0], op, v)) : [];
+    const operatorsReadANumber = operators.comparators.length > 0 || operators.range != null || operators.topN != null || operators.subsetFilters.some((f) => f.type === 'InGroup' || f.type === 'InPeriod');
+    const dedicatedWords = [...Lexicon.ISOTOPE_WORDS, ...Lexicon.SAFETY_WORDS, ...Lexicon.SPECTRUM_WORDS];
+    const named = elementMatches.filter((m) => !(operatorsReadANumber && units(m.matched).every(isDigitU)));
+    said = {
+      elements: new Set(named.filter((m) => !named.some((o) => o.matched.length > m.matched.length && o.matched.toLowerCase().includes(m.matched.toLowerCase()))).map((m) => m.key)),
+      fields: new Set(fieldMatches.filter((m) => !dedicatedWords.some((w) => TextMatching.containsWord(TextMatching.normalizeForLookup(m.matched), w))).map((m) => m.spec.id)),
+      statistic: operators.aggregation !== 'None',
+      unit: operators.targetUnit,
+      inheritedFilters: operators.subsetFilters.length === 0 ? subsetFilters : [],
+    };
+
+    const comparativeCue = [...Lexicon.COMPARATIVE_ADJECTIVES.keys()].some((a) => normalized.includes(a)) || (fieldIds.length > 0 && mentionsAny(normalized, Lexicon.THAN_WORDS) && mentionsAny(normalized, Lexicon.ANAPHORS));
+    if (elementMatches.length === 1 && state.focusElement != null && elementMatches[0].key !== state.focusElement && comparativeCue) {
+      const pair = [state.focusElement, elementMatches[0].key];
+      const against = comparativePlan(rawQuery, normalized, pair, fieldIds);
+      if (against) {
+        evidence.push('comparative against focus element');
+        propose('ComparativeAgainstFocus', withPlan(against, { evidence: [...against.evidence, ...evidence] }), ['comparative', ...margin(against)]);
+      }
+      if (fieldIds.length > 0) {
+        evidence.push('comparative against focus element');
+        propose('ComparativeAgainstFocus', plan('Comparative', { entities: pair.map(Ent.element), fieldIds: [fieldIds[0]], targetUnit: operators.targetUnit ?? state.lastTargetUnit, confidence: 0.8, rawQuery, evidence }), ['comparative']);
+      }
+    }
+
+    const recentPair = previousPair(state);
+    if (elementMatches.length === 0 && recentPair && operators.comparators.length === 0 && operators.subsetFilters.length === 0) {
+      const adjective = longestComparativeAdjective(normalized);
+      const comparativeField = fieldIds[0] ?? adjective?.[1][0] ?? state.lastFieldIds[0] ?? null;
+      const wantsTheMargin = Lexicon.MARGIN_WORDS.some((w) => normalized.includes(w));
+      const ellipticalSuperlative = operators.superlativeDescending != null && !mentionsAny(normalized, Lexicon.ELEMENT_WORDS);
+      const comparesThePair = recentPair.length === 2 && state.lastResultKeys.length <= 2 && operators.subsetFilters.length === 0 && (carriesADegreeWord(normalized) || ellipticalSuperlative);
+      const asksSomethingElse = Lexicon.ISOTOPE_WORDS.some((w) => TextMatching.containsWord(normalized, w));
+      const readsAsComparison = !asksSomethingElse && (operators.superlativeDescending == null || comparesThePair) &&
+        (adjective != null || wantsTheMargin || (comparesThePair && operators.superlativeDescending != null) ||
+          (fieldIds.length > 0 && !namesOneSubject(normalized) && Lexicon.SELECTIVE.some((w) => TextMatching.containsWord(normalized, w))));
+      if (comparativeField != null && readsAsComparison) {
+        evidence.push('comparative over the previous answer');
+        propose('ComparativeOverPrevious', plan('Comparative', { entities: recentPair.slice(0, 2).map(Ent.element), fieldIds: [comparativeField], targetUnit: operators.targetUnit ?? state.lastTargetUnit, confidence: 0.8, rawQuery, evidence }), ['comparative']);
+      }
+    }
+
+    const withoutCompareVerbs = Lexicon.COMPARE.reduce((acc, v) => (v.length > 1 ? acc.replaceAll(v, ' '.repeat(v.length)) : acc), normalized);
+    const marksAComparison = carriesADegreeWord(normalized) || mentionsAny(withoutCompareVerbs, Lexicon.THAN_WORDS);
+    if (elementKeys.length === 2 && fieldIds.length > 0 && marksAComparison && operators.comparators.length === 0 && operators.subsetFilters.length === 0) {
+      const explicit = comparativePlan(rawQuery, normalized, elementKeys, fieldIds);
+      if (explicit) {
+        evidence.push(`comparative ${fieldIds.join(', ')}`);
+        propose('PeriphrasticComparative', withPlan(explicit, { evidence: [...explicit.evidence, ...evidence] }), ['comparative', ...margin(explicit)]);
+      }
+      evidence.push('periphrastic comparative');
+      propose('PeriphrasticComparative', plan('Comparative', { entities: elementKeys.map(Ent.element), fieldIds: [fieldIds[0]], targetUnit: operators.targetUnit, confidence: 0.8, rawQuery, evidence }), ['comparative']);
+    }
+
+    if (comparatorFilters.length === 0 && elementKeys.length === 1) {
+      const threshold = this.elementThreshold(normalized, elementKeys, fieldIds);
+      if (threshold) {
+        comparatorFilters.push(threshold);
+        elementKeys = [];
+        if (fieldIds.length === 0) fieldIds = [threshold.fieldId];
+        evidence.push('threshold from element');
+      }
+    }
+    if (operators.range && fieldIds.length > 0) {
+      comparatorFilters.push(F.fieldCompare(fieldIds[0], 'Between', operators.range.low, operators.range.high));
+      evidence.push(`range on ${fieldIds[0]}`);
+    }
+    if (comparatorFilters.length > 0) evidence.push(`comparator on ${fieldIds[0] ?? ''}`);
+    if (subsetFilters.length > 0) evidence.push(`subset ${subsetFilters.length}`);
+    const allFilters = [...subsetFilters, ...comparatorFilters];
+    const targetUnit = operators.targetUnit ?? (fieldIds.length > 0 ? state.lastTargetUnit : null);
+
+    if (elementKeys.length >= 2) {
+      const direct = comparativePlan(rawQuery, normalized, elementKeys, fieldIds);
+      if (direct) propose('DirectComparative', withPlan(direct, { evidence: [...direct.evidence, ...evidence] }), ['comparative', ...margin(direct)]);
+    }
+
+    const aggregatesOverEverything = operators.aggregation !== 'None' && elementKeys.length === 0 && fieldIds.length > 0;
+    if (operators.aggregation !== 'None' && (allFilters.length > 0 || elementKeys.length > 1 || aggregatesOverEverything)) {
+      const fieldId = fieldIds[0] ?? null;
+      if (operators.aggregation === 'Count' || fieldId != null) {
+        evidence.push(`aggregation ${operators.aggregation}`);
+        propose('Aggregate', plan('Aggregate', { entities: elementKeys.map(Ent.element), fieldIds: fieldId == null ? [] : [fieldId], filters: allFilters, aggregation: operators.aggregation, sortField: fieldId, targetUnit, confidence: 0.85, rawQuery, evidence }));
+      }
+    }
+
+    const wantsRanking = operators.superlativeDescending != null || operators.topN != null;
+    if (wantsRanking || comparatorFilters.length > 0) {
+      const sortField = fieldIds[0] ?? inferSortField(rawQuery);
+      if (sortField != null) {
+        const isList = operators.topN != null || comparatorFilters.length > 0 || (operators.isListQuestion && operators.superlativeDescending == null);
+        evidence.push(isList ? `filtered list on ${sortField}` : `superlative on ${sortField}`);
+        const rankOrdinal = operators.rankOrdinal;
+        if (rankOrdinal != null) evidence.push(`rank ${rankOrdinal}`);
+        propose('SuperlativeOrFilteredList', plan(isList && rankOrdinal == null ? 'FilterList' : 'Superlative', {
+          fieldIds: [sortField], fieldOrdinal: rankOrdinal, filters: allFilters, sortField, sortDescending: operators.superlativeDescending ?? true,
+          limit: rankOrdinal != null ? 1 : operators.topN ?? (isList ? DEFAULT_LIST_LIMIT : 1), targetUnit,
+          confidence: comparatorFilters.length > 0 ? 0.85 : 0.8, rawQuery, evidence,
+        }), wantsRanking ? ['ranking'] : []);
+      }
+    }
+
+    const comparesASubset = Lexicon.COMPARE.some((w) => normalized.includes(w)) && elementKeys.length === 0;
+    if (subsetFilters.length > 0 && (operators.isListQuestion || comparesASubset || namesOnlyAFamily(normalized, operators, elementKeys.length > 0))) {
+      const displayField = numericFieldOrNull(fieldIds[0] ?? null);
+      evidence.push('subset list');
+      propose('SubsetList', plan('FilterList', { fieldIds: displayField == null ? [] : [displayField], filters: allFilters, sortField: displayField, limit: DEFAULT_LIST_LIMIT, confidence: 0.75, rawQuery, evidence }), comparesASubset && comparatorFilters.length === 0 ? ['compare'] : []);
+    }
+
+    const asksForTheTable = mentionsAny(normalized, Lexicon.HEATMAP_WORDS);
+    const trendSpec = fieldMatches[0]?.spec;
+    if ((asksForTheTable || mentionsAny(normalized, Lexicon.TREND_WORDS)) && (said?.elements.size ?? 0) === 0 && operators.superlativeDescending == null && operators.topN == null &&
+      operators.aggregation === 'None' && comparatorFilters.length === 0 && trendSpec?.kind === 'Numeric' && !STRUCTURAL_FIELDS.has(trendSpec.id) && (asksForTheTable || subsetFilters.length > 0)) {
+      evidence.push(`trend of ${trendSpec.id}`);
+      propose('Trend', plan('Trend', { fieldIds: [trendSpec.id], filters: asksForTheTable ? [] : subsetFilters, targetUnit, confidence: 0.85, rawQuery, evidence }), ['trend']);
+    }
+
+    if (allFilters.length === 0 && elementKeys.length === 0 && operators.isListQuestion && Lexicon.HAS_VALUE_WORDS.some((w) => normalized.includes(w))) {
+      const coverageField = numericFieldOrNull(fieldIds[0] ?? null);
+      if (coverageField != null) {
+        evidence.push('field coverage');
+        propose('FieldCoverageList', plan('FilterList', { fieldIds: [coverageField], sortField: coverageField, sortDescending: true, limit: DEFAULT_LIST_LIMIT, confidence: 0.75, rawQuery, evidence }), ['has a value']);
+      }
+    }
+
+    if (elementKeys.length === 1 && state.focusElement != null && elementKeys[0] !== state.focusElement && Lexicon.COMPARE.some((w) => normalized.includes(w))) {
+      elementKeys = [state.focusElement, elementKeys[0]];
+      evidence.push('comparison against focus element');
+      const rerun = comparativePlan(rawQuery, normalized, elementKeys, fieldIds);
+      if (rerun) propose('CompareWithFocus', withPlan(rerun, { evidence: [...rerun.evidence, ...evidence] }), ['compare', ...margin(rerun)]);
+    }
+
+    const neighbourKey = elementKeys[0];
+    const subject = neighbourKey != null ? this.store.element(neighbourKey) : null;
+    const direction = subject ? neighbourDirection(normalized) : null;
+    const target = direction != null ? this.store.byNumber(subject.atomicNumber + direction) : null;
+    if (target) {
+      evidence.push(`neighbour ${direction > 0 ? 'after' : 'before'}`);
+      propose('Neighbour', plan('Neighbour', { entities: [Ent.element(subject.key), Ent.element(target.key)], limit: direction, confidence: 0.85, rawQuery, evidence }), ['neighbour']);
+    }
+
+    const asksForAFieldOfAnElement = elementKeys.length > 0 && fieldIds.length > 0;
+    const alloy = !asksForAFieldOfAnElement ? this.alloyIn(normalized) : null;
+    if (alloy) {
+      evidence.push(`alloy ${alloy.id}`);
+      propose('Alloy', plan('DatasetLookup', { entities: [Ent.datasetRow('alloy', alloy.id)], confidence: 0.8, rawQuery, evidence }), ['alloy']);
+    }
+
+    if (elementKeys.length === 2 && fieldIds.length === 1 && Lexicon.SELECTIVE.some((w) => TextMatching.containsWord(normalized, w))) {
+      const selective = comparativePlan(rawQuery, normalized, elementKeys, fieldIds);
+      if (selective) {
+        evidence.push('selective comparison');
+        propose('SelectiveComparison', withPlan(selective, { evidence: [...selective.evidence, ...evidence] }), ['selective', ...margin(selective)]);
+      }
+    }
+
+    if (elementKeys.length >= 2) {
+      const aspects = this.fields.resolveAll(rawQuery, 6).map((m) => m.spec.id);
+      const unsupported = unsupportedAspects(normalized);
+      evidence.push(`comparison of ${elementKeys.length} elements`);
+      if (aspects.length > 1) evidence.push(`aspects ${aspects.length}`);
+      const comparisonFields = aspects.length > 0 ? aspects : fieldIds.length > 0 ? fieldIds : DEFAULT_COMPARISON_FIELDS;
+      propose('Comparison', plan('Comparison', { entities: elementKeys.map(Ent.element), fieldIds: comparisonFields, targetUnit, confidence: 0.8, rawQuery, evidence: [...evidence, ...unsupported.map((a) => `no field for ${a}`)] }), namesACompareVerb(normalized) ? ['compare'] : []);
+    }
+
+    const element = elementKeys[0] != null ? this.store.element(elementKeys[0]) : null;
+    if (element) {
+      fieldIds = fieldIds.map((f) => (CRUST_SIBLINGS[f] && isMissing(recValue(element, f)) && !isMissing(recValue(element, CRUST_SIBLINGS[f])) ? CRUST_SIBLINGS[f] : f));
+      if (mentionsAny(normalized, Lexicon.ISOTOPE_WORDS)) {
+        evidence.push('isotopes');
+        propose('Isotopes', plan('Isotopes', { entities: [Ent.element(element.key)], limit: operators.topN ?? DEFAULT_ISOTOPE_LIMIT, confidence: 0.85, rawQuery, evidence }), ['isotopes']);
+      }
+      if (mentionsAny(normalized, Lexicon.SAFETY_WORDS)) {
+        evidence.push('safety');
+        propose('Safety', plan('Safety', { entities: [Ent.element(element.key)], confidence: 0.85, rawQuery, evidence }), ['safety']);
+      }
+      if (mentionsAny(normalized, Lexicon.SPECTRUM_WORDS)) {
+        evidence.push('emission spectrum');
+        propose('EmissionSpectrum', plan('EmissionSpectrum', { entities: [Ent.element(element.key)], confidence: 0.85, rawQuery, evidence }), ['spectrum']);
+      }
+    }
+    const category = element && (fieldMatches.length === 0 || abundanceFamilyQuestion(normalized) || asksForAFamily(normalized)) ? categoryIn(normalized) : null;
+    if (category) {
+      const populated = fieldsInCategory(category).filter((s) => !isMissing(recValue(element, s.id))).map((s) => s.id);
+      if (populated.length >= 2) {
+        evidence.push(`category ${category}`);
+        propose('CategoryLookup', plan('CategoryLookup', { entities: [Ent.element(element.key)], fieldIds: populated, targetUnit, confidence: 0.8, rawQuery, evidence }), ['category']);
+      }
+    }
+    const propertyField = element ? fieldIds[0] : null;
+    if (element && propertyField != null) {
+      const overviewOnly = fieldMatches.length === 0 && Lexicon.OVERVIEW_WORDS.some((w) => normalized.includes(w)) && !asksWhatAbout(normalized);
+      if (!overviewOnly) {
+        evidence.push(isMissing(recValue(element, propertyField)) && this.store.quantityIn(element, propertyField, targetUnit) == null ? `no data for ${propertyField}` : `property ${propertyField}`);
+        propose('PropertyLookup', plan('PropertyLookup', { entities: [Ent.element(element.key)], fieldIds: [propertyField], fieldOrdinal: operators.ordinal, targetUnit, confidence: 0.8, rawQuery, evidence }), operators.ordinal != null ? ['ordinal'] : []);
+      }
+    }
+    const dataset = this.datasetPlan(rawQuery, normalized, elementKeys, fieldIds, evidence);
+    if (dataset) propose('DatasetRow', dataset);
+    propose('NoMatch', decline(rawQuery, 'NoMatch'));
+    return proposals;
+  }
+
+  earlyDecline(rawQuery, normalized, state, propose) {
+    if (Lexicon.DEFER_TO_PERSONALITY.some((w) => TextMatching.containsWord(normalized, w) || (w.includes(' ') && normalized.includes(w)))) propose('DeferToPersonality', decline(rawQuery, 'Conversational'));
+    // "Elements that boil below 0 °C": a number that is compared with is not an element's.
+    const bounds = OperatorExtractor.extract(rawQuery);
+    if (bounds.comparators.length === 0 && bounds.range == null && this.entities.outOfRangeElementNumber(rawQuery) != null) propose('OutOfRangeElement', decline(rawQuery, 'NoSuchElement'));
+    const namesTheSameGroup = Lexicon.SAME_AS_WORDS.some((w) => normalized.includes(w));
+    const writesAnEquation = ARROW.test(rawQuery);
+    if (!namesTheSameGroup && !writesAnEquation && Lexicon.UNBACKED_CONCEPTS.some((w) => normalized.includes(w))) {
+      const superlative = Lexicon.MOST.some((w) => normalized.includes(w)) || Lexicon.LEAST.some((w) => normalized.includes(w));
+      if (!superlative || (asksWhy(normalized) && this.explanationFor(rawQuery, normalized) != null)) {
+        const ex = this.explanationPlan(rawQuery, normalized, false);
+        if (ex) propose('UnbackedExplanation', ex);
+      }
+      const comparableAspect = this.fields.resolveAll(rawQuery, 3).length > 0;
+      const severalElements = this.entities.resolveAll(rawQuery, 3).length >= 2;
+      if (!comparableAspect || !severalElements) propose('UnbackedConcept', decline(rawQuery, 'UnbackedConcept'));
+    }
+    if (Lexicon.COUNT.some((w) => normalized.includes(w)) && Lexicon.ELEMENT_WORDS.some((w) => normalized.includes(w)) && this.entities.resolveAll(rawQuery, 1).length === 0 && (setDimension(normalized) == null || state.focusElement == null)) {
+      const ops = OperatorExtractor.extract(rawQuery);
+      if (ops.subsetFilters.length === 0 && ops.aggregation === 'Count') propose('CountOfAllElements', plan('Aggregate', { aggregation: 'Count', confidence: 0.85, rawQuery, evidence: ['count of all elements'] }));
+    }
+  }
+
+  datasetPlan(rawQuery, normalized, elementKeys, fieldIds, evidence) {
+    if (elementKeys.length > 0 && fieldIds.length > 0) return null;
+    if (!longEnoughForDataset(normalized)) return null;
+    if (!this.retriever) return null;
+    const namesATableTopic = Lexicon.DATASET_TOPIC_CUES.some((c) => normalized.includes(c));
+    if (elementKeys.length > 0 && !namesATableTopic) return null;
+    const match = this.bestDatasetRow(normalized);
+    if (!match) return null;
+    const sep = match.id.indexOf(':');
+    const dataset = match.id.slice(0, sep);
+    evidence.push(`dataset ${dataset}`);
+    evidence.push(`coverage ${match.coverage.toFixed(2)}`);
+    return plan('DatasetLookup', { entities: [Ent.datasetRow(dataset, match.id.slice(sep + 1))], confidence: 0.7, rawQuery, evidence });
+  }
+  bestDatasetRow(normalized) {
+    if (!this.retriever) return null;
+    const stopwords = [...Lexicon.STOPWORDS.get('en'), ...(Lexicon.STOPWORDS.get(this.entities.activeLanguage) ?? [])];
+    const hits = this.retriever.datasetCoverage(datasetQuery(normalized), stopwords).filter((m) => m.coverage >= MIN_DATASET_COVERAGE && (m.words > 1 || m.namesTitle));
+    return orderBy(hits, desc((m) => m.coverage), desc((m) => m.titlePrecision), desc((m) => m.titleRecall), (m) => (m.id.startsWith('dictionary:') ? 1 : 0), desc((m) => m.bm25))[0] ?? null;
+  }
+  readsAsATrend(n) {
+    return (mentionsAny(n, Lexicon.TREND_WORDS) || mentionsAny(n, Lexicon.HEATMAP_WORDS)) && !asksWhy(n) && this.fields.resolveAll(n, 1).some((m) => m.spec.kind === 'Numeric');
+  }
+  explanationPlan(rawQuery, normalized, hasElement) {
+    const isWhy = asksWhy(normalized);
+    const isDefinition = !hasElement && Lexicon.DEFINITION_FRAMES.some((f) => normalized.startsWith(f)) && ![...Lexicon.PLURAL_SERIES_WORDS].some((w) => normalized.includes(w));
+    const isMechanism = this.asksHowItWorks(normalized);
+    if (!isWhy && !isDefinition && !isMechanism) return null;
+    if (isWhy || isMechanism) {
+      const reviewed = this.explanationFor(rawQuery, normalized);
+      if (reviewed) return plan('Explanation', { literal: reviewed.key, confidence: 0.9, rawQuery, evidence: [`explanation ${reviewed.key}`] });
+    }
+    const topic = EXPLANATION_TOPICS_BY_LENGTH.find(([k]) => normalized.includes(k)) ?? null;
+    const row = isMechanism || topic == null ? null : (isDefinition && !isWhy ? this.plainDefinition(topic[1]) : null) ?? this.datasets.row('dictionary', topic[1]);
+    if (!row) return isWhy || isMechanism ? decline(rawQuery, 'UnexplainedWhy') : null;
+    return plan('DatasetLookup', { entities: [Ent.datasetRow('dictionary', row.id)], confidence: 0.85, rawQuery, evidence: [isWhy ? `explains ${topic[1]}` : `defines ${topic[1]}`] });
+  }
+  explanationFor(rawQuery, normalized) {
+    const byTopic = this.explanations.forTopic(normalized);
+    if (byTopic) return byTopic;
+    const scope = mentionsAny(normalized, Lexicon.EXPLAIN_DOWN_WORDS) ? 'Group' : mentionsAny(normalized, Lexicon.EXPLAIN_ACROSS_WORDS) ? 'Period' : null;
+    for (const m of this.fields.resolveAll(rawQuery, 3)) {
+      if (m.spec.kind !== 'Numeric') continue;
+      const e = this.explanations.forTrend(m.spec.id, scope);
+      if (e) return e;
+    }
+    return null;
+  }
+  plainDefinition(topic) {
+    if (!topic.startsWith(TREND_PREFIX)) return null;
+    const concept = topic.slice(TREND_PREFIX.length).toLowerCase();
+    return this.datasets.rows.find((r) => r.dataset === 'dictionary' && r.title.toLowerCase() === concept) ?? null;
+  }
+  asksHowItWorks(n) {
+    if (!Lexicon.MECHANISM_FRAMES.some((f) => n.includes(f))) return false;
+    if (this.readsAsATrend(n)) return false;
+    if (Lexicon.COMPARE.some((w) => n.includes(w))) return false;
+    if ([...Lexicon.COMPARATIVE_ADJECTIVES.keys()].some((a) => TextMatching.containsWord(n, a))) return false;
+    return true;
+  }
+  mentionsSomethingUnknown(raw) {
+    return this.retriever?.mentionsUnknownTopic(raw) ?? false;
+  }
+  asksForADefinition(n) {
+    if (Lexicon.ANAPHORS.some((a) => TextMatching.containsWord(n, a))) return false;
+    const opener = TextMatching.splitQueryTokens(n)[0];
+    if (!opener) return false;
+    const interrogative = Lexicon.DEFINITION_FRAMES.map((f) => TextMatching.splitQueryTokens(f)[0]).some((w) => w && w === opener);
+    if (!interrogative) return false;
+    return this.datasets.inDataset('dictionary').some((r) => namesEntry(n, r.title));
+  }
+  continuesTheThread(n) {
+    const anaphoric = Lexicon.ANAPHORS.some((a) => TextMatching.containsWord(n, a));
+    if (!readsAsFollowUp(n, anaphoric ? 7 : 5)) return false;
+    if (anaphoric) return true;
+    if (asksWhatAbout(n)) return true;
+    if ([...Lexicon.UNIT_WORDS.keys()].some((u) => u.length >= 3 && TextMatching.containsWord(n, u))) return true;
+    if (Lexicon.SAFETY_WORDS.some((w) => TextMatching.containsWord(n, w))) return true;
+    return !this.mentionsSomethingUnknown(n);
+  }
+  alloyIn(n) {
+    const glossed = withDatasetGloss(n, n);
+    return orderBy(this.datasets.inDataset('alloy'), desc((r) => r.title.length)).find((r) => TextMatching.containsWord(glossed, r.title.toLowerCase())) ?? null;
+  }
+
+  // ---------- Support: calculations ----------
+  calculationPlan(rawQuery, normalized) {
+    const ion = this.ionConfigPlan(rawQuery, normalized);
+    if (ion) return ion;
+    const emp = this.empiricalPlan(rawQuery, normalized);
+    if (emp) return emp;
+    const st = this.stoichiometryPlan(rawQuery);
+    if (st) return st;
+    if (ARROW.test(rawQuery)) {
+      const outcome = EquationBalancer.parse(rawQuery, (s) => this.store.bySymbol(s) != null);
+      const ev = outcome.kind === 'Sides' ? `equation ${outcome.reactants.length} -> ${outcome.products.length}` : outcome.kind === 'TooManySpecies' ? 'equation too large' : null;
+      if (ev != null) return plan('BalanceEquation', { rawQuery, confidence: 0.9, evidence: [ev] });
+    }
+    const ph = this.phPlan(rawQuery, normalized);
+    if (ph) return ph;
+    const gas = this.gasLawPlan(rawQuery, normalized);
+    if (gas) return gas;
+    const sol = this.solutionPlan(rawQuery, normalized);
+    if (sol) return sol;
+    const decay = this.decayPlan(rawQuery, normalized);
+    if (decay) return decay;
+    if (mentionsAny(normalized, Lexicon.MOLE_WORDS)) {
+      const moles = MOLE_QUANTITY.exec(normalized);
+      const grams = matchesOf(GRAMS, normalized)[0];
+      const formula = moles || grams ? this.entities.scanCompounds(rawQuery).compounds.map((c) => c.formula).find((f) => f != null) ?? this.compoundIn(rawQuery) : null;
+      if (moles) {
+        const named = formula == null ? this.entities.resolveAll(rawQuery, 1)[0] : null;
+        return plan('MoleConversion', { literal: formula, entities: named ? [Ent.element(named.key)] : [], rawQuery, confidence: 0.85, evidence: [`moles ${moles[1]}`] });
+      }
+      if (grams) {
+        if (formula != null) return plan('MoleConversion', { literal: formula, rawQuery, confidence: 0.85, evidence: [`grams ${grams[1]} of ${formula}`] });
+        const substance = this.entities.resolveAll(rawQuery, 1)[0];
+        if (substance) return plan('MoleConversion', { entities: [Ent.element(substance.key)], rawQuery, confidence: 0.85, evidence: [`grams ${grams[1]}`] });
+      }
+    }
+    const nuclides = distinct([...this.nuclidesIn(normalized)].map((n) => Ent.nuclide(n.element.key, n.massNumber)), (e) => `${e.key}-${e.massNumber}`).slice(0, 2);
+    if (nuclides.length === 2) return plan('IsotopeComparison', { entities: nuclides, rawQuery, confidence: 0.9, evidence: ['nuclide comparison'] });
+    if (Lexicon.NEUTRON_WORDS.some((w) => normalized.includes(w))) {
+      const m = matchesOf(NUCLIDE, normalized)[0];
+      if (m) {
+        const el = this.nuclideElement(m[1]);
+        const mass = parseInt(m[2], 10);
+        if (el && mass >= el.atomicNumber) return plan('NuclideCount', { entities: [Ent.element(el.key)], limit: mass, rawQuery, confidence: 0.9, evidence: [`nuclide ${m[1]}-${mass}`] });
+      }
+    }
+    if (mentionsAny(normalized, Lexicon.ISOTOPE_WORDS)) {
+      const m = matchesOf(NUCLIDE, normalized)[0];
+      if (m) {
+        const el = this.nuclideElement(m[1]);
+        const mass = parseInt(m[2], 10);
+        if (el && mass >= el.atomicNumber) return plan('Isotopes', { entities: [Ent.element(el.key)], limit: DEFAULT_ISOTOPE_LIMIT, rawQuery, confidence: 0.9, evidence: [`isotope ${el.key}-${mass}`] });
+      }
+    }
+    const wantsMass = Lexicon.MOLAR_MASS_WORDS.some((w) => normalized.includes(w));
+    const wantsComposition = Lexicon.COMPOSITION_WORDS.some((w) => normalized.includes(w));
+    if (!wantsMass && !wantsComposition) return null;
+    const candidate = this.compoundIn(rawQuery, normalized);
+    if (candidate == null) return null;
+    const focus = wantsComposition ? this.focusElementOf(rawQuery, candidate) : null;
+    return plan('FormulaMass', { entities: focus ? [Ent.element(focus.key)] : [], fieldIds: wantsComposition ? ['composition'] : [], rawQuery: candidate, confidence: 0.9, evidence: [wantsComposition ? `composition of ${candidate}` : `molar mass of ${candidate}`] });
+  }
+  unitConvertPlan(rawQuery, ops) {
+    if (ops.comparators.length || ops.subsetFilters.length || ops.superlativeDescending != null || ops.topN != null || ops.aggregation !== 'None' || ops.range != null) return null;
+    const source = QuantityScanner.scan(rawQuery)[0];
+    if (!source) return null;
+    const target = QuantityScanner.targetUnit(rawQuery) ?? ops.targetUnit;
+    if (target == null || target === source.unit) return null;
+    if (!UnitConverterConvertible(source.unit, target)) return null;
+    const residual = withoutUnits(rawQuery, source);
+    if (this.fields.resolveAll(residual, 1).length > 0 && this.entities.resolveAll(residual, 1).length > 0) return null;
+    return plan('UnitConvert', { rawQuery, targetUnit: target, confidence: 0.85, evidence: [`convert ${source.unit} to ${target}`] });
+  }
+  focusElementOf(rawQuery, formula) {
+    const parsed = ChemistryMath.parseFormula(formula, this.atomicMassOf);
+    if (!parsed) return null;
+    const symbols = new Set(parsed.parts.map((p) => p.symbol));
+    if (symbols.size < 2) return null;
+    const rest = rawQuery.replace(new RegExp(regexEscape(formula), 'gi'), ' ');
+    return this.entities.resolveAll(rest, 3).map((m) => this.store.element(m.key)).filter(Boolean).find((e) => symbols.has(e.symbol)) ?? null;
+  }
+  empiricalPlan(rawQuery, normalized) {
+    const empirical = mentionsAny(normalized, Lexicon.EMPIRICAL_WORDS);
+    const molecular = mentionsAny(normalized, Lexicon.MOLECULAR_FORMULA_WORDS);
+    if (!empirical && !molecular) return null;
+    const molarMass = molarMassGiven(rawQuery, normalized);
+    if (!empirical && molarMass == null) return null;
+    const masses = this.elementMasses(rawQuery);
+    let body;
+    if (masses.size >= 2) body = [...masses].map(([k, v]) => `${k}=${numberText(v)}`).join(';');
+    else {
+      const formula = this.compoundIn(rawQuery, normalized);
+      if (formula == null) return null;
+      body = 'formula:' + formula;
+    }
+    return plan('EmpiricalFormula', { rawQuery, literal: body + (molarMass != null ? '|' + numberText(molarMass) : ''), confidence: 0.9, evidence: ['empirical formula'] });
+  }
+  elementMasses(rawQuery) {
+    let masses = new Map();
+    const put = (s, v) => {
+      if (!masses.has(s)) masses.set(s, v);
+    };
+    for (const m of matchesOf(ELEMENT_AMOUNT, rawQuery)) {
+      const value = decimal(m[1]);
+      if (value == null) continue;
+      const rest = rawQuery.slice(m.index + m[0].length);
+      const el = matchesOf(WORD_PATTERN, rest).slice(0, 2).map((w) => this.elementWord(w[0])).find((e) => e != null);
+      if (!el) continue;
+      put(el.symbol, value);
+    }
+    if (masses.size < 2) {
+      masses = new Map();
+      for (const m of matchesOf(ELEMENT_THEN_PERCENT, rawQuery)) {
+        const el = this.elementWord(m[1]);
+        const value = decimal(m[2]);
+        if (!el || value == null) continue;
+        put(el.symbol, value);
+      }
+    }
+    return masses;
+  }
+  elementWord(word) {
+    if (SYMBOL_PATTERN.test(word)) return this.store.bySymbol(word);
+    if (word.length < 3) return null;
+    return this.store.element(word.toLowerCase()) ?? (() => {
+      const m = this.entities.resolveAll(word, 1)[0];
+      return m ? this.store.element(m.key) : null;
+    })();
+  }
+  stoichiometryPlan(rawQuery) {
+    const known = (s) => this.store.bySymbol(s) != null;
+    const span = EquationBalancer.spanOf(rawQuery, known);
+    if (!span) return null;
+    const sides = EquationBalancer.parse(span.equation, known);
+    if (sides.kind !== 'Sides') return null;
+    const species = [...sides.reactants, ...sides.products];
+    const outside = rawQuery.slice(0, span.start) + rawQuery.slice(span.end + 1);
+    const speciesOf = (counts) => (counts == null ? null : species.find((s) => s.counts.size === counts.size && [...s.counts].every(([k, n]) => counts.get(k) === n)) ?? null);
+    const formulaSpecies = (token) => {
+      const t = trimChars(token, [',', ';', ':', '?', '!', '.', '(', ')']);
+      return t.length > 0 && /^\p{Lu}/u.test(t) ? speciesOf(ChemistryMath.elementCounts(t, known)) : null;
+    };
+    const namedSpecies = (text) => this.entities.scanCompounds(text).compounds.map((c) => (c.formula != null ? speciesOf(ChemistryMath.elementCounts(c.formula, known)) : null)).find((s) => s != null) ?? null;
+    const givens = [];
+    for (const m of matchesOf(SPECIES_AMOUNT, outside)) {
+      const value = decimal(m[1]);
+      if (value == null) continue;
+      const unit = m[2].toLowerCase().startsWith('mol') ? 'mol' : 'g';
+      const next = matchesOf(TOKEN_PATTERN, outside.slice(m.index + m[0].length)).slice(0, 3).map((t) => t[0]);
+      const named = next.map(formulaSpecies).find((s) => s != null) ?? namedSpecies(next.join(' '));
+      if (!named || givens.some((g) => g.formula === named.formula)) continue;
+      givens.push({ formula: named.formula, amount: numberText(value) + ' ' + unit });
+    }
+    if (!givens.length) return null;
+    const mentioned = matchesOf(TOKEN_PATTERN, outside).map((t) => formulaSpecies(t[0])).filter(Boolean);
+    mentioned.push(...this.entities.scanCompounds(outside).compounds.map((c) => (c.formula != null ? speciesOf(ChemistryMath.elementCounts(c.formula, known)) : null)).filter(Boolean));
+    const targets = distinct(mentioned.map((s) => s.formula)).filter((f) => givens.every((g) => g.formula !== f));
+    return plan('Stoichiometry', { rawQuery, literal: span.equation + '|' + givens.map((g) => `${g.formula}=${g.amount}`).join(';') + '|' + targets.join(','), confidence: 0.9, evidence: ['stoichiometry'] });
+  }
+  phPlan(rawQuery, normalized) {
+    if (!TextMatching.containsWord(normalized, 'ph')) return null;
+    if (QuantityScanner.of(rawQuery, 'Molarity').length === 0) return null;
+    const formula = this.compoundIn(rawQuery, normalized);
+    if (formula == null) return null;
+    const composition = (f) => {
+      const p = ChemistryMath.parseFormula(f, this.atomicMassOf);
+      return p ? new Map(p.parts.map((x) => [x.symbol, x.count])) : null;
+    };
+    if (!AcidBase.strong(formula, composition)) return null;
+    return plan('PhCalc', { rawQuery, literal: formula, confidence: 0.9, evidence: ['ph'] });
+  }
+  gasLawPlan(rawQuery, normalized) {
+    const pressures = QuantityScanner.of(rawQuery, 'Pressure').length;
+    const volumes = QuantityScanner.of(rawQuery, 'Volume').length;
+    const amounts = QuantityScanner.of(rawQuery, 'Amount').length;
+    const temps = QuantityScanner.of(rawQuery, 'Temperature').length;
+    const grams = matchesOf(GRAMS, normalized).length > 0 ? 1 : 0;
+    const stp = mentionsAny(normalized, Lexicon.STP_WORDS);
+    const framed = mentionsAny(normalized, Lexicon.GAS_LAW_WORDS);
+    const known = Math.min(pressures, 1) + Math.min(volumes, 1) + Math.min(amounts + grams, 1) + Math.min(temps, 1) + (stp ? 2 : 0);
+    if (known < 3) return null;
+    if (!framed && !stp && pressures === 0) return null;
+    return plan('GasLaw', { rawQuery, literal: grams > 0 ? this.compoundIn(rawQuery, normalized) : null, confidence: 0.9, evidence: stp ? ['gas law', 'stp'] : ['gas law'] });
+  }
+  ionConfigPlan(rawQuery, normalized) {
+    const fields = this.fields.resolveAll(rawQuery, 3);
+    const asks = fields.some((m) => m.spec.id === 'electron_configuration') || mentionsAny(normalized, Lexicon.CONFIGURATION_WORDS);
+    const counts = !asks && fields.some((m) => m.spec.id === 'electrons') && mentionsAny(normalized, Lexicon.COUNT);
+    if (!asks && !counts) return null;
+    const ion = ionIn(rawQuery);
+    if (!ion || !this.store.bySymbol(ion.symbol)) return null;
+    if (counts) return plan('IonConfig', { rawQuery, literal: `${ion.symbol}:${ion.charge}:electrons`, confidence: 0.92, evidence: ['ion electrons'] });
+    return plan('IonConfig', { rawQuery, literal: `${ion.symbol}:${ion.charge}`, confidence: 0.92, evidence: ['ion'] });
+  }
+  solutionPlan(rawQuery, normalized) {
+    const molarities = QuantityScanner.of(rawQuery, 'Molarity');
+    const volumes = QuantityScanner.of(rawQuery, 'Volume');
+    const amounts = QuantityScanner.of(rawQuery, 'Amount');
+    const masses = matchesOf(GRAMS, normalized).length;
+    const framed = mentionsAny(normalized, Lexicon.SOLUTION_WORDS);
+    const dilutes = mentionsAny(normalized, Lexicon.DILUTION_WORDS);
+    const quantities = molarities.length + volumes.length + amounts.length + masses;
+    if (quantities < 2) return null;
+    if (molarities.length === 0 && !framed && !dilutes) return null;
+    return plan('SolutionCalc', { rawQuery, literal: this.compoundIn(rawQuery, normalized), confidence: molarities.length > 0 ? 0.9 : 0.85, evidence: [dilutes ? 'dilution' : 'solution', `quantities ${quantities}`] });
+  }
+  decayPlan(rawQuery, normalized) {
+    const nuclides = [...this.nuclidesIn(normalized)].slice(0, 2);
+    if (nuclides.length !== 1) return null;
+    const { element, massNumber } = nuclides[0];
+    const times = QuantityScanner.of(rawQuery, 'Time');
+    const amounts = matchesOf(GRAMS, normalized).length + QuantityScanner.of(rawQuery, 'Amount').length;
+    const asksHowMuch = mentionsAny(normalized, Lexicon.REMAINS_WORDS);
+    if (times.length === 0 && amounts < 2) return null;
+    return plan('DecayCalc', { entities: [Ent.element(element.key)], limit: massNumber, rawQuery, confidence: times.length > 0 && (asksHowMuch || amounts > 0) ? 0.9 : 0.85, evidence: [`decay ${element.key}-${massNumber}`] });
+  }
+  elementThreshold(normalized, elementKeys, fieldIds) {
+    const greater = Lexicon.GREATER.some((w) => TextMatching.containsWord(normalized, w));
+    const less = Lexicon.LESS.some((w) => TextMatching.containsWord(normalized, w));
+    const adjective = longestComparativeAdjective(normalized);
+    const particle = Lexicon.THAN_WORDS.some((w) => TextMatching.containsWord(normalized, w));
+    const pg = particle && Lexicon.MOST.some((w) => TextMatching.containsWord(normalized, w));
+    const pl = particle && Lexicon.LEAST.some((w) => TextMatching.containsWord(normalized, w));
+    if (!greater && !less && !adjective && !pg && !pl) return null;
+    const fieldId = adjective?.[1][0] ?? fieldIds[0];
+    if (fieldId == null) return null;
+    const ref = elementKeys.map((k) => this.store.element(k)).find(Boolean);
+    if (!ref) return null;
+    const bound = recQuantity(ref, fieldId);
+    if (!bound) return null;
+    const wantsGreater = adjective ? adjective[1][1] : greater ? true : less ? false : pg && !pl;
+    return F.fieldCompare(fieldId, wantsGreater ? 'Gt' : 'Lt', bound);
+  }
+  compoundIn(rawQuery) {
+    for (const m of matchesOf(FORMULA, rawQuery)) {
+      const c = m[1];
+      if (!units(c).some(isDigitU) && c.length <= 2) continue;
+      if (ChemistryMath.parseFormula(c, this.atomicMassOf)) return c;
+    }
+    return this.entities.scanCompounds(rawQuery).compounds.map((c) => c.formula).find((f) => f != null) ?? null;
+  }
+  /** The compound a formula in the question writes, with the solubility table's name for its cation, if it is a salt. */
+  writtenCompound(rawQuery) {
+    const formula = this.compoundIn(rawQuery);
+    // "PVC" is no compound of phosphorus: capitals alone are a formula only when it is a known one.
+    if (formula == null || !rawQuery.includes(formula) || !(/[a-z\d]/.test(formula) || [...Lexicon.COMMON_COMPOUNDS.values()].includes(formula))) return null;
+    const cation = this.datasets.inDataset('solubility').map((r) => r.id).find((id) => saltsOf(id).includes(formula)) ?? null;
+    return { surface: formula, formula, cation };
+  }
+  compoundPlan(rawQuery, normalized, compound, namesAField, rest = this.entities.scanCompounds(rawQuery).remainder) {
+    if (mentionsAny(normalized, Lexicon.MOST) || mentionsAny(normalized, Lexicon.LEAST) || mentionsAny(normalized, Lexicon.AVERAGE)) return null;
+    if (mentionsAny(normalized, Lexicon.SOLUBILITY_WORDS)) {
+      const row = compound.cation == null ? null : this.datasets.row('solubility', compound.cation);
+      if (!row) return null;
+      return plan('DatasetLookup', { entities: [Ent.datasetRow('solubility', row.id)], confidence: 0.8, rawQuery, evidence: [`solubility of ${compound.formula ?? compound.surface}`] });
+    }
+    const stop = new Set([...Lexicon.STOPWORDS.get('en'), ...(Lexicon.STOPWORDS.get(this.entities.activeLanguage) ?? [])]);
+    const remainder = TextMatching.splitQueryTokens(TextMatching.normalizeForLookup(rest)).filter((w) => !stop.has(w) && !Lexicon.FORMULA_WORDS.includes(w) && !Lexicon.OVERVIEW_WORDS.includes(w));
+    if (remainder.length === 0 && !namesAField) {
+      if (compound.formula == null) return compoundDecline(rawQuery);
+      return plan('FormulaMass', { fieldIds: ['composition'], rawQuery: compound.formula, confidence: 0.85, evidence: [`compound ${compound.surface} = ${compound.formula}`] });
+    }
+    return namesAField ? compoundDecline(rawQuery) : null;
+  }
+  nuclideElement(name) {
+    return this.store.element(name) ?? this.store.bySymbol(name) ?? (() => {
+      const m = this.entities.resolveAll(name, 1)[0];
+      return m ? this.store.element(m.key) : null;
+    })();
+  }
+  *nuclidesIn(normalized) {
+    const seen = new Set();
+    for (const m of matchesOf(NUCLIDE, normalized)) {
+      const el = this.nuclideElement(m[1]);
+      if (!el) continue;
+      if (!/^[+-]?\d+$/.test(m[2])) continue;
+      const mass = parseInt(m[2], 10);
+      if (mass < el.atomicNumber) continue;
+      const k = `${el.key}|${mass}`;
+      if (seen.has(k)) continue;
+      seen.add(k);
+      yield { element: el, massNumber: mass };
+    }
+  }
+}
+const compoundDecline = (rawQuery) => plan('Unknown', { confidence: 0, rawQuery, declined: 'CompoundProperty' });
+function namesEntry(n, title) {
+  const full = TextMatching.normalizeForLookup(title);
+  if (TextMatching.containsWord(n, full)) return true;
+  const colon = full.indexOf(':');
+  if (colon <= 0) return false;
+  const topic = full.slice(0, colon).trim();
+  return topic.length > 0 && n.includes(topic);
+}
+function molarMassGiven(rawQuery, normalized) {
+  const g = MOLAR_MASS_GIVEN.exec(rawQuery);
+  if (g) return decimal(g[1]);
+  for (const w of Lexicon.MOLAR_MASS_WORDS) {
+    const at = normalized.indexOf(w);
+    if (at < 0) continue;
+    const rest = normalized.slice(at + w.length);
+    const n = NUMBER_AFTER.exec(rest.length > 24 ? rest.slice(0, 24) : rest);
+    if (n) return decimal(n[1]);
+  }
+  return null;
+}
+const { UnitConverter } = modules.data;
+const UnitConverterConvertible = (a, b) => UnitConverter.convertible(a, b);
+function withoutUnits(rawQuery, source) {
+  const length = Math.min(source.length, rawQuery.length - source.start);
+  const w = length > 0 ? rawQuery.slice(0, source.start) + rawQuery.slice(source.start + length) : rawQuery;
+  return w.split(' ').filter((token) => {
+    const c = trimChars(token, [',', ';', '.', '(', ')']);
+    if (!c) return true;
+    return UnitConverter.knownUnit(c) == null && !Lexicon.UNIT_WORDS.has(c.toLowerCase()) && !Lexicon.SCRIPT_UNIT_WORDS.has(c);
+  }).join(' ');
+}
+
+/** QueryPlanner.ComparativePlan (static). */
+function comparativePlan(rawQuery, normalized, elementKeys, fieldIds) {
+  const adjective = longestComparativeAdjective(normalized);
+  const fieldId = adjective?.[1][0] ?? fieldIds[0];
+  if (fieldId == null) return null;
+  const greaterWins = adjective ? adjective[1][1] : true;
+  const opener = rawQuery.trim().toLowerCase();
+  const isYesNo = Lexicon.YESNO_OPENERS.some((o) => normalized.startsWith(o) || opener.startsWith(o));
+  const isWhich = Lexicon.WHICH_OF_TWO.some((w) => normalized.includes(w));
+  const byHowMuch = Lexicon.BY_HOW_MUCH.some((w) => normalized.includes(w));
+  if (!isYesNo && !isWhich && !byHowMuch && !adjective) return null;
+  return plan('Comparative', { entities: elementKeys.slice(0, 2).map(Ent.element), fieldIds: [fieldId], sortDescending: greaterWins, limit: byHowMuch ? 3 : isYesNo ? 1 : 2, confidence: 0.85, rawQuery, evidence: [`comparative ${fieldId}`] });
+}
+
+return { CONFIDENCE_THRESHOLD, CRUST_SIBLINGS, DEFAULT_COMPARISON_FIELDS, mentionsAny, longestComparativeAdjective, neighbourDirection, categoryIn, inferSortField, unsupportedAspects, QueryPlanner, comparativePlan };
+})();
+modules.cards = (() => {
+// Ask Atomic, chat cards: the port of the Windows app's Atomic.Core/Ai/Cards (ChatCard, CardSelector, Reducers,
+// TrendCharts, ChartScale, CrystalSystemResolver, ElectronShells). A card carries a kind, an element key, a title and
+// a few args; the chart is rebuilt from the data when it is drawn.
+const { orderBy, desc, matchEntire, jre, clamp } = modules.text;
+const { FIELD_BY_ID, sentenceLabel, UnitConverter, recValue, recQuantity, asQuantity, mid } = modules.data;
+
+const CARD_KINDS = ['ElectronShell', 'CrystalStructure', 'EmissionSpectrum', 'PoissonBand', 'NfpaDiamond', 'IonizationSeries', 'IsotopeDecay', 'Abundance', 'TrendLine', 'HeatMap'];
+const DEFAULT_POLICY = { allowNetworkCards: true };
+const chatCard = (kind, elementKey, title, args = {}) => ({ kind, elementKey, title, args });
+
+// ---------- Where a card stands ----------
+// An answer about several things has several cards. Each has the place in the text it belongs after, as its argument
+// `at` (in UTF-16 units); those in one place are drawn in a row. A card without one stands after the whole text.
+const cardAt = (card, at) => ({ ...card, args: { ...card.args, at: String(at) } });
+const placeOf = (card) => (/^\d+$/.test(card.args?.at ?? '') ? parseInt(card.args.at, 10) : null);
+const sameCard = (a, b) => a.kind === b.kind && a.elementKey === b.elementKey && a.args.field === b.args.field && a.args.keys === b.args.keys;
+/** `text` cut where its cards stand: [{ text, cards }], in order. Without cards it is one piece. */
+function layOut(text, cards) {
+  const pieces = [];
+  let from = 0;
+  const places = [...new Set(cards.map((c) => Math.min(placeOf(c) ?? text.length, text.length)))].sort((a, b) => a - b);
+  for (const at of places) {
+    pieces.push({ text: text.slice(from, at).trim(), cards: cards.filter((c) => Math.min(placeOf(c) ?? text.length, text.length) === at) });
+    from = at;
+  }
+  const rest = text.slice(from).trim();
+  if (rest || !pieces.length) pieces.push({ text: rest, cards: [] });
+  return pieces;
+}
+/** An answer put together from others, whose cards keep their places. */
+class Assembly {
+  constructor() {
+    Object.assign(this, { text: '', cards: [], tiles: [] });
+  }
+  /** Adds `body` as a paragraph of its own. Its own headings after `heading` characters of it are lines in bold. */
+  add(body, cards = [], tile = null, heading = null) {
+    if (this.text) this.text += '\n\n';
+    let from = 0;
+    const sorted = cards.map((c) => [c, Math.min(placeOf(c) ?? body.length, body.length)]).sort((a, b) => a[1] - b[1]);
+    const copy = (to) => {
+      const piece = body.slice(from, to);
+      const kept = heading == null ? piece.length : Math.min(Math.max(heading - from, 0), piece.length);
+      this.text += piece.slice(0, kept) + piece.slice(kept).replace(/^### (.+)$/gm, '**$1**');
+      from = to;
+    };
+    for (const [c, at] of sorted) {
+      copy(at);
+      if (!this.cards.some((o) => sameCard(o, c))) this.cards.push(cardAt(c, this.text.length));
+    }
+    copy(body.length);
+    if (tile) this.tiles.push({ ...tile, at: this.text.length });
+  }
+}
+
+// ---------- Codec (the apps' control-character format, kept for synced chats) ----------
+const ChatCardCodec = {
+  encode(card) {
+    if (!card) return null;
+    const clean = (v) => String(v).replace(/[\u001F\u001E]/g, '');
+    const args = Object.entries(card.args ?? {}).map(([k, v]) => `${k}=${v}`).join('\u001E');
+    return [card.kind, clean(card.elementKey), clean(card.title), args].join('\u001F');
+  },
+  decode(encoded) {
+    if (!encoded || !encoded.trim()) return null;
+    const parts = encoded.split('\u001F');
+    if (parts.length < 3 || !CARD_KINDS.includes(parts[0]) || !parts[1].trim()) return null;
+    const args = {};
+    if (parts.length > 3 && parts[3].trim()) {
+      for (const pair of parts[3].split('\u001E')) {
+        const at = pair.indexOf('=');
+        if (at > 0) args[pair.slice(0, at)] = pair.slice(at + 1);
+      }
+    }
+    return chatCard(parts[0], parts[1], parts[2], args);
+  },
+  /** Cards one after another. What reads only one, as earlier versions do, reads the first. */
+  encodeAll: (cards) => (cards.length ? cards.map((c) => ChatCardCodec.encode(c)).join('\u001E\u001D') : null),
+  decodeAll: (encoded) => (encoded ?? '').split('\u001D').map((one) => ChatCardCodec.decode(one)).filter(Boolean),
+};
+
+// ---------- ChartScale ----------
+const TIME_UNITS = [[1e-15, 'fs'], [1e-12, 'ps'], [1e-9, 'ns'], [1e-6, 'µs'], [1e-3, 'ms'], [1, 's'], [60, 'min'], [3600, 'h'], [86400, 'd'], [31557600, 'y'], [31557600e3, 'ky'], [31557600e6, 'My'], [31557600e9, 'Gy']];
+const SUPERS = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+const superscript = (n) => (n < 0 ? '⁻' : '') + [...String(Math.abs(n))].map((d) => SUPERS[+d]).join('');
+const DecadeLabels = {
+  timeLabel(log10s) {
+    const s = Math.pow(10, log10s);
+    let chosen = null;
+    for (const u of TIME_UNITS) if (s >= u[0]) chosen = u;
+    chosen ??= TIME_UNITS[0];
+    const scaled = s / chosen[0];
+    return `${scaled >= 1 ? Math.round(scaled).toFixed(0) : Number(scaled.toPrecision(2))} ${chosen[1]}`;
+  },
+  sciLabel: (l) => (l === 0 ? '1' : '10' + superscript(l)),
+  suggestedScale(values) {
+    const pos = values.filter((v) => v > 0);
+    if (pos.length < 2) return 'Linear';
+    return Math.log10(Math.max(...pos)) - Math.log10(Math.min(...pos)) >= 1 ? 'Log10' : 'Linear';
+  },
+};
+
+// ---------- Trend and heat map ----------
+const TrendSeriesReducer = {
+  of(fieldId, keys, store) {
+    if (!FIELD_BY_ID.has(fieldId)) return null;
+    const points = orderBy(keys.map((k) => store.element(k)).filter(Boolean).map((e) => {
+      const q = store.quantityIn(e, fieldId, null);
+      return q ? { atomicNumber: e.atomicNumber, symbol: e.symbol, value: mid(q) } : null;
+    }).filter(Boolean), (p) => p.atomicNumber);
+    if (points.length < 3) return null;
+    return { fieldId, points, suggestedScale: DecadeLabels.suggestedScale(points.map((p) => p.value)) };
+  },
+  ofCard: (card, store) => (card.args.field && card.args.keys ? TrendSeriesReducer.of(card.args.field, card.args.keys.split(',').filter(Boolean), store) : null),
+};
+const heatPosition = (z, period, group) => (z >= 57 && z <= 71 ? [8, 3 + (z - 57)] : z >= 89 && z <= 103 ? [9, 3 + (z - 89)] : group != null ? [period, group] : null);
+const HeatMapReducer = {
+  of(fieldId, store) {
+    if (!FIELD_BY_ID.has(fieldId)) return null;
+    const values = new Map(store.elements.map((e) => {
+      const q = store.quantityIn(e, fieldId, null);
+      return [e.key, q ? mid(q) : null];
+    }));
+    const present = [...values.values()].filter((v) => v != null);
+    if (present.length < 10) return null;
+    const scale = DecadeLabels.suggestedScale(present);
+    const scaled = (v) => (scale === 'Log10' ? Math.log10(Math.max(v, 1e-30)) : v);
+    const usable = scale === 'Log10' ? present.filter((v) => v > 0) : present;
+    const low = scaled(Math.min(...usable));
+    const high = scaled(Math.max(...usable));
+    const span = high - low > 0 ? high - low : 1;
+    const cells = [];
+    for (const e of store.elements) {
+      const at = heatPosition(e.atomicNumber, e.period, e.groupNumber);
+      if (!at) continue;
+      const v = values.get(e.key);
+      const fraction = v != null && (scale === 'Linear' || v > 0) ? clamp((scaled(v) - low) / span, 0, 1) : null;
+      cells.push({ symbol: e.symbol, key: e.key, row: at[0], column: at[1], value: v, fraction });
+    }
+    return { fieldId, cells, min: Math.min(...usable), max: Math.max(...usable), scale };
+  },
+  ofCard: (card, store) => (card.args.field ? HeatMapReducer.of(card.args.field, store) : null),
+};
+
+// ---------- Reducers ----------
+// As site.config.mjs has it, which the browser does not load.
+const emissionSpectrumUrl = (symbol) => `https://www.jlindemann.se/atomic/emission_lines/${symbol.trim()}.gif`;
+const clampRating = (r) => (r == null ? null : clamp(r, 0, 4));
+const NfpaLabeller = {
+  hasAnyRating: (n) => n != null && (n.health != null || n.flammability != null || n.instability != null || (n.special != null && n.special.trim() !== '')),
+  healthDescription: (r) => (clampRating(r) == null ? 'ai_nfpa_unrated' : `ai_nfpa_health_${clampRating(r)}`),
+  flammabilityDescription: (r) => (clampRating(r) == null ? 'ai_nfpa_unrated' : `ai_nfpa_flammable_${clampRating(r)}`),
+  instabilityDescription: (r) => (clampRating(r) == null ? 'ai_nfpa_unrated' : `ai_nfpa_instability_${clampRating(r)}`),
+  specialCode(special) {
+    const v = special?.trim() ?? '';
+    if (!v || v === '---') return '–';
+    if (v.toLowerCase().includes('asphyxiant')) return 'SA';
+    if (v.toLowerCase() === 'w') return 'W';
+    if (v.toLowerCase() === 'ox') return 'OX';
+    return v.slice(0, 3).toUpperCase();
+  },
+  specialDescription: (s) => ({ SA: 'ai_nfpa_special_sa', W: 'ai_nfpa_special_w', OX: 'ai_nfpa_special_ox', RAD: 'radioactive' }[NfpaLabeller.specialCode(s)] ?? 'ai_nfpa_special_none'),
+  rating: (v) => (v == null ? '–' : String(clamp(v, 0, 4))),
+  labels(n, strings) {
+    return {
+      fire: NfpaLabeller.rating(n.flammability), fireText: strings.get(NfpaLabeller.flammabilityDescription(n.flammability)),
+      health: NfpaLabeller.rating(n.health), healthText: strings.get(NfpaLabeller.healthDescription(n.health)),
+      reactivity: NfpaLabeller.rating(n.instability), reactivityText: strings.get(NfpaLabeller.instabilityDescription(n.instability)),
+      special: NfpaLabeller.specialCode(n.special), specialText: strings.get(NfpaLabeller.specialDescription(n.special)),
+    };
+  },
+};
+
+let poissonTable = [];
+/** The Poisson reference table (data/tables/poisson.json), which the band chart draws behind the element. */
+const setPoissonTable = (rows) => (poissonTable = rows || []);
+const PoissonBandReducer = {
+  of(element, store) {
+    const q = recQuantity(element, 'poisson_ratio');
+    if (!q) return null;
+    const groups = new Map();
+    for (const p of poissonTable) {
+      if (!groups.has(p.type)) groups.set(p.type, []);
+      groups.get(p.type).push(p);
+    }
+    const references = orderBy([...groups].map(([type, rows]) => ({ label: type ? type[0].toUpperCase() + type.slice(1) : type, low: Math.min(...rows.map((r) => r.start)), high: Math.max(...rows.map((r) => r.end)), kind: type })), (s) => s.low);
+    const ranked = store.elements.map((e) => recQuantity(e, 'poisson_ratio')).filter(Boolean).map(mid).sort((a, b) => b - a);
+    const index = ranked.findIndex((v) => v <= mid(q));
+    const low = q.value;
+    const high = q.high ?? q.value;
+    return {
+      symbol: element.symbol, elementLow: low, elementHigh: high, elementDisplay: q.display, references,
+      axisMin: Math.min(references.length ? Math.min(...references.map((r) => r.low)) : 0, low) - 0.05,
+      axisMax: Math.max(references.length ? Math.max(...references.map((r) => r.high)) : 0, high, 0.5) + 0.05,
+      rank: index >= 0 ? index + 1 : null, rankedOutOf: ranked.length,
+    };
+  },
+};
+const IonizationSeriesReducer = {
+  of(element) {
+    const steps = [];
+    for (let order = 1; order <= 30; order++) {
+      let v = element.values.get(`ionization_energy#${order}`);
+      if (v == null && order === 1) v = element.values.get('ionization_energy');
+      const q = asQuantity(v);
+      if (!q || mid(q) <= 0) continue;
+      steps.push({ order, electronVolts: mid(q), display: q.display });
+    }
+    if (steps.length < 3) return null;
+    const closures = new Set();
+    for (let i = 0; i < steps.length - 1; i++) if (steps[i + 1].electronVolts >= steps[i].electronVolts * 2) closures.add(steps[i].order);
+    return { symbol: element.symbol, steps, shellClosureAfter: closures, suggestedScale: DecadeLabels.suggestedScale(steps.map((s) => s.electronVolts)) };
+  },
+};
+const NUCLEON_EMISSION = jre('\\d*[pn]');
+const IsotopeSeriesReducer = {
+  of(element) {
+    const points = orderBy(element.isotopes.filter((i) => i.massNumber != null).map((i) => ({
+      name: i.name, massNumber: i.massNumber, logSeconds: i.halfLifeSeconds != null && i.halfLifeSeconds > 0 ? Math.log10(i.halfLifeSeconds) : null,
+      stable: i.stable, decayGroup: i.stable ? 'Stable' : IsotopeSeriesReducer.group(i.decayType), halfLifeDisplay: i.halfLifeDisplay,
+    })), (p) => p.massNumber);
+    if (points.length < 3) return null;
+    const logs = points.map((p) => p.logSeconds).filter((v) => v != null);
+    return {
+      symbol: element.symbol, points, stableMassNumbers: new Set(points.filter((p) => p.stable).map((p) => p.massNumber)),
+      minLogSeconds: logs.length ? Math.min(...logs) : 0, maxLogSeconds: logs.length ? Math.max(...logs) : 0, groupsPresent: new Set(points.map((p) => p.decayGroup)),
+    };
+  },
+  group(decayType) {
+    const v = decayType?.trim().toLowerCase() ?? '';
+    if (!v || v === '---' || v === 'n/a') return 'Other';
+    if (v.startsWith('α') || v === 'a' || v.startsWith('alpha')) return 'Alpha';
+    if (v.startsWith('β−') || v.startsWith('β-') || v.startsWith('b-') || v.startsWith('beta-')) return 'BetaMinus';
+    if (v.startsWith('β+') || v.startsWith('b+') || v.startsWith('beta+') || v.startsWith('ec') || v.includes('electron capture')) return 'BetaPlusEc';
+    if (v.startsWith('it') || v.includes('isomeric')) return 'Isomeric';
+    if (v.startsWith('sf') || v.includes('fission')) return 'Fission';
+    if (matchEntire(NUCLEON_EMISSION, v)) return 'NucleonEmission';
+    return 'Other';
+  },
+};
+const ABUNDANCE_ORDER = ['abundance_earth_crust', 'abundance_crustal_rocks', 'abundance_earth_soils', 'abundance_urban_soils', 'abundance_sea_water', 'abundance_meteorites', 'abundance_sun', 'abundance_solar_system', 'abundance_human_body'];
+const AbundanceReducer = {
+  of(element, strings) {
+    const ordered = [];
+    for (const fieldId of ABUNDANCE_ORDER) {
+      const spec = FIELD_BY_ID.get(fieldId);
+      if (!spec) continue;
+      const v = recValue(element, fieldId);
+      if (v.kind === 'num') {
+        const amount = mid(v.quantity);
+        if (amount <= 0) continue;
+        ordered.push({ fieldId, label: abundanceLabel(spec, strings), logMgPerKg: Math.log10(amount), trace: false, display: v.quantity.display, unitKey: UnitConverter.canonical(v.quantity.unit) });
+      } else if (v.kind === 'trace') {
+        ordered.push({ fieldId, label: abundanceLabel(spec, strings), logMgPerKg: null, trace: true, display: strings.get('ai_value_trace'), unitKey: UnitConverter.canonical(spec.canonicalUnit) });
+      }
+    }
+    if (ordered.length < 3) return null;
+    const logs = ordered.map((b) => b.logMgPerKg).filter((v) => v != null);
+    if (!logs.length) return null;
+    const groups = new Map();
+    for (const b of ordered) {
+      if (!groups.has(b.unitKey)) groups.set(b.unitKey, []);
+      groups.get(b.unitKey).push(b);
+    }
+    const minLog = Math.min(...logs);
+    return {
+      symbol: element.symbol, bars: ordered,
+      groups: [...groups].map(([unitKey, bars]) => ({ unitKey, unitLabel: unitLabelOf(bars[0], unitKey, strings), bars })),
+      minLog, maxLog: Math.max(...logs), floorLog: Math.floor(minLog) - 0.5,
+    };
+  },
+};
+function unitLabelOf(first, unitKey, strings) {
+  const spec = FIELD_BY_ID.get(first.fieldId);
+  if (spec && UnitConverter.canonical(spec.canonicalUnit) === unitKey && spec.unitLabelKey) {
+    const d = strings.get(spec.unitLabelKey)?.trim();
+    if (d && !d.startsWith('str:')) return d;
+  }
+  return unitKey ?? '';
+}
+function abundanceLabel(spec, strings) {
+  const t = strings.get(sentenceLabel(spec));
+  if (t == null || t.startsWith('str:')) return spec.id.startsWith('abundance_') ? spec.id.slice(10).replaceAll('_', ' ') : spec.id.replaceAll('_', ' ');
+  return t.replaceAll(':', '').trim();
+}
+const KNOWN_SYSTEMS = ['Cubic', 'Body-centered cubic (bcc)', 'Face-centered cubic (fcc)', 'Hexagonal', 'Tetragonal', 'Orthorhombic', 'Rhombohedral', 'Trigonal', 'Monoclinic', 'Triclinic'];
+const CrystalSystemResolver = {
+  resolve(raw) {
+    const v = raw?.trim() ?? '';
+    if (!v) return null;
+    if (v.toLowerCase().includes('hexagonal')) return 'Hexagonal';
+    return KNOWN_SYSTEMS.find((s) => s.toLowerCase() === v.toLowerCase()) ?? null;
+  },
+};
+const ElectronShells = {
+  parse(authored) {
+    if (!authored || !authored.trim()) return [];
+    const counts = [];
+    for (const m of authored.matchAll(/[0-9]+/g)) counts.push(parseInt(m[0], 10));
+    let last = -1;
+    counts.forEach((c, i) => {
+      if (c > 0) last = i;
+    });
+    return last < 0 ? [] : counts.slice(0, last + 1);
+  },
+};
+
+// ---------- CardSelector ----------
+function card(kind, element, localized) {
+  let name = localized?.name(element.key);
+  if (!name || !name.trim()) name = element.key ? element.key[0].toUpperCase() + element.key.slice(1) : element.key;
+  return chatCard(kind, element.key, name);
+}
+function electronShell(element, localized) {
+  const v = recValue(element, 'electron_shells');
+  const shells = v.kind === 'text' ? v.raw : null;
+  if (!shells || !shells.trim() || !/\p{Nd}/u.test(shells)) return null;
+  return card('ElectronShell', element, localized);
+}
+function crystal(element, localized) {
+  const v = recValue(element, 'crystal_structure');
+  const raw = v.kind === 'enum' ? v.localized : v.kind === 'text' ? v.raw : null;
+  return CrystalSystemResolver.resolve(raw) == null ? null : card('CrystalStructure', element, localized);
+}
+const abundance = (element, strings, localized) => (AbundanceReducer.of(element, strings) ? card('Abundance', element, localized) : null);
+const nfpa = (element, localized) => (NfpaLabeller.hasAnyRating(element.nfpa) ? card('NfpaDiamond', element, localized) : null);
+function forField(element, fieldId, store, strings, localized) {
+  switch (fieldId) {
+    case 'electron_configuration': case 'electron_shells': return electronShell(element, localized);
+    case 'crystal_structure': case 'lattice_constants': case 'space_group_name': case 'space_group_number': return crystal(element, localized);
+    case 'poisson_ratio': return PoissonBandReducer.of(element, store) ? card('PoissonBand', element, localized) : null;
+    case 'ionization_energy': return IonizationSeriesReducer.of(element) ? card('IonizationSeries', element, localized) : null;
+    case 'nfpa_health': case 'nfpa_flammability': case 'nfpa_instability': case 'nfpa_special': return nfpa(element, localized);
+    default: return fieldId.startsWith('abundance_') ? abundance(element, strings, localized) : null;
+  }
+}
+function forCategory(element, fieldIds, store, strings, localized) {
+  const counts = new Map();
+  for (const id of fieldIds) {
+    const c = FIELD_BY_ID.get(id)?.category;
+    if (c) counts.set(c, (counts.get(c) ?? 0) + 1);
+  }
+  const dominant = orderBy([...counts], desc((e) => e[1]))[0]?.[0] ?? null;
+  switch (dominant) {
+    case 'Abundance': return abundance(element, strings, localized);
+    case 'Crystal': return crystal(element, localized);
+    case 'Atomic': return electronShell(element, localized);
+    case 'Safety': return nfpa(element, localized);
+    default: return null;
+  }
+}
+/** The card an explanation names an element for, when that element has what it draws. */
+function picture({ kind, element }, localized, policy) {
+  switch (kind) {
+    case 'ElectronShell': return electronShell(element, localized);
+    case 'CrystalStructure': return crystal(element, localized);
+    case 'NfpaDiamond': return nfpa(element, localized);
+    case 'IsotopeDecay': return IsotopeSeriesReducer.of(element) ? card(kind, element, localized) : null;
+    case 'EmissionSpectrum': return policy.allowNetworkCards ? card(kind, element, localized) : null;
+    default: return null;
+  }
+}
+function forTrend(result, store, strings) {
+  if (!result.points.length) return null;
+  const first = result.points[0].element;
+  const spec = FIELD_BY_ID.get(result.fieldId);
+  let label = spec ? strings.get(sentenceLabel(spec))?.replaceAll(':', '').trim() : null;
+  label ??= result.fieldId;
+  if (result.wholeTable) {
+    if (!HeatMapReducer.of(result.fieldId, store)) return null;
+    return chatCard('HeatMap', first.key, strings.get('ai_card_heat_map_title', label), { field: result.fieldId });
+  }
+  const keys = result.points.map((p) => p.element.key);
+  if (!TrendSeriesReducer.of(result.fieldId, keys, store)) return null;
+  return chatCard('TrendLine', first.key, strings.get('ai_card_trend_title', label), { field: result.fieldId, keys: keys.join(',') });
+}
+const CardSelector = {
+  /** The card for one value of `element`, or null when it is not one that can be drawn. */
+  forField,
+  /** Every card of an answer: one, or one for each element that it is about. */
+  selectAll(result, plan, store, strings, localized = null, policy = DEFAULT_POLICY) {
+    if (result.type === 'EmissionSpectrum') return policy.allowNetworkCards ? result.elements.map((e) => card('EmissionSpectrum', e, localized)) : [];
+    const one = CardSelector.select(result, plan, store, strings, localized, policy);
+    return one ? [one] : [];
+  },
+  select(result, plan, store, strings, localized = null, policy = DEFAULT_POLICY) {
+    switch (result.type) {
+      case 'Property': return forField(result.element, result.fieldId, store, strings, localized);
+      case 'Safety': return NfpaLabeller.hasAnyRating(result.nfpa) ? card('NfpaDiamond', result.element, localized) : null;
+      case 'Isotopes':
+      case 'Decay': return IsotopeSeriesReducer.of(result.element) ? card('IsotopeDecay', result.element, localized) : null;
+      case 'EmissionSpectrum': return policy.allowNetworkCards ? card('EmissionSpectrum', result.element, localized) : null;
+      case 'Comparison': return result.elements.length === 1 ? forCategory(result.elements[0], result.fieldIds, store, strings, localized) : null;
+      case 'Locked': return !result.element ? null : result.fieldIds.length === 1 ? forField(result.element, result.fieldIds[0], store, strings, localized) : forCategory(result.element, result.fieldIds, store, strings, localized);
+      case 'Trend': return forTrend(result, store, strings);
+      case 'Dataset': return result.explanation?.picture ? picture(result.explanation.picture, localized, policy) : null;
+      case 'Explanation':
+        if (result.explainedTrend) return forTrend(result.explainedTrend, store, strings);
+        if (result.ionization) return IonizationSeriesReducer.of(result.ionization) ? card('IonizationSeries', result.ionization, localized) : null;
+        return result.picture ? picture(result.picture, localized, policy) : null;
+      default: return null;
+    }
+  },
+};
+
+return { CARD_KINDS, DEFAULT_POLICY, cardAt, placeOf, layOut, Assembly, ChatCardCodec, superscript, DecadeLabels, TrendSeriesReducer, heatPosition, HeatMapReducer, emissionSpectrumUrl, NfpaLabeller, setPoissonTable, PoissonBandReducer, IonizationSeriesReducer, IsotopeSeriesReducer, ABUNDANCE_ORDER, AbundanceReducer, CrystalSystemResolver, ElectronShells, CardSelector };
+})();
+modules.compose = (() => {
+// Ask Atomic, the composer: the port of the Windows app's Atomic.Core/Ai/Compose (AnswerComposer, Workings,
+// ChatAction). It renders a typed result as the chat's markdown subset ("### ", "• ", **bold**) with sources, tappable
+// chips and a card.
+const { jre, replaceAll, orderBy, distinct, roundAway, numberText } = modules.text;
+const { FIELD_BY_ID, FIELDS, sentenceLabel, UnitConverter, SolutionMath, DecayMath, ChemistryMath, AVOGADRO, GasLaw, IonConfig, configurationText, isMissing, recValue } = modules.data;
+const { CardSelector, NfpaLabeller, DEFAULT_POLICY, cardAt } = modules.cards;
+const { DEFAULT_COMPARISON_FIELDS } = modules.planner;
+
+// ---------- ChatAction ----------
+const chatAction = (label, target, args = {}) => ({ label, target, args });
+function citationToAction(c, strings) {
+  let label = strings.get('ai_open_in_app', c.source);
+  if (label == null || label.startsWith('str:')) label = c.source;
+  return chatAction(label, c.deepLink, c.args);
+}
+const ChatActionCodec = {
+  encode(actions) {
+    if (!actions || !actions.length) return null;
+    const clean = (v) => String(v).replace(/[\u001E\u001F\u001D]/g, '');
+    return actions.map((a) => [clean(a.label), a.target, Object.entries(a.args ?? {}).map(([k, v]) => `${k}=${v}`).join('\u001D')].join('\u001F')).join('\u001E');
+  },
+  decode(encoded) {
+    if (!encoded || !encoded.trim()) return [];
+    const out = [];
+    for (const record of encoded.split('\u001E')) {
+      const parts = record.split('\u001F');
+      if (parts.length < 2 || !parts[0].trim() || !parts[1]) continue;
+      const args = {};
+      if (parts.length > 2 && parts[2].trim()) {
+        for (const pair of parts[2].split('\u001D')) {
+          const at = pair.indexOf('=');
+          if (at > 0) args[pair.slice(0, at)] = pair.slice(at + 1);
+        }
+      }
+      out.push(chatAction(parts[0], parts[1], args));
+    }
+    return out;
+  },
+};
+
+const format = (v) => UnitConverter.formatValue(v);
+const SUPERS = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+const superscript = (n) => (n < 0 ? '⁻' : '') + [...String(Math.abs(n))].map((d) => SUPERS[+d]).join('');
+function scientific(v) {
+  if (v === 0) return '0';
+  const e = Math.floor(Math.log10(Math.abs(v)));
+  return `${format(v / Math.pow(10, e))} × 10${superscript(e)}`;
+}
+const LONG_DIGIT_RUN = jre('\\d{5,}', 'g');
+const groupDigits = (text) => replaceAll(LONG_DIGIT_RUN, text, (m) => {
+  const d = [...m[0]].reverse();
+  const chunks = [];
+  for (let i = 0; i < d.length; i += 3) chunks.push(d.slice(i, i + 3).join(''));
+  return [...chunks.join('\u2009')].reverse().join('');
+});
+
+// ---------- Workings ----------
+/** "0.############" */
+const trimmedDecimal = (v) => {
+  const s = v.toFixed(12).replace(/\.?0+$/, '');
+  return s === '-0' ? '0' : s;
+};
+function workingsNumber(value) {
+  if (value === 0 || !Number.isFinite(value)) return format(value);
+  const m = Math.abs(value);
+  const e = Math.floor(Math.log10(m));
+  if (m >= 1e6 || m < 1e-3) {
+    const mantissa = roundAway(value / Math.pow(10, e), 3);
+    return `${trimmedDecimal(mantissa).replace(/(\.\d{3})\d+$/, '$1')} × 10${superscript(e)}`;
+  }
+  const scale = Math.pow(10, e - 3);
+  return trimmedDecimal(roundAway(value / scale) * scale);
+}
+const N = workingsNumber;
+const LETTERS = 'abcdefghijklmnopqrstuvwxyz';
+
+class Workings {
+  constructor(strings) {
+    this.strings = strings;
+  }
+  gasLaw(result) {
+    const s = result.solution;
+    const r = `${N(GasLaw.R)} L·atm/(mol·K)`;
+    const steps = [this.strings.get('ai_steps_gas')];
+    if (result.grams != null && result.molarMass != null && result.substance != null) steps.push(`n = m ÷ M = ${N(result.grams)} g ÷ ${N(result.molarMass)} g/mol = ${N(s.moles)} mol`);
+    const p = `${N(s.atm)} atm`, v = `${N(s.litres)} L`, n = `${N(s.moles)} mol`, t = `${N(s.kelvin)} K`;
+    steps.push({
+      Pressure: `P = nRT ÷ V = ${n} × ${r} × ${t} ÷ ${v} = ${p}`,
+      Volume: `V = nRT ÷ P = ${n} × ${r} × ${t} ÷ ${p} = ${v}`,
+      Moles: `n = PV ÷ RT = ${p} × ${v} ÷ (${r} × ${t}) = ${n}`,
+    }[s.unknown] ?? `T = PV ÷ nR = ${p} × ${v} ÷ (${n} × ${r}) = ${t}`);
+    return steps;
+  }
+  empirical(result) {
+    const r = result.result;
+    const steps = [];
+    if (r.from != null) {
+      steps.push(`${r.from}: ` + [...r.counts].map(([k, v]) => `${k} ${v * r.divisor}`).join(', '));
+      steps.push(`÷ ${r.divisor} → ${formulaOf(r.counts)}`);
+    } else {
+      steps.push(this.strings.get('ai_steps_empirical'));
+      for (const row of r.rows) steps.push(`n(${row.symbol}) = ${N(row.mass)} g ÷ ${N(row.atomicMass)} g/mol = ${N(row.moles)} mol`);
+      const smallest = Math.min(...r.rows.map((x) => x.moles));
+      steps.push(`÷ ${N(smallest)} mol: ` + r.rows.map((x) => `${x.symbol} ${N(x.ratio)}`).join(', '));
+      if (r.multiplier > 1) steps.push(`× ${r.multiplier}: ` + r.rows.map((x) => `${x.symbol} ${N(x.ratio * r.multiplier)}`).join(', '));
+      steps.push(`→ ${formulaOf(r.counts)}`);
+    }
+    if (r.molecularFormula) {
+      steps.push(`M(${formulaOf(r.counts)}) = ${N(r.empiricalMass)} g/mol`);
+      steps.push(`${N(r.molecularFormula.molarMass)} ÷ ${N(r.empiricalMass)} ≈ ${r.molecularFormula.factor} → ${r.molecularFormula.formula}`);
+    }
+    return steps;
+  }
+  stoichiometry(result) {
+    const r = result.result;
+    const steps = [this.strings.get('ai_steps_stoich'), r.equation];
+    for (const g of r.givens) {
+      const line = r.lines[g.index];
+      if (g.grams != null) steps.push(`n(${line.formula}) = ${N(g.grams)} g ÷ ${N(line.molarMass)} g/mol = ${N(g.moles)} mol`);
+      if (r.givens.length > 1 || line.coefficient > 1) steps.push(`${N(g.moles)} mol ÷ ${line.coefficient} = ${N(g.moles / line.coefficient)} mol`);
+    }
+    if (r.limiting != null) steps.push(`→ ${r.lines[r.limiting].formula}`);
+    const shown = result.targets.length ? result.targets : r.lines.map((_, i) => i).filter((i) => r.givens.every((g) => g.index !== i));
+    for (const i of shown) {
+      const line = r.lines[i];
+      const a = r.amounts[i];
+      steps.push(`n(${line.formula}) = ${line.coefficient} × ${N(r.extent)} mol = ${N(a.moles)} mol; m = ${N(a.moles)} mol × ${N(line.molarMass)} g/mol = ${N(a.grams)} g`);
+    }
+    return steps;
+  }
+  ph(result) {
+    const r = result.result;
+    const supplied = `${r.factor} × ${N(r.molarity)} M = ${N(r.molarity * r.factor)} M`;
+    return r.base
+      ? [this.strings.get('ai_steps_ph'), `[OH⁻] = ${supplied}`, `pOH = −log₁₀(${N(r.hydroxide)}) = ${N(r.pOH)}`, `pH = 14 − pOH = ${N(r.pH)}`]
+      : [this.strings.get('ai_steps_ph'), `[H⁺] = ${supplied}`, `pH = −log₁₀(${N(r.hydrogen)}) = ${N(r.pH)}`];
+  }
+  ion(result) {
+    const label = IonConfig.ionLabel(result.element.symbol, result.charge);
+    const change = result.charge > 0 ? `−${result.charge} e⁻` : `+${-result.charge} e⁻`;
+    return [this.strings.get('ai_steps_ion'), `${result.element.symbol}: ${configurationText(result.neutral)}`, `${label}: ${change} → ${configurationText(result.ion)}`];
+  }
+  formula(result) {
+    if (!result.parts.length) return [];
+    return [
+      this.strings.get('ai_steps_formula'),
+      ...result.parts.map((p) => `${p.symbol}: ${p.count} × ${N(p.massContribution / p.count)} g/mol = ${N(p.massContribution)} g/mol`),
+      `M(${result.formula}) = ${result.parts.map((p) => N(p.massContribution)).join(' + ')} = ${N(result.molarMass)} g/mol`,
+    ];
+  }
+  moles(result) {
+    if (result.moles == null) return [];
+    const legend = this.strings.get('ai_steps_moles_legend');
+    const sub = result.substance != null ? `(${result.substance})` : '';
+    if (result.grams != null) {
+      if (result.moles === 0) return [];
+      const mm = result.grams / result.moles;
+      return [legend, `M${sub} = ${N(mm)} g/mol`, `n = m ÷ M = ${N(result.grams)} g ÷ ${N(mm)} g/mol = ${N(result.moles)} mol`];
+    }
+    const av = `${N(AVOGADRO)} /mol`;
+    return result.toParticles
+      ? [legend, `N = n × N_A = ${N(result.moles)} mol × ${av} = ${N(result.particles)}`]
+      : [legend, `n = N ÷ N_A = ${N(result.particles)} ÷ ${av} = ${N(result.moles)} mol`];
+  }
+  solution(result) {
+    const legend = this.strings.get('ai_steps_solution_legend');
+    const d = result.dilution;
+    if (d) {
+      const added = SolutionMath.solventToAdd(d.v1, d.v2);
+      return [legend, 'c₁ × V₁ = c₂ × V₂', `${N(d.c1)} mol/L × ${N(d.v1 * 1000)} mL = ${N(d.c2)} mol/L × ${N(d.v2 * 1000)} mL`, `V₂ − V₁ = ${N(d.v2 * 1000)} mL − ${N(d.v1 * 1000)} mL = ${N(added * 1000)} mL`];
+    }
+    const { moles, molarity, litres, molarMass, grams } = result;
+    if (moles == null || molarity == null || litres == null) return [];
+    const steps = [legend];
+    const volume = `V = ${N(litres * 1000)} mL = ${N(litres)} L`;
+    const fromMass = grams != null && molarMass != null ? `n = m ÷ M = ${N(grams)} g ÷ ${N(molarMass)} g/mol = ${N(moles)} mol` : null;
+    switch (result.kind) {
+      case 'Molarity':
+        if (fromMass) steps.push(`M = ${N(molarMass)} g/mol`, fromMass);
+        steps.push(volume, `c = n ÷ V = ${N(moles)} mol ÷ ${N(litres)} L = ${N(molarity)} mol/L`);
+        break;
+      case 'Volume':
+        if (fromMass) steps.push(`M = ${N(molarMass)} g/mol`, fromMass);
+        steps.push(`V = n ÷ c = ${N(moles)} mol ÷ ${N(molarity)} mol/L = ${N(litres)} L = ${N(litres * 1000)} mL`);
+        break;
+      default:
+        steps.push(volume, `n = c × V = ${N(molarity)} mol/L × ${N(litres)} L = ${N(moles)} mol`);
+        if (result.kind === 'MassNeeded' && molarMass != null) steps.push(`M = ${N(molarMass)} g/mol`, `m = n × M = ${N(moles)} mol × ${N(molarMass)} g/mol = ${N(moles * molarMass)} g`);
+    }
+    return steps;
+  }
+  decay(result) {
+    const { halfLifeSeconds, halfLivesElapsed: n, fractionRemaining: fraction } = result;
+    if (halfLifeSeconds == null || n == null || fraction == null) return [];
+    const unit = result.elapsedUnit ?? 's';
+    const halfLife = UnitConverter.convert(halfLifeSeconds, 's', unit);
+    if (halfLife == null) return [];
+    const elapsed = result.elapsedSeconds != null ? UnitConverter.convert(result.elapsedSeconds, 's', unit) : null;
+    const amount = result.amountUnit != null ? ` ${result.amountUnit}` : '';
+    const steps = [this.strings.get('ai_steps_decay_legend'), `t½ = ${N(halfLife)} ${unit}`];
+    switch (result.mode) {
+      case 'Elapsed':
+        if (result.initialAmount == null || result.finalAmount == null) return [];
+        steps.push(`N ÷ N₀ = ${N(result.finalAmount)}${amount} ÷ ${N(result.initialAmount)}${amount} = ${N(fraction)}`, `n = log₂(N₀ ÷ N) = ${N(n)}`, `t = n × t½ = ${N(n)} × ${N(halfLife)} ${unit} = ${N(n * halfLife)} ${unit}`);
+        break;
+      case 'Remaining':
+        if (result.initialAmount == null || elapsed == null) return [];
+        steps.push(`n = t ÷ t½ = ${N(elapsed)} ${unit} ÷ ${N(halfLife)} ${unit} = ${N(n)}`, `N ÷ N₀ = (½)ⁿ = ${N(fraction)}`, `N = N₀ × (½)ⁿ = ${N(result.initialAmount)}${amount} × ${N(fraction)} = ${N(result.initialAmount * fraction)}${amount}`);
+        break;
+      default:
+        if (elapsed == null) return [];
+        steps.push(`n = t ÷ t½ = ${N(elapsed)} ${unit} ÷ ${N(halfLife)} ${unit} = ${N(n)}`, `N ÷ N₀ = (½)ⁿ = ${N(fraction)} = ${N(fraction * 100)} %`);
+    }
+    return steps;
+  }
+  balance(result) {
+    if (result.reason != null) return [];
+    const symbols = new Set(result.tally.map((t) => t.symbol));
+    const terms = [...result.reactants, ...result.products];
+    if (terms.length > LETTERS.length) return [];
+    const counts = [];
+    for (const term of terms) {
+      const c = ChemistryMath.elementCounts(term.formula, (s) => symbols.has(s));
+      if (!c) return [];
+      counts.push(c);
+    }
+    const letters = terms.map((_, i) => LETTERS[i]);
+    const reactants = result.reactants.map((_, i) => i);
+    const products = result.products.map((_, i) => result.reactants.length + i);
+    const side = (range) => range.map((i) => `${letters[i]} ${terms[i].formula}`).join(' + ');
+    const atoms = (sym, range) => range.filter((i) => (counts[i].get(sym) ?? 0) > 0).map((i) => (counts[i].get(sym) === 1 ? letters[i] : `${counts[i].get(sym)}${letters[i]}`)).join(' + ');
+    return [
+      this.strings.get('ai_steps_balance_unknowns'),
+      `${side(reactants)} → ${side(products)}`,
+      this.strings.get('ai_steps_balance_equations'),
+      ...result.tally.map((t) => `${t.symbol}: ${atoms(t.symbol, reactants)} = ${atoms(t.symbol, products)}`),
+      this.strings.get('ai_steps_balance_solve'),
+      terms.map((t, i) => `${letters[i]} = ${t.coefficient}`).join(', '),
+      this.strings.get('ai_equation_check_header'),
+      ...result.tally.map((t) => this.strings.get('ai_equation_tally_row', t.symbol, t.left, t.right)),
+    ];
+  }
+}
+const formulaOf = (counts) => [...counts].map(([s, n]) => (n === 1 ? s : s + n)).join('');
+
+/** The sources under an answer to several questions. */
+const MAX_SOURCES = 8;
+
+// ---------- AnswerComposer ----------
+class AnswerComposer {
+  constructor(store, localized, strings, cardPolicy = null) {
+    Object.assign(this, { store, localized, strings });
+    this.cardPolicy = cardPolicy ?? DEFAULT_POLICY;
+    this.workings = new Workings(strings);
+  }
+  composeBody(result, plan) {
+    return this.composeWith(result, plan, false);
+  }
+  compose(result, plan) {
+    return this.composeWith(result, plan, true);
+  }
+  composeWith(result, plan, includeCitations) {
+    const S = this.strings;
+    const steps = (lines) => this.steps(plan, lines);
+    const instead = (render, lines) => {
+      const st = this.steps(plan, lines);
+      return st.length === 0 ? render(true) : render(false) + st;
+    };
+    let body;
+    const sectionEnds = new Map();
+    switch (result.type) {
+      case 'Property': body = this.property(result); break;
+      case 'Comparison': body = this.comparison(result, sectionEnds) + this.uncoveredAspects(plan); break;
+      case 'ElementList': body = this.elementList(result, plan); break;
+      case 'Aggregate': body = this.aggregate(result); break;
+      case 'Formula': body = this.formula(result) + steps(() => this.workings.formula(result.result)); break;
+      case 'Comparative': body = this.comparative(result); break;
+      case 'Neighbour': body = this.neighbour(result); break;
+      case 'Nuclide': body = this.nuclide(result); break;
+      case 'IsotopeComparison': body = this.isotopeComparison(result); break;
+      case 'MoleConversion': body = this.moleConversion(result) + steps(() => this.workings.moles(result)); break;
+      case 'UnitConversion': body = this.unitConversion(result); break;
+      case 'BalancedEquation': body = instead((w) => this.balancedEquation(result, w), () => this.workings.balance(result)); break;
+      case 'SolutionCalc': body = instead((w) => this.solutionCalc(result, w), () => this.workings.solution(result)); break;
+      case 'Decay': body = instead((w) => this.decay(result, w), () => this.workings.decay(result)); break;
+      case 'Isotopes': body = this.isotopes(result); break;
+      case 'Safety': body = this.safety(result); break;
+      case 'EmissionSpectrum': body = this.emissionSpectrum(result); break;
+      case 'Dataset': body = this.dataset(result); break;
+      case 'Trend': body = this.trend(result); break;
+      case 'Explanation': body = this.explanation(result); break;
+      case 'GasLaw': body = instead((w) => this.gasLaw(result, w), () => this.workings.gasLaw(result)); break;
+      case 'Ph': body = instead(() => this.ph(result), () => this.workings.ph(result)); break;
+      case 'IonConfiguration': body = this.ionConfiguration(result) + steps(() => this.workings.ion(result)); break;
+      case 'IonElectrons': body = this.ionElectrons(result); break;
+      case 'EmpiricalFormula': body = this.empiricalFormula(result) + steps(() => this.workings.empirical(result)); break;
+      case 'Stoichiometry': body = this.stoichiometry(result) + steps(() => this.workings.stoichiometry(result)); break;
+      case 'NoData': body = this.noData(result); break;
+      case 'Locked': body = this.lockedText(result); break;
+      case 'Empty': body = S.get('ai_filter_none'); break;
+      default: body = '';
+    }
+    const upgrade = result.type === 'Locked' ? chatAction(S.get(result.tier === 'ProPlus' ? 'get_pro_plus_button' : 'get_pro_button'), 'ProPage') : null;
+    // What an explanation is about can be opened, though its text is not read off that page.
+    const about = result.type === 'Explanation' && result.about
+      ? citationToAction({ source: this.displayName(result.about.key), deepLink: 'ElementInfo', args: { key: result.about.key } }, S) : null;
+    const actions = distinct([...(about ? [about] : []), ...result.citations.map((c) => citationToAction(c, S)), ...(upgrade ? [upgrade] : [])], (a) => a.label);
+    const cards = sectionEnds.size ? this.cardsOf(result, sectionEnds) : CardSelector.selectAll(result, plan, this.store, S, this.localized, this.cardPolicy);
+    return { text: includeCitations ? body + this.citationBlock(result.citations) : body, actions, cards, card: cards[0] ?? null };
+  }
+  /** The elements' cards for each value that was compared, after its section. Not for values nobody asked for. */
+  cardsOf(result, sectionEnds) {
+    if (result.fieldIds.length === DEFAULT_COMPARISON_FIELDS.length && result.fieldIds.every((f) => DEFAULT_COMPARISON_FIELDS.includes(f))) return [];
+    const seen = new Set();
+    return [...sectionEnds].flatMap(([fieldId, at]) => result.elements.map((e) => CardSelector.forField(e, fieldId, this.store, this.strings, this.localized))
+      .filter((c) => c && !seen.has(c.kind + c.elementKey) && seen.add(c.kind + c.elementKey)).map((c) => cardAt(c, at)));
+  }
+  steps(plan, lines) {
+    if (!plan.showSteps) return '';
+    const s = lines();
+    if (!s.length) return '';
+    return '\n\n### ' + this.strings.get('ai_steps_header') + '\n' + s.map((line, i) => `${i + 1}. ${line}`).join('\n');
+  }
+  citationsFor(citations) {
+    return this.citationBlock(citations, MAX_SOURCES);
+  }
+  property(r) {
+    const S = this.strings;
+    let b = S.get('ai_property_is', this.displayName(r.element.key), this.fieldLabel(r.fieldId), r.display);
+    if (r.quantity) {
+      if (r.quantity.high != null) b += '\n' + S.get('ai_value_is_range');
+      if (r.quantity.note != null) b += '\n' + r.quantity.note;
+    }
+    const rank = this.rankSentence(r);
+    if (rank != null) b += '\n' + rank;
+    return b;
+  }
+  rankSentence(r) {
+    if (r.rank == null || r.rankedOutOf < 2) return null;
+    const label = this.fieldLabel(r.fieldId).toLowerCase();
+    if (r.rank === 1) return this.strings.get('ai_rank_highest', r.rankedOutOf, label);
+    if (r.rank === r.rankedOutOf) return this.strings.get('ai_rank_lowest', r.rankedOutOf, label);
+    return this.strings.get('ai_rank_nth', r.rank, r.rankedOutOf, label);
+  }
+  comparative(r) {
+    const S = this.strings;
+    const winner = this.displayName(r.winner.key), loser = this.displayName(r.loser.key);
+    const label = this.fieldLabel(r.fieldId).toLowerCase();
+    const wv = r.winnerValue.display, lv = r.loserValue.display;
+    const key = r.claimHolds === true ? 'ai_comparative_yes' : r.claimHolds === false ? 'ai_comparative_no' : 'ai_comparative_winner';
+    const headline = S.get(key, winner, wv, loser, lv, label);
+    if (r.ratio == null) return headline;
+    return headline + '\n' + S.get('ai_comparative_ratio', winner, format(r.ratio), loser, `${wv} ${S.get('ai_versus')} ${lv}`, label);
+  }
+  neighbour(r) {
+    return this.strings.get(r.forward ? 'ai_neighbour_after' : 'ai_neighbour_before', this.displayName(r.to.key), r.to.atomicNumber, this.displayName(r.from.key)) + '\n' + this.elementContext(r.to);
+  }
+  elementContext(element) {
+    let series = null;
+    const view = this.localized?.elements.get(element.key);
+    if (view && view.seriesName && view.seriesName.trim()) series = view.seriesName;
+    series ??= element.series.toLowerCase().replaceAll('_', ' ');
+    return this.strings.get('ai_context_series', this.displayName(element.key), series, element.period);
+  }
+  /** `sectionEnds`: is given where each value's section ends in the text. */
+  comparison(r, sectionEnds = new Map()) {
+    const S = this.strings;
+    if (r.elements.length === 1) {
+      const element = r.elements[0];
+      let single = '### ' + this.displayName(element.key);
+      for (const fieldId of r.fieldIds) {
+        const rows = r.values.get(fieldId);
+        if (!rows || !rows.length || !rows[0].display || !rows[0].display.trim()) continue;
+        single += '\n' + S.get('ai_list_row', this.fieldLabel(fieldId), rows[0].display);
+      }
+      return single;
+    }
+    let b = S.get('ai_comparing_title', r.elements.map((e) => this.displayName(e.key)).join(', '));
+    for (const fieldId of r.fieldIds) {
+      const rows = r.values.get(fieldId) ?? [];
+      if (rows.every((x) => !x.display || !x.display.trim())) continue;
+      b += '\n\n### ' + this.fieldLabel(fieldId);
+      for (const row of rows) b += '\n' + S.get('ai_list_row', this.displayName(row.element.key), !row.display || !row.display.trim() ? S.get('ai_no_data_right_now') : row.display);
+      sectionEnds.set(fieldId, b.length);
+    }
+    const verdict = this.verdict(r);
+    if (verdict != null) b += '\n\n' + verdict;
+    return b;
+  }
+  verdict(r) {
+    if (r.elements.length !== 2) return null;
+    const wins = new Map();
+    let decided = 0;
+    for (const fieldId of r.fieldIds) {
+      const all = r.values.get(fieldId);
+      if (!all) continue;
+      const rows = all.filter((x) => x.quantity);
+      if (rows.length !== 2) continue;
+      let top = rows[0], bottom = rows[0];
+      for (const x of rows) {
+        if (x.quantity.value > top.quantity.value) top = x;
+        if (x.quantity.value < bottom.quantity.value) bottom = x;
+      }
+      if (top.quantity.value === bottom.quantity.value) continue;
+      decided++;
+      wins.set(top.element.key, (wins.get(top.element.key) ?? 0) + 1);
+    }
+    if (decided < 2 || wins.size === 0) return null;
+    const lead = Math.max(...wins.values());
+    if ([...wins.values()].filter((v) => v === lead).length > 1) return null;
+    const leader = [...wins].find(([, v]) => v === lead);
+    return this.strings.get('ai_comparison_verdict', this.displayName(leader[0]), leader[1], decided);
+  }
+  uncoveredAspects(plan) {
+    const prefix = 'no field for ';
+    const named = distinct(plan.evidence.filter((e) => e.startsWith(prefix)).map((e) => e.slice(prefix.length)));
+    const missing = named.filter((t) => !named.some((o) => o !== t && o.includes(t)));
+    return missing.length ? '\n\n' + this.strings.get('ai_aspects_not_compared', missing.join(', ')) : '';
+  }
+  elementList(r, plan) {
+    const S = this.strings;
+    if (!r.results.length) return S.get('ai_filter_none');
+    if (r.fieldId != null && plan.limit === 1) {
+      const top = r.results[0];
+      const direction = S.get(r.descending ? 'ai_superlative_highest' : 'ai_superlative_lowest');
+      let sentence;
+      if (r.rankOffset > 0) {
+        const place = r.rankOffset + 1;
+        sentence = S.get('ai_superlative_nth', place, this.ordinalSuffix(place), direction, this.fieldLabel(r.fieldId).toLowerCase(), this.displayName(top.element.key), top.display);
+      } else sentence = S.get('ai_superlative_result', direction, this.fieldLabel(r.fieldId), this.displayName(top.element.key), top.display);
+      let b = sentence;
+      const withValue = r.matched - r.missing;
+      if (withValue >= 3 && r.rankOffset === 0) b += '\n' + S.get(r.descending ? 'ai_rank_highest' : 'ai_rank_lowest', withValue, this.fieldLabel(r.fieldId).toLowerCase());
+      if (r.runnerUp) b += '\n' + S.get('ai_runner_up', this.displayName(r.runnerUp.element.key), r.runnerUp.display);
+      if (r.missing > 0) b += '\n' + S.get('ai_aggregate_missing_note', r.missing);
+      return b;
+    }
+    const truncated = r.results.length < r.matched;
+    let b = truncated && r.fieldId != null ? S.get('ai_filter_top', r.results.length, r.matched) : S.get('ai_filter_matched', r.matched);
+    for (const row of r.results) b += '\n' + (!row.display || !row.display.trim() || r.fieldId == null ? S.get('ai_list_row_plain', this.displayName(row.element.key)) : S.get('ai_list_row', this.displayName(row.element.key), row.display));
+    const remaining = r.matched - r.results.length;
+    if (remaining > 0) b += '\n' + S.get('ai_list_more', remaining);
+    if (r.fieldId != null && r.results.length > 2) {
+      const values = r.results.map((x) => x.display).filter((d) => d && d.trim());
+      if (values.length > 2) b += '\n\n' + S.get('ai_list_spread', values[0], values[values.length - 1]);
+    }
+    if (r.missing > 0 && r.fieldId != null) b += '\n' + S.get('ai_aggregate_missing_note', r.missing);
+    return b;
+  }
+  gasLaw(result, working = true) {
+    const s = result.solution;
+    const answer = { Pressure: `P = ${format(s.atm)} atm`, Volume: `V = ${format(s.litres)} L`, Moles: `n = ${format(s.moles)} mol` }[s.unknown] ?? `T = ${format(s.kelvin)} K (${format(s.kelvin - 273.15)} °C)`;
+    let b = this.strings.get('ai_gas_result', answer);
+    if (working) {
+      const given = [];
+      if (s.unknown !== 'Pressure') given.push(`P = ${format(s.atm)} atm`);
+      if (s.unknown !== 'Volume') given.push(`V = ${format(s.litres)} L`);
+      if (s.unknown !== 'Moles') given.push(`n = ${format(s.moles)} mol`);
+      if (s.unknown !== 'Temperature') given.push(`T = ${format(s.kelvin)} K`);
+      b += '\n' + given.join(', ');
+    }
+    if (result.stp) b += '\n' + this.strings.get('ai_gas_stp');
+    return b;
+  }
+  empiricalFormula(result) {
+    const r = result.result;
+    const S = this.strings;
+    const f = formulaOf(r.counts);
+    let b = r.from == null ? S.get('ai_empirical_result', f) : r.divisor > 1 ? S.get('ai_empirical_reduced', r.from, f, r.divisor) : S.get('ai_empirical_same', r.from);
+    const m = r.molecularFormula;
+    if (m) b += '\n' + S.get('ai_empirical_molecular', format(m.molarMass), m.formula, m.factor, f);
+    return b;
+  }
+  stoichiometry(result) {
+    const S = this.strings;
+    const r = result.result;
+    const lines = r.lines;
+    let b = '';
+    if (r.limiting != null) {
+      b += S.get('ai_stoich_limiting', r.equation, lines[r.limiting].formula);
+      let products = result.targets.filter((i) => !lines[i].reactant);
+      if (!products.length) products = lines.map((_, i) => i).filter((i) => !lines[i].reactant);
+      for (const i of products) b += '\n' + S.get('ai_stoich_product', format(r.amounts[i].grams), lines[i].formula, format(r.amounts[i].moles));
+      for (const left of r.leftovers) b += '\n' + S.get('ai_stoich_excess', format(left.grams), lines[left.index].formula);
+      return b;
+    }
+    const given = r.givens[0];
+    const givenText = (given.grams != null ? `${format(given.grams)} g` : `${format(given.moles)} mol`) + ' ' + lines[given.index].formula;
+    const givenIsReactant = lines[given.index].reactant;
+    const shown = result.targets.length ? result.targets : lines.map((_, i) => i).filter((i) => lines[i].reactant !== givenIsReactant);
+    shown.forEach((i, n) => {
+      const template = lines[i].reactant ? 'ai_stoich_needs' : givenIsReactant ? 'ai_stoich_makes' : 'ai_stoich_matches';
+      if (n > 0) b += '\n';
+      b += S.get(template, r.equation, givenText, format(r.amounts[i].grams), lines[i].formula, format(r.amounts[i].moles));
+    });
+    return b;
+  }
+  ph(result) {
+    const r = result.result;
+    return r.base
+      ? this.strings.get('ai_ph_base', r.formula, N(r.molarity), N(r.hydroxide), format(r.pOH), format(r.pH))
+      : this.strings.get('ai_ph_acid', r.formula, N(r.molarity), N(r.hydrogen), format(r.pH));
+  }
+  ionElectrons(result) {
+    const neutral = result.element.atomicNumber;
+    return this.strings.get('ai_ion_electrons', IonConfig.ionLabel(result.element.symbol, result.charge), String(result.electrons), this.displayName(result.element.key), String(neutral));
+  }
+  ionConfiguration(result) {
+    const S = this.strings;
+    const label = IonConfig.ionLabel(result.element.symbol, result.charge);
+    let b = S.get('ai_ion_config', label, configurationText(result.ion), this.displayName(result.element.key), configurationText(result.neutral));
+    b += '\n' + S.get(result.charge > 0 ? 'ai_ion_cation' : 'ai_ion_anion');
+    const noble = result.ion.isoelectronicWith;
+    if (noble != null) {
+      const gas = this.store.bySymbol(noble);
+      b += '\n' + S.get('ai_ion_isoelectronic', gas ? this.displayName(gas.key) : noble);
+    }
+    return b;
+  }
+  ordinalSuffix(n) {
+    const k = n % 100 >= 11 && n % 100 <= 13 ? 'th' : n % 10 === 1 ? 'st' : n % 10 === 2 ? 'nd' : n % 10 === 3 ? 'rd' : 'th';
+    return this.strings.get(`ai_ordinal_suffix_${k}`);
+  }
+  aggregateUnit(r) {
+    const spec = FIELD_BY_ID.get(r.fieldId);
+    if (!spec || spec.unitLabelKey == null) return r.unit;
+    const label = this.strings.get(spec.unitLabelKey)?.trim();
+    return !label || label.startsWith('str:') ? r.unit : label;
+  }
+  aggregate(r) {
+    const S = this.strings;
+    if (r.aggregation === 'Count') {
+      let b = S.get('ai_count_result', Math.trunc(r.value));
+      for (const row of r.contributors.slice(0, 10)) b += '\n' + S.get('ai_list_row_plain', this.displayName(row.element.key));
+      const left = r.contributors.length - 10;
+      if (left > 0) b += '\n' + S.get('ai_list_more', left);
+      return b;
+    }
+    const label = r.aggregation === 'Median' ? S.get('ai_aggregate_median', this.fieldLabel(r.fieldId)) : r.aggregation === 'Sum' ? S.get('ai_aggregate_sum', this.fieldLabel(r.fieldId)) : S.get('ai_aggregate_average', this.fieldLabel(r.fieldId));
+    const unit = this.aggregateUnit(r);
+    let b = S.get('ai_aggregate_result', label, format(r.value) + (unit != null ? ` ${unit}` : ''));
+    if (r.aggregation !== 'Sum' && r.contributors.length >= 3) {
+      const ordered = orderBy(r.contributors.filter((c) => c.quantity), (c) => c.quantity.value);
+      if (ordered.length) {
+        const low = ordered[0], high = ordered[ordered.length - 1];
+        if (low.element.key !== high.element.key) b += '\n' + S.get('ai_aggregate_spread', low.display, this.displayName(low.element.key), high.display, this.displayName(high.element.key));
+      }
+    }
+    b += '\n' + S.get('ai_aggregate_over', r.contributors.length, r.contributors.length + r.missing);
+    if (r.missing > 0) b += ' ' + S.get('ai_aggregate_missing_note', r.missing);
+    return b;
+  }
+  formula(result) {
+    const S = this.strings;
+    const r = result.result;
+    let b = '';
+    const focus = r.parts.find((p) => p.symbol === result.focus);
+    if (focus) {
+      const e = this.store.bySymbol(focus.symbol);
+      b += S.get('ai_composition_element', e ? this.displayName(e.key) : focus.symbol, format(focus.percent) + '%', r.formula) + '\n';
+    }
+    b += S.get('ai_formula_mass', r.formula, format(r.molarMass));
+    if (result.wantsComposition || r.parts.length >= 2) {
+      b += '\n\n### ' + S.get('ai_composition_header', r.formula);
+      for (const p of r.parts) b += '\n' + S.get('ai_composition_row', p.symbol, p.count, format(p.massContribution), format(p.percent));
+    }
+    return b;
+  }
+  nuclide(r) {
+    const S = this.strings;
+    return '### ' + S.get('ai_nuclide_header', this.displayName(r.element.key), r.massNumber) + '\n' + S.get('ai_nuclide_explain', r.massNumber, r.protons, r.neutrons) + '\n' + S.get('ai_nuclide_body', r.protons, r.neutrons, r.massNumber);
+  }
+  isotopeComparison(r) {
+    const S = this.strings;
+    const { left, right } = r;
+    const ln = this.nuclideName(left), rn = this.nuclideName(right);
+    const row = (k, a, b) => S.get('ai_isotope_compare_row', S.get(k), a, b);
+    let b = '### ' + S.get('ai_isotope_compare_header', ln, rn);
+    if (left.element.key === right.element.key) {
+      b += '\n' + S.get('ai_isotope_same_element', this.displayName(left.element.key), left.protons);
+      b += '\n' + S.get('ai_isotope_neutron_diff', ln, left.neutrons, rn, right.neutrons, Math.abs(left.neutrons - right.neutrons));
+    } else b += '\n' + row('ai_label_protons', String(left.protons), String(right.protons));
+    b += '\n' + row('ai_label_mass_number', String(left.massNumber), String(right.massNumber));
+    b += '\n' + row('ai_label_neutrons', String(left.neutrons), String(right.neutrons));
+    b += '\n' + row('ai_label_half_life', this.halfLife(left), this.halfLife(right));
+    const dl = left.isotope?.decayType ?? null, dr = right.isotope?.decayType ?? null;
+    if (dl != null || dr != null) b += '\n' + row('ai_label_decay', dl ?? '—', dr ?? '—');
+    return b;
+  }
+  nuclideName(f) {
+    return `${this.displayName(f.element.key)}-${f.massNumber}`;
+  }
+  halfLife(f) {
+    if (!f.isotope) return this.strings.get('ai_isotope_unlisted');
+    if (f.isotope.stable) return this.strings.get('ai_stable_label');
+    if (!f.isotope.halfLifeDisplay || !f.isotope.halfLifeDisplay.trim()) return this.strings.get('ai_isotope_unlisted');
+    return groupDigits(f.isotope.halfLifeDisplay);
+  }
+  moleConversion(r) {
+    const S = this.strings;
+    if (r.moles == null) return '';
+    const particles = scientific(r.particles);
+    const count = S.get('ai_moles_to_particles', format(r.moles), particles);
+    if (r.grams != null) return S.get('ai_grams_to_moles', format(r.grams), r.substance ?? '', format(r.moles)) + '\n' + count + '\n' + S.get('ai_avogadro_note');
+    const lines = [r.substance != null && !r.compound ? S.get('ai_moles_of', format(r.moles), r.substance, particles) : count];
+    if (r.mass != null) {
+      const mass = S.get('ai_moles_mass', format(r.moles), r.substance, format(r.mass), format(r.molarMass));
+      if (r.massFirst) lines.unshift(mass);
+      else lines.push(mass);
+    }
+    return [...lines, S.get('ai_avogadro_note')].join('\n');
+  }
+  unitConversion(r) {
+    const body = this.strings.get('ai_unit_converted', format(r.value), r.fromUnit, format(r.converted), r.toUnit);
+    return r.bridged ? body + '\n\n' + this.strings.get('ai_unit_bridge_note') : body;
+  }
+  balancedEquation(r, working = true) {
+    const S = this.strings;
+    if (r.reason != null) {
+      if (r.reason === 'OneSidedElement' && r.detail != null) return S.get('ai_equation_one_sided_named', r.detail);
+      return S.get({ OneSidedElement: 'ai_equation_one_sided', Underdetermined: 'ai_equation_underdetermined', TooLarge: 'ai_equation_too_large', ParseFailed: 'ai_equation_parse_failed', NoSolution: 'ai_equation_no_solution' }[r.reason] ?? 'ai_equation_parse_failed');
+    }
+    const term = (t) => (t.coefficient === 1 ? t.formula : t.coefficient + t.formula);
+    let b = S.get('ai_equation_balanced', r.reactants.map(term).join(' + '), r.products.map(term).join(' + '));
+    if (!working) return b;
+    b += '\n\n### ' + S.get('ai_equation_check_header');
+    for (const t of r.tally) b += '\n' + S.get('ai_equation_tally_row', t.symbol, t.left, t.right);
+    return b;
+  }
+  solutionCalc(r, working = true) {
+    const S = this.strings;
+    const substance = r.substance ?? '';
+    const d = r.dilution;
+    if (d) {
+      const added = SolutionMath.solventToAdd(d.v1, d.v2);
+      let b = S.get('ai_dilution_result', format(d.c1), format(d.v1 * 1000), format(d.c2), format(d.v2 * 1000));
+      if (added > 0) b += '\n' + S.get('ai_dilution_add_solvent', format(added * 1000));
+      if (!working) return b;
+      return b + '\n\n### ' + S.get('ai_solution_working_header') + '\n' + S.get('ai_solution_working_c1v1', format(d.c1), format(d.v1 * 1000), format(d.c2), format(d.v2 * 1000));
+    }
+    const { moles, molarity, litres } = r;
+    if (moles == null || molarity == null || litres == null) return '';
+    let b = {
+      MassNeeded: () => S.get('ai_solution_mass_needed', format(r.grams ?? 0), substance, format(litres * 1000), format(molarity)),
+      Molarity: () => S.get('ai_solution_molarity', format(molarity), substance),
+      Volume: () => S.get('ai_solution_volume', format(litres * 1000), format(molarity)),
+    }[r.kind]?.() ?? S.get('ai_solution_moles', format(moles), substance);
+    if (!working) return b;
+    b += '\n\n### ' + S.get('ai_solution_working_header') + '\n' + S.get('ai_solution_working_nvc', format(moles), format(molarity), format(litres));
+    if (r.molarMass != null) b += '\n' + S.get('ai_solution_working_mass', format(r.grams ?? 0), format(moles), format(r.molarMass));
+    return b;
+  }
+  decay(r, working = true) {
+    const S = this.strings;
+    const nuclide = `${this.displayName(r.element.key)}-${r.massNumber}`;
+    if (r.mode === 'Stable') return S.get('ai_decay_stable', nuclide);
+    if (r.mode === 'NoHalfLife') return !r.halfLifeDisplay || !r.halfLifeDisplay.trim() ? S.get('ai_decay_unlisted', nuclide) : S.get('ai_decay_no_half_life', nuclide, r.halfLifeDisplay);
+    if (r.halfLifeSeconds == null || r.halfLivesElapsed == null) return '';
+    const n = r.halfLivesElapsed;
+    const unit = r.elapsedUnit ?? 's';
+    const inUnit = r.elapsedSeconds != null ? UnitConverter.convert(r.elapsedSeconds, 's', unit) ?? 0 : 0;
+    let lead;
+    if (n > DecayMath.EFFECTIVELY_GONE) lead = S.get('ai_decay_effectively_none', nuclide, format(inUnit), unit);
+    else if (r.mode === 'Elapsed') lead = S.get('ai_decay_elapsed', format(r.initialAmount ?? 0), format(r.finalAmount ?? 0), nuclide, groupDigits(format(inUnit)), unit);
+    else if (r.mode === 'Remaining') lead = S.get('ai_decay_remaining', format(r.finalAmount ?? 0), r.amountUnit ?? '', format(r.initialAmount ?? 0), nuclide, groupDigits(format(inUnit)), unit);
+    else lead = S.get('ai_decay_half_lives', nuclide, format(n), format((r.fractionRemaining ?? 0) * 100));
+    if (!working) return lead;
+    return lead + '\n\n### ' + S.get('ai_decay_working_header') + '\n' + S.get('ai_decay_working_half_life', nuclide, groupDigits(r.halfLifeDisplay)) + '\n' + S.get('ai_decay_working_n', format(n), format((r.fractionRemaining ?? 0) * 100));
+  }
+  isotopes(r) {
+    const S = this.strings;
+    let b = '### ' + S.get('ai_isotopes_header', this.displayName(r.element.key)) + '\n' + S.get('ai_isotopes_summary', r.total, r.stableCount);
+    for (const i of r.shown) b += '\n' + (i.stable ? S.get('ai_isotope_stable', i.name) : i.decayType != null ? S.get('ai_isotope_decays', i.name, i.decayType, i.halfLifeDisplay) : S.get('ai_isotope_halflife_only', i.name, i.halfLifeDisplay));
+    const remaining = r.total - r.shown.length;
+    if (remaining > 0) b += '\n' + S.get('ai_list_more', remaining);
+    return b;
+  }
+  safety(r) {
+    const S = this.strings;
+    let b = '### ' + S.get('ai_safety_header', this.displayName(r.element.key));
+    const n = r.nfpa;
+    let any = false;
+    if (n.health != null) {
+      any = true;
+      b += '\n' + S.get('ai_safety_health', n.health, S.get(NfpaLabeller.healthDescription(n.health)));
+    }
+    if (n.flammability != null) {
+      any = true;
+      b += '\n' + S.get('ai_safety_flammability', n.flammability, S.get(NfpaLabeller.flammabilityDescription(n.flammability)));
+    }
+    if (n.instability != null) {
+      any = true;
+      b += '\n' + S.get('ai_safety_instability', n.instability);
+    }
+    if (!any) b += '\n' + S.get('ai_safety_none_recorded', this.displayName(r.element.key));
+    if (r.radioactive) b += '\n' + S.get('ai_safety_radioactive_note');
+    return b;
+  }
+  emissionSpectrum(r) {
+    const body = this.strings.get('ai_emission_spectrum', r.elements.map((e) => this.displayName(e.key)).join(', '));
+    return this.cardPolicy.allowNetworkCards ? body : body + '\n' + this.strings.get('go_online_for_emission');
+  }
+  trend(r) {
+    const S = this.strings;
+    const label = this.fieldLabel(r.fieldId);
+    const pts = r.points;
+    let highest = pts[0], lowest = pts[0];
+    for (const p of pts) {
+      if (mid(p.quantity) > mid(highest.quantity)) highest = p;
+      if (mid(p.quantity) < mid(lowest.quantity)) lowest = p;
+    }
+    let b = '';
+    if (r.wholeTable) b += S.get('ai_trend_table_header', label, pts.length);
+    else {
+      b += S.get('ai_trend_header', label, pts.length);
+      b += '\n' + pts.map((p) => `${p.element.symbol} ${p.display}`).join(' · ');
+      const first = pts[0], last = pts[pts.length - 1];
+      const steps = [];
+      for (let i = 0; i + 1 < pts.length; i++) {
+        const c = Math.sign(mid(pts[i + 1].quantity) - mid(pts[i].quantity));
+        if (c !== 0) steps.push(c);
+      }
+      const rises = steps.filter((c) => c > 0).length;
+      const direction = steps.length === 0 ? null : rises >= steps.length * 0.7 ? 'ai_trend_rises' : steps.length - rises >= steps.length * 0.7 ? 'ai_trend_falls' : 'ai_trend_mixed';
+      if (direction) b += '\n\n' + S.get(direction, this.displayName(first.element.key), first.display, this.displayName(last.element.key), last.display);
+    }
+    b += '\n' + S.get('ai_trend_extremes', this.displayName(highest.element.key), highest.display, this.displayName(lowest.element.key), lowest.display);
+    if (r.missing > 0) b += '\n' + S.get('ai_aggregate_missing_note', r.missing);
+    return b;
+  }
+  explanation(r) {
+    if (r.language.toLowerCase() !== 'en' || this.strings.language.toLowerCase() === 'en') return r.text;
+    const note = this.strings.get('ai_dataset_english_note');
+    return note == null || note.startsWith('str:') ? r.text : `${r.text}\n\n${note}`;
+  }
+  dataset(r) {
+    const translated = this.localized?.datasetTitlesOf(r.row)[0];
+    const heading = translated != null && translated !== r.row.title ? `**${translated}** (${r.row.title})` : `**${r.row.title}**`;
+    const body = `${r.explanation ? `${r.explanation.text}\n\n` : ''}${heading}\n${r.row.detail}`;
+    if (this.strings.language.toLowerCase() === 'en') return body;
+    const note = this.strings.get('ai_dataset_english_note');
+    return note == null || note.startsWith('str:') ? body : `${body}\n\n${note}`;
+  }
+  lockedText(r) {
+    const labels = r.fieldIds.filter((id) => FIELD_BY_ID.has(id)).map((id) => this.fieldLabel(id).toLowerCase()).join(', ');
+    const tierName = this.strings.get(r.tier === 'ProPlus' ? 'get_pro_plus' : 'get_pro');
+    return !labels.trim() ? this.strings.get('ai_locked_generic', tierName) : this.strings.get('ai_locked_fields', labels, tierName);
+  }
+  noData(r) {
+    const S = this.strings;
+    const label = this.fieldLabel(r.fieldId);
+    let b = r.element ? S.get('ai_no_property_data', this.displayName(r.element.key), label) : S.get('ai_no_data_right_now');
+    b += '\n' + S.get('ai_coverage_note', label, r.coverage, this.store.size);
+    const spec = FIELD_BY_ID.get(r.fieldId);
+    if (r.element && spec) {
+      const siblings = FIELDS.filter((s) => s.category === spec.category && s.id !== r.fieldId && !isMissing(recValue(r.element, s.id))).slice(0, 4).map((s) => this.fieldLabel(s.id));
+      if (siblings.length) b += '\n' + S.get('ai_no_data_alternatives', this.displayName(r.element.key), siblings.join(', '));
+    }
+    return b;
+  }
+  citationBlock(citations, most = 4) {
+    if (!citations.length) return '';
+    const lines = distinct(citations, (c) => `${c.label}\u0000${c.source}`).slice(0, most).map((c) => (c.fromTable ? this.strings.get('ai_source_table', c.label, c.source) : this.strings.get('ai_source_element_data', c.label, c.source)));
+    return '\n\n### ' + this.strings.get('ai_sources_header') + '\n' + lines.map((l) => '• ' + l).join('\n');
+  }
+  displayName(key) {
+    const name = this.localized?.name(key);
+    if (name && name.trim()) return name;
+    return key.length === 0 ? key : key[0].toUpperCase() + key.slice(1);
+  }
+  fieldLabel(fieldId) {
+    const spec = FIELD_BY_ID.get(fieldId);
+    if (!spec) return fieldId.replaceAll('_', ' ');
+    let label = this.strings.get(sentenceLabel(spec));
+    if (label != null && label.startsWith('str:')) label = null;
+    label ??= this.strings.get(spec.labelKey);
+    return label == null || label.startsWith('str:') ? fieldId.replaceAll('_', ' ') : label.replaceAll(':', '').replaceAll('：', '').trim();
+  }
+}
+const mid = (q) => (q.high != null ? (q.value + q.high) / 2 : q.value);
+
+return { chatAction, citationToAction, ChatActionCodec, workingsNumber, Workings, AnswerComposer };
+})();
+modules.questions = (() => {
+// Ask Atomic, several things asked for in one question: "the density of gold and the melting point of iron", "electron
+// shells, crystal structure and isotopes of iron", "the emission spectra of hydrogen, helium and neon". The planner
+// reads a question as one; this spreads its plan over everything it names, one plan for each part of the answer.
+const { isHan, orderBy, distinct } = modules.text;
+const { FIELD_BY_ID, isMissing, recValue } = modules.data;
+const { Ent, elementKeys, filterMatches, withPlan, plan : makePlan } = modules.plan;
+const { TextMatching } = modules.retrieval;
+const { QuantityScanner } = modules.nlu;
+const { CONFIDENCE_THRESHOLD, CRUST_SIBLINGS } = modules.planner;
+const Lexicon = modules.lexicon;
+
+const MAX_THINGS = 8;
+const FEWER_ISOTOPES = 5;
+/** What the planner takes for one question about the elements it names. */
+const ABOUT_ELEMENTS = new Set(['PropertyLookup', 'Comparison', 'Isotopes', 'Safety', 'EmissionSpectrum']);
+/** What has an answer of its own rather than a value: a kind of plan by its words. */
+const TOPICS = [['Isotopes', Lexicon.ISOTOPE_WORDS], ['Safety', Lexicon.SAFETY_WORDS], ['EmissionSpectrum', Lexicon.SPECTRUM_WORDS]];
+/** What a card can be drawn of for each element of a family: "the electron shells of the noble gases". */
+const DRAWN = new Set(['electron_shells', 'electron_configuration', 'crystal_structure', 'EmissionSpectrum']);
+/** What opens a question about a term, beside the lexicon's: "explain ionic and covalent bonds". */
+const EXPLAINERS = ['what is', 'explain', 'describe', 'forklara', 'beskriv', 'erklare', 'beschreibe', 'explica', 'explique', 'decris', 'spiega', 'descrivi', 'descreva', 'verduidelik', 'beskryf', 'ipaliwanag', 'ilarawan', '解释', '描述'];
+const JOINING_WORDS = new Set(['and', 'plus', 'also', 'och', 'samt', 'und', 'sowie', 'y', 'e', 'ed', 'et', 'en', 'at', 'और', 'एवं', 'तथा', 'اور']);
+const JOINING_MARKS = [',', '，', '、', '،', ';', '；', '/', '&', '+', '?', '？', '؟', '\n', '和', '与', '及', '还有', '跟'];
+const WORD = /[\p{L}\p{M}0-9]+/gu;
+
+const joins = (between) => JOINING_MARKS.some((m) => between.includes(m)) || TextMatching.splitQueryTokens(between).some((w) => JOINING_WORDS.has(w));
+/** Whether `places` stand in `text` as a list: "protons, neutrons and electrons". */
+function listed(text, places) {
+  let joined = false;
+  for (let i = 0; i + 1 < places.length; i++) {
+    const between = text.slice(places[i].end, places[i + 1].start);
+    if (joins(between)) joined = true;
+    else if (between.trim()) return false;
+  }
+  return joined;
+}
+const sameThings = (a, b) => a.length === b.length && a.every((x) => b.includes(x));
+
+const wordsOf = (text) => [...text.matchAll(WORD)].map((m) => ({ word: m[0], start: m.index, end: m.index + m[0].length }));
+/** Every place of the word or words `phrase` in `text`, also with an ending: [{ start, end }]. */
+function placesOf(text, phrase) {
+  const found = [];
+  if (phrase.split('').some(isHan)) {
+    for (let at = text.indexOf(phrase); at >= 0; at = text.indexOf(phrase, at + phrase.length)) found.push({ start: at, end: at + phrase.length });
+    return found;
+  }
+  const words = wordsOf(text);
+  const parts = TextMatching.splitQueryTokens(phrase);
+  const reads = (word, part) => word === part || (part.length >= 4 && word.length > part.length && word.length - part.length <= 3 && word.startsWith(part))
+    || (part.length >= 5 && part.endsWith('y') && word === `${part.slice(0, -1)}ies`);
+  for (let i = 0; parts.length > 0 && i + parts.length <= words.length; i++) {
+    if (parts.every((p, k) => reads(words[i + k].word, p))) found.push({ start: words[i].start, end: words[i + parts.length - 1].end });
+  }
+  return found;
+}
+
+class QuestionParts {
+  constructor(planner) {
+    Object.assign(this, { planner, store: planner.store });
+  }
+
+  /**
+   * The plans that together answer `query`, of which `plan` answers a part; null when it asks for nothing more, as far
+   * as this can tell.
+   */
+  of(query, plan, state) {
+    if (plan.fieldOrdinal != null || plan.showSteps) return null;
+    // "金的密度和铁的熔点是多少": 多少 asks for a value as well as for a count.
+    const counted = plan.intent === 'Aggregate' && query.split('').some(isHan);
+    const parts = ABOUT_ELEMENTS.has(plan.intent) || counted ? this.aboutElements(query, plan, state)
+      : plan.intent === 'FilterList' ? this.ofFamily(query, plan)
+      : plan.intent === 'Superlative' || plan.intent === 'Trend' ? this.overFields(query, plan)
+        : this.sameAgain(query, plan, state);
+    // One plan is news too when it is another kind: "the spectra of hydrogen and neon" is no comparison of their numbers.
+    // So is a comparison of what was named, in that order, where the planner reads fewer elements or more values.
+    return parts && (parts.length > 1 || (parts.length === 1 && (parts[0].intent !== plan.intent || parts[0].intent === 'Comparison'))) ? parts : null;
+  }
+
+  // ---------- Values and pictures of elements ----------
+  aboutElements(query, plan, state) {
+    if (plan.filters.length) return null;
+    const said = this.mentions(query);
+    let groups = this.groups(said);
+    if (!groups) {
+      // "Its density and melting point", or "and silver?" after a question about both.
+      const elements = said.elements.length ? distinct(said.elements.map((m) => m.id)) : elementKeys(plan);
+      let things = distinct(said.things.map((m) => m.id));
+      if (things.length > 1 && !listed(said.text, said.things)) return null;
+      const before = state.lastPlan;
+      if (!things.length && plan.intent === 'PropertyLookup' && before?.intent === 'PropertyLookup' && before.fieldIds.length > 1) things = before.fieldIds;
+      if (!elements.length || !things.length) return null;
+      groups = [{ things, elements }];
+    }
+    if (groups.length === 1) {
+      const { things, elements } = groups[0];
+      if (things.length * elements.length < 2) return null;
+      // Values of a few elements side by side are the planner's own comparison.
+      if (elements.length > 1 && plan.intent === 'Comparison' && sameThings(things, plan.fieldIds) && sameThings(elements, elementKeys(plan))) return [withPlan(plan, { fieldIds: things })];
+    }
+    return groups.flatMap((g) => this.plansFor(g, plan));
+  }
+  ofFamily(query, plan) {
+    if (!plan.filters.length || plan.fieldIds.length) return null;
+    const things = distinct(this.mentions(query).things.map((m) => m.id)).filter((t) => DRAWN.has(t));
+    if (!things.length) return null;
+    const elements = this.store.elements.filter((e) => plan.filters.every((f) => filterMatches(f, e, this.store))).map((e) => e.key);
+    return elements.length > 0 && elements.length <= MAX_THINGS ? this.plansFor({ things, elements }, plan) : null;
+  }
+  plansFor({ things, elements }, plan) {
+    const about = (intent, keys, o = {}) => makePlan(intent, { entities: keys.map(Ent.element), targetUnit: plan.targetUnit, confidence: plan.confidence, rawQuery: plan.rawQuery, evidence: [...plan.evidence, 'one of several'], ...o });
+    const plans = [];
+    let fields = [];
+    const compareFields = () => {
+      if (fields.length) plans.push(about('Comparison', elements, { fieldIds: fields }));
+      fields = [];
+    };
+    for (const thing of things) {
+      if (FIELD_BY_ID.has(thing)) {
+        if (elements.length > 1) fields.push(thing);
+        else plans.push(about('PropertyLookup', elements, { fieldIds: [this.recorded(thing, elements[0])] }));
+        continue;
+      }
+      compareFields();
+      if (thing === 'EmissionSpectrum') plans.push(about(thing, elements));
+      else for (const key of elements) plans.push(about(thing, [key], thing === 'Isotopes' ? { limit: elements.length > 1 ? FEWER_ISOTOPES : Math.max(plan.limit, 8) } : {}));
+    }
+    compareFields();
+    return plans;
+  }
+  recorded(fieldId, key) {
+    const element = this.store.element(key);
+    const sibling = CRUST_SIBLINGS[fieldId];
+    return element && sibling && isMissing(recValue(element, fieldId)) && !isMissing(recValue(element, sibling)) ? sibling : fieldId;
+  }
+
+  /** What `query` names, in the order it does: { text, elements, things, placed }, each mention { id, start, end }. */
+  mentions(query) {
+    const text = TextMatching.normalizeForLookup(query);
+    let placed = true;
+    const found = [];
+    const add = (kind, id, places) => {
+      if (places.length) for (const p of places) found.push({ kind, id, start: p.start, end: p.end });
+      else {
+        placed = false;
+        found.push({ kind, id, start: -1, end: -1 });
+      }
+    };
+    for (const m of this.planner.entities.resolveAll(query, MAX_THINGS)) {
+      const places = placesOf(text, TextMatching.normalizeForLookup(m.matched));
+      // "सोने" is found as "सोना": the word that is read as the element is where it stands.
+      add('element', m.key, places.length ? places : wordsOf(text).filter((w) => this.planner.entities.resolveAll(w.word, 1)[0]?.key === m.key));
+    }
+    const said = (words) => words.flatMap((w) => placesOf(text, w));
+    for (const [intent, words] of TOPICS) for (const p of said(words)) add('thing', intent, [p]);
+    // "Who discovered oxygen and when": the two words ask for two things.
+    const discovered = Lexicon.DISCOVERY_WORDS.some((w) => TextMatching.containsWord(text, w));
+    const [who, when] = discovered ? [said(Lexicon.WHO_WORDS), said(Lexicon.WHEN_WORDS)] : [[], []];
+    if (who.length) add('thing', 'discovered_by', who);
+    if (when.length) add('thing', 'year_discovered', when);
+    for (const m of this.planner.fields.resolveAll(query, MAX_THINGS)) {
+      if (m.matched === 'discovery' || TOPICS.some(([, words]) => words.some((w) => TextMatching.containsWord(m.matched, w)))) continue;
+      if (discovered && (m.spec.id === 'discovered_by' || m.spec.id === 'year_discovered')) continue;
+      add('thing', m.spec.id, placesOf(text, m.matched));
+    }
+    // "Electrons" in "electron shells" is not asked for: the longer of two in one place is what was meant.
+    const inOrder = orderBy(found.filter((m) => !found.some((o) => o !== m && o.start >= 0 && m.start < o.end && o.start < m.end
+      && (o.end - o.start > m.end - m.start || (o.end - o.start === m.end - m.start && found.indexOf(o) < found.indexOf(m))))), (m) => m.start);
+    return { text, placed, all: inOrder, elements: inOrder.filter((m) => m.kind === 'element'), things: inOrder.filter((m) => m.kind === 'thing') };
+  }
+
+  /**
+   * What is asked of which elements: [{ things, elements }]. "The density of gold and silver, and the melting point of
+   * iron" is two of them; what comes last without an element of its own ("and its melting point") is about the ones before.
+   */
+  groups({ text, placed, all, elements, things }) {
+    if (!placed || !elements.length || !things.length) return null;
+    if (things.length > 1 && !listed(text, things)) return null;
+    if (elements.length > 1 && !listed(text, elements)) return null;
+    const lead = all[0].kind;
+    const groups = [];
+    for (const m of all) {
+      let last = groups[groups.length - 1];
+      if (!last || (m.kind === lead && last.closed)) groups.push(last = { element: [], thing: [], closed: false });
+      if (m.kind !== lead) last.closed = true;
+      if (!last[m.kind].includes(m.id)) last[m.kind].push(m.id);
+    }
+    const out = [];
+    for (const g of groups) {
+      const before = out[out.length - 1];
+      const part = { things: g.thing.length ? g.thing : before.things, elements: g.element.length ? g.element : before.elements };
+      if (before && sameThings(before.things, part.things)) before.elements = distinct([...before.elements, ...part.elements]);
+      else if (before && sameThings(before.elements, part.elements)) before.things = distinct([...before.things, ...part.things]);
+      else out.push({ ...part });
+    }
+    return out;
+  }
+
+  // ---------- The highest, and trends ----------
+  /** "The highest density and melting point", "electronegativity and atomic radius down group 1": one for each field. */
+  overFields(query, plan) {
+    const { text, things } = this.mentions(query);
+    // "Group 1" and "the periodic table" say where to look.
+    const fields = things.filter((m) => FIELD_BY_ID.get(m.id)?.kind === 'Numeric' && m.id !== 'group_number' && m.id !== 'period');
+    if (fields.length < 2 || fields[0].start < 0 || !listed(text, fields)) return null;
+    // "Electronegativity in group 17 and ionization energy in period 3" are two questions, each with its own set.
+    if (plan.filters.length > 1 && things.some((m) => !fields.includes(m) && m.start > fields[0].start && m.start < fields[fields.length - 1].start)) return null;
+    // "The highest density and the lowest melting point".
+    const degree = (words) => words.filter((w) => TextMatching.containsWord(text, w)).flatMap((w) => placesOf(text, w).map((p) => p.start));
+    const most = degree(Lexicon.MOST), least = degree(Lexicon.LEAST);
+    const lastBefore = (places, at) => Math.max(-1, ...places.filter((p) => p < at));
+    return distinct(fields, (m) => m.id).map((m) => {
+      const up = lastBefore(most, m.start), down = lastBefore(least, m.start);
+      return withPlan(plan, { fieldIds: [m.id], sortField: plan.sortField == null ? null : m.id, sortDescending: up === down ? plan.sortDescending : up > down });
+    });
+  }
+
+  // ---------- The same question about something else ----------
+  /** "The molar mass of H2O and CO2", "what is an acid and a base", "convert 5 km to miles and 10 kg to pounds". */
+  sameAgain(query, plan, state) {
+    const definition = plan.intent === 'Explanation' || plan.intent === 'DatasetLookup' || plan.intent === 'Unknown';
+    if (plan.evidence.some((e) => e.startsWith('question of '))) return null;
+    let pieces = this.pieces(query);
+    if (pieces.length < 2) return null;
+    const n = TextMatching.normalizeForLookup(query);
+    let ask;
+    let closer = null;
+    if (plan.intent === 'FormulaMass') ask = (piece) => [`${Lexicon.MOLAR_MASS_WORDS[0]} ${piece}`];
+    else if (plan.intent === 'UnitConvert') {
+      const amount = QuantityScanner.scan(query)[0];
+      ask = (piece) => [`convert ${piece}`, ...(amount ? [`convert ${query.slice(amount.start, amount.end)} to ${piece}`] : [])];
+    } else if (definition) {
+      // The shortest, without its article: "what is an acid and a base".
+      const shortest = (fits) => [...EXPLAINERS, ...Lexicon.DEFINITION_FRAMES].filter(fits).reduce((a, b) => (a == null || b.length < a.length ? b : a), null);
+      const opener = shortest((f) => n.startsWith(`${f} `) || (isHan(f[0]) && n.startsWith(f)));
+      if (opener == null) {
+        // "आयन और अणु क्या है" asks at its end.
+        const asked = n.replace(/[?？؟।۔\s]+$/, '');
+        closer = shortest((f) => asked.endsWith(` ${f}`));
+        if (closer != null) pieces = this.pieces(asked.slice(0, -closer.length));
+      }
+      if (opener == null && closer == null) return null;
+      ask = opener != null ? (piece) => [`${opener} ${piece}`] : (piece) => [`${piece} ${closer}`];
+    } else return null;
+    const plans = [];
+    for (let i = 0; i < pieces.length; i++) {
+      const found = (i === 0 && closer == null ? [pieces[0]] : ask(pieces[i])).map((q) => this.planner.plan(q, state))
+        .find((p) => p.confidence >= CONFIDENCE_THRESHOLD && (definition ? p.intent === 'Explanation' || p.intent === 'DatasetLookup' : p.intent === plan.intent));
+      if (!found) return null;
+      plans.push(found);
+    }
+    const subject = (p) => JSON.stringify([definition ? p.literal : p.rawQuery, p.entities.map((e) => [e.type, e.key ?? null, e.dataset ?? null, e.id ?? null]), p.targetUnit]);
+    return distinct(plans, subject).length === plans.length ? plans : null;
+  }
+  /** `query` cut at every "and" and comma. */
+  pieces(query) {
+    const cut = query.replace(/[?？؟!.。]+\s*$/, '');
+    const out = [];
+    let from = 0;
+    for (const m of cut.matchAll(/\s*[,，、،;；&]\s*(?=\S)|\s+([\p{L}\p{M}]+)(?=\s)|[和与及]/gu)) {
+      const word = m[1];
+      if (word != null && !JOINING_WORDS.has(TextMatching.normalizeForLookup(word))) continue;
+      out.push(cut.slice(from, m.index).trim());
+      from = m.index + m[0].length;
+    }
+    out.push(cut.slice(from).trim());
+    return out.filter(Boolean);
+  }
+}
+
+return { QuestionParts };
+})();
+modules.exec = (() => {
+// Ask Atomic, the executor: the port of the Windows app's Atomic.Core/Ai/Exec/QueryExecutor.cs and the engine
+// (Engine/AiEngine.cs). Results are plain objects with a `type` named as the C# ExecutionResult records.
+const { jre, matchesOf, orderBy, desc, distinct, numberText } = modules.text;
+const {
+  FIELD_BY_ID, fieldsInCategory, displayWithUnit, UnitConverter, ChemistryMath, MOLE_QUANTITY, EquationBalancer, SolutionMath,
+  DecayMath, GasLaw, AcidBase, Empirical, Stoichiometry, IonConfig, isMissing, recValue, recQuantity, asQuantity, mid, parseDouble,
+} = modules.data;
+const { plan : makePlan, withPlan, Ent, Entitlements, elementKeys, candidates, primaryField } = modules.plan;
+const { QuantityScanner, ClauseSplitter, FieldResolver } = modules.nlu;
+const { QueryPlanner, mentionsAny } = modules.planner;
+const { AnswerComposer } = modules.compose;
+const { Assembly } = modules.cards;
+const { QuestionParts } = modules.questions;
+const { TextMatching } = modules.retrieval;
+const Lexicon = modules.lexicon;
+
+const GRAMS = jre('([\\d.]+)\\s*(?:g|gram|grams|gm|gramm|gramme|grammes)\\b', 'g');
+/** The sources under the answer to one question; several share a longer list. */
+const SOURCES_OF_ONE = 4;
+const UNRANKABLE = new Set(['atomic_number', 'protons', 'electrons', 'period', 'group_number', 'space_group_number', 'year_discovered', 'valence_electrons', 'nfpa_health', 'nfpa_flammability', 'nfpa_instability', 'common_neutrons']);
+const tryNumber = (raw) => parseDouble(raw);
+const citation = (label, source, deepLink, args = {}, fromTable = false) => ({ label, source, deepLink, args, fromTable });
+const valued = (element, quantity, display) => ({ element, quantity, display });
+
+class QueryExecutor {
+  constructor(store, datasets, localized, strings, entitlements = null, explanations = null) {
+    Object.assign(this, { store, datasets, localized, strings });
+    this.entitlements = entitlements ?? Entitlements.Full;
+    this.explanations = explanations ?? { byKey: () => null };
+  }
+  atomicMass = (symbol) => {
+    const e = this.store.bySymbol(symbol);
+    return e ? recQuantity(e, 'atomic_mass')?.value ?? null : null;
+  };
+  elementOf(p) {
+    const keys = elementKeys(p);
+    return keys.length === 0 ? null : this.store.element(keys[0]);
+  }
+  gate(p) {
+    if (p.intent === 'CategoryLookup') return null;
+    const fields = p.sortField == null ? p.fieldIds : [...p.fieldIds, p.sortField];
+    const tier = this.entitlements.blockingTier(fields);
+    if (tier == null) return null;
+    return { type: 'Locked', tier, fieldIds: distinct(fields.filter((f) => !this.entitlements.allowsField(f))), element: this.elementOf(p), citations: [] };
+  }
+  locked(tier, fieldIds = [], element = null) {
+    return { type: 'Locked', tier, fieldIds, element, citations: [] };
+  }
+  execute(p) {
+    const locked = this.gate(p);
+    if (locked) return locked;
+    const allows = (t) => this.entitlements.allows(t);
+    switch (p.intent) {
+      case 'PropertyLookup': return this.property(p);
+      case 'CategoryLookup': return this.category(p);
+      case 'Isotopes': return this.isotopes(p);
+      case 'Safety': return allows('Pro') ? this.safety(p) : this.locked('Pro', ['nfpa_health', 'nfpa_flammability', 'nfpa_instability'], this.elementOf(p));
+      case 'EmissionSpectrum': return this.emissionSpectrum(p);
+      case 'FormulaMass': return allows('ProPlus') ? this.formulaMass(p) : this.locked('ProPlus');
+      case 'NuclideCount': return this.nuclide(p);
+      case 'IsotopeComparison': return this.isotopeComparison(p);
+      case 'Comparative': return this.comparative(p);
+      case 'Neighbour': return this.neighbour(p);
+      case 'MoleConversion': return this.moleConversion(p);
+      case 'UnitConvert': return this.unitConvert(p);
+      case 'BalanceEquation': return allows('ProPlus') ? this.balanceEquation(p) : this.locked('ProPlus');
+      case 'SolutionCalc': return allows('ProPlus') ? this.solutionCalc(p) : this.locked('ProPlus');
+      case 'DecayCalc': return this.decay(p);
+      case 'GasLaw':
+      case 'PhCalc':
+      case 'IonConfig':
+        // How many electrons an ion has is its charge read off, not the configuration worked out.
+        if (p.literal?.endsWith(':electrons')) return this.ionElectrons(p);
+      // falls through
+      case 'EmpiricalFormula':
+      case 'Stoichiometry':
+        if (!allows('ProPlus')) return this.locked('ProPlus');
+        return { GasLaw: () => this.gasLaw(p), PhCalc: () => this.ph(p), EmpiricalFormula: () => this.empiricalFormula(p), Stoichiometry: () => this.stoichiometry(p), IonConfig: () => this.ionConfig(p) }[p.intent]();
+      case 'Comparison': return this.comparison(p);
+      case 'Superlative':
+      case 'FilterList': return this.elementList(p);
+      case 'Aggregate': return this.aggregate(p);
+      case 'DatasetLookup': return this.dataset(p);
+      case 'Trend': return this.trend(p);
+      case 'Explanation': return this.explanation(p);
+      default: return null;
+    }
+  }
+  property(p) {
+    const element = this.elementOf(p);
+    if (!element) return null;
+    const fieldId = primaryField(p);
+    if (fieldId == null) return null;
+    const spec = FIELD_BY_ID.get(fieldId);
+    if (!spec) return null;
+    const value = p.fieldOrdinal != null && element.values.has(`${fieldId}#${p.fieldOrdinal}`) ? element.values.get(`${fieldId}#${p.fieldOrdinal}`) : recValue(element, fieldId);
+    if (isMissing(value)) return { type: 'NoData', fieldId, element, coverage: this.store.coverageOf(fieldId), citations: [] };
+    let quantity = asQuantity(value);
+    if (quantity && p.targetUnit != null) quantity = this.store.quantityIn(element, fieldId, p.targetUnit) ?? (UnitConverter.convertQuantity(quantity, p.targetUnit) ?? quantity);
+    const ranking = quantity ? this.rankOf(element, fieldId, quantity) : null;
+    return { type: 'Property', element, fieldId, quantity, display: this.render(value, quantity, p.targetUnit, element, fieldId), citations: [this.citationFor(spec.id, element)], rank: ranking?.rank ?? null, rankedOutOf: ranking?.outOf ?? 0 };
+  }
+  rankOf(element, fieldId, q) {
+    const spec = FIELD_BY_ID.get(fieldId);
+    if (!spec || spec.kind !== 'Numeric' || UNRANKABLE.has(fieldId)) return null;
+    const values = this.store.elements.map((e) => recQuantity(e, fieldId)).filter(Boolean).map(mid);
+    if (values.length < 20) return null;
+    return { rank: values.filter((v) => v > mid(q)).length + 1, outOf: values.length };
+  }
+  category(p) {
+    const element = this.elementOf(p);
+    if (!element) return null;
+    const values = new Map();
+    const order = [];
+    let withheld = 0;
+    for (const fieldId of p.fieldIds) {
+      if (!this.entitlements.allowsField(fieldId)) {
+        withheld++;
+        continue;
+      }
+      const value = recValue(element, fieldId);
+      if (isMissing(value)) continue;
+      const q = this.store.quantityIn(element, fieldId, p.targetUnit);
+      values.set(fieldId, [valued(element, q, this.render(value, q, p.targetUnit, element, fieldId))]);
+      order.push(fieldId);
+    }
+    if (order.length === 0) {
+      const tier = withheld > 0 ? this.entitlements.blockingTier(p.fieldIds) : null;
+      if (tier != null) return this.locked(tier, p.fieldIds.filter((f) => !this.entitlements.allowsField(f)), element);
+      return { type: 'Empty', describedFilters: describeFilters(p), citations: [] };
+    }
+    return { type: 'Comparison', elements: [element], fieldIds: order, values, citations: [this.citationFor(order[0], element)] };
+  }
+  comparative(p) {
+    const elements = elementKeys(p).map((k) => this.store.element(k)).filter(Boolean);
+    if (elements.length < 2) return null;
+    const fieldId = primaryField(p);
+    if (fieldId == null) return null;
+    const first = this.store.quantityIn(elements[0], fieldId, p.targetUnit);
+    if (!first) return { type: 'NoData', fieldId, element: elements[0], coverage: this.store.coverageOf(fieldId), citations: [] };
+    const second = this.store.quantityIn(elements[1], fieldId, p.targetUnit);
+    if (!second) return { type: 'NoData', fieldId, element: elements[1], coverage: this.store.coverageOf(fieldId), citations: [] };
+    const firstWins = p.sortDescending ? mid(first) > mid(second) : mid(first) < mid(second);
+    const [w, l] = firstWins ? [first, second] : [second, first];
+    return {
+      type: 'Comparative', winner: firstWins ? elements[0] : elements[1], loser: firstWins ? elements[1] : elements[0], fieldId, winnerValue: w, loserValue: l,
+      claimHolds: p.limit === 1 ? firstWins : null, ratio: p.limit === 3 && mid(l) !== 0 ? mid(w) / mid(l) : null,
+      citations: elements.map((e) => this.citationFor(fieldId, e)),
+    };
+  }
+  neighbour(p) {
+    const keys = elementKeys(p);
+    if (keys.length < 2) return null;
+    const from = this.store.element(keys[0]), to = this.store.element(keys[1]);
+    if (!from || !to) return null;
+    return { type: 'Neighbour', from, to, forward: p.limit > 0, citations: [this.citationFor('atomic_number', to)] };
+  }
+  formulaMass(p) {
+    const result = ChemistryMath.parseFormula(p.rawQuery, this.atomicMass);
+    if (!result) return null;
+    const keys = elementKeys(p);
+    const focus = keys.length > 0 ? this.store.element(keys[0]) : null;
+    return {
+      type: 'Formula', result, wantsComposition: p.fieldIds.includes('composition'),
+      citations: result.parts.map((pt) => this.store.bySymbol(pt.symbol)).filter(Boolean).map((e) => this.citationFor('atomic_mass', e)).slice(0, 3),
+      focus: focus && result.parts.some((pt) => pt.symbol === focus.symbol) ? focus.symbol : null,
+    };
+  }
+  unitConvert(p) {
+    const source = QuantityScanner.scan(p.rawQuery)[0];
+    if (!source || p.targetUnit == null) return null;
+    const converted = UnitConverter.convertAcrossBridges(source.value, source.unit, p.targetUnit);
+    if (converted == null) return null;
+    return { type: 'UnitConversion', value: source.value, fromUnit: source.unit, converted, toUnit: p.targetUnit, bridged: UnitConverter.isBridged(source.unit, p.targetUnit), citations: [] };
+  }
+  balanceEquation(p) {
+    const outcome = EquationBalancer.parse(p.rawQuery, (s) => this.store.bySymbol(s) != null);
+    const failed = (reason, equation = null, detail = null) => ({ type: 'BalancedEquation', reactants: [], products: [], tally: [], reason, citations: this.balancerCitations(equation), detail });
+    if (outcome.kind === 'TooManySpecies') return failed('TooLarge');
+    if (outcome.kind !== 'Sides') return failed('ParseFailed');
+    const equation = outcome.reactants.map((s) => s.formula).join(' + ') + ' -> ' + outcome.products.map((s) => s.formula).join(' + ');
+    const r = EquationBalancer.balance(outcome.reactants, outcome.products);
+    if (r.kind === 'Balanced') return { type: 'BalancedEquation', reactants: r.reactants, products: r.products, tally: r.tally, reason: null, citations: this.balancerCitations(equation), detail: null };
+    return failed(r.reason, equation, r.detail);
+  }
+  balancerCitations(equation) {
+    const label = this.strings.get('balancer_tool_title');
+    return [citation(label, label, 'ReactionBalancer', equation == null ? {} : { equation }, true)];
+  }
+  solutionCalc(p) {
+    const raw = p.rawQuery;
+    const inUnits = (dim, unit) => QuantityScanner.of(raw, dim).map((q) => QuantityScanner.inUnit(q, unit)).filter((v) => v != null);
+    const molarities = inUnits('Molarity', 'M');
+    const volumes = inUnits('Volume', 'L');
+    const amounts = inUnits('Amount', 'mol');
+    const gm = matchesOf(GRAMS, raw.toLowerCase())[0];
+    const grams = gm ? tryNumber(gm[1]) : null;
+    const compound = p.literal;
+    const parsed = compound == null ? null : ChemistryMath.parseFormula(compound, this.atomicMass);
+    const molarMass = parsed?.molarMass ?? null;
+    const citations = parsed ? parsed.parts.map((pt) => this.store.bySymbol(pt.symbol)).filter(Boolean).map((e) => this.citationFor('atomic_mass', e)).slice(0, 3) : [];
+    if (molarities.length >= 2) {
+      const solved = SolutionMath.dilutionOf(molarities[0], volumes[0] ?? null, molarities[1], volumes[1] ?? null);
+      if (!solved) return null;
+      return { type: 'SolutionCalc', kind: 'Dilution', substance: compound, molarMass, moles: null, molarity: null, litres: null, grams: null, dilution: solved, citations };
+    }
+    const molesFromMass = grams != null && molarMass != null ? SolutionMath.molesOf(grams, molarMass) : null;
+    const moles = amounts.length > 0 ? amounts[0] : molesFromMass;
+    const done = SolutionMath.complete(moles, molarities[0] ?? null, volumes[0] ?? null);
+    if (!done) return null;
+    const computedMass = molarMass != null ? SolutionMath.massOf(done.moles, molarMass) : null;
+    const kind = grams == null && amounts.length === 0 && molarMass != null ? 'MassNeeded' : molarities.length === 0 ? 'Molarity' : volumes.length === 0 ? 'Volume' : 'Moles';
+    return { type: 'SolutionCalc', kind, substance: compound, molarMass, moles: done.moles, molarity: done.molarity, litres: done.litres, grams: computedMass ?? grams, dilution: null, citations };
+  }
+  decay(p) {
+    const element = this.elementOf(p);
+    if (!element) return null;
+    const massNumber = p.limit;
+    const citations = [this.citationFor('common_neutrons', element)];
+    const result = (mode, o = {}) => ({
+      type: 'Decay', element, massNumber, halfLifeSeconds: o.halfLife ?? null, halfLifeDisplay: o.display ?? '', stable: o.stable ?? false, mode,
+      initialAmount: o.initial ?? null, finalAmount: o.final ?? null, amountUnit: o.amountUnit ?? null, elapsedSeconds: o.elapsed ?? null,
+      elapsedUnit: o.elapsedUnit ?? null, halfLivesElapsed: o.halfLives ?? null, fractionRemaining: o.fraction ?? null, citations,
+    });
+    const iso = element.isotopes.find((i) => i.nucleons === massNumber || i.massNumber === massNumber);
+    if (!iso) return result('NoHalfLife');
+    if (iso.stable) return result('Stable', { display: iso.halfLifeDisplay, stable: true });
+    if (iso.halfLifeSeconds == null) return result('NoHalfLife', { display: iso.halfLifeDisplay });
+    const halfLife = iso.halfLifeSeconds;
+    const display = iso.halfLifeDisplay;
+    const time = QuantityScanner.firstOf(p.rawQuery, 'Time');
+    const masses = matchesOf(GRAMS, p.rawQuery.toLowerCase()).map((m) => tryNumber(m[1])).filter((v) => v != null);
+    if (time) {
+      const elapsed = QuantityScanner.inUnit(time, 's');
+      if (elapsed == null) return null;
+      const n = DecayMath.halfLives(elapsed, halfLife);
+      if (n == null) return null;
+      const initial = masses.length > 0 ? masses[0] : null;
+      return result(initial != null ? 'Remaining' : 'HalfLives', {
+        halfLife, display, initial, final: initial != null ? DecayMath.remaining(initial, elapsed, halfLife) : null, amountUnit: initial != null ? 'g' : null,
+        elapsed, elapsedUnit: time.unit, halfLives: n, fraction: DecayMath.fractionRemaining(n),
+      });
+    }
+    if (masses.length >= 2) {
+      const elapsed = DecayMath.elapsedFor(masses[0], masses[1], halfLife);
+      if (elapsed == null) return null;
+      const n = DecayMath.halfLives(elapsed, halfLife);
+      if (n == null) return null;
+      return result('Elapsed', { halfLife, display, initial: masses[0], final: masses[1], amountUnit: 'g', elapsed, elapsedUnit: 's', halfLives: n, fraction: masses[1] / masses[0] });
+    }
+    return null;
+  }
+  nuclide(p) {
+    const element = this.elementOf(p);
+    if (!element) return null;
+    const n = ChemistryMath.neutronsIn(p.limit, element.atomicNumber);
+    if (n == null) return null;
+    return { type: 'Nuclide', element, massNumber: p.limit, protons: element.atomicNumber, neutrons: n, citations: [this.citationFor('atomic_number', element)] };
+  }
+  isotopeComparison(p) {
+    const refs = p.entities.filter((e) => e.type === 'Nuclide');
+    if (refs.length < 2) return null;
+    const left = this.nuclideFacts(refs[0]);
+    const right = this.nuclideFacts(refs[1]);
+    if (!left || !right) return null;
+    const citations = distinct([this.citationFor('common_neutrons', left.element), this.citationFor('common_neutrons', right.element)], (c) => c.source);
+    return { type: 'IsotopeComparison', left, right, citations };
+  }
+  nuclideFacts(ref) {
+    const element = this.store.element(ref.key);
+    if (!element) return null;
+    const n = ChemistryMath.neutronsIn(ref.massNumber, element.atomicNumber);
+    if (n == null) return null;
+    return { element, massNumber: ref.massNumber, protons: element.atomicNumber, neutrons: n, isotope: element.isotopes.find((i) => i.nucleons === ref.massNumber || i.massNumber === ref.massNumber) ?? null };
+  }
+  moleConversion(p) {
+    const lowered = p.rawQuery.toLowerCase();
+    const element = this.elementOf(p);
+    const mm = MOLE_QUANTITY.exec(lowered);
+    const moles = mm ? tryNumber(mm[1]) : null;
+    if (moles == null) {
+      const gm = matchesOf(GRAMS, lowered)[0];
+      const grams = gm ? tryNumber(gm[1]) : null;
+      if (grams == null) return null;
+      if (p.literal != null) {
+        const parsed = ChemistryMath.parseFormula(p.literal, this.atomicMass);
+        if (!parsed) return null;
+        const from = ChemistryMath.massToMoles(grams, parsed.molarMass);
+        if (from == null) return null;
+        return { type: 'MoleConversion', moles: from, particles: ChemistryMath.molesToParticles(from), substance: parsed.formula, toParticles: false, grams, mass: null, molarMass: null, massFirst: false, citations: [] };
+      }
+      const molar = element ? recQuantity(element, 'atomic_mass')?.value : null;
+      if (molar == null) return null;
+      const conv = ChemistryMath.massToMoles(grams, molar);
+      if (conv == null) return null;
+      return { type: 'MoleConversion', moles: conv, particles: ChemistryMath.molesToParticles(conv), substance: this.displayName(element), toParticles: false, grams, mass: null, molarMass: null, massFirst: false, citations: [this.citationFor('atomic_mass', element)] };
+    }
+    // Named, the substance has a molar mass, and that many moles of it a mass.
+    const formula = p.literal != null ? ChemistryMath.parseFormula(p.literal, this.atomicMass) : null;
+    const molarMass = formula?.molarMass ?? (element ? recQuantity(element, 'atomic_mass')?.value ?? null : null);
+    return {
+      type: 'MoleConversion', moles, particles: ChemistryMath.molesToParticles(moles), substance: formula ? formula.formula : element ? this.displayName(element) : null,
+      toParticles: true, grams: null, mass: molarMass == null ? null : moles * molarMass, molarMass, massFirst: mentionsAny(TextMatching.normalizeForLookup(p.rawQuery), Lexicon.MASS_WORDS),
+      compound: formula != null, citations: element && !formula && molarMass != null ? [this.citationFor('atomic_mass', element)] : [],
+    };
+  }
+  isotopes(p) {
+    const element = this.elementOf(p);
+    if (!element) return { type: 'Empty', describedFilters: [], citations: [] };
+    const all = element.isotopes;
+    if (all.length === 0) return { type: 'NoData', fieldId: 'isotopes', element, coverage: this.store.elements.filter((e) => e.isotopes.length > 0).length, citations: [] };
+    const ordered = orderBy(all, desc((i) => (i.stable ? 1 : 0)), desc((i) => i.halfLifeSeconds ?? 0));
+    return { type: 'Isotopes', element, shown: ordered.slice(0, p.limit), total: all.length, stableCount: all.filter((i) => i.stable).length, citations: [this.citationFor('common_neutrons', element)] };
+  }
+  safety(p) {
+    const element = this.elementOf(p);
+    if (!element) return { type: 'Empty', describedFilters: [], citations: [] };
+    if (!element.nfpa) {
+      if (element.radioactive) return { type: 'Safety', element, nfpa: { health: null, flammability: null, instability: null, special: null }, radioactive: true, citations: [this.citationFor('radioactive', element)] };
+      return { type: 'NoData', fieldId: 'nfpa_health', element, coverage: this.store.coverageOf('nfpa_health'), citations: [] };
+    }
+    return { type: 'Safety', element, nfpa: element.nfpa, radioactive: element.radioactive, citations: [this.citationFor('nfpa_health', element)] };
+  }
+  emissionSpectrum(p) {
+    const elements = elementKeys(p).map((k) => this.store.element(k)).filter(Boolean);
+    const element = elements[0];
+    if (!element) return { type: 'Empty', describedFilters: [], citations: [] };
+    let label = this.strings.getOrNull('emission_spectrum_colon')?.replaceAll(':', '').trim();
+    if (!label || label.startsWith('str:')) label = 'Emission spectrum';
+    return { type: 'EmissionSpectrum', element, elements, citations: elements.map((e) => citation(label, this.displayName(e), 'Emission', { id: e.symbol }, true)) };
+  }
+  comparison(p) {
+    const elements = elementKeys(p).map((k) => this.store.element(k)).filter(Boolean);
+    if (elements.length < 2) return null;
+    const values = new Map();
+    for (const fieldId of p.fieldIds) {
+      values.set(fieldId, elements.map((e) => {
+        const q = this.store.quantityIn(e, fieldId, p.targetUnit);
+        return valued(e, q, this.render(recValue(e, fieldId), q, p.targetUnit, e, fieldId));
+      }));
+    }
+    return { type: 'Comparison', elements, fieldIds: p.fieldIds, values, citations: elements.map((e) => this.citationFor(p.fieldIds[0] ?? 'name', e)) };
+  }
+  trend(p) {
+    const fieldId = p.fieldIds[0];
+    if (fieldId == null) return { type: 'Empty', describedFilters: describeFilters(p), citations: [] };
+    const pool = orderBy(candidates(p, this.store), (e) => e.atomicNumber);
+    const points = pool.map((e) => {
+      const q = this.store.quantityIn(e, fieldId, p.targetUnit);
+      return q ? valued(e, q, this.render(recValue(e, fieldId), q, p.targetUnit, e, fieldId)) : null;
+    }).filter(Boolean);
+    if (!points.length) return pool.length === 0 ? { type: 'Empty', describedFilters: describeFilters(p), citations: [] } : { type: 'NoData', fieldId, element: null, coverage: this.store.coverageOf(fieldId), citations: [] };
+    return { type: 'Trend', fieldId, points, missing: pool.length - points.length, wholeTable: p.filters.length === 0, citations: distinct([points[0], points[points.length - 1]]).map((pt) => this.citationFor(fieldId, pt.element)) };
+  }
+  explanation(p) {
+    const ex = p.literal != null ? this.explanations.byKey(p.literal) : null;
+    if (!ex) return null;
+    const trend = ex.card?.type === 'Trend' && this.entitlements.allowsField(ex.card.fieldId) ? this.trend(makePlan('Trend', { fieldIds: [ex.card.fieldId], filters: ex.card.filter ? [ex.card.filter] : [] })) : null;
+    const t = trend?.type === 'Trend' ? trend : null;
+    const ionization = ex.card?.type === 'Ionization' ? this.store.element(ex.card.elementKey) : null;
+    const pictured = ex.card?.type === 'Picture' ? this.store.element(ex.card.elementKey) : null;
+    return {
+      type: 'Explanation', key: ex.key, text: ex.text, language: ex.language, explainedTrend: t, ionization, about: ex.about != null ? this.store.element(ex.about) : null,
+      picture: pictured ? { kind: ex.card.kind, element: pictured } : null, citations: t?.citations ?? [],
+    };
+  }
+  elementList(p) {
+    const cands = candidates(p, this.store);
+    const fieldId = p.sortField;
+    if (fieldId == null) return { type: 'ElementList', results: cands.map((e) => valued(e, null, this.displayName(e))), fieldId: null, matched: cands.length, missing: 0, descending: p.sortDescending, citations: [], rankOffset: 0, runnerUp: null };
+    const subsetOnly = this.store.elements.filter((e) => p.filters.filter((f) => f.type !== 'FieldCompare' || f.fieldId !== fieldId).every((f) => filterOk(f, e, this.store)));
+    const missing = subsetOnly.filter((e) => this.store.quantityIn(e, fieldId, p.targetUnit) == null).length;
+    const vals = cands.map((e) => {
+      const q = this.store.quantityIn(e, fieldId, p.targetUnit);
+      return q ? valued(e, q, this.render(recValue(e, fieldId), q, p.targetUnit, e, fieldId)) : null;
+    }).filter(Boolean);
+    if (!vals.length) return subsetOnly.length === 0 ? { type: 'Empty', describedFilters: describeFilters(p), citations: [] } : { type: 'NoData', fieldId, element: null, coverage: this.store.coverageOf(fieldId), citations: [] };
+    const sorted = p.sortDescending ? orderBy(vals, desc((v) => mid(v.quantity))) : orderBy(vals, (v) => mid(v.quantity));
+    const offset = Math.max((p.fieldOrdinal ?? 1) - 1, 0);
+    const shown = sorted.slice(offset, offset + p.limit);
+    if (!shown.length) return { type: 'Empty', describedFilters: describeFilters(p), citations: [] };
+    return { type: 'ElementList', results: shown, fieldId, matched: cands.length, missing, descending: p.sortDescending, citations: shown.map((v) => this.citationFor(fieldId, v.element)), rankOffset: offset, runnerUp: p.limit === 1 && offset + 1 < sorted.length ? sorted[offset + 1] : null };
+  }
+  aggregate(p) {
+    const explicit = elementKeys(p).map((k) => this.store.element(k)).filter(Boolean);
+    const cands = explicit.length > 1 ? explicit : candidates(p, this.store);
+    if (p.aggregation === 'Count') return { type: 'Aggregate', aggregation: 'Count', fieldId: primaryField(p) ?? '', value: cands.length, unit: null, contributors: cands.map((e) => valued(e, null, this.displayName(e))), missing: 0, citations: [] };
+    const fieldId = primaryField(p);
+    if (fieldId == null) return { type: 'Empty', describedFilters: describeFilters(p), citations: [] };
+    const vals = cands.map((e) => {
+      const q = this.store.quantityIn(e, fieldId, p.targetUnit);
+      return q ? valued(e, q, this.render(recValue(e, fieldId), q, p.targetUnit, e, fieldId)) : null;
+    }).filter(Boolean);
+    if (!vals.length) return { type: 'NoData', fieldId, element: null, coverage: this.store.coverageOf(fieldId), citations: [] };
+    const nums = vals.map((v) => mid(v.quantity)).sort((a, b) => a - b);
+    const sum = nums.reduce((a, b) => a + b, 0);
+    const n = nums.length;
+    const value = {
+      Avg: sum / n, Sum: sum, Min: nums[0], Max: nums[n - 1],
+      Median: n % 2 === 1 ? nums[Math.floor(n / 2)] : (nums[n / 2 - 1] + nums[n / 2]) / 2, Range: nums[n - 1] - nums[0],
+    }[p.aggregation] ?? sum / n;
+    return { type: 'Aggregate', aggregation: p.aggregation, fieldId, value, unit: vals[0].quantity?.unit ?? null, contributors: vals, missing: cands.length - vals.length, citations: [this.citationFor(fieldId, vals[0].element)] };
+  }
+  dataset(p) {
+    const ref = p.entities.find((e) => e.type === 'DatasetRow');
+    if (!ref) return null;
+    const row = this.datasets.row(ref.dataset, ref.id);
+    if (!row) return null;
+    const more = p.literal != null ? this.explanation(p) : null;
+    return { type: 'Dataset', row, explanation: more, citations: [citation(row.title, ref.dataset, row.deepLink, { id: row.id }, true)] };
+  }
+  displayName(element) {
+    const name = this.localized?.name(element.key);
+    if (name && name.trim()) return name;
+    return element.key.length === 0 ? element.key : element.key[0].toUpperCase() + element.key.slice(1);
+  }
+  render(value, quantity, targetUnit, element = null, fieldId = null) {
+    if (targetUnit != null && quantity) return UnitConverter.formatValue(quantity.value) + (quantity.unit != null ? ` ${quantity.unit}` : '');
+    if (quantity) return this.withUnit(fieldId, quantity);
+    if (element && fieldId != null) {
+      const t = this.translated(element, fieldId);
+      if (t != null) return t;
+    }
+    switch (value?.kind) {
+      case 'text': return value.raw;
+      case 'enum': return value.localized;
+      case 'trace': return this.strings.get('ai_value_trace');
+      case 'struct': return Object.entries(value.parts).map(([k, q]) => `${k}: ${q.display}`).join(', ');
+      default: return '';
+    }
+  }
+  withUnit(fieldId, q) {
+    const spec = fieldId != null ? FIELD_BY_ID.get(fieldId) : null;
+    return spec ? displayWithUnit(spec, q, (k) => this.strings.get(k)) : q.display;
+  }
+  translated(element, fieldId) {
+    const spec = FIELD_BY_ID.get(fieldId);
+    if (!spec || !spec.localized) return null;
+    return this.localized?.text(element.key, fieldId) ?? null;
+  }
+  citationFor(fieldId, element) {
+    const spec = FIELD_BY_ID.get(fieldId);
+    const label = spec ? this.strings.getOrNull(spec.labelKey) : null;
+    return citation((label ?? fieldId).replaceAll(':', '').trim(), this.displayName(element), spec?.deepLink ?? 'ElementInfo', { key: element.key });
+  }
+  gasLaw(p) {
+    const raw = p.rawQuery;
+    const first = (dim, unit) => QuantityScanner.of(raw, dim).map((q) => QuantityScanner.inUnit(q, unit)).find((v) => v != null) ?? null;
+    const atm = first('Pressure', 'atm');
+    const litres = first('Volume', 'L');
+    const kelvin = first('Temperature', 'K');
+    const amount = first('Amount', 'mol');
+    const gm = matchesOf(GRAMS, raw.toLowerCase())[0];
+    const grams = gm ? tryNumber(gm[1]) : null;
+    const formula = p.literal != null ? ChemistryMath.parseFormula(p.literal, this.atomicMass) : null;
+    const moles = amount ?? (grams != null && formula ? grams / formula.molarMass : null);
+    const stp = p.evidence.includes('stp');
+    const solution = GasLaw.solve(atm ?? (stp ? GasLaw.STP_ATM : null), litres, moles, kelvin ?? (stp ? GasLaw.STP_KELVIN : null));
+    if (!solution) return null;
+    const citations = formula ? formula.parts.map((pt) => this.store.bySymbol(pt.symbol)).filter(Boolean).map((e) => this.citationFor('atomic_mass', e)).slice(0, 3) : [];
+    return { type: 'GasLaw', solution, substance: formula?.formula ?? null, grams: amount == null && formula ? grams : null, molarMass: formula?.molarMass ?? null, stp: stp && (atm == null || kelvin == null), citations };
+  }
+  composition = (formula) => {
+    const p = ChemistryMath.parseFormula(formula, this.atomicMass);
+    return p ? new Map(p.parts.map((x) => [x.symbol, x.count])) : null;
+  };
+  ph(p) {
+    if (p.literal == null) return null;
+    const molarity = QuantityScanner.of(p.rawQuery, 'Molarity').map((q) => QuantityScanner.inUnit(q, 'M')).find((v) => v != null) ?? null;
+    if (molarity == null) return null;
+    const strong = AcidBase.strong(p.literal, this.composition);
+    if (!strong) return null;
+    const result = AcidBase.solve(strong.formula, strong.base, molarity);
+    return result ? { type: 'Ph', result, citations: [] } : null;
+  }
+  atomicMassCitations(symbols) {
+    return [...symbols].map((s) => this.store.bySymbol(s)).filter(Boolean).map((e) => this.citationFor('atomic_mass', e)).slice(0, 3);
+  }
+  empiricalFormula(p) {
+    if (p.literal == null) return null;
+    const parts = p.literal.split('|');
+    const molarMass = parts.length > 1 ? tryNumber(parts[1]) : null;
+    const body = parts[0];
+    let result;
+    if (body.startsWith('formula:')) {
+      const parsed = ChemistryMath.parseFormula(body.slice(8), this.atomicMass);
+      if (!parsed) return null;
+      const counts = new Map();
+      for (const pt of parsed.parts) counts.set(pt.symbol, (counts.get(pt.symbol) ?? 0) + pt.count);
+      result = Empirical.fromFormula(parsed.formula, counts, this.atomicMass);
+      if (result && molarMass != null) result = { ...result, molecularFormula: Empirical.molecularOf(result.counts, result.empiricalMass, molarMass) };
+    } else {
+      const masses = new Map();
+      for (const entry of body.split(';')) {
+        const pair = entry.split('=');
+        const v = pair.length === 2 ? tryNumber(pair[1]) : null;
+        if (v == null) return null;
+        masses.set(pair[0], v);
+      }
+      result = Empirical.fromMasses(masses, this.atomicMass, molarMass);
+    }
+    return result ? { type: 'EmpiricalFormula', result, citations: this.atomicMassCitations(result.counts.keys()) } : null;
+  }
+  stoichiometry(p) {
+    const parts = p.literal?.split('|');
+    if (!parts || parts.length !== 3) return null;
+    const sides = EquationBalancer.parse(parts[0], (s) => this.store.bySymbol(s) != null);
+    if (sides.kind !== 'Sides') return null;
+    const balanced = EquationBalancer.balance(sides.reactants, sides.products);
+    if (balanced.kind !== 'Balanced') return null;
+    const lines = [];
+    for (const [term, reactant] of [...balanced.reactants.map((t) => [t, true]), ...balanced.products.map((t) => [t, false])]) {
+      const parsed = ChemistryMath.parseFormula(term.formula, this.atomicMass);
+      if (!parsed) return null;
+      lines.push({ formula: term.formula, coefficient: term.coefficient, molarMass: parsed.molarMass, reactant });
+    }
+    const givens = [];
+    for (const entry of parts[1].split(';').filter(Boolean)) {
+      const pair = entry.split('=');
+      if (pair.length !== 2) return null;
+      const amount = pair[1].split(' ');
+      const number = amount.length === 2 ? tryNumber(amount[0]) : null;
+      if (number == null) return null;
+      const index = lines.findIndex((l) => l.formula === pair[0]);
+      if (index < 0) return null;
+      givens.push(amount[1] === 'mol' ? { index, moles: number, grams: null } : { index, moles: number / lines[index].molarMass, grams: number });
+    }
+    const result = Stoichiometry.solve(lines, givens);
+    if (!result) return null;
+    const targets = parts[2].split(',').filter(Boolean).map((f) => lines.findIndex((l) => l.formula === f)).filter((i) => i >= 0);
+    return { type: 'Stoichiometry', result, targets, citations: this.atomicMassCitations(distinct(sides.reactants.flatMap((s) => [...s.counts.keys()]))) };
+  }
+  ionElectrons(p) {
+    const [symbol, size] = p.literal.split(':');
+    const element = this.store.bySymbol(symbol);
+    const charge = parseInt(size, 10);
+    if (!element || !Number.isFinite(charge) || element.atomicNumber - charge < 0) return null;
+    return { type: 'IonElectrons', element, charge, electrons: element.atomicNumber - charge, citations: [this.citationFor('protons', element)] };
+  }
+  ionConfig(p) {
+    const parts = p.literal?.split(':');
+    if (!parts || parts.length !== 2) return null;
+    if (!/^[+-]?\d+$/.test(parts[1])) return null;
+    const charge = parseInt(parts[1], 10);
+    if (charge === 0) return null;
+    const element = this.store.bySymbol(parts[0]);
+    if (!element) return null;
+    const outer = recValue(element, 'electron_configuration');
+    if (outer.kind !== 'text') return null;
+    const neutral = IonConfig.ion(element.atomicNumber, outer.raw, 0);
+    const ion = IonConfig.ion(element.atomicNumber, outer.raw, charge);
+    if (!neutral || !ion) return null;
+    return { type: 'IonConfiguration', element, charge, neutral, ion, citations: [this.citationFor('electron_configuration', element)] };
+  }
+}
+const { filterMatches : filterOk } = modules.plan;
+const describeFilters = (p) => p.filters.map((f) => f.type);
+
+// ---------- AiEngine ----------
+function resultKeys(r) {
+  switch (r.type) {
+    case 'EmissionSpectrum': return r.elements.map((e) => e.key);
+    case 'Property': case 'Isotopes': case 'Safety': case 'Nuclide': case 'Decay': case 'IonConfiguration':
+      return [r.element.key];
+    case 'Comparison': return r.elements.map((e) => e.key);
+    case 'ElementList': return r.results.map((v) => v.element.key);
+    case 'Trend': return r.points.map((v) => v.element.key);
+    case 'IonElectrons': return [r.element.key];
+    case 'Explanation': return r.explainedTrend?.points.map((v) => v.element.key) ?? (r.about ? [r.about.key] : r.ionization ? [r.ionization.key] : []);
+    case 'Aggregate': return r.contributors.map((v) => v.element.key);
+    case 'Comparative': return [r.winner.key, r.loser.key];
+    case 'Neighbour': return [r.to.key];
+    case 'IsotopeComparison': return distinct([r.left.element.key, r.right.element.key]);
+    case 'NoData': case 'Locked': return r.element ? [r.element.key] : [];
+    default: return [];
+  }
+}
+
+class AiEngine {
+  constructor(store, datasets, localized, strings, entities, retriever, entitlements = null, cardPolicy = null, explanations = null) {
+    this.store = store;
+    this.planner = new QueryPlanner(store, datasets, entities, new FieldResolver(strings), retriever, explanations);
+    this.executor = new QueryExecutor(store, datasets, localized, strings, entitlements, explanations);
+    this.composer = new AnswerComposer(store, localized, strings, cardPolicy);
+    this.questionParts = new QuestionParts(this.planner);
+    this.lastPlan = null;
+    this.lastDecline = null;
+  }
+  answer(query, state) {
+    this.lastPlan = null;
+    this.lastDecline = null;
+    if (!query || !query.trim()) return this.declined('NoMatch');
+    const found = this.isListed(query) ? null : this.several(ClauseSplitter.sentences(query), state);
+    const body = found ?? this.body(query, state);
+    if (!body) return null;
+    return { text: body.text + this.composer.citationsFor(body.citations), actions: body.actions, cards: body.cards, card: body.cards[0] ?? null };
+  }
+  /**
+   * The answer to `query` without its sources, which stand once under everything that is said together:
+   * { text, cards, actions, citations, about: the elements it names }. One sentence, that may ask for several things.
+   */
+  body(query, state) {
+    this.lastPlan = null;
+    this.lastDecline = null;
+    // A question with an answer of its own is not split in two: "difference between fission and fusion".
+    const listed = this.isListed(query);
+    const p = this.planner.plan(query, state);
+    const claimed = p.intent !== 'Unknown' && p.confidence >= this.planner.threshold;
+    const plans = !listed && (claimed || p.intent === 'Unknown') ? this.partPlans(query, p, state) : null;
+    const spread = plans ? this.run(plans, state) : null;
+    if (spread) return spread;
+    const joined = listed ? null : this.several(ClauseSplitter.clauses(query), state);
+    if (joined) return joined;
+    if (!claimed) return this.declined(p.intent === 'Unknown' ? p.declined ?? 'NoMatch' : 'LowConfidence');
+    return this.run([p], state) ?? this.declined('NoResult');
+  }
+  /** The plans `query` needs, or null when `p` is enough. */
+  partPlans(query, p, state) {
+    const parts = this.questionParts.of(query, p, state);
+    if (parts || !['PropertyLookup', 'Unknown'].includes(p.intent) || state.lastPlan?.intent !== 'Trend') return parts;
+    // "The trend of electronegativity in group 17 and ionization energy in period 3": the second is a trend too.
+    const trend = this.planner.plan(`${Lexicon.TREND_WORDS[0]} ${query}`, state);
+    return trend.intent === 'Trend' && trend.filters.length && this.planner.entities.resolveAll(query, 1).length === 0 ? [trend] : null;
+  }
+  /** What `plans` say, one after another; null unless each of them says something. */
+  run(plans, state) {
+    const scratch = state.copyOf();
+    const said = new Assembly();
+    const citations = [];
+    const actions = [];
+    for (const p of plans) {
+      const result = this.executor.execute(p);
+      const composed = result ? this.composer.composeBody(result, p) : null;
+      if (!composed?.text?.trim()) return null;
+      said.add(composed.text, composed.cards);
+      // On its own a card stands after everything that is said, the sources too.
+      if (plans.length === 1 && composed.cards.length === 1) said.cards = composed.cards;
+      citations.push(...result.citations);
+      actions.push(...composed.actions);
+      scratch.noteAnswer(p, resultKeys(result));
+    }
+    const last = plans[plans.length - 1];
+    const about = distinct(plans.flatMap((p) => elementKeys(p)));
+    // What comes next is about all of it: "which is denser?" after two elements, "and silver?" after two values.
+    if (plans.length > 1) {
+      const values = plans.filter((p) => p.intent === 'PropertyLookup');
+      if (about.length === 1 && values.length) scratch.noteAnswer(withPlan(values[0], { fieldIds: distinct(values.flatMap((p) => p.fieldIds)) }), about);
+      scratch.noteTogether(about);
+    }
+    state.adopt(scratch);
+    this.lastPlan = last;
+    const sources = distinct(citations, (c) => `${c.label}\u0000${c.source}`);
+    return { text: said.text, cards: said.cards, about, citations: plans.length > 1 ? sources : sources.slice(0, SOURCES_OF_ONE), actions: distinct(actions, (a) => a.label) };
+  }
+  declined(reason) {
+    this.lastDecline = reason;
+    return null;
+  }
+  /** The answers to `parts` together, each read in the light of the one before; null unless all of them have one. */
+  several(parts, state) {
+    if (parts.length < 2) return null;
+    const scratch = state.copyOf();
+    const said = new Assembly();
+    const bodies = [];
+    for (const part of parts) {
+      const body = this.body(part, scratch);
+      if (!body) return null;
+      said.add(body.text, body.cards);
+      bodies.push(body);
+    }
+    const about = distinct(bodies.flatMap((b) => b.about));
+    scratch.noteTogether(about);
+    state.adopt(scratch);
+    return {
+      text: said.text, cards: said.cards, about, citations: distinct(bodies.flatMap((b) => b.citations), (c) => `${c.label}\u0000${c.source}`),
+      actions: distinct(bodies.flatMap((b) => b.actions), (a) => a.label),
+    };
+  }
+  plan(query, state) {
+    return this.planner.plan(query, state);
+  }
+  /** Whether an explanation lists `query` as one of its questions. */
+  isListed(query) {
+    return this.planner.listedPlan(query) != null;
+  }
+  /** The questions to offer after the explanation `key`. */
+  nextQuestions(key) {
+    return this.planner.explanations.nextQuestions?.(key) ?? [];
+  }
+  wouldAnswer(query, state) {
+    const p = this.planner.plan(query, state.copyOf());
+    return p && p.intent !== 'Unknown' && p.confidence >= this.planner.threshold ? p : null;
+  }
+  answerFor(intent, elementKey) {
+    const p = makePlan(intent, { entities: [Ent.element(elementKey)], limit: intent === 'Isotopes' ? 8 : 1, confidence: 1 });
+    const result = this.executor.execute(p);
+    if (!result) return null;
+    this.lastPlan = p;
+    return this.composer.compose(result, p);
+  }
+  fieldAnswerFor(elementKey, fieldId) {
+    const element = this.store.element(elementKey);
+    if (!element || isMissing(recValue(element, fieldId))) return null;
+    const p = makePlan('PropertyLookup', { entities: [Ent.element(elementKey)], fieldIds: [fieldId], confidence: 1 });
+    const result = this.executor.execute(p);
+    if (!result) return null;
+    this.lastPlan = p;
+    return this.composer.compose(result, p);
+  }
+  categoryAnswerFor(elementKey, category) {
+    const element = this.store.element(elementKey);
+    if (!element) return null;
+    const populated = fieldsInCategory(category).filter((s) => !isMissing(recValue(element, s.id))).map((s) => s.id);
+    if (!populated.length) return null;
+    const p = makePlan('CategoryLookup', { entities: [Ent.element(elementKey)], fieldIds: populated, confidence: 1 });
+    const result = this.executor.execute(p);
+    if (!result) return null;
+    this.lastPlan = p;
+    return this.composer.compose(result, p);
+  }
+}
+
+return { QueryExecutor, resultKeys, AiEngine };
+})();
+modules.guides = (() => {
+// Ask Atomic and the guides (Atomic.Core/Ai/GuideAnswers.cs, Android's GuideAnswers.kt): the questions the guides in
+// Learn put to their readers, answered as the guides do, and maths as the mathematics guides ask it. The orchestrator
+// asks these before the engine, which would read "In DNA" as indium.
+//
+// - What a guide suggests asking under its "Ask Atomic" heading is answered from data/guide-answers.json, and its
+//   "Check yourself" questions with the right option from its answer key; the build gathers both into
+//   assets/learn/answers.json. A question matches only when it says the same thing: nearly the same words, and never
+//   other elements, formulas or numbers, so "How many valence electrons does nitrogen have?" is not answered with
+//   oxygen's.
+// - Maths: arithmetic in the order of operations, powers, roots, fractions as decimals, rounding, substitution and
+//   equations in one unknown ("Solve 5x = 35"). Only a message that is nothing but the sum is taken.
+// The guides are in English, so their answers are too; what Ask Atomic says around them is translated.
+
+const SUB = '₀₁₂₃₄₅₆₇₈₉';
+const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+const digits = (s) => s.replace(/[₀-₉]/g, (d) => SUB.indexOf(d)).replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, (d) => SUP.indexOf(d));
+
+// "Why" and "how" stay: "Why must equations be balanced?" is not "Which equation is balanced?".
+const STOP = new Set('a an the of is are was were be do does did to in on at for and or it its this that these those what which who whom when where can could would should will shall may might must i me my you your we our they their there here so than then as by with from into about tell explain please one mean means meaning meant definition define'.split(' '));
+const ELEMENTS = new Set('hydrogen helium lithium beryllium boron carbon nitrogen oxygen fluorine neon sodium magnesium aluminium aluminum silicon phosphorus sulfur sulphur chlorine argon potassium calcium scandium titanium vanadium chromium manganese iron cobalt nickel copper zinc gallium germanium arsenic selenium bromine krypton rubidium strontium yttrium zirconium niobium molybdenum technetium ruthenium rhodium palladium silver cadmium indium tin antimony tellurium iodine xenon caesium cesium barium lanthanum cerium praseodymium neodymium promethium samarium europium gadolinium terbium dysprosium holmium erbium thulium ytterbium lutetium hafnium tantalum tungsten rhenium osmium iridium platinum gold mercury thallium lead bismuth polonium astatine radon francium radium actinium thorium protactinium uranium neptunium plutonium americium curium berkelium californium einsteinium fermium mendelevium nobelium lawrencium rutherfordium dubnium seaborgium bohrium hassium meitnerium darmstadtium roentgenium copernicium nihonium flerovium moscovium livermorium tennessine oganesson'.split(' '));
+const THRESHOLD = 0.72;
+
+/** The meaningful words, plurals as singulars and -ing as the word, on both sides alike: "gases"/"gas". */
+function tokens(s) {
+  return digits(String(s).toLowerCase()).normalize('NFD').replace(/\p{Mn}+/gu, '').replace(/[’‘`´]/g, "'").replace(/'s\b/g, '').replace(/'/g, '')
+    .split(/[^\p{L}\p{N}]+/u).filter((w) => w && !STOP.has(w))
+    .map((w) => (ELEMENTS.has(w) ? w : w.length > 6 && w.endsWith('ing') ? w.slice(0, -3) : w.length > 4 && /[^s]s$/.test(w) ? w.slice(0, -1) : w));
+}
+const indexOf = (words) => ({ words: new Set(words), elements: new Set(words.filter((w) => ELEMENTS.has(w))), numbers: new Set(words.filter((w) => /\d/.test(w))) });
+const same = (a, b) => a.size === b.size && [...a].every((x) => b.has(x));
+
+class GuideAnswers {
+  /** entries: [{ q, a, kind: 'ask'|'quiz', id, title }], as the build writes them. */
+  constructor(entries) {
+    this.index = (entries || []).map((e) => ({ entry: e, ...indexOf(tokens(e.q)) }));
+  }
+  /** The guide question `message` asks, if any: Dice overlap of the meaningful words, same elements and numbers. */
+  match(message) {
+    const words = tokens(message);
+    if (!words.length) return null;
+    const m = indexOf(words);
+    let best = null, bestScore = 0;
+    for (const e of this.index) {
+      if (!same(m.elements, e.elements) || !same(m.numbers, e.numbers)) continue;
+      // "What is an acid and a base" is not "Is ammonia an acid or a base?".
+      if (m.words.size < 3 && !m.elements.size && e.words.size > m.words.size) continue;
+      let both = 0;
+      for (const w of m.words) if (e.words.has(w)) both++;
+      const score = (2 * both) / (m.words.size + e.words.size) + (e.entry.kind === 'ask' ? 0.001 : 0);
+      if (score > bestScore) { best = e.entry; bestScore = score; }
+    }
+    return bestScore >= THRESHOLD ? best : null;
+  }
+}
+
+/** Ten significant digits, at most nine decimals, in the reader's way of writing numbers; null for no number. */
+function show(v, language) {
+  if (!Number.isFinite(v)) return null;
+  return Number(v.toPrecision(10)).toLocaleString(language, { maximumFractionDigits: 9, useGrouping: false }).replace(/^-/, '−');
+}
+const number = (s) => Number(s.replace(',', '.'));
+
+/** Arithmetic with x standing for a number: + − × ÷, powers (^ or ²), √, brackets and "5x" for 5 × x. Throws. */
+function evaluate(source, x = null) {
+  const s = source.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, (m) => `^${digits(m)}`).replace(/[−–]/g, '-').replace(/[×·*]/g, '*').replace(/[÷:]/g, '/').replace(/\s+/g, '');
+  let i = 0;
+  function primary() {
+    if (s[i] === '(') { i++; const v = sum(); if (s[i] !== ')') throw new Error('bracket'); i++; return v; }
+    if (s[i] === '√') { i++; return Math.sqrt(power()); }
+    if (s[i] === 'x') { i++; if (x == null) throw new Error('x'); return x; }
+    const m = /^\d+(?:[.,]\d+)?/.exec(s.slice(i));
+    if (!m) throw new Error('number');
+    i += m[0].length;
+    return number(m[0]);
+  }
+  function power() {
+    const base = primary();
+    if (s[i] !== '^') return base;
+    i++;
+    return base ** unary();
+  }
+  function unary() {
+    if (s[i] === '-') { i++; return -unary(); }
+    if (s[i] === '+') { i++; return unary(); }
+    return power();
+  }
+  function product() {
+    let v = unary();
+    for (;;) {
+      if (s[i] === '*') { i++; v *= unary(); }
+      else if (s[i] === '/') { i++; v /= unary(); }
+      else if (s[i] === '(' || s[i] === 'x' || s[i] === '√') v *= unary();
+      else return v;
+    }
+  }
+  function sum() {
+    let v = product();
+    for (;;) {
+      if (s[i] === '+') { i++; v += product(); }
+      else if (s[i] === '-') { i++; v -= product(); }
+      else return v;
+    }
+  }
+  const v = sum();
+  if (i !== s.length) throw new Error('rest');
+  return v;
+}
+const attempt = (f) => { try { return f(); } catch { return null; } };
+const PLACES = { one: 1, two: 2, three: 3, four: 4 };
+
+const PERCENT_OF = /^ (?:what is |what's |whats |calculate |work out |how much is |find )?(\d+(?:[.,]\d+)?) ?(?:%|percent|per cent|procent|prozent|por ciento|pour cent|per cento|por cento|persent|porsiyento) (?:of|av|von|de|di|van|ng) (\d+(?:[.,]\d+)?) $/;
+
+/** The answer to `message`, when it is a sum; null for anything else (GuideMaths.Answer). */
+function guideMaths(message, strings) {
+  const lang = strings.language;
+  let q = ` ${String(message).toLowerCase().replace(/[?!]/g, ' ').replace(/\s+/g, ' ').trim()} `;
+
+  // Rounding: "Round 12.47 to one decimal place". Halves go away from zero, read off the decimal as typed.
+  const round = q.match(/ round (-?\d+(?:[.,]\d+)?) to (?:(\d+|one|two|three|four) decimal places?|(?:the )?nearest whole number) /);
+  if (round) {
+    const places = round[2] ? PLACES[round[2]] ?? Number(round[2]) : 0;
+    const v = number(round[1]);
+    const d = Math.min(places, 15);
+    const r = Math.sign(v) * Number(`${Math.round(Number(`${Math.abs(v)}e${d}`))}e-${d}`);
+    return strings.get('ai_math_rounded', show(v, lang), places, r.toFixed(d));
+  }
+
+  // "If y = 4, what is 3y?"
+  const sub = q.match(/ if ([a-z]) = (-?\d+(?:[.,]\d+)?)[, ]+(?:what is|find|calculate) (.+?) $/);
+  if (sub) {
+    return attempt(() => {
+      const given = number(sub[2]);
+      const v = show(evaluate(sub[3].replaceAll(sub[1], 'x').replace(/=\s*$/, ''), given), lang);
+      return v == null ? null : strings.get('ai_math_substituted', sub[1], show(given, lang), sub[3].trim(), v);
+    });
+  }
+
+  // "25% of 80", "what is 15 percent of 200".
+  const share = q.match(PERCENT_OF);
+  if (share) {
+    return attempt(() => {
+      const part = number(share[1]), whole = number(share[2]);
+      const v = show((part / 100) * whole, lang);
+      return v == null ? null : `**${show(part, lang)}% × ${show(whole, lang)} = ${v}**`;
+    });
+  }
+
+  // Words for the signs.
+  q = q.replace(/ (?:to the power of|raised to(?: the power of)?) /g, ' ^ ').replace(/ squared /g, ' ^2 ').replace(/ cubed /g, ' ^3 ')
+    .replace(/ (?:the )?square root of /g, ' √').replace(/ times | multiplied by /g, ' × ').replace(/ divided by | over /g, ' ÷ ').replace(/ plus /g, ' + ').replace(/ minus /g, ' − ');
+  const decimal = q.includes(' as a decimal ');
+  q = q.replace(' as a decimal ', ' ').replace(/\.\s*$/, '').replace(/^ (?:how (?:do|can) (?:i|you) solve|what is|what's|whats|calculate|work out|evaluate|how much is|solve(?: for x)?|find x in|find) /, ' ').replace(/ =\s*$/, ' ').trim();
+
+  // An equation in one unknown (the letter is x, y, n or a, as the guides write them).
+  const letters = [...new Set(q.match(/[a-z]/g) || [])];
+  if (q.includes('=') && letters.length === 1 && 'xyna'.includes(letters[0]) && /\d/.test(q)) {
+    const sides = q.split('=');
+    if (sides.length !== 2 || !sides[1].trim()) return null;
+    const [l, r] = sides.map((s) => s.replaceAll(letters[0], 'x'));
+    return attempt(() => {
+      const f = (x) => evaluate(l, x) - evaluate(r, x);
+      const f0 = f(0), slope = f(1) - f0;
+      if (!Number.isFinite(slope) || Math.abs(slope) < 1e-12 || Math.abs(f(2) - f0 - 2 * slope) > 1e-9) return null;
+      const x = -f0 / slope;
+      const shown = show(x, lang), check = show(evaluate(r, x), lang);
+      return shown == null || check == null ? null : strings.get('ai_math_solved', letters[0], shown, `${sides[0].trim()} = ${sides[1].trim()}`, check);
+    });
+  }
+
+  // Plain arithmetic: nothing but numbers and signs, and at least one sign (a bare number is not a question).
+  if (letters.length || !/\d/.test(q) || !/[-+−×*·/÷^√⁰¹²³⁴⁵⁶⁷⁸⁹()]/.test(q.replace(/^-/, '')) || !/^[\d\s.,+\-−–×*·/÷:^√⁰¹²³⁴⁵⁶⁷⁸⁹()]+$/.test(q)) return null;
+  return attempt(() => {
+    const v = show(evaluate(q), lang);
+    if (v == null) return null;
+    const shown = q.replace(/\s+/g, ' ').replace(/\*/g, '×').replace(/\s*\^\s*(-?\d+)/g, (m, e) => [...e].map((d) => (d === '-' ? '⁻' : SUP[d])).join(''));
+    return decimal ? strings.get('ai_math_decimal', shown, v) : `**${shown} = ${v}**`;
+  });
+}
+
+return { tokens, GuideAnswers, evaluate, guideMaths };
+})();
+modules.units = (() => {
+// Everyday units, for "100 km to miles" (EverydayUnits in the apps). The engine converts the units its data is in;
+// lengths, masses and volumes from daily life would only confuse it ("in" and "m" are words and symbols), so they are
+// read here, and only when the whole message is a conversion. Two units the engine knows are left to it.
+const { UnitConverter } = modules.data;
+const { workingsNumber } = modules.compose;
+
+// Symbol: [kind, size in the kind's base unit, the words for it]
+const UNITS = {
+  km: ['length', 1000, 'km kilometer kilometers kilometre kilometres kilometern kilometro kilometros quilometro quilometros chilometro chilometri'],
+  m: ['length', 1, 'm meter meters metre metres metern metro metros metri'],
+  dm: ['length', 0.1, 'dm decimeter decimeters decimetre decimetres'],
+  cm: ['length', 0.01, 'cm centimeter centimeters centimetre centimetres centimetro centimetros centimetri'],
+  mm: ['length', 0.001, 'mm millimeter millimeters millimetre millimetres milimetro milimetros millimetri'],
+  mi: ['length', 1609.344, 'mi mile miles meile meilen milla millas milha milhas miglio miglia'],
+  yd: ['length', 0.9144, 'yd yard yards'],
+  ft: ['length', 0.3048, 'ft foot feet fuss pie pies pied pieds piede piedi'],
+  in: ['length', 0.0254, 'in inch inches tum zoll pulgada pulgadas pouce pouces polegada polegadas pollice pollici'],
+  kg: ['mass', 1000, 'kg kilo kilos kilogram kilograms kilogramme kilogrammes kilogramm kilogramo kilogramos quilograma quilogramas chilogrammo chilogrammi'],
+  g: ['mass', 1, 'g gram grams gramme grammes gramm gramo gramos grama gramas grammo grammi'],
+  mg: ['mass', 0.001, 'mg milligram milligrams milligramme milligrammes milligramm miligramo miligramos'],
+  lb: ['mass', 453.59237, 'lb lbs pound pounds pund pfund libra libras livre livres libbra libbre'],
+  oz: ['mass', 28.349523125, 'oz ounce ounces unze unzen onza onzas once onces oncia once'],
+  L: ['volume', 1, 'l liter liters litre litres litro litros litri'],
+  dL: ['volume', 0.1, 'dl deciliter deciliters decilitre decilitres'],
+  mL: ['volume', 0.001, 'ml milliliter milliliters millilitre millilitres mililitro mililitros millilitri'],
+  gal: ['volume', 3.785411784, 'gal gallon gallons gallonen galon galones galao galoes gallone galloni'],
+  J: ['energy', 1, 'j joule joules'],
+  kJ: ['energy', 1000, 'kj kilojoule kilojoules'],
+  cal: ['energy', 4.184, 'cal calorie calories kalori kalorien caloria calorias calorie'],
+  kcal: ['energy', 4184, 'kcal kilocalorie kilocalories kilokalori kilokalorien kilocaloria kilocalorias'],
+};
+const BY_WORD = new Map(Object.entries(UNITS).flatMap(([symbol, [, , words]]) => words.split(' ').map((w) => [w, symbol])));
+const LINK = 'to|in|into|as|till|i|nach|zu|en|a|em|para|vers|na|sa';
+const NUMBER = '(-?\\d+(?:[.,]\\d+)?)';
+const FORWARD = new RegExp(`^(?:\\S+ ){0,3}?${NUMBER} ?(\\p{L}+) (?:${LINK}) (\\p{L}+)$`, 'u');
+const HOW_MANY = new RegExp(`^how (?:many|much) (\\p{L}+) (?:is|are|in|are in|is in|are there in) ${NUMBER} ?(\\p{L}+)$`, 'u');
+
+/** The answer to `message`, when all of it is one everyday conversion; null for anything else. */
+function everydayUnits(message, strings) {
+  const q = String(message).toLowerCase().normalize('NFD').replace(/\p{Mn}+/gu, '').replace(/[?!=]/g, ' ').replace(/\.\s*$/, '').replace(/\s+/g, ' ').trim();
+  const f = FORWARD.exec(q);
+  const h = f ? null : HOW_MANY.exec(q);
+  if (!f && !h) return null;
+  const [amount, fromWord, toWord] = f ? [f[1], f[2], f[3]] : [h[2], h[3], h[1]];
+  const from = BY_WORD.get(fromWord), to = BY_WORD.get(toWord);
+  if (!from || !to || from === to || UNITS[from][0] !== UNITS[to][0]) return null;
+  if (UnitConverter.knownUnit(from) != null && UnitConverter.knownUnit(to) != null && UnitConverter.convertible(from, to)) return null;
+  const value = Number(amount.replace(',', '.'));
+  return strings.get('ai_unit_converted', workingsNumber(value), from, workingsNumber((value * UNITS[from][1]) / UNITS[to][1]), to);
+}
+
+return { everydayUnits };
+})();
+modules.chat = (() => {
+// Ask Atomic, the conversation: the port of the Windows app's Atomic.Core/Ai/ChatOrchestrator.cs and the helpers it
+// calls (ElementQuiz, QuizRun and the Learning Games' question generators, FollowUps, ElementOverview,
+// ElementNarrative, ElementMoreInfo, ElementReactions, ElementSimilarity, AppFeatures, ScreenChips, InterestProfile,
+// RateLimit), plus the RetrievalService that holds one index per language and the string provider.
+const { javaFormat, jre, replaceAll, matchesOf, orderBy, desc, distinct, roundAway, ordinal, numberText, isHan } = modules.text;
+const {
+  KnowledgeStore, DatasetIndex, Explanations, LocalizedView, buildOverlay, DataFacts, ReactivityScale, ChemistryMath,
+  UnitConverter, SERIES_LABEL_KEY, FIELD_BY_ID, sentenceLabel, valenceElectrons, recValue, recQuantity, isMissing, mid,
+} = modules.data;
+const { DialogueState, Entitlements, CALCULATIONS, elementKeys, filterEquals, filterMatches } = modules.plan;
+const { TextMatching, FuzzyMatch, EntityResolver, Bm25Index, HybridRetriever } = modules.retrieval;
+const { OperatorExtractor, LanguageDetector, ClauseSplitter } = modules.nlu;
+const { AiEngine } = modules.exec;
+const { DEFAULT_POLICY, Assembly, cardAt, placeOf } = modules.cards;
+const { guideMaths } = modules.guides;
+const { everydayUnits } = modules.units;
+const Lexicon = modules.lexicon;
+
+// ---------- Strings ----------
+/** IStringProvider over one language's table and English, both { key: text }; arrays are key.0, key.1… */
+class Strings {
+  constructor(language, table, english) {
+    this.language = language;
+    this.table = table || {};
+    this.english = english || {};
+  }
+  lookup(key) {
+    const own = this.table[key];
+    if (own != null && own !== '') return own;
+    return this.english[key] ?? null;
+  }
+  has(key) {
+    return this.lookup(key) != null;
+  }
+  get(key, ...args) {
+    const t = this.lookup(key);
+    if (t == null) return key;
+    return args.length > 0 ? javaFormat(t, args, this.language) : t;
+  }
+  getOrNull(key) {
+    return this.get(key);
+  }
+  array(key) {
+    const out = [];
+    for (let i = 0; ; i++) {
+      const v = this.lookup(`${key}.${i}`);
+      if (v == null) break;
+      out.push(v);
+    }
+    return out;
+  }
+  plural(key, count, ...args) {
+    const one = key + '.One';
+    const code = this.language.split('-')[0].toLowerCase();
+    const isOne = code === 'fr' || code === 'pt' || code === 'hi' ? count === 0 || count === 1 : code === 'zh' ? false : count === 1;
+    return this.get(isOne && this.has(one) ? one : key + '.Other', ...(args.length ? args : [count]));
+  }
+}
+
+// ---------- RetrievalService ----------
+/**
+ * The process-wide cache of the Windows RetrievalService. `data` is what the web build ships:
+ *   elements  { key: row } English element rows (PRO fields only when the plan allows)
+ *   aliases   [[language, { key: [name, symbol, number] }]] in the apps' language order
+ *   tables    the reference tables
+ *   trigrams  the language detector's model text, or null
+ *   explanations / screenChips  TSV text
+ *   overlay(language) → { rows: { key: row }, titles: tsv, explanations: tsv } | null, loaded on demand
+ */
+class RetrievalService {
+  constructor(data) {
+    this.data = data;
+    this.store = KnowledgeStore.build(data.elements);
+    this.datasets = DatasetIndex.build(data.tables, (key) => { const e = this.store.element(key); return e ? e.key[0].toUpperCase() + e.key.slice(1) : null; });
+    this.aliases = EntityResolver.buildAliases(data.aliases);
+    this.indexes = new Map();
+    this.resolvers = new Map();
+    this.overlays = new Map();
+    this.explanationsBy = new Map();
+    this.detector = data.trigrams ? LanguageDetector.parse(data.trigrams) : null;
+    this.screenChips = ScreenChips.parse(data.screenChips);
+  }
+  /** Registers a language's overlay once it is loaded (ensureLanguage in service.js). */
+  addOverlay(language, overlay) {
+    if (!overlay) return;
+    this.overlays.set(language, { view: buildOverlay(language, overlay.rows, DatasetIndex.parseTitles(overlay.titles)), explanations: overlay.explanations });
+    this.indexes.delete(language);
+    this.explanationsBy.delete(language);
+  }
+  localized(language) {
+    return this.overlays.get(language)?.view ?? this.overlays.get('en')?.view ?? null;
+  }
+  retriever(language) {
+    const view = this.localized(language);
+    let index = this.indexes.get(language);
+    if (!index) {
+      index = new Bm25Index(HybridRetriever.buildCorpus(this.store, this.datasets, view), language);
+      this.indexes.set(language, index);
+    }
+    return new HybridRetriever(this.store, this.datasets, index, this.resolver(language), view);
+  }
+  explanations(language) {
+    let e = this.explanationsBy.get(language);
+    if (!e) {
+      const own = this.overlays.get(language)?.explanations ?? null;
+      e = Explanations.parse(this.data.explanations, own, this.data.explanationsEn, language, TextMatching.normalizeForLookup,
+        (text) => TextMatching.splitQueryTokens(TextMatching.normalizeForLookup(text)), Lexicon.questionStopwords(language));
+      this.explanationsBy.set(language, e);
+    }
+    return e;
+  }
+  resolver(language) {
+    let r = this.resolvers.get(language);
+    if (!r) this.resolvers.set(language, (r = new EntityResolver(this.aliases, language)));
+    return r;
+  }
+  /** The language to answer in. A question that the active language lists is in that language, whatever its letters look like. */
+  detectLanguage(message, active) {
+    if (this.explanations(active).listsInOwnWords(message)) return active;
+    const byNames = (m, a) => this.resolver(a).detectLanguage(m, a);
+    return this.detector ? this.detector.detect(message, active, byNames) : byNames(message, active);
+  }
+}
+
+// ---------- Small helpers ----------
+const capitalise = (k) => (k ? k[0].toUpperCase() + k.slice(1) : k);
+const mentionsList = (normalized, phrases) => phrases.some((p) => (p.includes(' ') || [...p].some((c) => c.charCodeAt(0) > 0x2000) ? normalized.includes(p) : TextMatching.containsWord(normalized, p)));
+/** System.Random-like: next(n) in [0, n), next(a, b) in [a, b). */
+const random = (source = Math.random) => ({
+  next(a, b) {
+    if (b === undefined) return Math.floor(source() * a);
+    return a + Math.floor(source() * (b - a));
+  },
+});
+const shuffled = (xs, rnd) => {
+  const items = [...xs];
+  for (let i = items.length - 1; i > 0; i--) {
+    const j = rnd.next(i + 1);
+    [items[i], items[j]] = [items[j], items[i]];
+  }
+  return items;
+};
+const pick = (xs, rnd) => xs[rnd.next(xs.length)];
+const show = (element, fieldId) => {
+  const v = recValue(element, fieldId);
+  return v.kind === 'text' ? v.raw : v.kind === 'num' ? v.quantity.display : null;
+};
+
+// ---------- InterestProfile, ScreenChips, AppFeatures, RateLimit ----------
+class InterestProfile {
+  constructor() {
+    this.elements = new Map();
+  }
+  track(key) {
+    if (!key || !key.trim()) return;
+    const k = key.trim().toLowerCase();
+    this.elements.set(k, (this.elements.get(k) ?? 0) + 1);
+  }
+  get favourite() {
+    if (!this.elements.size) return null;
+    return orderBy([...this.elements], desc((e) => e[1]), [(e) => e[0], 1])[0][0];
+  }
+  load(counts) {
+    this.elements.clear();
+    for (const [k, n] of Object.entries(counts || {})) if (k && k.trim() && n > 0) this.elements.set(k.toLowerCase(), n);
+  }
+  toJSON() {
+    return Object.fromEntries(this.elements);
+  }
+}
+const ScreenChips = {
+  parse(text) {
+    const chips = new Map();
+    if (text == null) return { forScreen: () => [] };
+    const rows = text.split('\n').map((l) => l.replace(/\r+$/, '')).filter((l) => l.trim() && !l.startsWith('#')).slice(1);
+    for (const row of rows) {
+      const c = row.split('\t');
+      if (c.length < 3 || !c[2].trim()) continue;
+      const k = `${c[0]}\u0000${c[1]}`;
+      if (!chips.has(k)) chips.set(k, []);
+      chips.get(k).push(c[2].trim());
+    }
+    return { forScreen: (screen, language) => chips.get(`${screen}\u0000${language}`) ?? [] };
+  },
+};
+const FEATURE_ORDER = ['nuclide_table', 'emission_spectrum', 'flashcards', 'achievements', 'molar_mass', 'unit_converter', 'ideal_gas', 'reaction_balancer', 'capabilities'];
+const AppFeatures = {
+  resolve(n) {
+    if (!n || !n.trim()) return null;
+    for (const f of FEATURE_ORDER) {
+      const words = Lexicon.APP_FEATURE_WORDS.get(f);
+      if (words && words.some((k) => TextMatching.containsWord(n, k))) return `ai_feature_${f}`;
+    }
+    return null;
+  },
+};
+/** The daily allowance (RateLimit.cs): 16 free, 64 PRO, unlimited PRO+. */
+const RateLimit = {
+  FREE_DAILY: 16,
+  PRO_DAILY: 64,
+  dailyLimit: (tier) => (tier === 'ProPlus' ? Infinity : tier === 'Pro' ? 64 : 16),
+  canSend: (tier, used) => RateLimit.dailyLimit(tier) === Infinity || used < RateLimit.dailyLimit(tier),
+  remaining: (tier, used) => (RateLimit.dailyLimit(tier) === Infinity ? Infinity : Math.max(0, RateLimit.dailyLimit(tier) - used)),
+  badge(strings, tier, used) {
+    if (RateLimit.dailyLimit(tier) === Infinity) return strings.has('ai_limit_unlimited') ? strings.get('ai_limit_unlimited') : '∞';
+    return `${RateLimit.remaining(tier, used)}/${RateLimit.dailyLimit(tier)}`;
+  },
+  reached(strings, tier, resetAt) {
+    let t = strings.get('ai_rate_limit_reached', RateLimit.dailyLimit(tier));
+    if (resetAt) t += '\n' + strings.get('ai_rate_limit_resets', resetAt);
+    return t;
+  },
+};
+
+// ---------- Question generators (Atomic.Core/Quiz) used by chat quiz runs ----------
+class GeneratorContext {
+  constructor(store, names, strings, difficulty, rnd, scope = null) {
+    Object.assign(this, { store, names, strings, difficulty, random: rnd, scope });
+    this.rankable = new Map();
+  }
+  inScope = (e) => this.scope == null || this.scope.has(e.key);
+  name(e) {
+    const l = this.names?.name(e.key);
+    return l && l.trim() ? l : capitalise(e.key);
+  }
+  string(key, ...args) {
+    return this.strings.get(key, ...args);
+  }
+  seriesLabel(series) {
+    return this.strings.get(SERIES_LABEL_KEY[series]);
+  }
+  rankableFor(fieldId) {
+    if (!this.rankable.has(fieldId)) {
+      this.rankable.set(fieldId, this.store.elements.filter(this.inScope).map((e) => ({ element: e, value: recQuantity(e, fieldId) })).filter((p) => p.value && p.value.high == null));
+    }
+    return this.rankable.get(fieldId);
+  }
+}
+// `category` and `subjectKey` name the study card an answer reviews (../study.js); only the study skills have one.
+const q = (question, correctAnswer, alternatives, baseXp, subjectKey = null, category = null) => ({ question, correctAnswer, alternatives, baseXp, subjectKey, category });
+const BASIC_FIELDS = [
+  ['atomic_mass', 'question_highest_atomic_mass', 'question_lowest_atomic_mass'], ['density', 'question_highest_density', 'question_lowest_density'],
+  ['melting_point', 'question_highest_melting_point', 'question_lowest_melting_point'], ['boiling_point', 'question_highest_boiling_point', 'question_lowest_boiling_point'],
+  ['electronegativity', 'question_highest_electronegativity', 'question_lowest_electronegativity'], ['fusion_heat', 'question_highest_fusion_heat', 'question_lowest_fusion_heat'],
+  ['vaporization_heat', 'question_highest_vaporization_heat', 'question_lowest_vaporization_heat'],
+  ['thermal_conductivity', 'question_highest_thermal_conductivity', 'question_lowest_thermal_conductivity'],
+  ['molar_volume', 'question_largest_molar_volume', 'question_smallest_molar_volume'], ['atomic_radius', 'question_largest_atomic_radius', 'question_smallest_atomic_radius'],
+];
+function superlativeGenerator(key, xp, fields, descending, optionCount = 4) {
+  return {
+    key, xp,
+    generate(ctx, count) {
+      const out = [];
+      const asked = new Set();
+      const margin = { hard: 0.05, medium: 0.12 }[ctx.difficulty] ?? 0.25;
+      let attempts = count * 12;
+      while (out.length < count && attempts-- > 0) {
+        const [fieldId, hi, lo] = pick(fields, ctx.random);
+        const pool = ctx.rankableFor(fieldId);
+        if (pool.length < optionCount) continue;
+        const draw = shuffled(pool, ctx.random).slice(0, optionCount);
+        const wantHighest = descending ?? ctx.random.next(2) === 0;
+        const ordered = orderBy(draw, desc((p) => mid(p.value)));
+        if (!wantHighest) ordered.reverse();
+        const w = mid(ordered[0].value), r = mid(ordered[1].value);
+        const scale = Math.max(Math.abs(w), Math.abs(r));
+        if (scale === 0 || Math.abs(w - r) / scale < margin) continue;
+        const options = draw.map((p) => ctx.name(p.element));
+        if (new Set(options).size !== options.length) continue;
+        const text = ctx.string(wantHighest ? hi : lo);
+        const sig = text + '|' + [...options].sort(ordinal).join('|');
+        if (asked.has(sig)) continue;
+        asked.add(sig);
+        out.push(q(text, ctx.name(ordered[0].element), shuffled(options, ctx.random), xp));
+      }
+      return out;
+    },
+  };
+}
+function classificationGenerator(key, xp) {
+  return {
+    key, xp,
+    generate(ctx, count) {
+      const byLabel = new Map();
+      for (const e of ctx.store.elements) {
+        if (e.series === 'Unknown') continue;
+        const l = ctx.seriesLabel(e.series);
+        if (!byLabel.has(l)) byLabel.set(l, []);
+        byLabel.get(l).push(e);
+      }
+      if (byLabel.size < 2) return [];
+      const labels = [...byLabel.keys()];
+      const pool = [...byLabel.values()].flat().filter(ctx.inScope);
+      if (!pool.length) return [];
+      const out = [];
+      const used = new Set();
+      let attempts = count * 8;
+      while (out.length < count && attempts-- > 0) {
+        const e = pick(pool, ctx.random);
+        if (used.has(e.key)) continue;
+        used.add(e.key);
+        const correct = ctx.seriesLabel(e.series);
+        const wrongs = shuffled(labels.filter((l) => l !== correct), ctx.random).slice(0, 3);
+        if (!wrongs.length) continue;
+        out.push(q(ctx.string('question_element_group', ctx.name(e)), correct, shuffled([...wrongs, correct], ctx.random), xp, e.key, key));
+      }
+      return out;
+    },
+  };
+}
+function positionGenerator(key, xp, aspect) {
+  const questionKey = { Period: 'question_period_of', Group: 'question_group_of', Valence: 'question_valence_electrons' }[aspect];
+  const valueOf = (e) => (aspect === 'Period' ? e.period : aspect === 'Group' ? e.groupNumber : valenceElectrons(e.atomicNumber));
+  return {
+    key, xp,
+    generate(ctx, count) {
+      const all = ctx.store.elements.map((e) => ({ element: e, value: valueOf(e) })).filter((p) => p.value != null);
+      const pool = all.filter((p) => ctx.inScope(p.element));
+      const values = [...new Set(all.map((p) => p.value))].sort((a, b) => a - b);
+      if (!pool.length || values.length < 2) return [];
+      const out = [];
+      const used = new Set();
+      let attempts = count * 8;
+      while (out.length < count && attempts-- > 0) {
+        const { element, value } = pick(pool, ctx.random);
+        if (used.has(element.key)) continue;
+        used.add(element.key);
+        const wrongs = shuffled(orderBy(values.filter((v) => v !== value), (v) => Math.abs(v - value)).slice(0, 6), ctx.random).slice(0, 3);
+        if (!wrongs.length) continue;
+        out.push(q(ctx.string(questionKey, ctx.name(element)), String(value), shuffled([...wrongs, value].map(String), ctx.random), xp, element.key, key));
+      }
+      return out;
+    },
+  };
+}
+const COMPOUND_FORMULAS = [
+  'H2O', 'H2O2', 'HCl', 'HBr', 'HF', 'HNO3', 'HNO2', 'H2SO4', 'H2SO3', 'H3PO4', 'H2CO3', 'H2S', 'NaOH', 'KOH', 'LiOH', 'Ca(OH)2', 'Mg(OH)2', 'Ba(OH)2', 'NH3', 'Al(OH)3',
+  'NaCl', 'KCl', 'LiCl', 'CaCl2', 'MgCl2', 'AlCl3', 'FeCl2', 'FeCl3', 'CuCl2', 'ZnCl2', 'NaF', 'CaF2', 'KI', 'NaBr', 'AgCl', 'NH4Cl',
+  'CuSO4', 'ZnSO4', 'MgSO4', 'FeSO4', 'Na2SO4', 'K2SO4', 'CaSO4', 'BaSO4', 'Al2(SO4)3', 'Fe2(SO4)3', 'CaCO3', 'Na2CO3', 'K2CO3', 'MgCO3', 'NaHCO3', 'Li2CO3',
+  'NaNO3', 'KNO3', 'AgNO3', 'Ca(NO3)2', 'Cu(NO3)2', 'NH4NO3', 'Ca3(PO4)2', 'Na3PO4', 'K3PO4', 'KMnO4', 'K2Cr2O7', 'K2CrO4', 'NaClO', 'NaClO3', 'KClO3', 'Na2S2O3',
+  'CO', 'CO2', 'SO2', 'SO3', 'NO', 'NO2', 'N2O', 'Fe2O3', 'Fe3O4', 'Al2O3', 'CaO', 'MgO', 'ZnO', 'CuO', 'TiO2', 'SiO2', 'MnO2', 'PbO2', 'P4O10', 'Na2O',
+  'CH4', 'C2H6', 'C3H8', 'C4H10', 'C2H4', 'C2H2', 'C6H6', 'C7H8', 'CH3OH', 'C2H5OH', 'C3H7OH', 'CH3COOH', 'C6H12O6', 'C12H22O11', 'CO(NH2)2', 'SiC', 'PH3', 'N2H4', 'SF6', 'CCl4', 'CHCl3',
+];
+function molarMassGenerator(key, xp) {
+  return {
+    key, xp,
+    generate(ctx, count) {
+      const masses = COMPOUND_FORMULAS.map((f) => ({ formula: f, result: ChemistryMath.parseFormula(f, (s) => recQuantity(ctx.store.bySymbol(s) ?? { values: new Map() }, 'atomic_mass')?.value ?? null) })).filter((p) => p.result).map((p) => ({ formula: p.formula, mass: p.result.molarMass }));
+      if (masses.length < 4) return [];
+      const fmt = (m) => ctx.string('molar_mass_value', (Math.round(m * 100) / 100).toFixed(2));
+      const out = [];
+      const used = new Set();
+      let attempts = count * 8;
+      while (out.length < count && attempts-- > 0) {
+        const { formula, mass } = pick(masses, ctx.random);
+        if (used.has(formula)) continue;
+        used.add(formula);
+        const correct = fmt(mass);
+        const wrongs = shuffled(distinct(masses.filter((p) => p.formula !== formula && p.mass >= mass * 0.4 && p.mass <= mass * 2.5).map((p) => fmt(p.mass)).filter((t) => t !== correct)), ctx.random).slice(0, 3);
+        if (wrongs.length < 3) continue;
+        out.push(q(ctx.string('question_molar_mass', formula), correct, shuffled([...wrongs, correct], ctx.random), xp));
+      }
+      return out;
+    },
+  };
+}
+function isotopePool(ctx) {
+  const all = [];
+  for (const e of ctx.store.elements.filter(ctx.inScope)) {
+    for (const iso of e.isotopes) {
+      if (iso.protons == null || iso.neutrons == null || iso.nucleons == null) continue;
+      if (iso.protons + iso.neutrons !== iso.nucleons || iso.protons !== e.atomicNumber) continue;
+      all.push({ label: `${e.symbol}-${iso.nucleons}`, isotope: iso, elementKey: e.key });
+    }
+  }
+  const counts = new Map();
+  for (const n of all) counts.set(n.label, (counts.get(n.label) ?? 0) + 1);
+  return all.filter((n) => counts.get(n.label) === 1);
+}
+const DECAY_MODES = ['Alpha', 'BetaMinus', 'BetaPlus', 'ElectronCapture', 'ProtonEmission', 'NeutronEmission', 'SpontaneousFission'];
+const DECAY_LABEL = { Alpha: 'decay_alpha', BetaMinus: 'decay_beta_minus', BetaPlus: 'decay_beta_plus', ElectronCapture: 'decay_electron_capture', ProtonEmission: 'decay_proton_emission', NeutronEmission: 'decay_neutron_emission', SpontaneousFission: 'decay_spontaneous_fission' };
+const DECAY_SPELLINGS = { α: 'Alpha', alpha: 'Alpha', a: 'Alpha', 'b-': 'BetaMinus', 'β-': 'BetaMinus', 'b+': 'BetaPlus', 'β+': 'BetaPlus', ec: 'ElectronCapture', ε: 'ElectronCapture', 'e- capture': 'ElectronCapture', 'e-capture': 'ElectronCapture', p: 'ProtonEmission', n: 'NeutronEmission', sf: 'SpontaneousFission' };
+const confusable = (a, b) => (a === 'BetaPlus' && b === 'ElectronCapture') || (a === 'ElectronCapture' && b === 'BetaPlus');
+const GENERATORS = new Map([
+  superlativeGenerator('superlative_highest', 90, BASIC_FIELDS, true),
+  superlativeGenerator('superlative_lowest', 90, BASIC_FIELDS, false),
+  superlativeGenerator('compare_pair', 60, BASIC_FIELDS, null, 2),
+  classificationGenerator('element_classifications', 13),
+  positionGenerator('periodic_period', 40, 'Period'),
+  positionGenerator('periodic_group', 50, 'Group'),
+  positionGenerator('valence_electrons', 60, 'Valence'),
+  molarMassGenerator('molar_mass', 60),
+  {
+    key: 'isotope_neutrons', xp: 75,
+    generate(ctx, count) {
+      const pool = isotopePool(ctx);
+      if (pool.length < 4) return [];
+      const out = [];
+      const used = new Set();
+      let attempts = count * 8;
+      while (out.length < count && attempts-- > 0) {
+        const n = pick(pool, ctx.random);
+        if (used.has(n.label)) continue;
+        used.add(n.label);
+        const correct = n.isotope.neutrons;
+        const wrongs = shuffled(Array.from({ length: 9 }, (_, i) => correct - 4 + i).filter((x) => x >= 0 && x !== correct), ctx.random).slice(0, 3);
+        if (wrongs.length < 3) continue;
+        out.push(q(ctx.string('question_isotope_neutrons', n.label), String(correct), shuffled([...wrongs, correct].map(String), ctx.random), 75, n.elementKey, 'isotope_neutrons'));
+      }
+      return out;
+    },
+  },
+  {
+    key: 'isotope_stability', xp: 100,
+    generate(ctx, count) {
+      const pool = isotopePool(ctx);
+      const stable = pool.filter((n) => n.isotope.stable), unstable = pool.filter((n) => !n.isotope.stable);
+      if (!stable.length || unstable.length < 3) return [];
+      const out = [];
+      const asked = new Set();
+      let attempts = count * 10;
+      while (out.length < count && attempts-- > 0) {
+        const correct = pick(stable, ctx.random);
+        const options = [...shuffled(unstable, ctx.random).slice(0, 3), correct].map((n) => n.label);
+        if (new Set(options).size !== options.length) continue;
+        const sig = [...options].sort(ordinal).join('|');
+        if (asked.has(sig)) continue;
+        asked.add(sig);
+        out.push(q(ctx.string('question_isotope_stable'), correct.label, shuffled(options, ctx.random), 100));
+      }
+      return out;
+    },
+  },
+  {
+    key: 'isotope_half_life', xp: 110,
+    generate(ctx, count) {
+      const pool = isotopePool(ctx).filter((n) => !n.isotope.stable && n.isotope.halfLifeSeconds > 0);
+      if (pool.length < 4) return [];
+      const out = [];
+      const asked = new Set();
+      let attempts = count * 12;
+      while (out.length < count && attempts-- > 0) {
+        const draw = shuffled(pool, ctx.random).slice(0, 4);
+        const longest = ctx.random.next(2) === 0;
+        const ordered = orderBy(draw, desc((n) => n.isotope.halfLifeSeconds));
+        if (!longest) ordered.reverse();
+        const w = ordered[0].isotope.halfLifeSeconds, r = ordered[1].isotope.halfLifeSeconds;
+        if ((longest ? w / r : r / w) < 2) continue;
+        const options = draw.map((n) => n.label);
+        if (new Set(options).size !== options.length) continue;
+        const text = ctx.string(longest ? 'question_isotope_longest_half_life' : 'question_isotope_shortest_half_life');
+        const sig = text + '|' + [...options].sort(ordinal).join('|');
+        if (asked.has(sig)) continue;
+        asked.add(sig);
+        out.push(q(text, ordered[0].label, shuffled(options, ctx.random), 110));
+      }
+      return out;
+    },
+  },
+  {
+    key: 'isotope_decay', xp: 110,
+    generate(ctx, count) {
+      const pool = isotopePool(ctx).map((n) => ({ n, mode: n.isotope.decayType != null ? DECAY_SPELLINGS[n.isotope.decayType.trim().toLowerCase()] ?? null : null })).filter((p) => p.mode);
+      if (!pool.length) return [];
+      const out = [];
+      const used = new Set();
+      let attempts = count * 10;
+      while (out.length < count && attempts-- > 0) {
+        const { n, mode } = pick(pool, ctx.random);
+        if (used.has(n.label)) continue;
+        used.add(n.label);
+        const wrongs = [];
+        for (const c of shuffled(DECAY_MODES, ctx.random)) {
+          if (wrongs.length === 3) break;
+          if (c === mode || [...wrongs, mode].some((x) => confusable(x, c))) continue;
+          wrongs.push(c);
+        }
+        if (wrongs.length < 3) continue;
+        const options = [...wrongs, mode].map((m) => ctx.string(DECAY_LABEL[m]));
+        if (new Set(options).size !== options.length) continue;
+        out.push(q(ctx.string('question_isotope_decay', n.label), ctx.string(DECAY_LABEL[mode]), shuffled(options, ctx.random), 110));
+      }
+      return out;
+    },
+  },
+].map((g) => [g.key, g]));
+
+// ---------- ElementQuiz and QuizRun ----------
+const QUIZ_WORDS = ['quiz', 'question', 'test', 'fragesport', 'tavling', 'ratsel', 'examen', 'प्रश्नोत्तरी', '测验', 'ceyan', 'sawal', 'toets', 'pagsusulit', 'tanong', 'preguntas', 'pregunta', 'juego', 'domanda', 'quesito', 'interrogazione', 'frage', 'prufung', 'testa mig', 'interroger', 'questionnaire', 'concours', 'questao', 'desafio', 'testar', 'fraga', 'सवाल', 'امتحان', 'vrae', 'vraag', 'toetsie', 'cuestionario', 'क्विज़', 'کوئز', 'vasvra'];
+const ElementQuiz = {
+  // "test" starts a word: "the lightest element" and "the latest" ask for no quiz.
+  asks: (n) => !!n && !!n.trim() && QUIZ_WORDS.some((w) => (w === 'test' ? /(?<!\p{L})test/u.test(n) : n.includes(w))),
+  looksLikeAnAnswer: (n, pending) => pending != null && !!n && !!n.trim() && TextMatching.splitQueryTokens(n).filter((t) => t.trim()).length <= 4,
+  judge(n, pending, guessedKey, display, strings) {
+    const correct = n.toLowerCase().includes(pending.toLowerCase()) || (guessedKey != null && guessedKey.toLowerCase() === pending.toLowerCase());
+    return strings.get(correct ? 'ai_quiz_correct' : 'ai_quiz_wrong', display);
+  },
+  ask(all, rnd, strings) {
+    if (!all.length) return null;
+    let shape = rnd.next(3);
+    if (shape === 2) {
+      const present = (v) => v != null && v.trim() && v.trim() !== '---';
+      const withHistory = all.filter((e) => present(show(e, 'discovered_by')) && present(show(e, 'year_discovered')));
+      if (!withHistory.length) shape = 0;
+      else {
+        const p = withHistory[rnd.next(withHistory.length)];
+        return { text: strings.get('ai_quiz_history', show(p, 'discovered_by'), show(p, 'year_discovered')), about: p };
+      }
+    }
+    const e = all[rnd.next(all.length)];
+    return shape === 1 ? { text: strings.get('ai_quiz_atomic', String(e.atomicNumber)), about: e } : { text: strings.get('ai_quiz_start', e.symbol), about: e };
+  },
+};
+const MIXED = ['element_classifications', 'periodic_period', 'periodic_group', 'valence_electrons', 'superlative_highest', 'superlative_lowest', 'compare_pair', 'isotope_neutrons'];
+const ISOTOPE_CATS = ['isotope_neutrons', 'isotope_stability', 'isotope_half_life', 'isotope_decay'];
+const SUPERLATIVE_CATS = ['superlative_highest', 'superlative_lowest', 'compare_pair'];
+const MOLAR_CATS = ['molar_mass'];
+const MOLAR_MASS_WORDS = ['molar mass', 'molmassa', 'molare masse', 'masse molaire', 'masa molar', 'massa molare', 'massa molar', 'molere massa', 'molar na masa', 'मोलर द्रव्यमान', 'مولر ماس', '摩尔质量'];
+const STOP_WORDS = ['stop', 'quit', 'end quiz', 'enough', 'sluta', 'avbryt', 'stopp', 'aufhoren', 'beenden', 'arrete', 'arreter', 'parar', 'basta', 'fermati', 'pare', 'hou op', 'tama na', 'itigil', 'बस', 'रुको', 'بس', 'روکو', '停', '停止', '结束'];
+const REVIEW_WORDS = ['review', 'revise', 'what should i study', 'study session', 'repetera', 'plugga', 'vad ska jag plugga', 'wiederholen', 'wiederholung', 'was soll ich lernen', 'reviser', 'revision', 'que dois je reviser', 'repasar', 'repaso', 'que debo estudiar', 'ripassare', 'ripasso', 'cosa devo studiare', 'revisar', 'revisao', 'o que devo estudar', 'hersien', 'hersiening', 'wat moet ek leer', 'balikan', 'balik aral', 'ano ang dapat kong pag aralan', 'दोहराना', 'दोहराओ', 'पुनरावृत्ति', 'क्या पढ़ूँ', 'دہرائی', 'دہرانا', 'کیا پڑھوں', '复习', '该学什么'];
+const NUMBER_WORDS = (() => {
+  const w = {
+    three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, tre: 3, fyra: 4, fem: 5, sex: 6, sju: 7, atta: 8, nio: 9, tio: 10,
+    drei: 3, vier: 4, funf: 5, sechs: 6, sieben: 7, acht: 8, neun: 9, zehn: 10, trois: 3, quatre: 4, cinq: 5, sept: 7, huit: 8, neuf: 9, dix: 10,
+    tres: 3, cuatro: 4, cinco: 5, seis: 6, siete: 7, ocho: 8, nueve: 9, diez: 10, quattro: 4, sette: 7, otto: 8, nove: 9, dieci: 10,
+    quatro: 4, sete: 7, oito: 8, dez: 10, drie: 3, vyf: 5, ses: 6, sewe: 7, agt: 8, nege: 9, tien: 10,
+    tatlo: 3, apat: 4, lima: 5, anim: 6, pito: 7, walo: 8, siyam: 9, sampu: 10,
+    'तीन': 3, 'चार': 4, 'पांच': 5, 'पाँच': 5, 'छह': 6, 'सात': 7, 'आठ': 8, 'नौ': 9, 'दस': 10,
+    'تین': 3, 'چار': 4, 'پانچ': 5, 'چھ': 6, 'سات': 7, 'آٹھ': 8, 'نو': 9, 'دس': 10,
+  };
+  for (const [h, n] of [['三', 3], ['四', 4], ['五', 5], ['六', 6], ['七', 7], ['八', 8], ['九', 9], ['十', 10]]) {
+    w[h + '道'] = n;
+    w[h + '个'] = n;
+  }
+  return w;
+})();
+const POSITION_NUMBER = /(?:period|group|periode|period|grupp|gruppe|groupe|periodo|gruppo|grupo|groep|panahon|grupo|आवर्त|समूह|پیریڈ|گروپ|第)\s*\d{1,2}/g;
+const QuizRun = {
+  request(n) {
+    const count = QuizRun.countOf(n);
+    const categories = Lexicon.ISOTOPE_WORDS.some((w) => n.includes(w)) ? ISOTOPE_CATS
+      : MOLAR_MASS_WORDS.some((w) => n.includes(w)) ? MOLAR_CATS
+        : Lexicon.MOST.some((w) => n.includes(w)) || Lexicon.LEAST.some((w) => n.includes(w)) ? SUPERLATIVE_CATS : MIXED;
+    return { count: Math.min(Math.max(count ?? 5, 1), 10), categories, explicitCount: count != null };
+  },
+  namesATopic: (r) => r.categories !== MIXED,
+  countOf(n) {
+    const without = n.replace(POSITION_NUMBER, ' ');
+    const d = /(?<!\d)(\d{1,2})(?!\d)/.exec(without);
+    if (d && parseInt(d[1], 10) > 0) return parseInt(d[1], 10);
+    for (const [w, v] of Object.entries(NUMBER_WORDS)) if (TextMatching.containsWord(n, w)) return v;
+    return null;
+  },
+  questions(ctx, request) {
+    let gens = orderBy(request.categories.map((c) => GENERATORS.get(c)).filter(Boolean), () => ctx.random.next(2147483647));
+    const out = [];
+    const seen = new Set();
+    while (out.length < request.count && gens.length > 0) {
+      for (const g of [...gens]) {
+        if (out.length >= request.count) break;
+        const fresh = g.generate(ctx, 3).find((x) => {
+          const k = x.question + '|' + x.correctAnswer;
+          if (seen.has(k)) return false;
+          seen.add(k);
+          return true;
+        });
+        if (!fresh) gens = gens.filter((x) => x !== g);
+        else out.push(fresh);
+      }
+    }
+    return out;
+  },
+  asksForReview: (n) => TextMatching.splitQueryTokens(n).length <= 6 && REVIEW_WORDS.some((w) => TextMatching.containsWord(n, w)),
+  stops: (n) => TextMatching.splitQueryTokens(n).length <= 4 && STOP_WORDS.some((w) => TextMatching.containsWord(n, w)),
+  choice(n, options) {
+    const folded = options.map((o) => [o, TextMatching.normalizeForLookup(o)]);
+    for (const [o, t] of folded) if (t === n) return o;
+    const inside = folded.filter(([, t]) => t.length > 0 && TextMatching.containsWord(n, t));
+    return inside.length === 1 ? inside[0][0] : null;
+  },
+};
+
+// ---------- FollowUps ----------
+const OTHER_UNITS = { Temperature: [['°F', '°F'], ['°C', '°C']], Density: [['kg/m³', 'kg/m³'], ['g/cm³', 'g/cm³']], Length: [['ångström', 'Å'], ['pm', 'pm']], Energy: [['kJ/mol', 'kJ/mol'], ['eV', 'eV']], EnergyPerMol: [['eV', 'eV'], ['kJ/mol', 'kJ/mol']] };
+const seqEq = (a, b, eq = (x, y) => x === y) => a.length === b.length && a.every((x, i) => eq(x, b[i]));
+const asksTheSame = (n, p) => n.intent === p.intent && ((n.intent !== 'Explanation' && n.intent !== 'DatasetLookup') || n.literal === p.literal) && seqEq(elementKeys(n), elementKeys(p)) && seqEq(n.fieldIds, p.fieldIds) && seqEq(n.filters, p.filters, filterEquals) && n.sortDescending === p.sortDescending && n.targetUnit === p.targetUnit && n.showSteps === p.showSteps;
+class FollowUps {
+  constructor(store, answers, name, nextQuestions = () => []) {
+    Object.assign(this, { store, answers, name, nextQuestions });
+  }
+  after(p, strings, limit) {
+    const chips = [];
+    for (const c of this.candidates(p, strings)) {
+      if (chips.length >= limit) break;
+      const next = this.answers(c);
+      if (!next || asksTheSame(next, p)) continue;
+      if (!chips.includes(c)) chips.push(c);
+    }
+    return chips;
+  }
+  repeats(chip, p) {
+    const next = this.answers(chip);
+    return !!next && asksTheSame(next, p);
+  }
+  *candidates(p, strings) {
+    const spec = p.fieldIds.length && FIELD_BY_ID.get(p.fieldIds[0])?.kind === 'Numeric' ? FIELD_BY_ID.get(p.fieldIds[0]) : null;
+    const label = spec ? followLabel(spec, strings) : null;
+    const fmt = (key, ...args) => {
+      const t = strings.get(key, ...args);
+      return t ? t[0].toUpperCase() + t.slice(1) : t;
+    };
+    switch (p.intent) {
+      case 'PropertyLookup': {
+        const key = elementKeys(p)[0];
+        const element = key != null ? this.store.element(key) : null;
+        if (!element || !spec || label == null) return;
+        const partner = this.partner(element, spec.id);
+        if (partner) yield fmt('ai_follow_compare', label, this.name(element.key), this.name(partner.key));
+        yield fmt('ai_follow_highest', label);
+        const unit = spec.dimension ? (OTHER_UNITS[spec.dimension] ?? []).find((u) => u[1] !== p.targetUnit)?.[0] ?? null : null;
+        if (unit != null) yield fmt('ai_follow_unit', label, this.name(element.key), unit);
+        return;
+      }
+      case 'Comparison':
+      case 'Comparative':
+        if (label != null) yield fmt('ai_follow_highest', label);
+        return;
+      case 'Superlative':
+        if (label != null && p.filters.length === 0) yield fmt(p.sortDescending ? 'ai_follow_lowest' : 'ai_follow_highest', label);
+        return;
+      case 'FilterList':
+        if (p.filters.length > 0) yield strings.get('ai_follow_count');
+        return;
+      case 'Aggregate':
+        if (p.filters.length > 0 && p.aggregation !== 'Count') yield strings.get('ai_follow_count');
+        return;
+      // An explanation names the ones to read next.
+      case 'DatasetLookup':
+      case 'Explanation':
+        if (p.literal != null) yield* this.nextQuestions(p.literal);
+        return;
+      default:
+        if (CALCULATIONS.has(p.intent) && !p.showSteps) yield strings.get('ai_follow_steps');
+    }
+  }
+  partner(element, fieldId) {
+    const cands = this.store.elements.filter((e) => e.key !== element.key && !isMissing(recValue(e, fieldId)) && (element.synthetic || !e.synthetic));
+    return element.groupNumber != null
+      ? orderBy(cands.filter((e) => e.groupNumber === element.groupNumber), (e) => Math.abs(e.period - element.period), (e) => e.period)[0] ?? null
+      : orderBy(cands.filter((e) => e.groupNumber == null && e.series === element.series), (e) => Math.abs(e.atomicNumber - element.atomicNumber), (e) => e.atomicNumber)[0] ?? null;
+  }
+}
+function followLabel(spec, strings) {
+  let raw = strings.get(sentenceLabel(spec));
+  if (raw == null || raw.startsWith('str:')) raw = strings.get(spec.labelKey);
+  if (raw == null || raw.startsWith('str:')) return null;
+  const label = raw.replaceAll(':', '').replaceAll('：', '').trim();
+  if (strings.language === 'de') return label;
+  return label.split(' ').map((w) => (w.length > 1 && [...w].every((c) => !/\p{L}/u.test(c) || /\p{Lu}/u.test(c)) ? w : w.toLowerCase())).join(' ');
+}
+
+// ---------- ElementSimilarity, ElementReactions, ElementMoreInfo ----------
+const SIMILARITY_WORDS = ['similar', 'like', 'related', 'equivalent', 'analogy', 'liknar', 'liknande', 'ahnlich', 'verwandt', 'similaire', 'proche', 'pareil', 'parecido', 'somigliante', 'simile', 'simili', 'semelhante', 'igual', 'समान', 'जैसा', 'मिलता-जुलता', 'ek jaisa', 'muqabla', '相似', '类似', 'xiangsi', 'leishi', 'soortgelyk', 'katulad', 'pareho'];
+const ElementSimilarity = {
+  asks: (n) => !!n && !!n.trim() && SIMILARITY_WORDS.some((w) => TextMatching.containsWord(n, w)),
+  answer(target, all, strings, nameOf) {
+    if (!target) return strings.get('ai_similarity_no_element');
+    const name = nameOf(target);
+    const series = strings.get(SERIES_LABEL_KEY[target.series]);
+    if (target.groupNumber == null) return strings.get('ai_similarity_generic', name, series);
+    const shared = orderBy(all.filter((e) => e.groupNumber === target.groupNumber && e.key !== target.key), (e) => e.atomicNumber).map(nameOf);
+    if (!shared.length) return strings.get('ai_similarity_generic', name, series);
+    return strings.get('ai_similarity_result_header', name, series) + shared.join(', ') + strings.get('ai_similarity_result_footer');
+  },
+};
+const REACTION_WORDS = ['react', 'mix', 'combine', 'together', 'reaction', 'reagera', 'blanda', 'tillsammans', 'reaktion', 'reagieren', 'mischen', 'zusammen', 'reagir', 'melanger', 'ensemble', 'reaction', 'reaccionar', 'mezclar', 'juntos', 'reaccion', 'reagire', 'mescolare', 'insieme', 'reazione', 'misturar', 'junto', 'reacao', 'प्रतिक्रिया', 'अभिक्रिया', 'मिलाएं', 'साथ', '反应', '混合', '结合', 'fanying', 'hunhe', 'radd-e-amal', 'milana', 'reageer', 'reaksyon', 'paggawa'];
+const WATER_WORDS = ['water', 'vatten', 'wasser', 'eau', 'agua', 'acqua', 'agua', 'pani', 'जल', 'पानी', '水'];
+const OXYGEN_WORDS = ['oxygen', 'air', 'syre', 'luft', 'sauerstoff', 'oxygene', 'oxigeno', 'ossigeno', 'ar', 'hava', 'ऑक्सीजन', 'हवा', '氧', '空气'];
+const ACID_WORDS = ['acid', 'syra', 'saure', 'acide', 'acido', 'अम्ल', 'तेजाब', '酸'];
+const anyWord = (n, words) => words.some((w) => TextMatching.containsWord(n, w));
+const ElementReactions = {
+  asks: (n) => !!n && !!n.trim() && REACTION_WORDS.some((w) => n.includes(w)),
+  answer(named, n, strings, nameOf) {
+    if (named.length >= 2) {
+      const [f, s] = named;
+      const a = nameOf(f), b = nameOf(s);
+      const halogen = (e) => e.series === 'Halogen' || e.groupNumber === 17;
+      if ((f.series === 'AlkaliMetal' && halogen(s)) || (s.series === 'AlkaliMetal' && halogen(f))) return strings.get('ai_reaction_alkali_halogen', a, b);
+      if (f.series === 'NobleGas') return strings.get('ai_reaction_noble_gas', a);
+      if (s.series === 'NobleGas') return strings.get('ai_reaction_noble_gas', b);
+      return strings.get('ai_reaction_generic_elements', a, b);
+    }
+    if (!named.length) return null;
+    const e = named[0];
+    const name = nameOf(e);
+    if (anyWord(n, WATER_WORDS)) {
+      if (e.series === 'AlkaliMetal') return strings.get('ai_reaction_alkali_water', name);
+      if (e.series === 'AlkalineEarthMetal') return strings.get(e.key === 'magnesium' ? 'ai_reaction_magnesium_water' : 'ai_reaction_alkaline_earth_water', name);
+      return strings.get('ai_reaction_generic_water', name);
+    }
+    if (anyWord(n, OXYGEN_WORDS)) return strings.get('ai_reaction_oxygen', name);
+    if (anyWord(n, ACID_WORDS)) return strings.get('ai_reaction_acid', name);
+    return strings.get('ai_reaction_complex', name, strings.get(SERIES_LABEL_KEY[e.series]));
+  },
+};
+const MORE_WORDS = ['additional', 'extra', 'further', 'tell me more', 'what else', 'deep dive', 'keep going', 'next', 'continue', 'anything else', 'more info', 'mer info', 'beratta mer', 'mer om', 'vidare', 'nasta', 'fortsatt', 'plus', 'mehr', 'weiter', 'sonst noch', 'mas', 'mais', 'altro', 'ancora', 'karagdagan', 'aur', 'aur batao', 'और', 'और बताओ', 'मजीद', '更多', '继续', '还有'];
+const MORE_JSON_KEYS = ['element_atomicmass', 'element_boiling_celsius', 'element_melting_celsius', 'element_density', 'element_electron_config', 'element_electronegativty', 'element_ion_charge', 'element_ionization_energy1', 'magnetic_type', 'electrical_type', 'element_block', 'element_protons', 'element_neutron_common', 'element_electrons', 'young_modulus', 'poisson_ratio', 'earth_crust', 'crystal_structure', 'cas_number', 'molar_volume', 'thermal_conductivity', 'element_year'];
+const { FIELD_BY_JSON_KEY } = modules.data;
+const MORE_FIELD_IDS = MORE_JSON_KEYS.map((k) => FIELD_BY_JSON_KEY.get(k)?.id).filter(Boolean);
+const READS_WELL_AFTER = [['boiling_point', ['melting_point']], ['melting_point', ['boiling_point', 'density']], ['protons', ['common_neutrons', 'electrons']], ['atomic_mass', ['density', 'abundance_earth_crust']]];
+const ElementMoreInfo = {
+  asks: (n) => !!n && !!n.trim() && MORE_WORDS.some((w) => TextMatching.containsWord(n, w)),
+  candidatesFor: (e) => MORE_FIELD_IDS.filter((id) => !isMissing(recValue(e, id))),
+  next(cands, shared, lastShared, rnd) {
+    const remaining = cands.filter((id) => !shared(id));
+    if (!remaining.length) return null;
+    if (lastShared != null) {
+      for (const [after, prefer] of READS_WELL_AFTER) {
+        if (after !== lastShared) continue;
+        const n = prefer.find((p) => remaining.includes(p));
+        if (n) return n;
+      }
+    }
+    return remaining[rnd.next(remaining.length)];
+  },
+};
+
+// ---------- ElementNarrative ----------
+const USAGE_WORDS = ['use', 'uses', 'used', 'application', 'applications', 'where to find', 'function', 'utility', 'industry', 'medicine', 'anvands', 'anvandning', 'anvandningar', 'nytta', 'funktion', 'verwendung', 'verwendungen', 'nutzen', 'industrie', 'medizin', 'utilisation', 'utilisations', 'usage', 'usages', 'medecine', 'uso', 'usos', 'utilidad', 'industria', 'medicina', 'usi', 'impiego', 'impieghi', 'utilidade', 'utilizacao', 'utilizacoes', 'उपयोग', 'प्रयोग', 'काम', 'istimal', 'استعمال', 'استعمالات', '用途', '应用', '使用', 'yongtu', 'yingyong', 'shiyong', 'gebruik', 'gebruike', 'gamit', 'paggamit', 'mga gamit'];
+const BIO_WORDS = ['body', 'blood', 'health', 'toxic', 'poison', 'biological', 'medicine', 'essential', 'diet', 'nutrition', 'kropp', 'halsa', 'giftig', 'biologisk', 'korper', 'blut', 'gesundheit', 'medizin', 'corps', 'sang', 'sante', 'toxique', 'biologique', 'medecine', 'essentiel', 'cuerpo', 'sangre', 'salud', 'toxico', 'biologico', 'medicina', 'esencial', 'corpo', 'sangue', 'salute', 'tossico', 'biologico', 'essenziale', 'saude', 'essencial', 'शरीर', 'रक्त', 'स्वास्थ्य', 'जहरीला', 'जैविक', 'दवा', '身体', '血液', '健康', '毒', '生物', '医学', 'shenti', 'xueye', 'jiankang', 'du', 'shengwu', 'yixue', 'jism', 'khoon', 'sehat', 'zeher', 'biologiese', 'kalusugan', 'katawan', 'dugo'];
+const ETYMOLOGY_WORDS = ['name', 'called', 'named', 'origin', 'etymology', 'greek', 'latin', 'word', 'meaning', 'namn', 'ursprung', 'betydelse', 'herkunft', 'etymologie', 'griechisch', 'latein', 'wort', 'bedeutung', 'nom', 'origine', 'grec', 'mot', 'signification', 'nombre', 'origen', 'etimologia', 'griego', 'latin', 'palabra', 'significado', 'nome', 'etimologia', 'greco', 'latino', 'parola', 'significato', 'origem', 'grego', 'latim', 'palavra', 'नाम', 'उत्पत्ति', 'व्युत्पत्ति', 'यूनानी', 'लैटिन', 'शब्द', 'अर्थ', '名字', '叫', '起源', '语源', '希腊', '拉丁', '词', '意思', 'mingzi', 'jiao', 'qiyuan', 'yuyuan', 'xila', 'lading', 'ci', 'yisi', 'naam', 'kaha jata', 'asl', 'itimaloji', 'pangalan', 'pinagmulan', 'kahulugan'];
+const ASKS_WHAT_OR_HOW = ['what', 'how', 'vad', 'hur', 'was', 'wie', 'quel', 'comment', 'que', 'como', 'cosa', 'come', 'क्या', 'कैसे', '什么', '怎么', 'kya', 'kaise', 'wat', 'ano', 'paano'];
+const ASKS_WHY_OR_WHERE = ['why', 'how', 'where', 'hur', 'varfor', 'varifran', 'warum', 'wie', 'wo', 'pourquoi', 'comment', 'por que', 'como', 'perche', 'porque', 'onde', 'क्यों', 'कैसे', '为什么', 'weishenme', 'kyun', 'kaise', 'hoekom', 'waarom', 'bakit', 'paano'];
+const SENTENCE_WORDS = { Usage: ['use', 'industry', 'medicine', 'application', 'important', 'anvandning', 'viktig'], Biological: ['living', 'organism', 'role', 'body', 'blood', 'health', 'toxic', 'essential'], Etymology: ['name', 'greek', 'latin', 'word', 'from', 'namn', 'grek', 'ord'] };
+const ENGLISH_FUNCTION_WORDS = ['the', 'and', 'which', 'with', 'has', 'have', 'is', 'are', 'was', 'were', 'been', 'of', 'from', 'that', 'its', 'it', 'only', 'also', 'most', 'used', 'found', 'other', 'than', 'but', 'such', 'these', 'those', 'there', 'their', 'when', 'while', 'into', 'about'];
+const WHOLE_SENTENCE = jre('(?<=[.!?])\\s+|(?<=[\\u3002\\uFF01\\uFF1F])');
+const looksEnglish = (s) => {
+  const lower = s.toLowerCase();
+  let hits = 0;
+  for (const w of ENGLISH_FUNCTION_WORDS) if (TextMatching.containsWord(lower, w) && ++hits >= 4) return true;
+  return false;
+};
+const splitWhole = (d) => (!d || !d.trim() ? [] : d.trim().split(WHOLE_SENTENCE).map((s) => s.trim()).filter(Boolean));
+const splitSentences = (d) => (!d || !d.trim() ? [] : d.split(/[.!?]/).map((s) => s.trim()).filter(Boolean));
+const inActiveLanguage = (sentences, language, fallBack) => {
+  if (language.toLowerCase() === 'en') return sentences;
+  const t = sentences.filter((s) => !looksEnglish(s));
+  return t.length > 0 || !fallBack ? t : sentences;
+};
+const ElementNarrative = {
+  detect(q) {
+    if (!q || !q.trim()) return null;
+    const opensWith = (words) => {
+      const tokens = TextMatching.splitQueryTokens(q).filter((t) => t.trim());
+      if (!tokens.length) return false;
+      return words.some((w) => tokens[0] === w || tokens[tokens.length - 1] === w || q.startsWith(w) || q.endsWith(w));
+    };
+    if (anyWord(q, BIO_WORDS)) return 'Biological';
+    if (anyWord(q, ETYMOLOGY_WORDS) && ASKS_WHY_OR_WHERE.some((w) => q.includes(w))) return 'Etymology';
+    if (anyWord(q, USAGE_WORDS) && (ASKS_WHAT_OR_HOW.some((w) => q.includes(w)) || opensWith(USAGE_WORDS))) return 'Usage';
+    return null;
+  },
+  answer(topic, description, elementName, language, strings, discoveredBy = null, year = null) {
+    const sentences = inActiveLanguage(splitSentences(description), language, true);
+    const wanted = SENTENCE_WORDS[topic] ?? SENTENCE_WORDS.Usage;
+    const matched = sentences.filter((s) => wanted.some((w) => s.toLowerCase().includes(w)));
+    if (matched.length) {
+      const header = { Usage: 'ai_usage_header', Biological: 'ai_bio_role_header', Etymology: 'ai_etymology_header' }[topic];
+      return strings.get(header, elementName) + '\n\n' + matched.map((s) => s.trim()).join('. ').trim() + '.';
+    }
+    const known = (v) => (!v || !v.trim() || v.trim() === '---' ? strings.get('unknown') : v.trim());
+    if (topic === 'Usage') return strings.get('ai_no_usage_data', elementName);
+    if (topic === 'Biological') return ElementNarrative.noBiology(elementName, strings);
+    if (topic === 'Etymology') return strings.get('ai_no_etymology_data', elementName, known(discoveredBy), known(year));
+    return null;
+  },
+  /** What is said when the description says nothing about biology; the safety ratings follow it. */
+  noBiology: (elementName, strings) => strings.get('ai_no_bio_data', elementName).trimEnd(),
+  isAbout(topic, sentence) {
+    const q = TextMatching.normalizeForLookup(sentence);
+    return topic === 'Usage' ? anyWord(q, USAGE_WORDS) : topic === 'Biological' ? anyWord(q, BIO_WORDS) : topic === 'Etymology' ? anyWord(q, ETYMOLOGY_WORDS) : false;
+  },
+  translatedSentences(localized, english, language) {
+    if (language.toLowerCase() === 'en') return splitWhole(english);
+    const copies = new Set(splitWhole(english));
+    return splitWhole(localized).filter((s) => !copies.has(s) && !looksEnglish(s));
+  },
+};
+
+// ---------- ElementOverview ----------
+const FULL_WORDS = ['all', 'everything', 'complete', 'full', 'detailed', 'whole', 'total', 'allt', 'hela', 'komplett', 'fullstandig', 'detaljerad', 'alles', 'vollstandig', 'detailliert', 'tout', 'complet', 'detaille', 'entier', 'todo', 'completo', 'detallado', 'entero', 'tutto', 'dettagliato', 'lahat', 'kumpleto', 'detalyado', 'volledig', 'volledige', 'sab', 'sab kuch', 'purn', 'vistrit', 'mukammal', 'tafseeli', 'suoyou', 'quanbu', 'xiangxi', 'quanmian', 'सब', 'सब कुछ', 'पूरा', 'विस्तृत', 'سب', 'سب کچھ', 'مکمل', 'تفصیلی', '所有', '全部', '详细', '全面'];
+const ABUNDANCE_WORDS = ['find', 'found', 'abundance', 'crust', 'universe', 'nature', 'meteorite', 'förekomst', 'finns', 'natur', 'universum', 'vorkommen', 'existiert', 'trouver', 'abondance', 'univers', 'encontrar', 'abundancia', 'naturaleza', 'universo', 'abundância', 'natureza', 'trovare', 'abbondanza', 'natura', 'matatagpuan', 'kalikasan', 'sansinukob', 'gevind', 'vorkoms', 'natuur', 'heelal'];
+const OVERVIEW_FORMULA = jre('\\b[A-Z][a-z]?\\d*[A-Z][a-z]?\\d*\\b', 'g');
+const showValue = (v) => (v.kind === 'text' ? v.raw : v.kind === 'enum' ? (v.localized && v.localized.trim() ? v.localized : v.canonical) : v.kind === 'num' ? (v.quantity.display && v.quantity.display.trim() ? v.quantity.display : numberText(v.quantity.value)) : null);
+const labelOf = (strings, key) => strings.get(key).replaceAll(':', '').replaceAll('：', '').trim();
+const bullets = (sentences, take) => {
+  const p = sentences.slice(0, take).map((s) => '• ' + s.trim());
+  return p.length ? p.join('\n') : null;
+};
+const ElementOverview = {
+  isFullWord: (t) => FULL_WORDS.includes(t),
+  asksForEverything: (n) => FULL_WORDS.some((w) => TextMatching.containsWord(n, w)),
+  of(element, displayName, language, strings, localized = null, options = {}) {
+    const key = element.key;
+    let facts = '';
+    const fact = (labelKey, value) => {
+      if (!value || !value.trim() || value === '---') return;
+      facts += `• **${labelOf(strings, labelKey)}**: ${value.trim()}\n`;
+    };
+    fact('atomic_number_label', String(element.atomicNumber));
+    fact('element_symbols', element.symbol);
+    fact('atomic_mass_colon', showValue(recValue(element, 'atomic_mass')));
+    fact('phase_stp_colon', localized?.text(key, 'phase') ?? element.phase);
+    if (!facts) return null;
+    const english = showValue(recValue(element, 'description'));
+    const sentences = ElementNarrative.translatedSentences(localized?.text(key, 'description') ?? english, english, language);
+    let text = '### ' + strings.get('ai_rich_overview_basic_facts', displayName) + '\n\n' + facts.trimEnd();
+    const lead = sentences.slice(0, 2).map((s) => s.trim());
+    if (lead.length) {
+      let joined = '';
+      for (const s of lead) {
+        if (joined && !'。！？'.includes(joined[joined.length - 1])) joined += ' ';
+        joined += s;
+      }
+      text += '\n\n' + joined;
+    }
+    const rest = sentences.slice(2);
+    for (const [heading, body] of chooseSections(overviewPool(element, displayName, strings, rest, options), options)) text += `\n\n### ${heading}\n${body}`;
+    if (!options.full) text += '\n\n\u{1F4A1} ' + strings.get('ai_pro_tip_hint');
+    return text;
+  },
+};
+function overviewPool(element, name, strings, sentences, options) {
+  const pool = [];
+  const add = (key, body) => {
+    if (body && body.trim()) pool.push([strings.get(key, name), body.trimEnd()]);
+  };
+  let where = '';
+  const crust = showValue(recValue(element, 'abundance_earth_crust'));
+  if (crust) where += `• **${labelOf(strings, 'abundance_earth_crust')}**: ${crust}\n`;
+  const s = sentences.find((x) => {
+    const f = TextMatching.normalizeForLookup(x);
+    return ABUNDANCE_WORDS.some((w) => TextMatching.containsWord(f, TextMatching.normalizeForLookup(w)));
+  });
+  if (s) where += '• ' + s.trim();
+  add('ai_rich_overview_where_found', where);
+  add('ai_rich_overview_applications', bullets(sentences.filter((x) => ElementNarrative.isAbout('Usage', x)), options.full ? 4 : 2));
+  if (element.nfpa) {
+    let body = '';
+    const rating = (labelKey, value, prefix) => {
+      if (value == null || value < 0 || value > 4) return;
+      const l = strings.get(labelKey);
+      body += `• **${l ? l[0].toUpperCase() + l.slice(1) : l}**: ${value}/4 — ${strings.get(prefix + value)}\n`;
+    };
+    rating('ai_field_nfpa_health', element.nfpa.health, 'ai_nfpa_health_');
+    rating('ai_field_nfpa_flammability', element.nfpa.flammability, 'ai_nfpa_flammable_');
+    rating('ai_field_nfpa_instability', element.nfpa.instability, 'ai_nfpa_instability_');
+    add('ai_rich_overview_safety', body);
+  }
+  let adv = '';
+  const conf = showValue(recValue(element, 'electron_configuration'));
+  if (conf && conf !== '---') adv += `• **${labelOf(strings, 'electron_configuration_colon')}**: ${conf}\n`;
+  const ent = options.entitlements ?? Entitlements.Full;
+  const aff = showValue(recValue(element, 'electron_affinity'));
+  if (ent.allowsField('electron_affinity') && aff && aff !== '---') adv += `• **${labelOf(strings, 'electron_affinity_colon')}**: ${aff}\n`;
+  add('ai_rich_overview_advanced', adv);
+  add('ai_rich_overview_etymology', bullets(sentences.filter((x) => ElementNarrative.isAbout('Etymology', x)), 1));
+  add('ai_rich_overview_biological', bullets(sentences.filter((x) => ElementNarrative.isAbout('Biological', x)), 1));
+  const found = distinct(sentences.flatMap((x) => matchesOf(OVERVIEW_FORMULA, x).map((m) => m[0])).filter((f) => f.length > 2)).slice(0, options.full ? 10 : 5);
+  add('ai_rich_overview_compounds', found.length ? '• ' + found.join(', ') : null);
+  const take = options.full ? 5 : 3;
+  const stable = element.isotopes.filter((i) => i.stable).slice(0, take);
+  const lines = stable.length ? stable.map((i) => strings.get('ai_isotope_stable', i.name)) : orderBy(element.isotopes.filter((i) => i.halfLifeSeconds != null), desc((i) => i.halfLifeSeconds)).slice(0, take).map((i) => strings.get('ai_isotope_halflife_only', i.name, i.halfLifeDisplay));
+  add('ai_rich_overview_isotopes', lines.length ? lines.join('\n') : null);
+  return pool;
+}
+function chooseSections(pool, options) {
+  if (options.full || pool.length <= 3) return pool;
+  const rnd = options.random;
+  if (!rnd) return pool.slice(0, 4);
+  const count = Math.min(pool.length, rnd.next(3, 6));
+  const keep = new Set(orderBy(pool.map((_, i) => i), () => rnd.next(2147483647)).slice(0, count));
+  return pool.filter((_, i) => keep.has(i));
+}
+
+// ---------- ChatOrchestrator ----------
+const REACTIVITY_WORDS = ['reactive', 'reactivity', 'reaktiv', 'reaktivitet', 'reactivo', 'reactividad', 'reactif', 'reactivite', 'reattivo', 'reattivita', 'reativo', 'reatividade', 'reaktief', 'reaktibo', 'क्रियाशील', 'فعال', '活泼', '活性'];
+const GREETINGS = ['hello', 'hi there', 'hey', 'good morning', 'good afternoon', 'good evening', 'hej', 'hejsan', 'god morgon', 'hallo', 'guten morgen', 'guten tag', 'bonjour', 'hola', 'ciao', 'ola', 'namaste', 'salam', 'kumusta', '你好', '早上好'];
+/** Said alone, these greet or ask what the assistant can do; inside a sentence they mean something else. */
+const BARE_GREETINGS = ['hi', 'hiya', 'yo', 'hi atomic', 'hey atomic'];
+const BARE_HELP = ['help', 'hjalp', 'hilfe', 'ayuda', 'aide', 'aiuto', 'ajuda', 'hulp', 'tulong', 'madad', 'मदद', 'مدد', '帮助', 'who are you', 'what are you', 'vem ar du', 'wer bist du', 'quien eres', 'qui es tu', 'chi sei', 'quem e voce', 'wie is jy', 'sino ka', 'तुम कौन हो', 'आप कौन हैं', 'آپ کون ہیں', '你是谁'];
+const THANKS = ['thanks', 'thank you', 'tack', 'danke', 'merci', 'gracias', 'grazie', 'obrigado', 'dankie', 'salamat', 'shukriya', 'dhanyavaad', '谢谢', '多谢'];
+const FACT_WORDS = ['fact', 'fun fact', 'did you know', 'interesting', 'cool', 'fakta', 'kul fakta', 'visste du', 'intressant', 'haftigt', 'faktum', 'interessant', 'fait', 'curiosite', 'dato curioso', 'curiosidad', 'curiosita', 'interessante', 'fatti', 'curiosidade', 'curiosidades', 'fatos', 'तथ्य', 'क्या आप जानते हैं', 'दिलचस्प', '事实', '你知道吗', '有趣', 'shishi', 'haqiqat', 'feit', 'katotohanan', 'fakt', 'anecdote', 'دلچسپ', 'kawili-wili', 'kawili-wiling'];
+/** "Fe₂O₃" and "0 degrees celsius" the way the rest reads them: "Fe2O3", "0 celsius". */
+const asTyped = (message) => message.replace(/[₀-₉]/g, (d) => String(d.charCodeAt(0) - 0x2080))
+  .replace(/(\d)\s*(?:degrees?|deg|grader|grad|grados?|graus?|degrés?|gradi|grado|grade)\s+(?=(?:c|f|k|celsius|fahrenheit|kelvin)(?![\p{L}\p{N}]))/giu, '$1 ');
+const OPENING_FRAMES = ['show', 'picture', 'image', 'photo', 'visa', 'bild', 'zeig', 'of', 'metal', 'nonmetal', 'metalloid', 'metall', 'tell', 'me', 'about', 'what', 'is', 'a', 'an', 'the', 'info', 'information', 'on', 'element', 'grundamne', 'amne', 'elemento', 'elemente', 'element79', 'beratta', 'om', 'vad', 'ar', 'erzahl', 'mir', 'uber', 'was', 'ist', 'parle', 'moi', 'de', 'que', 'es', 'cuentame', 'sobre', 'dimmi', 'cosa', 'conte', 'me', 'fale'];
+const MAX_SUGGESTIONS = 3;
+const MAX_ACTIONS = 8;
+/** Answers up to this many characters are read one after another without a heading each. */
+const SHORT_ANSWER = 240;
+const MAX_HEADING = 120;
+const SHORT_REQUEST = 4;
+const POLITE_WORDS = orderBy([...GREETINGS, ...BARE_GREETINGS, ...THANKS, 'please'], desc((w) => w.length));
+/** The message after a greeting or thanks at its start, or null when it has none or says nothing more. */
+function withoutGreeting(message) {
+  const text = message.trim();
+  const n = TextMatching.normalizeForLookup(text);
+  if (n.length !== text.length) return null;
+  const word = POLITE_WORDS.find((w) => n.startsWith(w) && /^[\s,，、!！.。:;–-]/.test(n.slice(w.length)));
+  if (!word) return null;
+  const rest = text.slice(word.length).replace(/^[\s,，、!！.。:;–-]+/, '');
+  const marked = /^\s*[,，、!！.。:;–-]/.test(text.slice(word.length));
+  const words = TextMatching.splitQueryTokens(rest).length;
+  return (marked ? words > 1 || [...rest].some(isHan) : ClauseSplitter.asks(rest) && words > 2) ? rest : null;
+}
+const isPoliteness = (text) => {
+  const said = TextMatching.splitQueryTokens(TextMatching.normalizeForLookup(text)).join(' ');
+  return POLITE_WORDS.includes(said);
+};
+/** A question as the heading of its answer. */
+function headingOf(question) {
+  const text = question.trim().replace(/[\s.,;:。，；]+$/, '').replace(/[#*]/g, '');
+  const cut = text.length > MAX_HEADING ? `${text.slice(0, MAX_HEADING - 1).trimEnd()}…` : text;
+  return cut.charAt(0).toUpperCase() + cut.slice(1);
+}
+
+class ChatOrchestrator {
+  /**
+   * retrieval: RetrievalService; stringsFor(language) → Strings; entitlements() → Entitlements.
+   * onXp(n): a right answer in a chat quiz run earns XP like the Learning Games; withXpBonus(n) is that XP with the
+   * user's bonus on it, so the XP shown is the XP added. study: the study coach's deck, { due(): [card key],
+   * record(skill, element, right) }, or null. guides(): GuideAnswers, or null while they are not loaded.
+   */
+  constructor(retrieval, stringsFor, entitlements = null, { cardPolicy = DEFAULT_POLICY, language = 'en', rnd = random(), onXp = () => {}, withXpBonus = (n) => n, study = null, guides = () => null } = {}) {
+    Object.assign(this, { retrieval, stringsFor, cardPolicy, random: rnd, onXp, withXpBonus, study, guides });
+    this.store = retrieval.store;
+    this.entitlements = entitlements ?? (() => Entitlements.Full);
+    this.engines = new Map();
+    this.builtWith = this.entitlements();
+    this.state = new DialogueState();
+    this.state.activeLanguage = language;
+    this.quizRun = null;
+    this.profile = new InterestProfile();
+    this.screen = null;
+    this.dataFacts = null;
+  }
+  get language() {
+    return this.state.activeLanguage;
+  }
+  /** `cards`: the answer's visuals, each with its place in the text (placeOf). `tiles`: the elements it is an overview of. */
+  reply(text, source, actions = [], cards = [], suggestions = [], plan = null, declineReason = null) {
+    return { text, source, actions, cards: cards ?? [], card: cards?.[0] ?? null, suggestions, plan, declineReason, quiz: null, tile: null, tiles: [] };
+  }
+  ask(message) {
+    if (!message || !message.trim()) return this.decline('en', 'NoMatch');
+    message = asTyped(message);
+    this.state.activeLanguage = this.retrieval.detectLanguage(message, this.state.activeLanguage);
+    const strings = this.stringsFor(this.state.activeLanguage);
+    if (this.quizRun != null || this.state.pendingQuizAnswer != null) return this.askOne(message);
+    // "Hello, what is the density of gold?" is answered, not only greeted.
+    const question = withoutGreeting(message);
+    if (question != null) {
+      const before = this.state.copyOf();
+      const answer = this.several(question, strings) ?? this.askOne(question);
+      if (answer.source !== 'Declined') return answer;
+      this.state.adopt(before);
+    }
+    return this.several(message, strings) ?? this.askOne(message);
+  }
+  /**
+   * The answers to a message that asks several questions, each under its question unless all are short; null when it
+   * asks one. A question that has no answer is said to have none, and does not take the others' away.
+   */
+  several(message, strings) {
+    const language = strings.language;
+    const engine = this.engineFor(language);
+    if (engine.isListed(message)) return null;
+    let parts = ClauseSplitter.sentences(message);
+    // "Is gold radioactive and is it a metal": what "and" seems to join is only taken apart here when the engine
+    // cannot, which joins what it can answer itself.
+    const loose = parts.length < 2;
+    if (loose) {
+      const sums = this.sums(message, strings);
+      if (sums) return sums;
+      parts = ClauseSplitter.clauses(message);
+      if (!parts.every((p) => ClauseSplitter.asks(p))) return null;
+    }
+    if (parts.length < 2 || this.guide(message, strings) || this.asksForAQuiz(parts)) return null;
+    const before = this.state.copyOf();
+    const answers = [];
+    let polite = null;
+    const notSaid = () => {
+      this.state.adopt(before);
+      return null;
+    };
+    this.isPart = true;
+    try {
+      for (const part of parts) {
+        if (isPoliteness(part)) {
+          polite = part;
+          continue;
+        }
+        const answer = this.part(part, strings, engine);
+        if (answer) answers.push({ part, ...answer });
+        else {
+          // "I have a gold ring. What is its density?": the first sentence only says what the next is about.
+          if (ClauseSplitter.asks(part)) answers.push({ part, missing: true });
+          const named = this.resolve(part, 2);
+          if (named.length === 1) this.state.focusElement = named[0].key;
+        }
+      }
+    } finally {
+      this.isPart = false;
+    }
+    const said = answers.filter((a) => !a.missing);
+    if (!said.length || (loose && (said.length < answers.length || said.every((a) => a.byEngine)))) return notSaid();
+    if (answers.length === 1) {
+      notSaid();
+      return polite != null ? this.askOne(answers[0].part) : null;
+    }
+    const headed = answers.length > 2 || answers.some((a) => a.missing || a.tile || a.text.length > SHORT_ANSWER || a.text.includes('### ') || a.cards.length > 0);
+    const all = new Assembly();
+    for (const a of answers) {
+      const heading = headed ? `### ${headingOf(a.part)}\n` : '';
+      const body = a.missing ? strings.get('ai_no_data') : a.text;
+      all.add(heading + body, (a.cards ?? []).map((c) => cardAt(c, heading.length + (placeOf(c) ?? body.length))), a.tile, headed ? heading.length : null);
+    }
+    const last = said[said.length - 1];
+    this.state.noteTogether(distinct(said.flatMap((a) => a.about ?? (a.tile ? [a.tile.key] : []))));
+    this.profile.track(last.plan ? elementKeys(last.plan)[0] ?? this.state.focusElement : this.state.focusElement);
+    const citations = distinct(said.flatMap((a) => a.citations), (c) => `${c.label}\u0000${c.source}`);
+    const reply = this.reply(all.text + engine.composer.citationsFor(citations), said.some((a) => a.source === 'Engine') ? 'Engine' : said[0].source,
+      distinct(said.flatMap((a) => a.actions), (a) => a.label).slice(0, MAX_ACTIONS), all.cards, this.suggestions(strings, last.plan), last.plan);
+    return { ...reply, tile: all.tiles[0] ?? null, tiles: all.tiles };
+  }
+  /** "Convert 5 km to miles and 10 kg to pounds": everyday sums joined by "and", each of them one that can be done. */
+  sums(message, strings) {
+    if (!/\d.*\d/s.test(message) || this.guide(message, strings)) return null;
+    const pieces = this.engineFor(strings.language).questionParts.pieces(message);
+    if (pieces.length < 2 || !pieces.every((p) => /\d/.test(p))) return null;
+    const answers = pieces.map((p, i) => this.guide(p, strings) ?? (i > 0 ? this.guide(`convert ${p}`, strings) : null));
+    return answers.every(Boolean) ? this.reply(answers.map((a) => a.text).join('\n\n'), answers[0].source, [], [], this.suggestions(strings, null)) : null;
+  }
+  /** The answer to one question of several: { text, cards, citations, actions, tile, source, plan }, or null. */
+  part(message, strings, engine) {
+    const guide = this.guide(message, strings);
+    if (guide) return { ...guide, citations: [] };
+    const body = engine.body(message, this.state);
+    if (body) return { ...body, byEngine: true, source: 'Engine', plan: engine.lastPlan, tile: null };
+    const other = this.elsewhere(message, strings, engine.lastDecline);
+    return other.source === 'Declined' ? null : { ...other, citations: [] };
+  }
+  /** Whether one of `parts` asks for a quiz; "I'm studying for a test. What is an ion?" does not. */
+  asksForAQuiz(parts) {
+    const quizzes = (part) => {
+      const n = TextMatching.normalizeForLookup(part);
+      return QuizRun.asksForReview(n) || ElementQuiz.asks(n);
+    };
+    const tells = (part) => !ClauseSplitter.asks(part) && TextMatching.splitQueryTokens(part).length > SHORT_REQUEST;
+    return parts.some((p) => quizzes(p) && !(tells(p) && parts.some((o) => o !== p && ClauseSplitter.asks(o) && !quizzes(o))));
+  }
+  askOne(message) {
+    const language = this.state.activeLanguage;
+    const strings = this.stringsFor(language);
+    const engine = this.engineFor(language);
+    // What the guides ask, and maths: before everything else, except while a quiz waits for its answer.
+    const quizWaiting = this.quizRun != null || this.state.pendingQuizAnswer != null;
+    const guide = quizWaiting ? null : this.guide(message, strings);
+    if (guide) return guide;
+    // "Flame test colors" asks for no quiz: it is a question with an answer of its own.
+    const quiz = quizWaiting || !engine.isListed(message) ? this.quiz(message, strings) : null;
+    if (quiz) return quiz;
+    const afterQuiz = quizWaiting ? this.guide(message, strings) : null;
+    if (afterQuiz) return afterQuiz;
+    const answered = engine.answer(message, this.state);
+    if (answered) {
+      this.profile.track(engine.lastPlan ? elementKeys(engine.lastPlan)[0] ?? this.state.focusElement : this.state.focusElement);
+      return this.reply(answered.text, 'Engine', answered.actions, answered.cards, this.suggestions(strings, engine.lastPlan), engine.lastPlan);
+    }
+    return this.elsewhere(message, strings, engine.lastDecline);
+  }
+  /** What the engine has no answer to and the chat itself may have one. */
+  elsewhere(message, strings, engineDecline) {
+    const language = strings.language;
+    return this.reactivity(message, strings) ?? this.membership(message, strings) ?? this.moreInfo(message, strings, language) ?? this.overview(message, strings, language) ?? this.reactions(message, strings) ?? this.similarity(message, strings) ?? this.narrative(message, strings, language) ?? this.personality(message, strings, language, engineDecline);
+  }
+  display(element, key) {
+    const l = this.retrieval.localized(this.state.activeLanguage)?.name(key);
+    return l && l.length ? l : capitalise(key);
+  }
+  displayKey = (key) => this.display(null, key);
+  resolve(message, limit) {
+    return this.retrieval.resolver(this.state.activeLanguage).resolveAll(message, limit);
+  }
+  reactivity(message, strings) {
+    const n = TextMatching.normalizeForLookup(message);
+    if (!REACTIVITY_WORDS.some((w) => TextMatching.containsWord(n, w))) return null;
+    const named = this.resolve(message, 2);
+    if (named.length === 0) return this.mostReactive(message, strings);
+    if (named.length < 2) return null;
+    const left = this.store.element(named[0].key), right = this.store.element(named[1].key);
+    if (!left || !right) return null;
+    const winner = ReactivityScale.moreReactive(left, right);
+    const name = (e) => this.display(e, e.key);
+    const text = winner == null ? strings.get('ai_reactivity_similar', name(left), name(right)) : strings.get('ai_reactivity_more', name(winner), name(winner === left ? right : left));
+    return this.reply(text, 'Reactivity', [], null, this.suggestions(strings, null));
+  }
+  /**
+   * "Is helium a noble gas": yes or no, with the family it is in. The engine answers questions about a family and
+   * about an element, and this is neither.
+   */
+  membership(message, strings) {
+    const n = TextMatching.normalizeForLookup(message);
+    const opener = message.trim().toLowerCase();
+    if (!Lexicon.YESNO_OPENERS.some((o) => n.startsWith(o) || opener.startsWith(o))) return null;
+    const filters = OperatorExtractor.extract(message).subsetFilters.filter((f) => f.type === 'InSeries' || f.type === 'IsMetal');
+    const named = this.resolve(message, 2);
+    // "Is it a metal", after something about gold.
+    const it = named.length === 0 && filters.length === 1 && this.saysIt(message, filters[0]) ? this.state.focusElement : null;
+    if (filters.length !== 1 || (named.length !== 1 && !it)) return null;
+    const element = this.store.element(it ?? named[0].key);
+    const series = element ? recValue(element, 'series') : null;
+    const family = this.retrieval.localized(this.state.activeLanguage)?.elements.get(element?.key)?.seriesName || series?.localized || series?.raw;
+    if (!family) return null;
+    this.state.focusElement = element.key;
+    this.profile.track(element.key);
+    const key = filterMatches(filters[0], element, this.store) ? 'ai_family_yes' : 'ai_family_no';
+    return this.reply(strings.get(key, this.display(element, element.key), family), 'Engine', [], null, this.suggestions(strings, null));
+  }
+  /** Whether `message` names nothing but the family of `filter` and "it"; "is steel a metal" is about steel. */
+  saysIt(message, filter) {
+    const words = TextMatching.splitQueryTokens(TextMatching.normalizeForLookup(message));
+    const small = Lexicon.STOPWORDS.get(this.state.activeLanguage) ?? [];
+    const still = (rest) => OperatorExtractor.extract(rest.join(' ')).subsetFilters.some((f) => filterEquals(f, filter));
+    return words.some((w) => Lexicon.ANAPHORS.includes(w))
+      && words.every((w, i) => small.includes(w) || Lexicon.ANAPHORS.includes(w) || !still(words.filter((_, k) => k !== i)));
+  }
+  /** "Which alkali metal is the most reactive": the first of its family, or of all elements, beside the next one. */
+  mostReactive(message, strings) {
+    const ops = OperatorExtractor.extract(message);
+    if (ops.superlativeDescending !== true) return null;
+    const filters = ops.subsetFilters;
+    if (filters.length === 0 && !Lexicon.ELEMENT_WORDS.some((w) => TextMatching.containsWord(TextMatching.normalizeForLookup(message), w))) return null;
+    const ranked = orderBy(this.store.elements.filter((e) => filters.every((f) => filterMatches(f, e))), desc((e) => ReactivityScale.ofElement(e)));
+    const next = ranked.find((e) => ReactivityScale.ofElement(e) < ReactivityScale.ofElement(ranked[0]));
+    // Caesium and francium share the top of the alkali metals; any other tie is one the scale cannot settle.
+    if (!next || (ranked.indexOf(next) > 1 && ranked[0].series !== 'AlkaliMetal')) return null;
+    const name = (e) => this.display(e, e.key);
+    this.state.focusElement = ranked[0].key;
+    return this.reply(strings.get('ai_reactivity_more', name(ranked[0]), name(next)), 'Reactivity', [], null, this.suggestions(strings, null));
+  }
+  /** A question one of the guides asks, a sum or an everyday conversion; everything else goes on to the engine. */
+  guide(message, strings) {
+    const sum = guideMaths(message, strings) ?? everydayUnits(message, strings);
+    if (sum != null) return this.reply(sum, 'Guide', [], null, this.suggestions(strings, null));
+    const found = this.guides()?.match(message);
+    // The right option of a guide's quiz is a few words; an explanation of the same question says more.
+    if (!found || (found.kind !== 'ask' && this.engineFor(strings.language).isListed(message))) return null;
+    const open = { label: strings.get('ai_guide_read', found.title), target: 'Guide', args: { id: `post-${found.id}` } };
+    const text = found.kind === 'ask' ? found.a : `${strings.get('ai_guide_from', found.title)} **${found.a}**`;
+    return this.reply(text, 'Guide', [open], null, this.suggestions(strings, null));
+  }
+  quiz(message, strings) {
+    const n = TextMatching.normalizeForLookup(message);
+    if (QuizRun.asksForReview(n)) return this.review(strings);
+    const run = this.quizRun;
+    if (run) {
+      if (QuizRun.stops(n)) {
+        this.quizRun = null;
+        const stopped = strings.get('ai_quiz_run_stopped', run.correct, run.index, run.xp);
+        const quiz = { lead: '', verdict: null, verdictText: null, gainedXp: 0, index: run.index, total: run.questions.length, question: null, options: [], answer: null, correct: run.correct, xp: run.xp, summary: stopped, answered: run.index };
+        return { ...this.reply(stopped, 'Personality', [], null, this.suggestions(strings, null)), quiz };
+      }
+      const choice = QuizRun.choice(n, run.questions[run.index].alternatives);
+      if (choice != null) return this.answerRun(run, choice, strings);
+      this.quizRun = null;
+    }
+    const pending = this.state.pendingQuizAnswer;
+    if (ElementQuiz.looksLikeAnAnswer(n, pending) && !ElementQuiz.asks(n)) {
+      const guess = this.resolve(message, 1);
+      const namesTheAnswer = n.toLowerCase().includes(pending.toLowerCase());
+      if (!guess.length && !namesTheAnswer) return null;
+      const answer = this.store.element(pending);
+      const verdict = ElementQuiz.judge(n, pending, guess.length ? guess[0].key : null, answer ? this.display(answer, pending) : pending, strings);
+      this.state.pendingQuizAnswer = null;
+      return this.reply(verdict, 'Personality', [], null, this.suggestions(strings, null));
+    }
+    if (!ElementQuiz.asks(n)) return null;
+    const started = this.startRun(message, n, strings);
+    if (started) return started;
+    const question = ElementQuiz.ask(this.store.elements, this.random, strings);
+    if (!question) return this.reply(strings.get('ai_quiz_no_start'), 'Personality', [], null, this.suggestions(strings, null));
+    this.state.pendingQuizAnswer = question.about.key;
+    return this.reply(question.text, 'Personality', [], null, this.suggestions(strings, null));
+  }
+  reactions(message, strings) {
+    const n = TextMatching.normalizeForLookup(message);
+    if (!ElementReactions.asks(n)) return null;
+    const records = orderBy(this.resolve(message, 2), (m) => n.indexOf(TextMatching.normalizeForLookup(m.matched))).map((m) => this.store.element(m.key)).filter(Boolean);
+    if (!records.length && this.state.focusElement != null) {
+      const f = this.store.element(this.state.focusElement);
+      if (f) records.push(f);
+    }
+    const text = ElementReactions.answer(records, n, strings, (e) => this.display(e, e.key));
+    if (text == null) return null;
+    this.state.focusElement = records[0].key;
+    this.profile.track(records[0].key);
+    return this.reply(text, 'Personality', [], null, this.suggestions(strings, null));
+  }
+  similarity(message, strings) {
+    const n = TextMatching.normalizeForLookup(message);
+    if (!ElementSimilarity.asks(n)) return null;
+    const named = this.resolve(message, 1);
+    const key = named.length ? named[0].key : this.state.focusElement;
+    const target = key == null ? null : this.store.element(key);
+    const text = ElementSimilarity.answer(target, this.store.elements, strings, (e) => this.display(e, e.key));
+    if (target) {
+      this.state.focusElement = target.key;
+      this.profile.track(target.key);
+    }
+    return this.reply(text, 'Personality', [], null, this.suggestions(strings, null));
+  }
+  overview(message, strings, language) {
+    const n = TextMatching.normalizeForLookup(message);
+    if (ElementNarrative.detect(n) != null) return null;
+    const named = this.resolve(message, 2);
+    if (named.length !== 1) return null;
+    const key = named[0].key;
+    const without = n.replaceAll(TextMatching.normalizeForLookup(named[0].matched), ' ');
+    if (TextMatching.splitQueryTokens(without).filter((t) => t.trim() && !OPENING_FRAMES.includes(t) && !ElementOverview.isFullWord(t)).length !== 0) return null;
+    const element = this.store.element(key);
+    if (!element) return null;
+    const text = ElementOverview.of(element, this.display(element, key), language, strings, this.retrieval.localized(language), { full: ElementOverview.asksForEverything(n), random: this.random, entitlements: this.entitlements() });
+    if (text == null) return null;
+    this.state.focusElement = key;
+    this.profile.track(key);
+    this.state.noteShared(key, ['atomic_mass']);
+    const tile = this.tileFor(element, key, language);
+    return { ...this.reply(text, 'Personality', [], null, this.suggestions(strings, null)), tile, tiles: [tile] };
+  }
+  moreInfo(message, strings, language) {
+    const n = TextMatching.normalizeForLookup(message);
+    const goOn = FuzzyMatch.isAffirmative(message) && this.state.sharedFieldIds.length > 0;
+    if (!ElementMoreInfo.asks(n) && !goOn) return null;
+    let key;
+    if (goOn) key = this.state.focusElement;
+    else {
+      const named = this.resolve(message, 1);
+      key = named.length ? named[0].key : this.state.focusElement;
+    }
+    if (key == null) return null;
+    const element = this.store.element(key);
+    if (!element) return null;
+    const next = ElementMoreInfo.next(ElementMoreInfo.candidatesFor(element), (id) => this.state.hasShared(key, id), this.state.sharedFieldIds[this.state.sharedFieldIds.length - 1] ?? null, this.random);
+    if (next == null) {
+      let done = strings.get('ai_covered_all', this.display(element, key));
+      const extra = this.fact(strings);
+      if (extra != null) done += '\n\n' + extra;
+      return this.reply(strings.get('ai_encouragement') + ' ' + done, 'Personality', [], null, this.suggestions(strings, null));
+    }
+    const answer = this.engineFor(language).fieldAnswerFor(key, next);
+    if (!answer) return null;
+    this.state.focusElement = key;
+    this.state.noteShared(key, [next]);
+    this.profile.track(key);
+    return this.reply(answer.text, 'Engine', answer.actions, answer.cards, this.suggestions(strings, null));
+  }
+  narrative(message, strings, language) {
+    const n = TextMatching.normalizeForLookup(message);
+    const topic = ElementNarrative.detect(n);
+    if (topic == null) return null;
+    const named = this.resolve(message, 1);
+    const key = named.length ? named[0].key : this.state.focusElement;
+    if (key == null) return null;
+    const element = this.store.element(key);
+    if (!element) return null;
+    const desc = recValue(element, 'description');
+    const text = ElementNarrative.answer(topic, desc.kind === 'text' ? desc.raw : null, this.display(element, key), language, strings, show(element, 'discovered_by'), show(element, 'year_discovered'));
+    if (text == null) return null;
+    this.state.focusElement = key;
+    this.profile.track(key);
+    // "…but standard safety says:" is followed by what it says.
+    const safety = topic === 'Biological' && text === ElementNarrative.noBiology(this.display(element, key), strings) ? this.engineFor(language).answerFor('Safety', key) : null;
+    if (safety) return this.reply(`${text}\n\n${safety.text}`, 'Engine', safety.actions, safety.cards, this.suggestions(strings, null));
+    return this.reply(text.replace(/[:：]+$/, ''), 'Personality', [], null, this.suggestions(strings, null));
+  }
+  startRun(message, n, strings) {
+    const request = QuizRun.request(n);
+    const scope = this.quizScope(message);
+    const bare = scope == null && !request.explicitCount && !QuizRun.namesATopic(request);
+    const ctx = new GeneratorContext(this.store, this.retrieval.localized(this.state.activeLanguage), strings, 'medium', this.random, scope);
+    const questions = QuizRun.questions(ctx, request);
+    // A bare "quiz me" is a run over the whole table; the single question is only its fallback.
+    if (!questions.length && bare) return null;
+    if (!questions.length) return this.reply(strings.get('ai_quiz_run_none'), 'Personality', [], null, this.suggestions(strings, null));
+    const run = { questions, scope, index: 0, correct: 0, xp: 0 };
+    this.quizRun = run;
+    this.state.pendingQuizAnswer = null;
+    const intro = scope == null ? strings.get('ai_quiz_run_start_all', questions.length) : strings.get('ai_quiz_run_start_scoped', questions.length, this.scopeLabel(scope, strings));
+    return this.startReply(run, intro, strings);
+  }
+  startReply(run, intro, strings) {
+    return { ...this.reply(`${intro}\n\n${this.runQuestion(run, strings)}`, 'Personality', [], null, run.questions[0].alternatives), quiz: this.questionView(run, intro, null, null, 0) };
+  }
+  quizScope(message) {
+    const filters = OperatorExtractor.extract(message).subsetFilters;
+    const keys = filters.length ? new Set(this.store.elements.filter((e) => filters.every((f) => filterMatches(f, e, this.store))).map((e) => e.key)) : new Set(this.resolve(message, 4).map((m) => m.key));
+    return keys.size ? keys : null;
+  }
+  scopeLabel(scope, strings) {
+    return scope.size <= 3 ? orderBy([...scope].map((k) => this.store.element(k)).filter(Boolean), (e) => e.atomicNumber).map((e) => this.display(e, e.key)).join(', ') : strings.get('ai_quiz_run_scope_count', scope.size);
+  }
+  runQuestion(run, strings) {
+    return strings.get('ai_quiz_run_question', run.index + 1, run.questions.length, run.questions[run.index].question);
+  }
+  studying() {
+    return this.study != null && this.entitlements().allows('Pro');
+  }
+  review(strings) {
+    if (!this.studying()) return this.reply(strings.get('ai_study_locked'), 'Personality', [], null, this.suggestions(strings, null));
+    const questions = [];
+    for (const key of this.study.due()) {
+      const at = key.indexOf(':');
+      const generator = at > 0 ? GENERATORS.get(key.slice(0, at)) : null;
+      if (!generator || at === key.length - 1) continue;
+      const ctx = new GeneratorContext(this.store, this.retrieval.localized(this.state.activeLanguage), strings, 'medium', this.random, new Set([key.slice(at + 1)]));
+      const question = generator.generate(ctx, 1)[0];
+      if (question) questions.push(question);
+    }
+    if (!questions.length) return this.reply(strings.get('ai_study_none'), 'Personality', [], null, this.suggestions(strings, null));
+    const run = { questions, scope: null, index: 0, correct: 0, xp: 0 };
+    this.quizRun = run;
+    this.state.pendingQuizAnswer = null;
+    return this.startReply(run, strings.get('ai_study_start', questions.length), strings);
+  }
+  answerRun(run, pick, strings) {
+    const question = run.questions[run.index];
+    const right = pick === question.correctAnswer;
+    // Every answer in a run reviews its card, whether the run is a review or a quiz (roadmap 2.6).
+    if (this.studying() && question.category && question.subjectKey) this.study.record(question.category, question.subjectKey, right);
+    const gained = right ? this.withXpBonus(question.baseXp) : 0;
+    let verdict;
+    if (right) {
+      run.correct++;
+      run.xp += gained;
+      this.onXp(gained);
+      verdict = strings.get('ai_quiz_run_right', gained);
+    } else verdict = strings.get('ai_quiz_run_wrong', question.correctAnswer);
+    const judged = right ? 'RIGHT' : 'WRONG';
+    run.index++;
+    if (run.index >= run.questions.length) {
+      this.quizRun = null;
+      const done = strings.get('ai_quiz_run_done', run.correct, run.questions.length, run.xp);
+      const quiz = { lead: '', verdict: judged, verdictText: verdict, gainedXp: gained, index: run.questions.length, total: run.questions.length, question: null, options: [], answer: question.correctAnswer, correct: run.correct, xp: run.xp, summary: done, answered: run.questions.length };
+      return { ...this.reply(`${verdict}\n\n${done}`, 'Personality', [], null, this.suggestions(strings, null)), quiz };
+    }
+    return { ...this.reply(`${verdict}\n\n${this.runQuestion(run, strings)}`, 'Personality', [], null, run.questions[run.index].alternatives), quiz: this.questionView(run, '', judged, verdict, gained) };
+  }
+  /** The run's current question as the chat draws it (QuizView), after the verdict on the pick before, if any. */
+  questionView(run, lead, verdict, verdictText, gainedXp) {
+    const current = run.questions[run.index];
+    return { lead, verdict, verdictText, gainedXp, index: run.index, total: run.questions.length, question: current.question, options: current.alternatives, answer: current.correctAnswer, correct: run.correct, xp: run.xp, summary: null, answered: run.index };
+  }
+  /** The tile an overview of `element` is drawn with, in the reader's language (ElementTile). */
+  tileFor(element, key, language) {
+    const localized = this.retrieval.localized(language)?.elements.get(key);
+    const upper = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+    const facts = [];
+    const mass = recQuantity(element, 'atomic_mass')?.value;
+    if (mass != null) facts.push(`${Number(mass.toFixed(mass >= 100 ? 2 : 3))} u`);
+    if (localized?.phase) facts.push(upper(localized.phase));
+    return { key, atomicNumber: element.atomicNumber, symbol: element.symbol, name: this.display(element, key), series: element.series, seriesLabel: localized?.seriesName ? upper(localized.seriesName) : '', facts };
+  }
+  personality(message, strings, language, engineDecline) {
+    const n = TextMatching.normalizeForLookup(message);
+    const alone = TextMatching.splitQueryTokens(n).filter((t) => t.trim()).join(' ');
+    if (BARE_GREETINGS.includes(alone) || mentionsList(n, GREETINGS)) return this.reply(this.personalGreeting(strings) ?? strings.get('ai_greeting'), 'Personality', [], null, this.suggestions(strings, null));
+    if (mentionsList(n, THANKS)) return this.reply(strings.get('ai_encouragement'), 'Personality', [], null, this.suggestions(strings, null));
+    if (mentionsList(n, FACT_WORDS)) {
+      const fact = this.fact(strings);
+      if (fact != null) return this.reply(fact, 'Personality', [], null, this.suggestions(strings, null));
+    }
+    const feature = BARE_HELP.some((w) => alone === w || n.trim() === w) ? 'ai_feature_capabilities' : AppFeatures.resolve(n);
+    if (feature) return this.reply(strings.get(feature), 'Personality', [], null, this.suggestions(strings, null));
+    return this.decline(language, engineDecline ?? 'NoMatch');
+  }
+  personalGreeting(strings) {
+    const key = this.profile.favourite;
+    if (key == null || !strings.has('ai_personalized_greeting_fav')) return null;
+    return strings.get('ai_personalized_greeting_fav', this.displayKey(key));
+  }
+  fact(strings) {
+    const shipped = strings.array('ai_facts');
+    const derived = (this.dataFacts ??= new DataFacts(this.store)).extremes();
+    const total = shipped.length + derived.length;
+    if (!total) return null;
+    const p = this.random.next(total);
+    return p < shipped.length ? shipped[p] : DataFacts.render(derived[p - shipped.length], strings, this.retrieval.localized(this.state.activeLanguage));
+  }
+  decline(language, reason) {
+    const strings = this.stringsFor(language);
+    return this.reply(strings.get('ai_no_data'), 'Declined', [], null, this.suggestions(strings, null), null, reason);
+  }
+  suggestions(strings, plan) {
+    // What to go on with is offered once, after the last of several answers.
+    if (this.isPart) return [];
+    const engine = this.engineFor(strings.language);
+    const followUps = new FollowUps(this.store, (chip) => engine.wouldAnswer(chip, this.state), this.displayKey, (key) => engine.nextQuestions(key));
+    const fitted = plan ? followUps.after(plan, strings, MAX_SUGGESTIONS) : [];
+    const subject = (plan ? elementKeys(plan)[0] : null) ?? this.state.focusElement;
+    let fixed;
+    if (subject != null) {
+      const name = this.displayKey(subject);
+      fixed = strings.array('ai_suggest_element').map((t) => javaFormat(t, [name]));
+    } else fixed = [...strings.array('ai_suggest_general'), ...strings.array('ai_suggest_tools').slice(0, 1)];
+    const fresh = fixed.filter((c) => !plan || !followUps.repeats(c, plan));
+    return distinct([...fitted, ...fresh]).slice(0, MAX_SUGGESTIONS);
+  }
+  engineFor(language) {
+    const current = this.entitlements();
+    if (!current.equals(this.builtWith)) {
+      this.engines.clear();
+      this.builtWith = current;
+    }
+    let engine = this.engines.get(language);
+    if (!engine) {
+      engine = new AiEngine(this.store, this.retrieval.datasets, this.retrieval.localized(language), this.stringsFor(language), this.retrieval.resolver(language), this.retrieval.retriever(language), current, this.cardPolicy, this.retrieval.explanations(language));
+      this.engines.set(language, engine);
+    }
+    return engine;
+  }
+  focusOn(key) {
+    if (key && key.trim()) this.state.focusElement = key.toLowerCase();
+  }
+  openedFrom(screen, key = null) {
+    this.screen = screen;
+    this.focusOn(key);
+  }
+  openingSuggestions() {
+    const strings = this.stringsFor(this.state.activeLanguage);
+    const general = this.suggestions(strings, null);
+    const fromScreen = this.screen ? this.retrieval.screenChips.forScreen(this.screen, strings.language) : [];
+    return distinct([...fromScreen, ...general]).slice(0, MAX_SUGGESTIONS);
+  }
+  reset() {
+    this.state.clear();
+    this.quizRun = null;
+  }
+}
+
+return { Strings, RetrievalService, random, InterestProfile, ScreenChips, AppFeatures, RateLimit, ElementQuiz, QuizRun, ElementSimilarity, ElementReactions, ElementMoreInfo, ElementNarrative, ElementOverview, ChatOrchestrator };
+})();
+modules.lattices = (() => {
+// Generated by scripts/import-ai.mjs from the Windows app's Atomic.App/Helpers/CrystalStructures.cs.
+const _default = {"Cubic":{"vertices":[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]]},"Body-centered cubic (bcc)":{"vertices":[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1],[0,0,0]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7],[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,6],[8,7]]},"Tetragonal":{"vertices":[[-1,-1,-1.5],[1,-1,-1.5],[1,1,-1.5],[-1,1,-1.5],[-1,-1,1.5],[1,-1,1.5],[1,1,1.5],[-1,1,1.5]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]]},"Orthorhombic":{"vertices":[[-1.5,-1,-0.5],[1.5,-1,-0.5],[1.5,1,-0.5],[-1.5,1,-0.5],[-1.5,-1,0.5],[1.5,-1,0.5],[1.5,1,0.5],[-1.5,1,0.5]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]]},"Rhombohedral":{"vertices":[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-0.5,-0.5,1],[1.5,-0.5,1],[1.5,1.5,1],[-0.5,1.5,1]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]]},"Face-centered cubic (fcc)":{"vertices":[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1],[0,0,-1],[0,0,1],[0,-1,0],[0,1,0],[-1,0,0],[1,0,0]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7],[8,0],[8,1],[8,2],[8,3],[9,4],[9,5],[9,6],[9,7],[10,0],[10,1],[10,4],[10,5],[11,2],[11,3],[11,6],[11,7],[12,0],[12,3],[12,4],[12,7],[13,1],[13,2],[13,5],[13,6]]},"Hexagonal":{"vertices":[[1,0,-1],[0.5,0.866,-1],[-0.5,0.866,-1],[-1,0,-1],[-0.5,-0.866,-1],[0.5,-0.866,-1],[1,0,1],[0.5,0.866,1],[-0.5,0.866,1],[-1,0,1],[-0.5,-0.866,1],[0.5,-0.866,1]],"edges":[[0,1],[1,2],[2,3],[3,4],[4,5],[5,0],[6,7],[7,8],[8,9],[9,10],[10,11],[11,6],[0,6],[1,7],[2,8],[3,9],[4,10],[5,11]]},"Trigonal":{"vertices":[[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-0.5,-0.5,1],[1.5,-0.5,1],[1.5,1.5,1],[-0.5,1.5,1]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]]},"Monoclinic":{"vertices":[[-1,-1,-1],[1,-1,-1],[1.2,1,-1],[-0.8,1,-1],[-1,-1,1],[1,-1,1],[1.2,1,1],[-0.8,1,1]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]]},"Triclinic":{"vertices":[[-1,-1,-1],[1.2,-0.8,-1],[1,1,-0.7],[-1.1,1.1,-0.5],[-0.8,-1.2,1],[1,-1,1.2],[1.3,1,1],[-1,1.2,1.1]],"edges":[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]]}};
+
+return { default: _default };
+})();
+modules.study = (() => {
+// Ask Atomic's study coach (Atomic.Core.Study: StudyDeck.cs and Fsrs.cs). Quiz questions a PRO user answers in
+// five skills are kept as cards and scheduled with FSRS-5, so each comes back just before it would be forgotten;
+// "review" in the chat asks the due ones. Cards sync as users/{uid}.study.cards.<skill:element> =
+// { s, d, due, last, reps, lapses }, shared with the apps (account.js).
+
+const SKILLS = new Set(['element_classifications', 'periodic_period', 'periodic_group', 'valence_electrons', 'isotope_neutrons']);
+const REVIEW_SIZE = 10;
+const KEY = 'atomic.study';
+const DAY = 86400000;
+
+// FSRS-5 with its default weights, a 90 % retention target and two grades (Again, Good), as Fsrs.cs.
+const W = [0.40255, 1.18385, 3.173, 15.69105, 7.1949, 0.5345, 1.4604, 0.0046, 1.54575, 0.1192, 1.01925, 1.9395, 0.11, 0.29605, 2.2698, 0.2315, 2.9898, 0.51655, 0.6621];
+const DECAY = -0.5, FACTOR = 19 / 81, RETENTION = 0.9, MIN_S = 0.01, MAX_INTERVAL = 36500;
+const AGAIN = 1, GOOD = 3;
+const clampD = (d) => Math.min(Math.max(d, 1), 10);
+const initS = (g) => Math.max(W[g - 1], MIN_S);
+const initD = (g) => clampD(W[4] - Math.exp(W[5] * (g - 1)) + 1);
+const retrievability = (t, s) => (1 + (FACTOR * t) / s) ** DECAY;
+const nextD = (d, g) => clampD(W[7] * initD(4) + (1 - W[7]) * (d + (-W[6] * (g - 3) * (10 - d)) / 9));
+const recallS = (d, s, r) => s * (Math.exp(W[8]) * (11 - d) * s ** -W[9] * (Math.exp(W[10] * (1 - r)) - 1) + 1);
+const forgetS = (d, s, r) => Math.min(W[11] * d ** -W[12] * ((s + 1) ** W[13] - 1) * Math.exp(W[14] * (1 - r)), s);
+const intervalDays = (s) => Math.min(Math.max(Math.floor((s / FACTOR) * (RETENTION ** (1 / DECAY) - 1) + 0.5), 1), MAX_INTERVAL);
+
+function review(card, rating, now) {
+  let s, d;
+  if (!card) { s = initS(rating); d = initD(rating); }
+  else {
+    const elapsed = (now - card.last) / DAY;
+    s = elapsed < 1 ? card.s * Math.exp(W[17] * (rating - 3 + W[18]))
+      : rating > 1 ? recallS(card.d, card.s, retrievability(elapsed, card.s)) : forgetS(card.d, card.s, retrievability(elapsed, card.s));
+    d = nextD(card.d, rating);
+  }
+  s = Math.max(s, MIN_S);
+  return { s, d, due: now + intervalDays(s) * DAY, last: now, reps: (card ? card.reps : 0) + 1, lapses: (card ? card.lapses : 0) + (rating === AGAIN ? 1 : 0) };
+}
+
+// ---------- The deck on this device ----------
+const valid = (c) => c && ['s', 'd', 'due', 'last', 'reps', 'lapses'].every((k) => Number.isFinite(c[k]));
+function loadStudy() {
+  try { const all = JSON.parse(localStorage.getItem(KEY)) || {}; return Object.fromEntries(Object.entries(all).filter(([, c]) => valid(c))); } catch { return {}; }
+}
+function saveStudy(cards, quiet = false) {
+  try { localStorage.setItem(KEY, JSON.stringify(cards)); } catch {}
+  if (!quiet) document.dispatchEvent(new CustomEvent('atomic:study-local'));
+}
+const cardKey = (skill, slug) => `${skill}:${String(slug).toLowerCase()}`;
+function parseKey(key) {
+  const at = key.indexOf(':');
+  return at > 0 && at < key.length - 1 ? { skill: key.slice(0, at), slug: key.slice(at + 1) } : null;
+}
+
+/** One answer to a question in a study skill. */
+function record(skill, slug, correct, now = Date.now()) {
+  if (!SKILLS.has(skill) || !slug) return null;
+  const cards = loadStudy();
+  const key = cardKey(skill, slug);
+  cards[key] = review(cards[key], correct ? GOOD : AGAIN, now);
+  saveStudy(cards);
+  return key;
+}
+
+/** The cards due now, the most overdue (relative to their interval) first. */
+function due(now = Date.now(), limit = REVIEW_SIZE) {
+  return Object.entries(loadStudy())
+    .filter(([, c]) => c.due <= now)
+    .sort((a, b) => (now - b[1].due) / Math.max(b[1].due - b[1].last, DAY) - (now - a[1].due) / Math.max(a[1].due - a[1].last, DAY))
+    .slice(0, limit)
+    .map(([k]) => k);
+}
+
+/** StudyDeck.Newer: the later review wins, then the one reviewed more often; on a tie, the account's. */
+function newer(local, cloud) {
+  if (!local) return cloud;
+  if (!cloud) return local;
+  if (local.last !== cloud.last) return local.last > cloud.last ? local : cloud;
+  if (local.reps !== cloud.reps) return local.reps > cloud.reps ? local : cloud;
+  return cloud;
+}
+function mergeStudy(local, cloud) {
+  const out = { ...local };
+  for (const [k, c] of Object.entries(cloud || {})) if (valid(c)) out[k] = newer(out[k], c);
+  return out;
+}
+const studyDiffers = (merged, cloud) => {
+  const c = cloud || {};
+  return Object.keys(merged).length !== Object.keys(c).length || Object.entries(merged).some(([k, v]) => !c[k] || c[k].last !== v.last || c[k].reps !== v.reps);
+};
+
+return { SKILLS, REVIEW_SIZE, AGAIN, intervalDays, review, loadStudy, saveStudy, cardKey, parseKey, record, due, mergeStudy, studyDiffers };
+})();
+
+// The assistant as the app calls it: one conversation over the engine's modules, with JSON going in and out. This
+// file is the last part of ask-atomic-engine.js (tools/port/ai.mjs). The app gives it two functions, `readShared(path)`
+// for a file of Atomic-Shared-Data and `readData(name)` for one of this folder's, which return null for a missing file.
+const { RetrievalService, ChatOrchestrator, Strings } = modules.chat;
+const { Entitlements } = modules.plan;
+const cards = modules.cards;
+const { FIELD_BY_ID, UnitConverter, recValue } = modules.data;
+const { AGAIN, GOOD, REVIEW_SIZE, SKILLS, cardKey, review } = modules.study;
+
+const OVERLAY_KEYS = ['element', 'description', 'element_group', 'element_appearance', 'element_phase', 'electrical_type', 'magnetic_type'];
+const DAY = 86400000;
+// JavaScriptCore gives undefined for a file that is not there, and the engine asks for null.
+const shared = (path) => readShared(path) ?? null;
+
+let texts, service, chat, home;
+let tier = 'free', bonus = 0, gained = 0, study = {};
+const stringsBy = new Map();
+
+const stringsFor = (code) => {
+  if (!stringsBy.has(code)) stringsBy.set(code, new Strings(code, texts[code] ?? {}, texts.en));
+  return stringsBy.get(code);
+};
+
+/** An answer comes in the language of its question, so each language is loaded when it is first met. */
+function loadLanguage(code) {
+  if (service.overlays.has(code)) return;
+  const elements = shared(`elements/elements_${code}.json`);
+  if (elements == null) return;
+  const rows = Object.fromEntries(Object.entries(JSON.parse(elements)).map(([key, row]) =>
+    [key, Object.fromEntries(OVERLAY_KEYS.map((k) => [k, row[k] ?? '']))]));
+  service.addOverlay(code, {
+    rows, titles: shared(`datasets/titles_${code}.tsv`), explanations: shared(`datasets/explanations_${code}.tsv`),
+  });
+}
+
+/** The cards that are due, the most overdue for their interval first. */
+function due() {
+  const now = Date.now();
+  const overdue = ([, c]) => (now - c.due) / Math.max(c.due - c.last, DAY);
+  return Object.entries(study).filter(([, c]) => c.due <= now).sort((a, b) => overdue(b) - overdue(a))
+    .slice(0, REVIEW_SIZE).map(([key]) => key);
+}
+
+function record(skill, element, right) {
+  if (!SKILLS.has(skill) || !element) return;
+  const key = cardKey(skill, element);
+  study[key] = review(study[key], right ? GOOD : AGAIN, Date.now());
+}
+
+// ---------- What a card draws ----------
+const format = (value) => UnitConverter.formatValue(value);
+
+/** Seen a little from the side and above, as on the web and in the Windows app. */
+function project([x, y, z]) {
+  const yaw = 0.62, pitch = 0.42;
+  const depth = x * Math.sin(yaw) + z * Math.cos(yaw);
+  return [x * Math.cos(yaw) - z * Math.sin(yaw), y * Math.cos(pitch) - depth * Math.sin(pitch)];
+}
+
+const CHARTS = {
+  ElectronShell(element) {
+    const value = recValue(element, 'electron_shells');
+    const shells = cards.ElectronShells.parse(value.kind === 'text' ? value.raw : null);
+    return shells.length ? { symbol: element.symbol, shells } : null;
+  },
+  CrystalStructure(element) {
+    const value = recValue(element, 'crystal_structure');
+    const system = cards.CrystalSystemResolver.resolve(value.kind === 'enum' ? value.localized : value.kind === 'text' ? value.raw : null);
+    const lattice = modules.lattices.default[system];
+    return lattice ? { system, points: lattice.vertices.map(project), edges: lattice.edges } : null;
+  },
+  NfpaDiamond: (element, strings) => (element.nfpa ? cards.NfpaLabeller.labels(element.nfpa, strings) : null),
+  PoissonBand(element) {
+    const band = cards.PoissonBandReducer.of(element, service.store);
+    if (!band) return null;
+    return {
+      min: band.axisMin, max: band.axisMax,
+      rows: [{ label: band.elementDisplay, low: band.elementLow, high: band.elementHigh },
+        ...band.references.map(({ label, low, high }) => ({ label, low, high }))],
+    };
+  },
+  IonizationSeries(element) {
+    const series = cards.IonizationSeriesReducer.of(element);
+    if (!series) return null;
+    return {
+      isLogarithmic: series.suggestedScale === 'Log10', closedShells: [...series.shellClosureAfter],
+      steps: series.steps.map((s) => ({ order: s.order, value: s.electronVolts, label: s.display })),
+    };
+  },
+  IsotopeDecay(element) {
+    const series = cards.IsotopeSeriesReducer.of(element);
+    if (!series) return null;
+    const low = Math.floor(series.minLogSeconds);
+    const high = Math.max(Math.ceil(series.maxLogSeconds), low + 1);
+    const step = Math.max(1, Math.round((high - low) / 5));
+    const ticks = [];
+    for (let at = low; at <= high; at += step) ticks.push({ at, label: cards.DecadeLabels.timeLabel(at) });
+    return {
+      low, high, ticks,
+      isotopes: series.points.filter((p) => p.stable || p.logSeconds != null)
+        .map((p) => ({ name: p.name, mass: p.massNumber, halfLife: p.stable ? null : p.logSeconds, decay: p.decayGroup, label: p.halfLifeDisplay ?? '' })),
+    };
+  },
+  Abundance(element, strings) {
+    const profile = cards.AbundanceReducer.of(element, strings);
+    if (!profile) return null;
+    const share = (bar) => (bar.trace || bar.logMgPerKg == null ? null : (bar.logMgPerKg - profile.floorLog) / (profile.maxLog - profile.floorLog));
+    return {
+      groups: profile.groups.map((g) => ({ unit: g.unitLabel, bars: g.bars.map((b) => ({ label: b.label, value: b.display, share: share(b) })) })),
+    };
+  },
+  TrendLine(element, strings, card) {
+    const series = cards.TrendSeriesReducer.ofCard(card, service.store);
+    if (!series) return null;
+    return {
+      isLogarithmic: series.suggestedScale === 'Log10',
+      points: series.points.map((p) => ({ symbol: p.symbol, value: p.value, label: format(p.value) })),
+    };
+  },
+  HeatMap(element, strings, card) {
+    const map = cards.HeatMapReducer.ofCard(card, service.store);
+    if (!map) return null;
+    return {
+      min: format(map.min), max: format(map.max),
+      cells: map.cells.map((c) => ({ key: c.key, symbol: c.symbol, row: c.row, column: c.column, share: c.fraction, label: c.value == null ? '' : format(c.value) })),
+    };
+  },
+  EmissionSpectrum: (element) => ({ symbol: element.symbol }),
+};
+
+function drawing(card, strings) {
+  const element = card && service.store.element(card.elementKey);
+  const chart = element && CHARTS[card.kind]?.(element, strings, card);
+  return chart ? { kind: card.kind, title: card.title, at: cards.placeOf(card), chart } : null;
+}
+const drawings = (list, strings) => list.map((card) => drawing(card, strings)).filter(Boolean);
+
+// ---------- The conversation ----------
+const run = {
+  /** `{ language, interests, study }`: the app's language, and what an earlier session's `memory` was. */
+  start({ language, interests, study: deck }) {
+    home = language;
+    study = deck ?? {};
+    texts = JSON.parse(readData('ask-atomic-strings'));
+    const data = JSON.parse(readData('ask-atomic-data'));
+    cards.setPoissonTable(data.tables.poisson);
+    service = new RetrievalService({
+      elements: JSON.parse(shared('elements/elements_en.json')), aliases: data.aliases, tables: data.tables,
+      trigrams: shared('language/trigrams.tsv'), explanations: shared('datasets/explanations.tsv'),
+      explanationsEn: shared('datasets/explanations_en.tsv'), screenChips: shared('datasets/screen_chips.tsv'),
+    });
+    loadLanguage('en');
+    loadLanguage(language);
+    const guides = new modules.guides.GuideAnswers(data.guides);
+    chat = new ChatOrchestrator(service, stringsFor, () => new Entitlements(tier !== 'free', tier === 'pro+'), {
+      language, guides: () => guides, study: { due, record },
+      withXpBonus: (xp) => Math.floor((xp * (100 + bonus) + 50) / 100),
+      onXp: (xp) => { gained += xp; },
+    });
+    chat.profile.load(interests);
+    return {};
+  },
+
+  /** What the user has bought, and the bonus on XP in percent. */
+  setPlan(plan) { [tier, bonus] = [plan.tier, plan.bonus]; return {}; },
+
+  /** The cards after a sync. */
+  setStudy(deck) { study = deck.study; return {}; },
+
+  /** The cards of a message from another device, from their code. */
+  draw({ code, language }) {
+    loadLanguage(language);
+    return { cards: drawings(cards.ChatCardCodec.decodeAll(code), stringsFor(language)) };
+  },
+
+  /** Where the chat is opened: the screen, and the element that is on it. */
+  open({ screen, element }) {
+    chat.openedFrom(screen ?? null, element ?? null);
+    return run.suggestions();
+  },
+
+  suggestions() {
+    const strings = stringsFor(chat.language);
+    // The first of the tools' questions belongs with the general ones, which there are too many of to show them all.
+    return chat.screen || chat.state.focusElement ? chat.openingSuggestions()
+      : [...strings.array('ai_suggest_general'), ...strings.array('ai_suggest_tools').slice(0, 1)];
+  },
+
+  reset({ language }) {
+    chat.reset();
+    chat.state.activeLanguage = language ?? home;
+    loadLanguage(chat.state.activeLanguage);
+    return {};
+  },
+
+  greeting: () => chat.personalGreeting(stringsFor(home)) ?? stringsFor(home).get('ai_greeting'),
+
+  ask({ question }) {
+    gained = 0;
+    loadLanguage(service.detectLanguage(question, chat.state.activeLanguage));
+    const reply = chat.ask(question);
+    const language = chat.language;
+    const strings = stringsFor(language);
+    const quiz = reply.quiz;
+    const isAsking = quiz && quiz.summary == null;
+    return {
+      text: reply.text, language,
+      declined: reply.source !== 'Declined' ? null
+        : (reply.declineReason ?? 'Unknown').replace(/(?<!^)([A-Z])/g, '_$1').toLowerCase(),
+      actions: reply.actions.map((a) => ({ label: a.label, target: a.target, args: Object.fromEntries(Object.entries(a.args ?? {}).map(([k, v]) => [k, String(v)])) })),
+      cards: drawings(reply.cards, strings), cardCode: cards.ChatCardCodec.encodeAll(reply.cards),
+      tiles: reply.tiles,
+      quiz: quiz && {
+        lead: quiz.lead, verdict: quiz.verdictText, isRight: quiz.verdict === 'RIGHT',
+        done: isAsking ? quiz.index : quiz.answered, total: quiz.total, correct: quiz.correct, xp: quiz.xp,
+        question: isAsking ? quiz.question : null, options: isAsking ? quiz.options : [], answer: quiz.answer,
+      },
+      // An open question's answers are buttons of their own, so what is left to offer is a way out.
+      suggestions: isAsking ? [strings.get('ai_quiz_stop_chip')] : reply.suggestions,
+      gainedXP: gained,
+      memory: { interests: chat.profile.toJSON(), study },
+    };
+  },
+};
+
+globalThis.askAtomic = (name, json) => JSON.stringify(run[name](JSON.parse(json)));
+
+})();

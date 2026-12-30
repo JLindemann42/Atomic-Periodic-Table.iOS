@@ -365,5 +365,273 @@
     "sv": "Kontot kunde inte raderas",
     "ur": "اکاؤنٹ حذف نہیں ہو سکا",
     "zh-Hans": "无法删除账号"
+  },
+  "widget_quick_nav_title": {
+    "en": "Shortcuts",
+    "af": "Kortpaaie",
+    "de": "Kurzbefehle",
+    "es": "Accesos directos",
+    "fil": "Mga shortcut",
+    "fr": "Raccourcis",
+    "hi": "शॉर्टकट",
+    "it": "Scorciatoie",
+    "pt-BR": "Atalhos",
+    "sv": "Genvägar",
+    "ur": "شارٹ کٹس",
+    "zh-Hans": "快捷方式"
+  },
+  "widget_learn_description": {
+    "en": "Your streak, and what to play next",
+    "af": "Jou reeks, en wat om volgende te speel",
+    "de": "Deine Serie und die nächsten Spiele",
+    "es": "Tu racha y a qué jugar después",
+    "fil": "Ang iyong streak at ang susunod na lalaruin",
+    "fr": "Votre série et les prochains jeux",
+    "hi": "आपका सिलसिला और अगले खेल",
+    "it": "La tua serie e i prossimi giochi",
+    "pt-BR": "Sua sequência e os próximos jogos",
+    "sv": "Din svit och nästa spel",
+    "ur": "آپ کا سلسلہ اور اگلے کھیل",
+    "zh-Hans": "你的连续天数和接下来的游戏"
+  },
+  "widget_streak_start": {
+    "en": "Start a streak",
+    "af": "Begin 'n reeks",
+    "de": "Starte eine Serie",
+    "es": "Empieza una racha",
+    "fil": "Magsimula ng streak",
+    "fr": "Commencez une série",
+    "hi": "सिलसिला शुरू करें",
+    "it": "Inizia una serie",
+    "pt-BR": "Comece uma sequência",
+    "sv": "Starta en svit",
+    "ur": "سلسلہ شروع کریں",
+    "zh-Hans": "开始连续学习"
+  },
+  "widget_streak_next": {
+    "en": "Play today to make it %1$ld",
+    "af": "Speel vandag om dit %1$ld te maak",
+    "de": "Spiele heute für Tag %1$ld",
+    "es": "Juega hoy y llega a %1$ld",
+    "fil": "Maglaro ngayon para maging %1$ld",
+    "fr": "Jouez aujourd'hui pour passer à %1$ld",
+    "hi": "%1$ld करने के लिए आज खेलें",
+    "it": "Gioca oggi per arrivare a %1$ld",
+    "pt-BR": "Jogue hoje para chegar a %1$ld",
+    "sv": "Spela idag så blir det %1$ld",
+    "ur": "%1$ld کرنے کے لیے آج کھیلیں",
+    "zh-Hans": "今天玩一局即可达到 %1$ld 天"
+  },
+  "widget_streak_done": {
+    "en": "Done for today",
+    "af": "Klaar vir vandag",
+    "de": "Für heute geschafft",
+    "es": "Listo por hoy",
+    "fil": "Tapos na para sa araw na ito",
+    "fr": "C'est fait pour aujourd'hui",
+    "hi": "आज का पूरा हुआ",
+    "it": "Fatto per oggi",
+    "pt-BR": "Pronto por hoje",
+    "sv": "Klart för idag",
+    "ur": "آج کا مکمل",
+    "zh-Hans": "今天已完成"
+  },
+  "widget_today": {
+    "en": "Today",
+    "af": "Vandag",
+    "de": "Heute",
+    "es": "Hoy",
+    "fil": "Ngayon",
+    "fr": "Auj.",
+    "hi": "आज",
+    "it": "Oggi",
+    "pt-BR": "Hoje",
+    "sv": "Idag",
+    "ur": "آج",
+    "zh-Hans": "今天"
+  },
+  "widget_tap_to_play": {
+    "en": "Tap to play",
+    "af": "Tik om te speel",
+    "de": "Zum Spielen tippen",
+    "es": "Toca para jugar",
+    "fil": "I-tap para maglaro",
+    "fr": "Touchez pour jouer",
+    "hi": "खेलने के लिए टैप करें",
+    "it": "Tocca per giocare",
+    "pt-BR": "Toque para jogar",
+    "sv": "Tryck för att spela",
+    "ur": "کھیلنے کے لیے ٹیپ کریں",
+    "zh-Hans": "点按开始"
+  },
+  "widget_play": {
+    "en": "Play",
+    "af": "Speel",
+    "de": "Spielen",
+    "es": "Jugar",
+    "fil": "Maglaro",
+    "fr": "Jouer",
+    "hi": "खेलें",
+    "it": "Gioca",
+    "pt-BR": "Jogar",
+    "sv": "Spela",
+    "ur": "کھیلیں",
+    "zh-Hans": "开始"
+  },
+  "widget_play_round": {
+    "en": "Play a round",
+    "af": "Speel 'n rondte",
+    "de": "Runde spielen",
+    "es": "Jugar una ronda",
+    "fil": "Maglaro ng isang round",
+    "fr": "Jouer une partie",
+    "hi": "एक राउंड खेलें",
+    "it": "Gioca una partita",
+    "pt-BR": "Jogar uma rodada",
+    "sv": "Spela en omgång",
+    "ur": "ایک راؤنڈ کھیلیں",
+    "zh-Hans": "玩一局"
+  },
+  "widget_answer_here": {
+    "en": "Answer right here",
+    "af": "Antwoord net hier",
+    "de": "Direkt hier antworten",
+    "es": "Responde aquí mismo",
+    "fil": "Sumagot dito mismo",
+    "fr": "Répondez ici",
+    "hi": "यहीं उत्तर दें",
+    "it": "Rispondi qui",
+    "pt-BR": "Responda aqui mesmo",
+    "sv": "Svara direkt här",
+    "ur": "یہیں جواب دیں",
+    "zh-Hans": "直接在此作答"
+  },
+  "widget_streak_title": {
+    "en": {
+      "one": "%1$ld-day streak",
+      "other": "%1$ld-day streak"
+    },
+    "af": {
+      "one": "Reeks van %1$ld dag",
+      "other": "Reeks van %1$ld dae"
+    },
+    "de": {
+      "one": "%1$ld Tag in Folge",
+      "other": "%1$ld Tage in Folge"
+    },
+    "es": {
+      "one": "Racha de %1$ld día",
+      "other": "Racha de %1$ld días"
+    },
+    "fil": {
+      "one": "%1$ld araw na sunod-sunod",
+      "other": "%1$ld araw na sunod-sunod"
+    },
+    "fr": {
+      "one": "Série de %1$ld jour",
+      "other": "Série de %1$ld jours"
+    },
+    "hi": {
+      "one": "लगातार %1$ld दिन",
+      "other": "लगातार %1$ld दिन"
+    },
+    "it": {
+      "one": "Serie di %1$ld giorno",
+      "other": "Serie di %1$ld giorni"
+    },
+    "pt-BR": {
+      "one": "Sequência de %1$ld dia",
+      "other": "Sequência de %1$ld dias"
+    },
+    "sv": {
+      "one": "%1$ld dag i rad",
+      "other": "%1$ld dagar i rad"
+    },
+    "ur": {
+      "one": "لگاتار %1$ld دن",
+      "other": "لگاتار %1$ld دن"
+    },
+    "zh-Hans": {
+      "one": "连续 %1$ld 天",
+      "other": "连续 %1$ld 天"
+    }
+  },
+  "widget_streak_days": {
+    "en": {
+      "one": "%1$ld day",
+      "other": "%1$ld days"
+    },
+    "af": {
+      "one": "%1$ld dag",
+      "other": "%1$ld dae"
+    },
+    "de": {
+      "one": "%1$ld Tag",
+      "other": "%1$ld Tage"
+    },
+    "es": {
+      "one": "%1$ld día",
+      "other": "%1$ld días"
+    },
+    "fil": {
+      "one": "%1$ld araw",
+      "other": "%1$ld na araw"
+    },
+    "fr": {
+      "one": "%1$ld jour",
+      "other": "%1$ld jours"
+    },
+    "hi": {
+      "one": "%1$ld दिन",
+      "other": "%1$ld दिन"
+    },
+    "it": {
+      "one": "%1$ld giorno",
+      "other": "%1$ld giorni"
+    },
+    "pt-BR": {
+      "one": "%1$ld dia",
+      "other": "%1$ld dias"
+    },
+    "sv": {
+      "one": "%1$ld dag",
+      "other": "%1$ld dagar"
+    },
+    "ur": {
+      "one": "%1$ld دن",
+      "other": "%1$ld دن"
+    },
+    "zh-Hans": {
+      "one": "%1$ld 天",
+      "other": "%1$ld 天"
+    }
+  },
+  "widget_next_card": {
+    "en": "Next card",
+    "af": "Volgende kaart",
+    "de": "Nächste Karte",
+    "es": "Siguiente tarjeta",
+    "fil": "Susunod na card",
+    "fr": "Carte suivante",
+    "hi": "अगला कार्ड",
+    "it": "Prossima carta",
+    "pt-BR": "Próximo cartão",
+    "sv": "Nästa kort",
+    "ur": "اگلا کارڈ",
+    "zh-Hans": "下一张卡片"
+  },
+  "widget_flashcards_description": {
+    "en": "Answer a flashcard on your home screen",
+    "af": "Beantwoord 'n flitskaart op jou tuisskerm",
+    "de": "Beantworte eine Lernkarte auf deinem Startbildschirm",
+    "es": "Responde una tarjeta educativa en tu pantalla de inicio",
+    "fil": "Sagutan ang isang flashcard sa iyong home screen",
+    "fr": "Répondez à une carte mémoire sur votre écran d'accueil",
+    "hi": "अपनी होम स्क्रीन पर एक फ्लैशकार्ड का उत्तर दें",
+    "it": "Rispondi a una flashcard nella schermata Home",
+    "pt-BR": "Responda a um flashcard na sua tela inicial",
+    "sv": "Svara på ett flashcard på hemskärmen",
+    "ur": "اپنی ہوم اسکرین پر ایک فلیش کارڈ کا جواب دیں",
+    "zh-Hans": "在主屏幕上回答一张闪卡"
   }
 }

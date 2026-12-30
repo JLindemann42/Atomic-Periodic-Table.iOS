@@ -24,6 +24,9 @@ enum LearnShelf: Hashable {
 
 struct LearnView: View {
     @Environment(LearnStore.self) private var store
+    @Environment(AppModel.self) private var model
+    @Environment(Player.self) private var player
+    @Environment(Entitlements.self) private var entitlements
     @State private var tab = LearnSectionTab.all
     @State private var shelf: LearnShelf?
     @State private var query = ""
@@ -74,8 +77,29 @@ struct LearnView: View {
             .frame(maxWidth: .infinity)
         }
         .task { await store.load() }
+        .onChange(of: model.wantsGames, initial: true) {
+            guard model.wantsGames else { return }
+            model.wantsGames = false
+            show(.practice)
+        }
+        .onChange(of: model.wantedGame, initial: true) {
+            guard let key = model.wantedGame else { return }
+            model.wantedGame = nil
+            start(key)
+        }
         .environment(games)
         .playing(games)
+    }
+
+    /// Starts a game that a widget asks for. Practice is behind it, and says when there are more lives if none are left.
+    private func start(_ key: String) {
+        // One that is being played goes on.
+        guard games.kind == nil else { return }
+        show(.practice)
+        let tier = entitlements.tier
+        player.update { $0.refillLives(tier) }
+        let unlocked = GameCatalog.unlocked(level: player.progress.level, tier: tier)
+        if player.progress.canPlay(tier), let game = unlocked.first(where: { $0.key == key }) { games.kind = .category(game) }
     }
 
     private func show(_ tab: LearnSectionTab, _ shelf: LearnShelf? = nil) {
