@@ -66,6 +66,12 @@ Once, before the first:
 
 Without the last one the build has no signing in.
 
+When Apple refuses the key, this says why, and what else is missing:
+
+```sh
+node tools/ci/check-app-store-key.mjs path/to/AuthKey_XXXXXXXXXX.p8
+```
+
 `PrivacyInfo.xcprivacy`, of the app and of the widgets, tells Apple what is collected and why. Keep it up to date with what an
 account syncs, and give the same answers under App Privacy in App Store Connect.
 
