@@ -154,6 +154,7 @@ device ever stops drawing when a question is sent, start here. A screen test tha
 - Signing in needs the steps in the README, and has not met the real servers yet.
 - `backend/firestore.rules` in the Windows repository, which is not deployed, would refuse to delete an account's
   document. It needs `allow delete: if isOwner(uid);` for `users/{uid}`.
-- The introduction's pictures are screenshots of this app, and go out of date with it.
+- The introduction's pictures are screenshots of this app on an iPhone, an iPad and a Mac, from the Screenshots workflow. They go
+  out of date with it.
 - The licence is GPLv3, copied from Android. Its terms are widely held to conflict with the App Store's, so either
   every copyright holder has to agree to an exception, translators included, or the licence has to change.

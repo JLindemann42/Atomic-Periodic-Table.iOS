@@ -178,9 +178,18 @@ final class WideScreenTests: ScreenTestCase {
     func testIntroduction() {
         start(["introduction_shown": "0"])
         expect("Welcome to Atomic")
-        keep("introduction-1")
-        press(app.buttons["Next"].firstMatch)
-        keep("introduction-2")
+        for page in 1...3 {
+            keep("introduction-\(page)")
+            press(app.buttons["Next"].firstMatch)
+        }
+        XCTAssertTrue(app.buttons["Get Started"].firstMatch.waitForExistence(timeout: 5))
+        keep("introduction-4")
+        #if os(iOS)
+        // Upright, where the picture has less room.
+        press(app.buttons["Back"].firstMatch)
+        XCUIDevice.shared.orientation = .portrait
+        keep("introduction-upright")
+        #endif
     }
 
     /// Beside the app, which stays in use.
