@@ -34,6 +34,41 @@ The UI tests open every screen on an iPhone, an iPad and a Mac and keep a screen
 gh workflow run screenshots.yml
 ```
 
+## Test versions
+
+The TestFlight workflow builds the app on GitHub's Mac, signs it and uploads it to App Store Connect, so no Mac is needed.
+A tag starts it, on any branch:
+
+```sh
+git tag testflight/0.1.0-1
+git push origin testflight/0.1.0-1
+```
+
+The version is `MARKETING_VERSION` in `project.yml`, and the build number is the run's.
+
+Once, before the first:
+
+1. In [Apple's developer account](https://developer.apple.com/account/resources/identifiers/list), register the app group
+   `group.com.jlindemann.science` and the app IDs `com.jlindemann.science` (App Groups, Sign in with Apple) and
+   `com.jlindemann.science.widgets` (App Groups), and choose the group in both.
+2. In [App Store Connect](https://appstoreconnect.apple.com/apps), add an iOS app with the bundle ID `com.jlindemann.science`.
+3. There, under Users and Access, Integrations, make a team key with the role Admin, which signing without a certificate of
+   one's own needs. The `.p8` file can be downloaded once.
+4. Give the repository its secrets. `gh` asks for those without a file:
+
+   ```sh
+   gh secret set APPLE_TEAM_ID
+   gh secret set APP_STORE_CONNECT_KEY_ID
+   gh secret set APP_STORE_CONNECT_ISSUER_ID
+   gh secret set APP_STORE_CONNECT_KEY < AuthKey_XXXXXXXXXX.p8
+   gh secret set GOOGLE_SERVICE_INFO < Atomic/GoogleService-Info.plist
+   ```
+
+Without the last one the build has no signing in.
+
+`PrivacyInfo.xcprivacy`, of the app and of the widgets, tells Apple what is collected and why. Keep it up to date with what an
+account syncs, and give the same answers under App Privacy in App Store Connect.
+
 ## Layout
 
 | Folder | What it holds |

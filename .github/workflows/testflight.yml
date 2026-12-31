@@ -1,0 +1,135 @@
+# Builds the app for the App Store and uploads it to App Store Connect, where TestFlight has it. Started by a tag, from
+# any branch:
+#
+#   git tag testflight/0.1.0-1 && git push origin testflight/0.1.0-1
+#
+# or by hand once this file is on the main branch:
+#
+#   gh workflow run testflight.yml
+#
+# README.md, "Test versions", says which secrets it needs.
+name: TestFlight
+
+on:
+  push:
+    tags: ['testflight/*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Never stopped halfway through an upload.
+concurrency:
+  group: testflight
+
+defaults:
+  run:
+    # With pipefail, which the default shell does not have.
+    shell: bash
+
+jobs:
+  upload:
+    runs-on: macos-26
+    timeout-minutes: 45
+    env:
+      ARCHIVE: build/Atomic.xcarchive
+      APP: build/Atomic.xcarchive/Products/Applications/Atomic.app
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          submodules: true
+      - run: brew install xcodegen
+
+      - name: Add Firebase's file
+        env:
+          GOOGLE_SERVICE_INFO: ${{ secrets.GOOGLE_SERVICE_INFO }}
+        run: |
+          if [ -z "$GOOGLE_SERVICE_INFO" ]; then
+            echo "::warning::GOOGLE_SERVICE_INFO is not set, so nobody can sign in in this build."
+          else
+            printf '%s' "$GOOGLE_SERVICE_INFO" > Atomic/GoogleService-Info.plist
+            plutil -lint Atomic/GoogleService-Info.plist
+          fi
+
+      - run: xcodegen generate
+
+      # Without signing: to sign an archive, Xcode wants a development certificate, of which every new machine would make
+      # one more, and a device that is registered. The export below signs it for the App Store.
+      - name: Archive
+        env:
+          # App Store Connect takes each build number once, also when a run is repeated.
+          BUILD: ${{ github.run_number }}.${{ github.run_attempt }}
+        run: >
+          xcodebuild archive -quiet -project Atomic.xcodeproj -scheme Atomic -configuration Release
+          -destination 'generic/platform=iOS' -archivePath "$ARCHIVE"
+          CURRENT_PROJECT_VERSION="$BUILD" CODE_SIGNING_ALLOWED=NO
+
+      # The export reads from the signature what the app may do, so it gets one that only says that.
+      - name: Add the entitlements
+        run: |
+          codesign --force --sign - --entitlements AtomicWidgets/iOS.entitlements "$APP/PlugIns/AtomicWidgets.appex"
+          codesign --force --sign - --entitlements Atomic/iOS.entitlements "$APP"
+
+      - name: Check what App Store Connect would refuse
+        run: |
+          value() { plutil -extract "$2" raw "$1/Info.plist"; }
+          widgets="$APP/PlugIns/AtomicWidgets.appex"
+          for bundle in "$APP" "$widgets"; do
+            echo "$(value "$bundle" CFBundleIdentifier) $(value "$bundle" CFBundleShortVersionString) ($(value "$bundle" CFBundleVersion))"
+            plutil -lint "$bundle/PrivacyInfo.xcprivacy"
+          done
+          test "$(value "$APP" CFBundleVersion)" = "$(value "$widgets" CFBundleVersion)"
+          test "$(value "$APP" CFBundleShortVersionString)" = "$(value "$widgets" CFBundleShortVersionString)"
+          test "$(value "$APP" ITSAppUsesNonExemptEncryption)" = false
+          test -f "$APP/Assets.car"
+          test -f "$APP/elements/elements_en.json"
+
+      - name: Sign for the App Store
+        env:
+          KEY: ${{ secrets.APP_STORE_CONNECT_KEY }}
+          KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          for name in KEY KEY_ID ISSUER_ID TEAM_ID; do
+            if [ -z "${!name}" ]; then
+              echo "::error::The app was built, but cannot be signed: a secret is missing ($name). See README.md, \"Test versions\"."
+              exit 1
+            fi
+          done
+          printf '%s\n' "$KEY" > "$RUNNER_TEMP/key.p8"
+          options="$RUNNER_TEMP/export.plist"
+          plutil -create xml1 "$options"
+          plutil -insert method -string app-store-connect "$options"
+          plutil -insert signingStyle -string automatic "$options"
+          plutil -insert teamID -string "$TEAM_ID" "$options"
+          plutil -insert manageAppVersionAndBuildNumber -bool NO "$options"
+          plutil -insert destination -string export "$options"
+          xcodebuild -exportArchive -archivePath "$ARCHIVE" -exportPath build/export -exportOptionsPlist "$options" \
+            -allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/key.p8" \
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID"
+
+      # Without them the app would start, but signing in with Apple and the widgets' streak would not work.
+      - name: Check the signed app
+        run: |
+          unzip -q build/export/*.ipa -d build/signed
+          app=build/signed/Payload/Atomic.app
+          may() {
+            local entitlements
+            entitlements=$(codesign -d --entitlements - --xml "$1" 2>/dev/null)
+            [[ "$entitlements" == *"$2"* ]] || { echo "::error::$(basename "$1") is signed without $2"; exit 1; }
+          }
+          may "$app" com.apple.developer.applesignin
+          may "$app" group.com.jlindemann.science
+          may "$app/PlugIns/AtomicWidgets.appex" group.com.jlindemann.science
+
+      - name: Upload
+        env:
+          KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+        run: |
+          plutil -replace destination -string upload "$RUNNER_TEMP/export.plist"
+          xcodebuild -exportArchive -archivePath "$ARCHIVE" -exportPath build/upload \
+            -exportOptionsPlist "$RUNNER_TEMP/export.plist" \
+            -allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/key.p8" \
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID"
