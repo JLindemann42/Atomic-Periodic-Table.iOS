@@ -131,7 +131,7 @@ struct LearnPicture<Placeholder: View>: View {
     @ViewBuilder let placeholder: () -> Placeholder
 
     var body: some View {
-        AsyncImage(url: url.map { WordPressPosts.thumbnail($0, width: width) }) { phase in
+        WebPicture(url: url.map { WordPressPosts.thumbnail($0, width: width) }) { phase in
             if let image = phase.image { image.resizable().scaledToFill() } else { placeholder() }
         }
         .accessibilityHidden(true)

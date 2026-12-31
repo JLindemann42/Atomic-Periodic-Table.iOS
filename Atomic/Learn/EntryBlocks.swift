@@ -123,7 +123,7 @@ private struct InlinePicture: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            AsyncImage(url: url) { phase in
+            WebPicture(url: url) { phase in
                 switch phase {
                 case .success(let image): image.resizable().scaledToFit()
                 case .failure: EmptyView()

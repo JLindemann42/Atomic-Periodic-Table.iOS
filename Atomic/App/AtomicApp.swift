@@ -11,8 +11,11 @@ struct AtomicApp: App {
     @State private var account: AccountStore
     @Environment(\.scenePhase) private var phase
     @AppStorage(SettingsKey.theme) private var theme = Theme.system
+    @AppStorage(SettingsKey.offline) private var isOffline = false
 
     init() {
+        // Before anything is fetched.
+        OfflineMode.prepareCache()
         let model = AppModel()
         let entitlements = Entitlements()
         let player = Player()
@@ -44,9 +47,19 @@ struct AtomicApp: App {
 
     /// The window that widgets open things in, which the Mac's settings are not.
     private func main(_ root: some View) -> some View {
-        shared(root).onOpenURL { url in
-            if let link = WidgetLink(url) { model.open(link, chat: chat) }
-        }
+        shared(root)
+            .onOpenURL { url in
+                if let link = WidgetLink(url) { model.open(link, chat: chat) }
+            }
+            .onChange(of: isOffline) {
+                if isOffline {
+                    Task { await OfflineMode.disconnect() }
+                } else {
+                    // What waited for it.
+                    Task { await account.sync(isForced: true) }
+                    Task { await learn.load() }
+                }
+            }
     }
 
     private var widgets: WidgetSharing { WidgetSharing(player: player, entitlements: entitlements, learn: learn) }

@@ -1,5 +1,4 @@
 import AtomicCore
-import ImageIO
 import SwiftUI
 
 /// Where the reader is on the page. Apart from the page, so that scrolling redraws only what shows it.
@@ -297,14 +296,7 @@ private struct EntryHero: View {
     }
 
     private nonisolated static func load(_ url: URL, isCover: Bool) async -> CGImage? {
-        // A thumbnail, because those are turned the way the photo was taken.
-        let options = [
-            kCGImageSourceCreateThumbnailFromImageAlways: true, kCGImageSourceCreateThumbnailWithTransform: true,
-            kCGImageSourceThumbnailMaxPixelSize: 1600,
-        ] as [CFString: Any] as CFDictionary
-        guard let (data, _) = try? await URLSession.shared.data(from: url),
-              let source = CGImageSourceCreateWithData(data as CFData, nil),
-              let image = CGImageSourceCreateThumbnailAtIndex(source, 0, options) else { return nil }
+        guard let image = await OfflineMode.picture(at: url, largest: 1600) else { return nil }
         return isCover ? panel(of: image) ?? image : image
     }
 

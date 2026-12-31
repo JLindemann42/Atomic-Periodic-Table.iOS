@@ -25099,95 +25099,6 @@
         }
       }
     },
-    "go_online_for_emission_lines": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Go online for emission lines"
-          }
-        },
-        "af": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gaan aanlyn vir emissielyn"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Online gehen für Emissionslinien"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Go online for emission lines"
-          }
-        },
-        "es-AR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ir en línea para líneas de emisión"
-          }
-        },
-        "es-MX": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ir en línea para líneas de emisión"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mag-online para sa emission lines"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aller en ligne pour les lignes d'émission"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "उत्सर्जन रेखाओं के लिए ऑनलाइन जाएं"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vai online per le linee di emissione"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ir online para linhas de emissão"
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gå online för emissionslinjer"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Go online for emission lines"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在线查看发射线"
-          }
-        }
-      }
-    },
     "grid_parameters": {
       "extractionState": "manual",
       "localizations": {
@@ -43172,85 +43083,174 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disables loading of images"
+            "value": "Stops all internet use. Syncing and new guides wait until you turn it off."
           }
         },
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deaktiveer laai van beelde"
+            "value": "Stop alle internetgebruik. Sinkronisering en nuwe gidse wag totdat jy dit afskakel."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deaktiviert das Laden von Bildern"
+            "value": "Beendet jede Internetnutzung. Synchronisierung und neue Anleitungen warten, bis du ihn ausschaltest."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disables loading of images"
+            "value": "Detiene todo uso de internet. La sincronización y las guías nuevas esperan hasta que lo desactives."
           }
         },
         "es-AR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desactivá la carga de imágenes"
+            "value": "Detiene todo uso de internet. La sincronización y las guías nuevas esperan hasta que lo desactivés."
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desactiva la carga de imágenes"
+            "value": "Detiene todo uso de internet. La sincronización y las guías nuevas esperan hasta que lo desactives."
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hindi maglo-load ng mga larawan"
+            "value": "Itinitigil ang lahat ng paggamit ng internet. Maghihintay ang pag-sync at mga bagong gabay hanggang i-off mo ito."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Désactive le chargement des images"
+            "value": "Arrête toute utilisation d’Internet. La synchronisation et les nouveaux guides attendent que vous le désactiviez."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "चित्रों को लोड करना अक्षम करता है"
+            "value": "इंटरनेट का सारा उपयोग रोकता है। सिंक और नई गाइड इसे बंद करने तक रुकी रहती हैं।"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disabilita il caricamento delle immagini"
+            "value": "Interrompe ogni uso di Internet. La sincronizzazione e le nuove guide attendono finché non la disattivi."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desativa o carregamento de imagens"
+            "value": "Interrompe todo o uso da internet. A sincronização e os novos guias esperam até você desativá-lo."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inaktiverar laddning av bilder"
+            "value": "Stoppar all internetanvändning. Synkronisering och nya guider väntar tills du stänger av det."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disables loading of images"
+            "value": "انٹرنیٹ کا تمام استعمال روک دیتا ہے۔ مطابقت پذیری اور نئی گائیڈز اسے بند کرنے تک انتظار کرتی ہیں۔"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "禁用图片加载"
+            "value": "停止使用互联网。同步和新指南会等到您关闭此模式后再进行。"
+          }
+        }
+      }
+    },
+    "offline_mode_on": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline Mode is on. Turn it off in Settings to go online."
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vanlynmodus is aan. Skakel dit in Instellings af om aanlyn te gaan."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Offline-Modus ist an. Schalte ihn in den Einstellungen aus, um online zu gehen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modo sin conexión está activado. Desactívalo en Configuración para conectarte."
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modo sin conexión está activado. Desactivalo en Configuración para conectarte."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modo sin conexión está activado. Desactívalo en Configuración para conectarte."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naka-on ang Offline na Mode. I-off ito sa Mga Setting para mag-online."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mode hors ligne est activé. Désactivez-le dans les Paramètres pour vous connecter."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऑफ़लाइन मोड चालू है। ऑनलाइन होने के लिए इसे सेटिंग्स में बंद करें।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La modalità offline è attiva. Disattivala nelle Impostazioni per andare online."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O modo offline está ativado. Desative-o em Configurações para ficar online."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline-läget är på. Stäng av det i Inställningar för att gå online."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آف لائن موڈ آن ہے۔ آن لائن ہونے کے لیے اسے سیٹنگز میں بند کریں۔"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "离线模式已开启。请在设置中将其关闭以联网。"
           }
         }
       }

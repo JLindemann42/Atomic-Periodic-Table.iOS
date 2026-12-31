@@ -16,7 +16,7 @@ final class LearnStore {
     private(set) var hasFailed = false
     @ObservationIgnored private var hasReadCache = false
 
-    /// Reads what is kept, and fetches it anew when that is old or `isForced`.
+    /// Reads what is kept, and fetches it anew when that is old or `isForced`, but never in Offline Mode.
     func load(isForced: Bool = false) async {
         guard !isLoading else { return }
         isLoading = true
@@ -26,6 +26,7 @@ final class LearnStore {
             let kept = await Task.detached(priority: .userInitiated) { LearnFiles.read().map(LearnContent.init) }.value
             if let kept { content = kept }
         }
+        guard !OfflineMode.isOn else { return }
         let isComplete = !content.guides.isEmpty && !content.articles.isEmpty
         if isComplete, !isForced, let age = LearnFiles.age, age < Self.freshness { return }
         do {
@@ -99,7 +100,7 @@ private enum LearnFiles {
         guard let url = WordPressPosts.url(page: number) else { throw URLError(.badURL) }
         // The files here are the cache.
         let request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 30)
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await OfflineMode.answer(to: request)
         guard let response = response as? HTTPURLResponse, response.statusCode == 200 else {
             throw URLError(.badServerResponse)
         }

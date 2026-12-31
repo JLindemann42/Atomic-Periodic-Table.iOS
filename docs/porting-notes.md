@@ -157,3 +157,10 @@ device ever stops drawing when a question is sent, start here. A screen test tha
 - The introduction's pictures are screenshots of this app, and go out of date with it.
 - The licence is GPLv3, copied from Android. Its terms are widely held to conflict with the App Store's, so either
   every copyright holder has to agree to an exception, translators included, or the licence has to change.
+
+## Offline Mode
+
+While it is on the app makes no request at all, as on Android. `OfflineMode.swift` is the only file that reaches the network,
+and `OfflineModeTests` holds the others to that. Use `WebPicture` where `AsyncImage` would do: it keeps to the mode, and
+then shows what `URLCache` still has. The app makes that cache large enough for the elements' pictures, which the system's
+own turns away. The emission spectra come with the app, in `Resources/emission_lines`, a folder reference.

@@ -22,7 +22,11 @@ targets:
     supportedDestinations: [iOS, macOS]
     sources:
       - path: Atomic
-      # Folder references, so that the app reads the submodule's files as they are.
+        excludes: [Resources/emission_lines]
+      # Folder references, so that the app reads the files as they are.
+      - path: Atomic/Resources/emission_lines
+        type: folder
+        buildPhase: resources
       - path: shared/elements
         type: folder
         buildPhase: resources

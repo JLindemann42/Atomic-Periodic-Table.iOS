@@ -148,6 +148,7 @@ private struct SearchBox: View {
 struct ContentStatus: View {
     let isEmpty: Bool
     @Environment(LearnStore.self) private var store
+    @AppStorage(SettingsKey.offline) private var isOffline = false
 
     var body: some View {
         if isEmpty {
@@ -157,6 +158,8 @@ struct ContentStatus: View {
                         ProgressView()
                         Text(L("learn_content_loading"))
                     }
+                } else if isOffline {
+                    Text(L("offline_mode_on")).multilineTextAlignment(.center)
                 } else if store.hasFailed {
                     Button(L("learn_content_failed")) { Task { await store.load(isForced: true) } }
                 } else {
