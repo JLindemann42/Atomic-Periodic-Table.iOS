@@ -93,8 +93,11 @@ final class OfflineScreenTests: ScreenTestCase {
         openElement("Lithium")
         keep("2-seen-lithium")
         let spectrum = button(startingWith: "Emission Spectrum")
+        #if os(iOS)
+        // A Mac goes to what is clicked by itself.
         scroll(to: spectrum)
         keep("2-spectrum")
+        #endif
         press(spectrum)
         keep("2-spectrum-panel")
         openElement("Sodium")
