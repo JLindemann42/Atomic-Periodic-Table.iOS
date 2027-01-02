@@ -17,7 +17,7 @@ on:
     inputs:
       tests:
         description: The tests to run, as a JSON list
-        default: '["MainScreenTests", "TableScreenTests", "PanelAndToolTests", "LearnScreenTests", "GameScreenTests", "iPad:WideScreenTests", "Mac:WideScreenTests"]'
+        default: '["MainScreenTests", "TableScreenTests", "PanelAndToolTests", "LearnScreenTests", "GameScreenTests", "iPad:WideScreenTests", "Mac:WideScreenTests", "OfflineScreenTests", "iPad:OfflineScreenTests", "Mac:OfflineScreenTests"]'
       times:
         description: How often to run each test
         default: '1'
