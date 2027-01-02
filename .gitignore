@@ -6,3 +6,6 @@
 DerivedData/
 xcuserdata/
 .DS_Store
+
+# Firebase's file for this app. The TestFlight workflow gets it from a secret.
+Atomic/GoogleService-Info.plist
