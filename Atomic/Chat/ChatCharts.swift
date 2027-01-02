@@ -25,7 +25,7 @@ struct ChatChart: View {
         case .abundance(let chart): AbundanceBars(chart: chart)
         case .trend(let chart): TrendLine(chart: chart)
         case .heatMap(let chart): HeatMap(chart: chart)
-        case .emission(let chart): Spectrum(symbol: chart.symbol)
+        case .emission(let chart): EmissionLines(symbol: chart.symbol).frame(height: 72)
         }
     }
 }
@@ -148,20 +148,6 @@ private struct HazardDiamond: View {
                 .frame(width: 9, height: 9)
                 .accessibilityHidden(true)
             Text(text).font(.footnote)
-        }
-    }
-}
-
-/// The lines come from the Atomic site.
-private struct Spectrum: View {
-    let symbol: String
-    @AppStorage(SettingsKey.offline) private var isOffline = false
-
-    var body: some View {
-        if isOffline {
-            Text(L("go_online_for_emission_lines")).chartCaption()
-        } else {
-            EmissionLines(symbol: symbol).frame(height: 72)
         }
     }
 }

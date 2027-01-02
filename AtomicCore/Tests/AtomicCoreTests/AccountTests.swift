@@ -79,6 +79,74 @@ final class AccountTests: XCTestCase {
         XCTAssertFalse(body.contains(nonce.hash))
     }
 
+    // MARK: Microsoft
+
+    private let microsoft = MicrosoftSignInRequest(config: AccountServer.config, session: Nonce(), event: "mine")
+
+    /// What Firebase's page sends the user back with.
+    private func microsoftAnswer(_ fields: [(String, String)], scheme: String = "com.googleusercontent.apps.12-ab") throws -> URL {
+        let link = "https://atomic.firebaseapp.com/__/auth/callback?" + FirebaseServer.encoded(fields)
+        return try XCTUnwrap(URL(string: "\(scheme)://firebaseauth/link?" + FirebaseServer.encoded([("deep_link_id", link)])))
+    }
+
+    func testAsksMicrosoftThroughFirebasesPage() throws {
+        let url = try XCTUnwrap(microsoft.url)
+        XCTAssertTrue(url.absoluteString.hasPrefix("https://atomic.firebaseapp.com/__/auth/handler?"))
+        let query = try XCTUnwrap(URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems)
+        func value(_ name: String) -> String? { query.first { $0.name == name }?.value }
+        XCTAssertEqual(value("providerId"), "microsoft.com")
+        XCTAssertEqual(value("clientId"), "12-ab.apps.googleusercontent.com")
+        XCTAssertEqual(value("ibi"), "com.jlindemann.science")
+        XCTAssertEqual(value("eventId"), "mine")
+        XCTAssertEqual(value("customParameters"), #"{"prompt":"select_account"}"#)
+        // The number itself stays here until there is an answer.
+        XCTAssertEqual(value("sessionId"), microsoft.session.hash)
+        XCTAssertFalse(url.absoluteString.contains(microsoft.session.raw))
+    }
+
+    func testOnlyTakesMicrosoftsAnswerToItsOwnQuestion() throws {
+        let answer = "https://atomic.firebaseapp.com/__/auth/handler?state=a&code=1"
+        let good = [("authType", "signInWithRedirect"), ("link", answer), ("eventId", "mine")]
+        XCTAssertEqual(try microsoft.answer(from: microsoftAnswer(good)), answer)
+        func expect(_ error: AccountError, _ fields: [(String, String)], scheme: String = "com.googleusercontent.apps.12-ab", line: UInt = #line) {
+            XCTAssertThrowsError(try microsoft.answer(from: microsoftAnswer(fields, scheme: scheme)), line: line) {
+                XCTAssertEqual($0 as? AccountError, error, line: line)
+            }
+        }
+        expect(.answerToAnother, good, scheme: "other")
+        expect(.answerToAnother, [good[0], good[1], ("eventId", "other")])
+        expect(.answerToAnother, [good[1], good[2]])
+        expect(.answerToAnother, [])
+        expect(.refused("no answer"), [good[0], good[2]])
+        expect(.cancelled, [("firebaseError", #"{"code":"auth/user-cancelled","message":"No"}"#)])
+        expect(.refused("auth/operation-not-allowed"), [("firebaseError", #"{"code":"auth/operation-not-allowed"}"#)])
+    }
+
+    func testSignsInWithMicrosoftByTheSession() async throws {
+        let client = AccountClient(config: AccountServer.config, keys: MemoryKeys(), transport: server.transport)
+        let answer = "https://atomic.firebaseapp.com/__/auth/handler?code=microsoft-proof"
+        let proof = SignInProof.microsoft(
+            microsoft, callback: try microsoftAnswer([("authType", "signInWithRedirect"), ("link", answer), ("eventId", "mine")])
+        )
+        let profile = try await client.signIn(proof)
+        XCTAssertEqual(profile.uid, "user3")
+        XCTAssertEqual(profile.provider, .microsoft)
+        struct Body: Decodable {
+            let postBody, requestUri, sessionId: String?
+            let returnSecureToken: Bool
+        }
+        let body = try JSONDecoder().decode(Body.self, from: XCTUnwrap(server.requests("POST", "signInWithIdp").first?.httpBody))
+        XCTAssertNil(body.postBody)
+        XCTAssertEqual(body.requestUri, answer)
+        XCTAssertEqual(body.sessionId, microsoft.session.raw)
+        XCTAssertTrue(body.returnSecureToken)
+
+        server.interrupt("POST", "signInWithIdp") {
+            (AccountServer.json(["error": ["message": "USER_CANCELLED : The user said no.", "status": "INVALID_ARGUMENT"]]), 400)
+        }
+        await expect(.cancelled) { _ = try await client.signIn(proof) }
+    }
+
     func testSaysWhenTheAddressBelongsToTheOtherWayOfSigningIn() async {
         server.interrupt("POST", "signInWithIdp") { (AccountServer.json(["needConfirmation": true, "email": "a@example.com"]), 200) }
         let client = AccountClient(config: AccountServer.config, keys: MemoryKeys(), transport: server.transport)
@@ -293,6 +361,41 @@ final class AccountTests: XCTestCase {
             XCTAssertTrue(query.contains("updateMask.fieldPaths="))
             for others in ["ultimate", "android", "windows", "entitlements&", "study&", "favorites&"] { XCTAssertFalse(query.contains(others)) }
         }
+    }
+
+    func testWritesThatUltimateWasBoughtHere() async throws {
+        server["users/user1"] = ["entitlements": .map(["android": .string("free")])]
+        let device = Device(server)
+        device.tier = .proPlus
+        device.isUltimate = true
+        let merged = try await device.sync()
+        XCTAssertTrue(merged.licences.hasUltimate())
+        XCTAssertEqual(cloud["entitlements"], .map(["android": .string("free"), "ios": .string("pro+"), "ultimate": .bool(true)]))
+        let written = server.requests("PATCH", "/documents/").count
+        try await device.sync()
+        XCTAssertEqual(server.requests("PATCH", "/documents/").count, written)
+        // Another device only sees it, and does not take it back.
+        let pad = Device(server)
+        let seen = try await pad.sync()
+        XCTAssertTrue(seen.licences.hasUltimate())
+        XCTAssertEqual(cloud["entitlements"]?["ultimate"], .bool(true))
+    }
+
+    /// The database's rules may leave PRO+ Ultimate to the server.
+    func testSyncsTheRestWhenUltimateIsNotItsToWrite() async throws {
+        let device = Device(server)
+        device.isUltimate = true
+        device.progress.addXP(10)
+        device.history = [conversation("a", asked: "What is iron?")]
+        // The first is the progress.
+        server.interrupt("PATCH", "users/user1") { [server] in
+            server.interrupt("PATCH", "users/user1") { AccountServer.refusal("PERMISSION_DENIED", 403) }
+            return nil
+        }
+        try await device.sync()
+        XCTAssertEqual(cloud["xp"], .integer(10))
+        XCTAssertEqual(cloud["chats"]?.items.count, 1)
+        XCTAssertNil(cloud["entitlements"]?["ultimate"])
     }
 
     func testReadsLicencesWithoutWriting() async throws {

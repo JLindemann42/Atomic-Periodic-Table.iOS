@@ -8,29 +8,53 @@ struct IdealGasView: View {
     @State private var units: [GasLaw.Quantity: GasUnit] = [:]
 
     var body: some View {
-        Form {
-            Section {
-                Picker(label("ideal_gas_calculate_field"), selection: $unknown) {
-                    ForEach(GasLaw.Quantity.allCases) { Text(label($0.titleKey)).tag($0) }
-                }
-                ForEach(GasLaw.Quantity.allCases.filter { $0 != unknown }) { quantity in
-                    HStack {
-                        TextField(label(quantity.titleKey), text: text(of: quantity))
-                            .keyboardType(.numbersAndPunctuation)
-                        unitPicker(quantity)
-                    }
-                }
-            }
-            Section(label("ideal_gas_result")) {
+        let saved = SavedItems(tool: .idealGas) {
+            SavedText(title: $0.value, detail: $0.key, copy: "\($0.value) (\($0.key))")
+        } restore: { restore($0) }
+        ToolPage(tool: .idealGas, current: current) {
+            ToolHeading(label("ideal_gas_calculate_field"))
+            HStack(spacing: 8) { ForEach(GasLaw.Quantity.allCases, content: choice) }
+            VStack(alignment: .leading, spacing: 4) {
+                Text(unknown.name).font(.subheadline.bold())
                 HStack {
-                    Text(result ?? "---").font(.title3.bold()).textSelection(.enabled)
-                    Spacer()
-                    unitPicker(unknown)
-                    SaveButton(tool: .idealGas, current: current)
+                    ToolResult(solved.map(Number.format))
+                    unitPill(unknown)
                 }
             }
-            SavedSection(tool: .idealGas) { "\($0.value) (\($0.key))" } restore: { restore($0) }
+            .toolHero()
+            ForEach(GasLaw.Quantity.allCases.filter { $0 != unknown }) { quantity in
+                HStack {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(quantity.name).font(.subheadline).foregroundStyle(.secondary).accessibilityHidden(true)
+                        NumberInput(quantity.name, text: text(of: quantity), size: 26)
+                    }
+                    unitPill(quantity)
+                }
+                .padding(.vertical, 4)
+                .toolCard()
+            }
+        } side: {
+            saved.rows
         }
+    }
+
+    private func choice(_ quantity: GasLaw.Quantity) -> some View {
+        let isChosen = quantity == unknown
+        return Button { unknown = quantity } label: {
+            VStack(spacing: 0) {
+                Text(verbatim: quantity.symbol).font(.title2.bold())
+                Text(quantity.name).font(.caption.weight(.semibold)).lineLimit(1).minimumScaleFactor(0.6)
+            }
+            .padding(.horizontal, 6)
+            .padding(.vertical, 8)
+            .frame(maxWidth: .infinity)
+            .foregroundStyle(isChosen ? Color.onAccent : Color.primary)
+            .background(isChosen ? Color.accentColor : Color(platform: .cardBackground), in: .rect(cornerRadius: 20))
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(quantity.name)
+        .accessibilityAddTraits(isChosen ? .isSelected : [])
     }
 
     private var current: SavedResult? {
@@ -62,8 +86,6 @@ struct IdealGasView: View {
         }
     }
 
-    private var result: String? { solved.map(Number.format) }
-
     /// In the unit that is chosen for it.
     private var solved: Double? {
         func base(_ quantity: GasLaw.Quantity) -> Double? {
@@ -81,17 +103,30 @@ struct IdealGasView: View {
         Binding { typed[quantity] ?? "" } set: { typed[quantity] = $0 }
     }
 
-    private func unitPicker(_ quantity: GasLaw.Quantity) -> some View {
-        Picker(label(quantity.titleKey), selection: Binding { unit(of: quantity) } set: { units[quantity] = $0 }) {
-            ForEach(GasUnit.units(of: quantity)) { Text($0.symbol).tag($0) }
-        }
-        .labelsHidden()
-        .fixedSize()
+    private func unitPill(_ quantity: GasLaw.Quantity) -> some View {
+        UnitPill(
+            title: quantity.name, units: GasUnit.units(of: quantity),
+            selection: Binding { unit(of: quantity) } set: { units[quantity] = $0 }
+        ) { $0.symbol }
     }
 }
 
 private extension GasLaw.Quantity {
-    var titleKey: String {
+    var symbol: String {
+        switch self {
+        case .pressure: "P"
+        case .volume: "V"
+        case .moles: "n"
+        case .temperature: "T"
+        }
+    }
+
+    /// "Pressure": Android's texts say "Pressure (P):".
+    var name: String {
+        label(titleKey).replacingOccurrences(of: #"\s*[(（][^)）]*[)）]"#, with: "", options: .regularExpression)
+    }
+
+    private var titleKey: String {
         switch self {
         case .pressure: "ideal_gas_pressure"
         case .volume: "ideal_gas_volume"

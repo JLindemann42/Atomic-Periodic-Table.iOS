@@ -22,7 +22,11 @@ targets:
     supportedDestinations: [iOS, macOS]
     sources:
       - path: Atomic
-      # Folder references, so that the app reads the submodule's files as they are.
+        excludes: [Resources/emission_lines]
+      # Folder references, so that the app reads the files as they are.
+      - path: Atomic/Resources/emission_lines
+        type: folder
+        buildPhase: resources
       - path: shared/elements
         type: folder
         buildPhase: resources
@@ -107,6 +111,8 @@ schemes:
         Atomic: all
     run:
       config: Debug
+      # What is for sale, for trying it out in Xcode without App Store Connect.
+      storeKitConfiguration: StoreKit/Atomic.storekit
     test:
       config: Debug
       targets: [AtomicUITests]

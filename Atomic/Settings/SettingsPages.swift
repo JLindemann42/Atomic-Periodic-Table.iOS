@@ -5,7 +5,7 @@ struct UnitSettingsView: View {
     @AppStorage(SettingsKey.temperatureUnit) private var temperature = TemperatureUnit.kelvin
 
     var body: some View {
-        Form {
+        CardForm {
             Section(label("unit_temperature")) {
                 TemperatureUnitPicker(selection: $temperature).pickerStyle(.segmented)
             }
@@ -46,7 +46,7 @@ struct ReportView: View {
     private var mail: URL? { Mail.toDeveloper(subject: "\(L(kind.rawValue)) \(title)", body: text) }
 
     var body: some View {
-        Form {
+        CardForm {
             Section {
                 Picker(L("submit_title"), selection: $kind) {
                     ForEach(Kind.allCases) { Text(L($0.rawValue)).tag($0) }

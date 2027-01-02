@@ -119,7 +119,9 @@ struct DirectoryList<Item: DirectoryItem>: View {
                 NavigationLink(value: item.route) { described(item) }.accessibilityIdentifier(item.entry.titleKey)
             }
             .onMove { from, to in order = DirectoryStore.moved(items, from, to) }
+            .cardRows()
         }
+        .pageSurface()
         .environment(\.editMode, $editMode)
     }
 

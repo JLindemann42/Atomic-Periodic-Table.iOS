@@ -38,8 +38,8 @@ public struct ChatText: Equatable, Sendable {
     private static let styled = Pattern("\\*\\*(.+?)\\*\\*|`([^`]+)`|(?<![*A-Za-z0-9_])\\*(?![\\s*])([^*]+?)\\*(?![*A-Za-z0-9_])")
 
     private static func inline(_ line: Substring) -> RichText {
-        // "4f^14" as on the element page.
-        let line = ElementFormat.superscripted(String(line))
+        // "4f^14" as on the element page, and formulas as in the tools.
+        let line = ElementFormat.formulas(in: String(line))
         var text = RichText()
         var end = line.startIndex
         for match in styled.all(in: line) {

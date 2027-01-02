@@ -42,7 +42,9 @@ struct CardOrderView: View {
                 cards.move(fromOffsets: from, toOffset: to)
                 setting = cards.map(\.rawValue).joined(separator: ",")
             }
+            .cardRows()
         }
+        .pageSurface()
         #if os(iOS)
         .environment(\.editMode, .constant(.active))
         #endif

@@ -103,6 +103,8 @@ public actor AccountClient {
         do {
             return try await work()
         } catch let refusal as FirebaseServer.Refusal {
+            // They said no in the provider's window.
+            if refusal.code == "USER_CANCELLED" { throw AccountError.cancelled }
             throw AccountError.refused(refusal.code)
         }
     }
@@ -164,6 +166,9 @@ public actor AccountClient {
                     memory.lastSynced = now()
                     local = merged
                     settled = Outcome(merged: merged, memory: memory)
+                    if merged.licences.isUltimate, !cloud.licences.isUltimate {
+                        known = try await giveUltimate(to: place, known: known, session) ?? known
+                    }
                     if let chats = changes.chats { _ = try await server.write(["chats": chats], to: place, known: known, session) }
                     break
                 } catch let refusal as FirebaseServer.Refusal where refusal.isOutdated {
@@ -176,6 +181,21 @@ public actor AccountClient {
             }
             guard let settled else { throw AccountError.busy }
             return settled
+        }
+    }
+
+    /// Writes that PRO+ Ultimate was bought in this app, for the others to see. It is never taken back from here, because
+    /// another app may have sold it too.
+    /// - Returns: nil when the database's rules leave it to the server. That must not stop the rest.
+    private func giveUltimate(
+        to place: String, known: FirestoreDocument?, _ session: AccountSession
+    ) async throws -> FirestoreDocument? {
+        do {
+            return try await server.write(
+                ["entitlements.ultimate": .bool(true), "lastUpdated": .moment(now())], to: place, known: known, session
+            )
+        } catch let refusal as FirebaseServer.Refusal where !refusal.isOutdated {
+            return nil
         }
     }
 

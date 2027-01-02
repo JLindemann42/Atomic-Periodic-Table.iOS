@@ -44,7 +44,7 @@ One target builds both. Screens are written once; these files hold what differs:
 
 | Where there is room | |
 | --- | --- |
-| Home | The whole table at once, with one element in the gap above the transition metals: the one pointed at, or the one opened last |
+| Home | The whole table at once. On the Mac one element is in the gap above the transition metals: the one pointed at, or the one opened last |
 | Element page | The picture and the overview beside the cards |
 | Tables, tools, search | Cards in two or three columns |
 | Reader | The contents beside the page |
@@ -61,6 +61,10 @@ Android has them and the scripts have been run with `--sync`.
 The guides and articles are posts on the homepage. `WordPressPosts` turns them into blocks and drops everything that
 could run or load something. The drawings in them are SVG, which `EntryBlocks` shows in a web view that has scripts off
 and a policy that forbids loading anything.
+
+How far each has been read syncs as `learn.entries`. Opening one writes nothing: `EntryPage` writes the place once the
+reader has scrolled, and until then goes along with what a sync brings, so that an old place here cannot win over a newer
+one from another device. This is the same on all platforms; Android's `persistence-and-sync.md` has the rule.
 
 ## Ask Atomic
 
@@ -122,14 +126,21 @@ either kind show the same.
   once, so the right answer is only seen in the results.
 - **D12. Sending an unanswered question** to the developer opens it in the user's mail app. Android sends it by itself.
 - **D13. Account.** Signing in and Firestore are plain web requests, as on Windows, so there is no Firebase library.
-  Apple is a second way to sign in, which its App Store asks for beside Google's. Somebody who hides their address from
-  it gets an account of its own. The account can be deleted in the app, which the App Store asks for too.
+  Apple is another way to sign in, which its App Store asks for beside Google's. Somebody who hides their address from
+  it gets an account of its own. Microsoft goes through Firebase's own page, `__/auth/handler`, the way Firebase's library
+  does it, because Firebase does not take Microsoft's tokens from an app. The account can be deleted in the app, which the App Store asks for too.
 - **D14. Chat history** is kept on the device and needs PRO but no account. With an account it is in the cloud as well.
 - **D15. Charts in the chat** can be touched for the value at a point. The rarer kinds of decay share one sign.
 - **D16. Sync.** The document, its limits and the rules for merging are Windows' (`AtomicCore/Sources/AtomicCore/Sync`).
   It writes only the fields that have changed, and only if nobody else has written since it read them; else it reads and
   merges again. What was earned here since the last sync is added to the cloud's, also when the answer to a write
-  was lost. What is bought in this app goes in `entitlements.ios`, which the other apps do not show yet.
+  was lost. What is bought in this app goes in `entitlements.ios`, which the other apps do not show yet, and PRO+ Ultimate
+  also in `entitlements.ultimate`, in a write of its own that the database may refuse.
+- **D17. Purchases.** The products and who is offered what are Android's (`PaidProduct`), the store is StoreKit 2
+  (`PurchaseStore`). What was bought is kept on the device. The App Store's silence takes nothing away, only a refund does,
+  or its answer after Restore Purchases, which its review asks for. PRO+ Ultimate counts for one account: the one it was
+  bought with, or else the first one that is signed in to. A refund ends it on this device, but not in the account, because
+  another app may have sold it too.
 
 ## The simulator sometimes freezes
 
@@ -150,10 +161,19 @@ device ever stops drawing when a question is sent, start here. A screen test tha
 
 - `Atomic/Assets.xcassets/AppIcon` is the Windows app's 512-pixel icon enlarged, and the Mac's sizes are cut from it. It
   needs a 1024-pixel original.
-- Purchases: `Entitlements` says free to everybody but an owner of PRO+ Ultimate, so only they can sync.
+- Purchases need their products in App Store Connect, see the README. They have not met the real App Store yet.
 - Signing in needs the steps in the README, and has not met the real servers yet.
+- App Review asks for a link to the privacy policy in the app and in App Store Connect. The app has none yet.
 - `backend/firestore.rules` in the Windows repository, which is not deployed, would refuse to delete an account's
   document. It needs `allow delete: if isOwner(uid);` for `users/{uid}`.
-- The introduction's pictures are screenshots of this app, and go out of date with it.
+- The introduction's pictures are screenshots of this app on an iPhone, an iPad and a Mac, from the Screenshots workflow,
+  put on Android's backgrounds by hand. They go out of date with the app.
 - The licence is GPLv3, copied from Android. Its terms are widely held to conflict with the App Store's, so either
   every copyright holder has to agree to an exception, translators included, or the licence has to change.
+
+## Offline Mode
+
+While it is on the app makes no request at all, as on Android. `OfflineMode.swift` is the only file that reaches the network,
+and `OfflineModeTests` holds the others to that. Use `WebPicture` where `AsyncImage` would do: it keeps to the mode, and
+then shows what `URLCache` still has. The app makes that cache large enough for the elements' pictures, which the system's
+own turns away. The emission spectra come with the app, in `Resources/emission_lines`, a folder reference.

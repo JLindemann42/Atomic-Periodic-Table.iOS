@@ -15,7 +15,7 @@ struct NuclideTableView: View {
             .accessibilityElement()
             .accessibilityLabel(L("table_nuclide_text"))
         }
-        .background(Color(platform: .systemGroupedBackground))
+        .background(Color(platform: .pageBackground))
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 Button { isHelpShown = true } label: { Label(L("decay_info_fab"), image: "ic_info") }
@@ -40,7 +40,9 @@ private struct DecayLegend: View {
                     .accessibilityHidden(true)
                 Text(name(of: mode))
             }
+            .cardRows()
         }
+        .pageSurface()
         .panel(title: L("decay_info_fab"))
     }
 

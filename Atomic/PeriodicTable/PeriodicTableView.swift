@@ -61,7 +61,9 @@ private struct DisplayModePanel: View {
             }
             .foregroundStyle(.primary)
             .accessibilityAddTraits(mode == chosen ? .isSelected : [])
+            .cardRows()
         }
+        .pageSurface()
         .bottomBar {
             Button {
                 dismiss()
@@ -98,13 +100,17 @@ private struct ZoomableTable: View {
     #else
     private static let smallestTile: CGFloat = 52
     #endif
+    #if os(macOS)
     /// The gap above the transition metals, which has room for one element in full.
     private static let gap = (column: 2, columns: 10, rows: 3)
+    #endif
 
     @State private var zoom: CGFloat = 1
     @GestureState private var pinch: CGFloat = 1
     @State private var origin = TableOrigin()
+    #if os(macOS)
     @State private var focus = TableFocus()
+    #endif
     @State private var space = CGSize.zero
 
     private var tile: CGFloat {
@@ -133,18 +139,23 @@ private struct ZoomableTable: View {
                             ElementTile(element: element, mode: mode, temperature: temperature, size: tile)
                         }
                         .buttonStyle(TileButtonStyle())
+                        #if os(macOS)
                         .onHover { if $0 { focus.key = element.key } }
+                        #endif
                         .offset(place(of: cell))
                     }
                 }
                 placeholder("57–71", at: PeriodicTableLayout.lanthanoidPlaceholder, .lanthanoid)
                 placeholder("89–103", at: PeriodicTableLayout.actinoidPlaceholder, .actinoid)
+                // It follows the pointer, so it is the Mac's only.
+                #if os(macOS)
                 if fittingTile != nil {
                     TableSpotlight(table: table, focus: focus, tile: tile)
                         .padding(tile * 0.14)
                         .frame(width: tile * CGFloat(Self.gap.columns), height: tile * CGFloat(Self.gap.rows))
                         .offset(x: tile * CGFloat(Self.gap.column))
                 }
+                #endif
             }
             .frame(
                 width: tile * CGFloat(PeriodicTableLayout.columns), height: tile * CGFloat(PeriodicTableLayout.rows),
@@ -204,6 +215,7 @@ private struct ZoomableTable: View {
     }
 }
 
+#if os(macOS)
 /// The element under the pointer, or the last one that was. An object, so that only the spotlight is redrawn.
 @MainActor @Observable
 private final class TableFocus {
@@ -262,6 +274,7 @@ private struct TableSpotlight: View {
         .accessibilityElement(children: .combine)
     }
 }
+#endif
 
 /// Where the table's corner is on the screen. An object, so that scrolling redraws the numbers and not the tiles.
 @MainActor @Observable

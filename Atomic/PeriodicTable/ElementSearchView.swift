@@ -38,7 +38,7 @@ struct ElementSearchView: View {
 
     var body: some View {
         let results = order.sorted(table.search(query))
-        RowList(results, id: \.key) { .route(.element($0.key)) } row: { element in
+        RowList(results, id: \.key, isPlain: true) { .route(.element($0.key)) } row: { element in
             HStack(spacing: 12) {
                 SymbolBadge(element: element)
                 VStack(alignment: .leading) {
@@ -47,7 +47,6 @@ struct ElementSearchView: View {
                 }
             }
         }
-        .listStyle(.plain)
         .emptySearch(results.isEmpty)
         .searchable(
             text: $query, isPresented: $isSearching, placement: .belowTitle,

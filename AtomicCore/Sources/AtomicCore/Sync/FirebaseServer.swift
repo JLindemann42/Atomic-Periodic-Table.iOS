@@ -4,7 +4,7 @@ import Foundation
 public typealias AccountTransport = @Sendable (URLRequest) async throws -> (Data, HTTPURLResponse)
 
 public struct AccountProfile: Codable, Equatable, Sendable {
-    public enum Provider: String, Codable, Sendable { case google, apple }
+    public enum Provider: String, Codable, Sendable { case google, microsoft, apple }
 
     public let uid: String
     /// How they signed in.
@@ -47,18 +47,28 @@ struct FirebaseServer: Sendable {
     }
 
     func signIn(_ proof: SignInProof, now: Date) async throws -> (AccountSession, AccountProfile) {
-        let body: [(String, String)]
+        struct Request: Encodable {
+            var postBody: String?
+            var requestUri = "http://localhost"
+            var sessionId: String?
+            let returnSecureToken = true
+        }
+        var request = Request()
         let provider: AccountProfile.Provider
         var givenName: String?
         switch proof {
-        case .google(let request, let callback):
+        case .google(let asked, let callback):
             struct Answer: Decodable { let id_token: String }
             let answer: Answer = try await call(form(URL(string: "https://oauth2.googleapis.com/token"), [
-                ("code", try request.code(from: callback)), ("client_id", config.clientID), ("code_verifier", request.verifier),
-                ("grant_type", "authorization_code"), ("redirect_uri", request.redirect),
+                ("code", try asked.code(from: callback)), ("client_id", config.clientID), ("code_verifier", asked.verifier),
+                ("grant_type", "authorization_code"), ("redirect_uri", asked.redirect),
             ]))
             provider = .google
-            body = [("id_token", answer.id_token), ("providerId", "google.com")]
+            request.postBody = Self.encoded([("id_token", answer.id_token), ("providerId", "google.com")])
+        case .microsoft(let asked, let callback):
+            provider = .microsoft
+            request.requestUri = try asked.answer(from: callback)
+            request.sessionId = asked.session.raw
         case .apple(let token, let nonce, let name, _):
             var fields = [("id_token", token), ("providerId", "apple.com"), ("nonce", nonce.raw)]
             if let name, let user = Self.user(name) {
@@ -66,14 +76,9 @@ struct FirebaseServer: Sendable {
                 givenName = name.formatted()
             }
             provider = .apple
-            body = fields
+            request.postBody = Self.encoded(fields)
         }
-        struct Request: Encodable {
-            let postBody: String
-            let requestUri = "http://localhost"
-            let returnSecureToken = true
-        }
-        let tokens: Tokens = try await call(identity("v1/accounts:signInWithIdp", Request(postBody: Self.encoded(body))))
+        let tokens: Tokens = try await call(identity("v1/accounts:signInWithIdp", request))
         if tokens.needConfirmation == true { throw AccountError.otherSignIn }
         guard let uid = tokens.localId, let token = tokens.idToken, let refreshToken = tokens.refreshToken else {
             throw AccountError.refused("no token")

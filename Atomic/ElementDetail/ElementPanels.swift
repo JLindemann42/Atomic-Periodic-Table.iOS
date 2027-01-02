@@ -1,4 +1,5 @@
 import AtomicCore
+import ImageIO
 import SwiftUI
 
 /// What slides up over the element page and the element tables.
@@ -112,70 +113,89 @@ private struct IonizationList: View {
     }
 }
 
-/// A picture from the Atomic site.
-private struct RemoteImage<Picture: View>: View {
-    let address: String
-    @ViewBuilder let picture: (Image) -> Picture
+private struct NoImage: View {
+    var body: some View { Label(L("no_image"), systemImage: "photo").foregroundStyle(.secondary) }
+}
+
+/// The element's picture, from the Atomic site, from edge to edge of whatever frame it gets. The pictures are of all
+/// shapes: one that nearly fits loses a little at its edges, and any other is shown whole, over a blurred copy of itself.
+/// In Offline Mode the element's tile stands in for one that was not seen before.
+struct ElementPhoto: View {
+    let element: Element
+    /// The picture's width by its height.
+    @State private var shape: CGFloat?
+    @AppStorage(SettingsKey.offline) private var isOffline = false
 
     var body: some View {
-        AsyncImage(url: URL(string: address)) { phase in
+        WebPicture(url: URL(string: "https://jlindemann.se/atomic/element_images/\(element.englishName).jpg")) { phase in
             switch phase {
-            case .success(let image): picture(image)
-            case .failure: Label(L("no_image"), systemImage: "photo").foregroundStyle(.secondary)
+            case .success(let image): whole(image)
+            case .failure:
+                if isOffline { tile } else { NoImage() }
             default: ProgressView()
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .accessibilityHidden(true)
     }
-}
 
-/// The element's picture, from edge to edge of whatever frame it gets. The pictures are of all shapes: one that nearly
-/// fits loses a little at its edges, and any other is shown whole, over a blurred copy of itself.
-struct ElementPhoto: View {
-    let element: Element
-    /// The picture's width by its height.
-    @State private var shape: CGFloat?
+    private var tile: some View {
+        Text(element.symbol)
+            .font(.system(size: 72, weight: .medium))
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .background(Color.tile(ElementCategory(number: element.number)))
+    }
 
-    var body: some View {
-        RemoteImage(address: "https://jlindemann.se/atomic/element_images/\(element.englishName).jpg") { image in
-            GeometryReader { space in
-                let frame = space.size.width / max(space.size.height, 1)
-                let kept = shape.map { min($0 / frame, frame / $0) } ?? 1
-                ZStack {
-                    image.resizable()
-                        .scaledToFill()
-                        .frame(width: space.size.width, height: space.size.height)
-                        .blur(radius: 24, opaque: true)
-                    image.resizable()
-                        .aspectRatio(contentMode: kept > 0.8 ? .fill : .fit)
-                        .frame(width: space.size.width, height: space.size.height)
-                }
-                .clipped()
-            }
-            .background {
+    private func whole(_ image: Image) -> some View {
+        GeometryReader { space in
+            let frame = space.size.width / max(space.size.height, 1)
+            let kept = shape.map { min($0 / frame, frame / $0) } ?? 1
+            ZStack {
                 image.resizable()
-                    .scaledToFit()
-                    .onGeometryChange(for: CGFloat.self) {
-                        $0.size.width / max($0.size.height, 1)
-                    } action: {
-                        shape = $0
-                    }
-                    .hidden()
+                    .scaledToFill()
+                    .frame(width: space.size.width, height: space.size.height)
+                    .blur(radius: 24, opaque: true)
+                image.resizable()
+                    .aspectRatio(contentMode: kept > 0.8 ? .fill : .fit)
+                    .frame(width: space.size.width, height: space.size.height)
             }
-            // What is clipped away would still take taps.
-            .allowsHitTesting(false)
+            .clipped()
         }
+        .background {
+            image.resizable()
+                .scaledToFit()
+                .onGeometryChange(for: CGFloat.self) {
+                    $0.size.width / max($0.size.height, 1)
+                } action: {
+                    shape = $0
+                }
+                .hidden()
+        }
+        // What is clipped away would still take taps.
+        .allowsHitTesting(false)
     }
 }
 
-/// The emission spectrum. Only the lines' places along it mean something, so it can be stretched to its frame.
+/// The emission spectrum, which comes with the app. Only the lines' places along it mean something, so it can be
+/// stretched to its frame.
 struct EmissionLines: View {
     let symbol: String
 
+    private var picture: CGImage? {
+        Bundle.main.url(forResource: symbol, withExtension: "gif", subdirectory: "emission_lines")
+            .flatMap { CGImageSourceCreateWithURL($0 as CFURL, nil) }
+            .flatMap { CGImageSourceCreateImageAtIndex($0, 0, nil) }
+    }
+
     var body: some View {
-        RemoteImage(address: "https://www.jlindemann.se/atomic/emission_lines/\(symbol).gif") { image in
-            image.resizable().clipShape(.rect(cornerRadius: 10))
+        Group {
+            if let picture {
+                Image(decorative: picture, scale: 1).resizable().clipShape(.rect(cornerRadius: 10))
+            } else {
+                NoImage()
+            }
         }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .accessibilityHidden(true)
     }
 }

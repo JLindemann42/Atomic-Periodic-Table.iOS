@@ -65,7 +65,7 @@ final class AccountStore {
         let config = pretended == nil ? FirebaseConfig(plist: plist, bundleID: Bundle.main.bundleIdentifier ?? "") : nil
         self.config = config
         let keys = KeychainStore()
-        client = config.map { AccountClient(config: $0, keys: keys) }
+        client = config.map { AccountClient(config: $0, keys: keys, transport: OfflineMode.transport) }
         if let pretended {
             guard !pretended.isEmpty else { return }
             profile = AccountProfile(uid: "Zx81ExampleAccount4Tests", name: pretended)
@@ -90,11 +90,12 @@ final class AccountStore {
 
     // MARK: Signing in and out
 
-    func googleRequest() -> GoogleSignInRequest? { config.map(GoogleSignInRequest.init) }
+    func googleRequest() -> GoogleSignInRequest? { config.map { GoogleSignInRequest(config: $0) } }
+    func microsoftRequest() -> MicrosoftSignInRequest? { config.map { MicrosoftSignInRequest(config: $0) } }
 
-    /// - Parameter proof: asks the user, in Google's or Apple's own window.
+    /// - Parameter proof: asks the user, in Google's, Microsoft's or Apple's own window.
     func signIn(_ proof: () async throws -> SignInProof) async {
-        guard let client, work == nil else { return }
+        guard let client, work == nil, !OfflineMode.isOn else { return }
         await perform(.signingIn) {
             let profile = try await client.signIn(try await proof())
             Saved.write(profile, Key.profile)
@@ -113,7 +114,7 @@ final class AccountStore {
 
     /// Deletes the account on all platforms, after signing in once more.
     func delete(_ proof: () async throws -> SignInProof) async {
-        guard let client, let uid = profile?.uid, work == nil else { return }
+        guard let client, let uid = profile?.uid, work == nil, !OfflineMode.isOn else { return }
         await perform(.deleting) {
             try await client.delete(try await proof())
             UserDefaults.standard.removeObject(forKey: Key.memory(uid))
@@ -149,6 +150,8 @@ final class AccountStore {
 
     private static func text(of error: Error, in work: Work) -> String {
         switch error {
+        // Switched on while it was under way.
+        case is URLError where OfflineMode.isOn: return L("offline_mode_on")
         case AccountError.otherSignIn: return L("ios_sign_in_other")
         case AccountError.otherAccount: return L("ios_delete_account_other")
         case let error as URLError: return error.localizedDescription
@@ -162,6 +165,20 @@ final class AccountStore {
             if case AccountError.refused(let code) = error { return "\(what) (\(code))" }
             return what
         }
+    }
+
+    // MARK: Purchases
+
+    /// The account that something is bought with, as the App Store may know it.
+    var purchaseToken: UUID? { profile.map { PaidProduct.accountToken(uid: $0.uid) } }
+
+    /// Whether the account has PRO+ Ultimate by now. When it cannot be asked, what is known counts: a bad connection must
+    /// not stop somebody from buying it.
+    func checkUltimate() async -> Bool {
+        if let client, let uid = profile?.uid, !OfflineMode.isOn, let read = try? await client.licences(), profile?.uid == uid {
+            take(read)
+        }
+        return entitlements.isUltimate
     }
 
     // MARK: Syncing
@@ -210,9 +227,10 @@ final class AccountStore {
         #endif
     }
 
+    /// Does nothing in Offline Mode. What is new then goes out once that is switched off.
     /// - Parameter isForced: also when the last one was just now.
     func sync(isForced: Bool = false) async {
-        guard let client, let uid = profile?.uid else { return }
+        guard let client, let uid = profile?.uid, !OfflineMode.isOn else { return }
         guard work == nil else {
             // The one that is under way has already read this device.
             hasChangedSince = hasChangedSince || isForced
@@ -233,7 +251,8 @@ final class AccountStore {
                 forgotten = []
                 hasNewChat = false
                 var local = await device.data()
-                local.licences.tiers[Licences.Platform.ios.rawValue] = entitlements.purchased.rawValue
+                local.licences.tiers[Licences.Platform.ios.rawValue] = entitlements.owned.tier.rawValue
+                local.licences.isUltimate = entitlements.givesUltimate(to: uid)
                 let outcome = try await client.sync(local, memory: memory(for: uid)) { [weak self] in
                     await self?.keep($0, for: uid)
                 }

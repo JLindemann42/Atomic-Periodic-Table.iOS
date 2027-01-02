@@ -12,7 +12,10 @@ private struct FilteredList<Item: Hashable, Row: View, Detail: View>: View {
     let filters: [FilterOption]
     let categories: (Item) -> [String]
     let promptKey: String
+    /// What the search reads.
     let text: (Item) -> String
+    /// Of the panel with the details.
+    let title: (Item) -> String
     let row: (Item) -> Row
     let detail: ((Item) -> Detail)?
 
@@ -22,14 +25,15 @@ private struct FilteredList<Item: Hashable, Row: View, Detail: View>: View {
 
     init(
         items: [Item], filters: [FilterOption] = [], categories: @escaping (Item) -> [String] = { _ in [] },
-        promptKey: String, text: @escaping (Item) -> String, @ViewBuilder row: @escaping (Item) -> Row,
-        @ViewBuilder detail: @escaping (Item) -> Detail
+        promptKey: String, text: @escaping (Item) -> String, title: ((Item) -> String)? = nil,
+        @ViewBuilder row: @escaping (Item) -> Row, @ViewBuilder detail: @escaping (Item) -> Detail
     ) {
         self.items = items
         self.filters = filters
         self.categories = categories
         self.promptKey = promptKey
         self.text = text
+        self.title = title ?? text
         self.row = row
         self.detail = detail
     }
@@ -49,7 +53,7 @@ private struct FilteredList<Item: Hashable, Row: View, Detail: View>: View {
         .tableSearch(text: $query, prompt: L(promptKey))
         .topBar { if !filters.isEmpty { CategoryFilter(options: filters, selection: $category) } }
         .sheet(item: $selection) { selected in
-            if let detail { GroupedList { detail(selected.id) }.panel(title: text(selected.id)) }
+            if let detail { GroupedList { detail(selected.id) }.panel(title: title(selected.id)) }
         }
     }
 }
@@ -64,6 +68,7 @@ extension FilteredList where Detail == EmptyView {
         self.categories = categories
         self.promptKey = promptKey
         self.text = text
+        title = text
         self.row = row
         detail = nil
     }
@@ -132,9 +137,12 @@ struct PoissonTableView: View {
             filters: Self.filters,
             categories: { [$0.type] },
             promptKey: "poi_search_hint",
-            text: { $0.name }
+            text: { $0.name },
+            title: { ElementFormat.formula($0.name) }
         ) { material in
-            TableRow(title: material.name, subtitle: range(of: material), value: name(of: material.type))
+            TableRow(
+                title: ElementFormat.formula(material.name), subtitle: range(of: material), value: name(of: material.type)
+            )
         } detail: { material in
             VStack(alignment: .leading, spacing: 12) {
                 Text(range(of: material)).font(.title2.bold())

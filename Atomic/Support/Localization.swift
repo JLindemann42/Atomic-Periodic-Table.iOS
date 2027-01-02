@@ -32,4 +32,9 @@ enum Number {
         }
         return value.formatted(.number.precision(.significantDigits(1...8)))
     }
+
+    /// At most this many decimals, for a mass.
+    static func decimals(_ value: Double, _ count: Int) -> String {
+        value.formatted(.number.precision(.fractionLength(0...count)))
+    }
 }

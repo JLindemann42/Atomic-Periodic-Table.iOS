@@ -68,7 +68,7 @@ struct IonizationTableView: View {
 }
 
 struct EmissionTableView: View {
-    /// The site has spectra up to californium.
+    /// There are spectra up to californium.
     private static let last = 98
 
     var body: some View {

@@ -9,10 +9,14 @@ struct AtomicApp: App {
     @State private var learn: LearnStore
     @State private var chat: ChatStore
     @State private var account: AccountStore
+    @State private var purchases: PurchaseStore
     @Environment(\.scenePhase) private var phase
     @AppStorage(SettingsKey.theme) private var theme = Theme.system
+    @AppStorage(SettingsKey.offline) private var isOffline = false
 
     init() {
+        // Before anything is fetched.
+        OfflineMode.prepareCache()
         let model = AppModel()
         let entitlements = Entitlements()
         let player = Player()
@@ -24,7 +28,9 @@ struct AtomicApp: App {
         _player = State(initialValue: player)
         _learn = State(initialValue: learn)
         _chat = State(initialValue: chat)
-        _account = State(initialValue: AccountStore(device: device, entitlements: entitlements))
+        let account = AccountStore(device: device, entitlements: entitlements)
+        _account = State(initialValue: account)
+        _purchases = State(initialValue: PurchaseStore(entitlements: entitlements, account: account))
     }
 
     var body: some Scene {
@@ -44,9 +50,19 @@ struct AtomicApp: App {
 
     /// The window that widgets open things in, which the Mac's settings are not.
     private func main(_ root: some View) -> some View {
-        shared(root).onOpenURL { url in
-            if let link = WidgetLink(url) { model.open(link, chat: chat) }
-        }
+        shared(root)
+            .onOpenURL { url in
+                if let link = WidgetLink(url) { model.open(link, chat: chat) }
+            }
+            .onChange(of: isOffline) {
+                if isOffline {
+                    Task { await OfflineMode.disconnect() }
+                } else {
+                    // What waited for it.
+                    Task { await account.sync(isForced: true) }
+                    Task { await learn.load() }
+                }
+            }
     }
 
     private var widgets: WidgetSharing { WidgetSharing(player: player, entitlements: entitlements, learn: learn) }
@@ -64,6 +80,7 @@ struct AtomicApp: App {
             .environment(learn)
             .environment(chat)
             .environment(account)
+            .environment(purchases)
             .preferredColorScheme(theme.colorScheme)
             .task { await model.load() }
             .task { await account.run() }

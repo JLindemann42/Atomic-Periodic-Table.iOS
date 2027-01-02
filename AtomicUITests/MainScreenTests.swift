@@ -44,7 +44,7 @@ final class MainScreenTests: ScreenTestCase {
     func testMainScreens() {
         launch()
         openTab(.pro)
-        expect("PRO cannot be bought")
+        expect("More data for every element")
         keepScreenshot("pro")
         app.swipeUp()
         keepScreenshot("pro-table")
@@ -66,6 +66,7 @@ final class MainScreenTests: ScreenTestCase {
         launch(settings: ["debug_account": ""])
         tap(app.buttons["Account"])
         expect("Sign in with Google")
+        expect("Sign in with Microsoft")
         keepScreenshot("account-sign-in")
         app.terminate()
         launch(settings: ["debug_account": "Ada Example", "debug_tier": "pro+"])

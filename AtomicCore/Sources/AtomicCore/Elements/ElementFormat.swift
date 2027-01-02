@@ -14,6 +14,33 @@ public enum ElementFormat {
         }
     }
 
+    /// A formula or an equation as it is printed: "Fe2(SO4)3" as "Fe₂(SO₄)₃", "SO4^2-" as "SO₄²⁻". The charges go first,
+    /// as their digits are then no longer counts. Only for what is shown: what is typed, saved or synced stays plain.
+    public static func formula(_ text: String) -> String { subscripted(formula: superscripted(text)) }
+
+    /// The formulas in running text: "H2SO4 weighs 98.08 g" as "H₂SO₄ weighs 98.08 g". The rest is left as it is.
+    /// The same rules as the other platforms' `FormulaText`, with the same cases in the tests.
+    public static func formulas(in text: String) -> String {
+        anyFormula.replacing(in: superscripted(text)) { subscripted(formula: $0.groups[0] ?? "") }
+    }
+
+    private static let anyFormula: Pattern = {
+        let element = "(?:A[cglmrstu]|B[aehikr]?|C[adeflmnorsu]?|D[bsy]|E[rsu]|F[elmr]?|G[ade]|H[efgos]?|I[nr]?|Kr?|"
+            + "L[airuv]|M[cdgnot]|N[abdehiop]?|O[gs]?|P[abdmortu]?|R[abefghnu]|S[bcegimnr]?|T[abcehilms]|"
+            + "U|V|W|Xe|Yb?|Z[nr])"
+        let unit = #"\#(element)[0-9]{0,2}"#
+        let inner = #"[(\[](?:\#(unit))+[)\]][0-9]{0,2}"#
+        let group = #"[(\[](?:\#(unit)|\#(inner))+[)\]][0-9]{0,2}"#
+        // Two digits before a sign are a count and a charge run together, "SO42-": which is which is not known here.
+        let compound = #"(?:\#(unit)|\#(group)){2,}(?:(?<![0-9]{2})|(?![+\-−]))"#
+        // One element with a number is as often a nuclide or a code ("U235", "B12"), so only the molecules;
+        // and not the electron shells "M18 N2".
+        let molecule = #"(?<![K-Q][0-9]{1,2} )(?:[HNOF]2|O3|Cl2|Br2|I2|P4|S8)(?![+\-−])"#
+        return Pattern(
+            #"(?<![A-Za-z0-9_./#\\@=&?%`-])[0-9]{0,3}(?:\#(compound)|\#(molecule))(?![A-Za-z0-9_`]|\.[0-9])"#
+        )
+    }()
+
     /// "Fe2(SO4)3" with subscript digits. A coefficient in front, as in "2H2O", stays full size.
     public static func subscripted(formula: String) -> String {
         var previous: Character?

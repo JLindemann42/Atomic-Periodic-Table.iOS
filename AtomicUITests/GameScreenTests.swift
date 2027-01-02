@@ -73,6 +73,12 @@ final class GameScreenTests: ScreenTestCase {
         }
         XCTAssertTrue(app.buttons["Get Started"].waitForExistence(timeout: 5))
         keepScreenshot("introduction-4")
+        // On its side, where the picture is beside the text.
+        XCUIDevice.shared.orientation = .landscapeLeft
+        keepScreenshot("introduction-wide-4")
+        app.buttons["Back"].tap()
+        keepScreenshot("introduction-wide-3")
+        XCUIDevice.shared.orientation = .portrait
     }
 }
 #endif

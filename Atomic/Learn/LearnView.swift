@@ -59,7 +59,7 @@ struct LearnView: View {
         }
         // Each section starts at its top.
         .id([AnyHashable(tab), AnyHashable(shelf)])
-        .background(Color(platform: .systemGroupedBackground))
+        .background(Color(platform: .pageBackground))
         .scrollDismissesKeyboard(.immediately)
         .refreshable { await store.load(isForced: true) }
         .floatingButtons { AskAtomicButton(place: ChatPlace(screen: "games")) }
@@ -140,7 +140,7 @@ private struct SearchBox: View {
         }
         .padding(.horizontal, 14)
         .frame(minHeight: 44)
-        .background(Color(platform: .secondarySystemGroupedBackground), in: .capsule)
+        .background(Color(platform: .cardBackground), in: .capsule)
     }
 }
 
@@ -148,6 +148,7 @@ private struct SearchBox: View {
 struct ContentStatus: View {
     let isEmpty: Bool
     @Environment(LearnStore.self) private var store
+    @AppStorage(SettingsKey.offline) private var isOffline = false
 
     var body: some View {
         if isEmpty {
@@ -157,6 +158,8 @@ struct ContentStatus: View {
                         ProgressView()
                         Text(L("learn_content_loading"))
                     }
+                } else if isOffline {
+                    Text(L("offline_mode_on")).multilineTextAlignment(.center)
                 } else if store.hasFailed {
                     Button(L("learn_content_failed")) { Task { await store.load(isForced: true) } }
                 } else {
@@ -283,7 +286,7 @@ struct SubjectBand: View {
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
             .foregroundStyle(isSelected ? Color(platform: .systemBackground) : .primary)
             .background(
-                isSelected ? Color.primary : Color(platform: .secondarySystemGroupedBackground), in: .rect(cornerRadius: 14)
+                isSelected ? Color.primary : Color(platform: .cardBackground), in: .rect(cornerRadius: 14)
             )
         }
         .buttonStyle(.plain)

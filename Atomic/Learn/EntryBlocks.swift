@@ -123,7 +123,7 @@ private struct InlinePicture: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            AsyncImage(url: url) { phase in
+            WebPicture(url: url) { phase in
                 switch phase {
                 case .success(let image): image.resizable().scaledToFit()
                 case .failure: EmptyView()
@@ -257,7 +257,7 @@ private struct TableBlock: View {
             }
             .padding(14)
         }
-        .background(Color(platform: .secondarySystemBackground), in: .rect(cornerRadius: 14))
+        .background(Color(platform: .insetBackground), in: .rect(cornerRadius: 14))
     }
 }
 
@@ -287,7 +287,7 @@ private struct OrbitalsView: View {
                 }
             }
         }
-        .learnCard(Color(platform: .secondarySystemBackground))
+        .learnCard(Color(platform: .insetBackground))
         .accessibilityElement(children: .combine)
     }
 
@@ -339,7 +339,7 @@ private struct CheckCard: View {
                     .buttonBorderShape(.capsule)
                 }
             }
-            .learnCard(Color(platform: .secondarySystemBackground))
+            .learnCard(Color(platform: .insetBackground))
         }
     }
 }
@@ -371,7 +371,7 @@ private struct QuizCard: View {
                     .disabled(chosen == nil || isChecked)
             }
         }
-        .learnCard(Color(platform: .secondarySystemBackground))
+        .learnCard(Color(platform: .insetBackground))
     }
 
     private func option(_ index: Int) -> some View {

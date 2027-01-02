@@ -73,8 +73,8 @@ public struct Licences: Codable, Equatable, Sendable {
 
     /// The tiers as they are written, "pro+". A platform that has never said is missing.
     public var tiers: [String: String] = [:]
-    /// The app's own flag, which came before the lease.
-    var isUltimate = false
+    /// The flag that an app sets when it is bought there, which came before the lease.
+    public var isUltimate = false
     /// What the server has checked with a store, until when.
     var lease: Lease?
 

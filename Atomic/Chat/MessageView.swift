@@ -135,7 +135,7 @@ private extension View {
     func answerCard() -> some View {
         padding(14)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color(platform: .secondarySystemGroupedBackground), in: .rect(cornerRadius: 18))
+            .background(Color(platform: .cardBackground), in: .rect(cornerRadius: 18))
     }
 }
 
@@ -283,7 +283,7 @@ private struct QuizTurn: View {
         .font(.caption.weight(.semibold))
         .foregroundStyle(.secondary)
         ProgressView(value: Double(quiz.done), total: Double(max(quiz.total, 1))).accessibilityHidden(true)
-        Text(question).font(.headline)
+        Text(ElementFormat.formulas(in: question)).font(.headline)
         VStack(spacing: 8) {
             ForEach(quiz.options, id: \.self) { option($0) }
         }
@@ -510,7 +510,7 @@ private struct AnswerPicture: Transferable {
             }
         }
         .padding(20)
-        .background(Color(platform: .systemGroupedBackground))
+        .background(Color(platform: .pageBackground))
     }
 
     /// Two on each line.
