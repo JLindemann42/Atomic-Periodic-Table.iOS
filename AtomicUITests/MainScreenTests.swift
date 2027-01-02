@@ -138,7 +138,9 @@ final class MainScreenTests: ScreenTestCase {
         field.typeText(key)
         tap(button(startingWith: name))
         XCTAssertTrue(app.navigationBars[name].waitForExistence(timeout: 10))
-        scroll(to: element(containing: texts.last ?? name))
+        // A full swipe can go past the whole card.
+        let last = element(containing: texts.last ?? name)
+        for _ in 0..<12 where !(last.exists && last.isHittable) { app.swipeUp(velocity: .slow) }
         texts.forEach { expect($0) }
         keepScreenshot("uses-\(key)-\(language)-\(theme)")
     }
@@ -158,15 +160,15 @@ final class MainScreenTests: ScreenTestCase {
     func testUsesAndSourcesInOtherLanguages() {
         openUses(
             of: "nitrogen", named: "Kväve", language: "sv", theme: "dark", search: "Sök element",
-            showing: ["Gödselmedel", "Kina, som ammoniak (2025)", "Biologisk roll"])
+            showing: ["Gödselmedel", "Kina, som ammoniak (2025)", "Ingår i proteiner"])
         app.terminate()
         // The longest text there is.
         openUses(
             of: "tungsten", named: "Tungsteno", language: "fil", search: "Maghanap ng Elemento",
-            showing: ["mga piyesa ng pugon", "Tsina (2025)", "Papel sa biyolohiya"])
+            showing: ["mga piyesa ng pugon", "Tsina (2025)", "Ginagamit ng ilang bakterya"])
         app.terminate()
         openUses(
-            of: "aluminium", named: "ایلومینیم", language: "ur", showing: ["ہوائی جہاز", "حیاتیاتی کردار"])
+            of: "aluminium", named: "ایلومینیم", language: "ur", showing: ["ہوائی جہاز", "باکسائٹ", "کوئی معلوم حیاتیاتی کردار نہیں"])
     }
 
     func testPanelsOfTheElementPage() {

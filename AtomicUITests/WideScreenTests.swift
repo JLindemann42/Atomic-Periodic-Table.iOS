@@ -85,6 +85,13 @@ final class WideScreenTests: ScreenTestCase {
         keep("isotopes")
     }
 
+    func testUsesAndSources() {
+        start(["card_order": "uses"])
+        tap(button(startingWith: "Aluminium"))
+        for text in ["Uses & Sources", "Aircraft parts", "Bauxite", "China (2025)", "No known biological role"] { expect(text) }
+        keep("uses")
+    }
+
     func testDark() {
         start(["theme": "dark"])
         XCTAssertTrue(button(startingWith: "Hydrogen").waitForExistence(timeout: 20))

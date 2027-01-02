@@ -22,7 +22,7 @@ struct ValueRow: View {
                 LabeledContent(label(titleKey)) { Label { Text(L("get_pro_short")) } icon: { Icon("ic_lock", size: 18) } }
             }
         } else if values.count == 1 {
-            LabeledContent(label(titleKey)) { text(values[0]).multilineTextAlignment(.trailing) }
+            LabeledContent(label(titleKey)) { text(values[0]).multilineTextAlignment(alignment(of: values[0])) }
         } else {
             VStack(alignment: .leading, spacing: 4) {
                 Text(label(titleKey)).font(.subheadline)
@@ -34,6 +34,16 @@ struct ValueRow: View {
                 .foregroundStyle(.secondary)
             }
         }
+    }
+
+    /// An iPhone and an iPad put a value that is too long for the line under its title, where it starts as the title does.
+    /// One of several short lines stays at the end, and so does every value on a Mac.
+    private func alignment(of value: String?) -> TextAlignment {
+        #if os(iOS)
+        value?.contains("\n") == true ? .trailing : .leading
+        #else
+        .trailing
+        #endif
     }
 
     private func text(_ value: String?) -> some View { Text(value ?? "---").textSelection(.enabled) }
