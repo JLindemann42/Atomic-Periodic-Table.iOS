@@ -50,6 +50,12 @@ extension NSColor {
     static let secondarySystemBackground = inLightAndDark(0xEDEDF1, 0x2A2A2D)
     static let systemGray4 = inLightAndDark(0xD1D1D6, 0x3A3A3C)
 
+    // The app's own surfaces, by the names iOS has for them. A Mac keeps its colours.
+    static let pageBackground = systemGroupedBackground
+    static let cardBackground = secondarySystemGroupedBackground
+    static let insetBackground = secondarySystemBackground
+    static let sideBackground = systemGroupedBackground
+
     /// `make` with the colour of a card, and whether that is a dark one.
     static func onCard(_ make: @escaping (_ card: NSColor, _ isDark: Bool) -> NSColor) -> NSColor {
         NSColor(name: nil) { look in
@@ -82,10 +88,52 @@ extension UIColor {
     }
 }
 
+extension UIColor {
+    // The app's own surfaces: as on the other platforms, tinted cards on a white page. In the dark they are iOS's.
+    private static let cardTint: UInt32 = 0xEEF0F8
+
+    private static func inLight(_ light: UIColor, dark: UIColor) -> UIColor {
+        UIColor { traits in traits.userInterfaceStyle == .dark ? dark.resolvedColor(with: traits) : light }
+    }
+
+    static let pageBackground = inLight(.white, dark: .systemGroupedBackground)
+    static let cardBackground = inLight(UIColor(rgb: cardTint), dark: .secondarySystemGroupedBackground)
+    /// A box inside a page of text.
+    static let insetBackground = inLight(UIColor(rgb: cardTint), dark: .secondarySystemBackground)
+    /// A column beside a page of text.
+    static let sideBackground = inLight(UIColor(rgb: cardTint), dark: .systemGroupedBackground)
+
+    /// Behind a list. A sheet in the dark keeps the background that iOS gives it.
+    static let listBackground = UIColor { traits in
+        traits.userInterfaceStyle == .dark && traits.userInterfaceLevel == .elevated
+            ? .clear : pageBackground.resolvedColor(with: traits)
+    }
+}
+
 extension Color {
     init(platform colour: UIColor) { self.init(uiColor: colour) }
 }
 #endif
+
+extension View {
+    /// The page behind a list or a form of cards. A Mac's is set where the page is.
+    func pageSurface() -> some View {
+        #if os(macOS)
+        self
+        #else
+        scrollContentBackground(.hidden).background(Color(platform: .listBackground))
+        #endif
+    }
+
+    /// The cards that rows of a list or a form are on.
+    func cardRows() -> some View {
+        #if os(macOS)
+        self
+        #else
+        listRowBackground(Color(platform: .cardBackground))
+        #endif
+    }
+}
 
 extension SearchFieldPlacement {
     /// Below the title and always there, on a phone.
@@ -111,8 +159,17 @@ struct GroupedList<Content: View>: View {
             .scrollContentBackground(.hidden)
             .background(Color(platform: .systemGroupedBackground))
         #else
-        List(content: content)
+        List { Group(content: content).cardRows() }.pageSurface()
         #endif
+    }
+}
+
+/// A form of cards, for a screen with things to fill in.
+struct CardForm<Content: View>: View {
+    @ViewBuilder let content: () -> Content
+
+    var body: some View {
+        Form { Group(content: content).cardRows() }.pageSurface()
     }
 }
 

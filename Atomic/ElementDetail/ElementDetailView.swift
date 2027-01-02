@@ -97,7 +97,9 @@ private struct ComparisonPicker: View {
                 }
             }
             .foregroundStyle(.primary)
+            .cardRows()
         }
+        .pageSurface()
         .panel(title: L("select_element_to_compare"))
     }
 }
@@ -110,7 +112,6 @@ private struct ElementPage: View {
     let step: (Element) -> Void
     let show: (ElementPanel) -> Void
 
-    @AppStorage(SettingsKey.offline) private var isOffline = false
     @AppStorage(SettingsKey.cardOrder) private var cardOrder = ""
     @Environment(\.pageWidth) private var width
     @Environment(\.push) private var push
@@ -128,7 +129,7 @@ private struct ElementPage: View {
                 .frame(width: min(max(width.points * 0.36, 340), 460))
                 GroupedList { cards }
             }
-            .background(Color(platform: .systemGroupedBackground))
+            .background(Color(platform: .pageBackground))
         } else {
             GroupedList {
                 header
@@ -210,7 +211,7 @@ private struct ElementPage: View {
 
     @ViewBuilder private var header: some View {
         Section {
-            sideBySide(spacing: 2) { picture(of: $0) }
+            sideBySide(spacing: 2) { ElementPhoto(element: $0) }
                 .frame(height: isComparing ? 160 : 240)
                 .overlay {
                     if !isComparing {
@@ -225,18 +226,6 @@ private struct ElementPage: View {
                 .listRowInsets(EdgeInsets())
                 .listRowSeparator(.hidden)
             if !isComparing { FavouriteBar(element: elements[0]).listRowInsets(EdgeInsets()) }
-        }
-    }
-
-    @ViewBuilder private func picture(of element: Element) -> some View {
-        if isOffline {
-            Text(element.symbol)
-                .font(.system(size: 72, weight: .medium))
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
-                .background(Color.tile(ElementCategory(number: element.number)))
-                .accessibilityHidden(true)
-        } else {
-            ElementPhoto(element: element)
         }
     }
 
@@ -272,14 +261,10 @@ private struct ElementPage: View {
             row("electronegativity", .electronegativity)
             row("electronegativity_allen_colon", .electronegativityAllen)
             row("block", .block)
-            if isOffline {
-                row("emission_spectrum_colon") { _ in L("go_online_for_emission_lines") }
-            } else {
-                row(opening: { .emission($0) }) {
-                    VStack(alignment: .leading) {
-                        Text(label("emission_spectrum_colon"))
-                        sideBySide { EmissionLines(symbol: $0.symbol).frame(height: 48) }
-                    }
+            row(opening: { .emission($0) }) {
+                VStack(alignment: .leading) {
+                    Text(label("emission_spectrum_colon"))
+                    sideBySide { EmissionLines(symbol: $0.symbol).frame(height: 48) }
                 }
             }
             row(opening: { .shells($0) }) {

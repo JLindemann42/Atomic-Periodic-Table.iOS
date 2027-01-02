@@ -70,7 +70,7 @@ final class TableScreenTests: ScreenTestCase {
         keepScreenshot("tables-order")
         app.buttons["Change Order"].tap()
         openEntry("table_poisson")
-        expect("PRO cannot be bought")
+        expect("More data for every element")
         goBack()
         XCTAssertTrue(app.buttons["Poisson's ratio"].firstMatch.exists || element(containing: "Poisson").exists)
     }

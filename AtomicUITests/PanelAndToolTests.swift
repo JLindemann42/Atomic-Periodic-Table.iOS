@@ -47,7 +47,7 @@ final class PanelAndToolTests: ScreenTestCase {
 
         openEntry("balancer_tool_title")
         type("Fe + O2 -> Fe2O3\n", field: 0)
-        expect("4 Fe + 3 O₂ → 2 Fe₂O₃")
+        expect("4Fe + 3O₂ → 2Fe₂O₃")
         keepScreenshot("tool-balancer")
         goBack()
 
@@ -68,7 +68,7 @@ final class PanelAndToolTests: ScreenTestCase {
     func testSavedResults() {
         launch(settings: ["debug_tier": "pro"])
         openTab(.tools)
-        save("calculator_title", ["H2SO4\n"], row: "H2SO4", restores: "H2SO4")
+        save("calculator_title", ["H2SO4\n"], row: "H₂SO₄", restores: "H2SO4")
         save("unit_title", [], row: "1 ", restores: "1")
         save("balancer_tool_title", ["Fe + O2 -> Fe2O3\n"], row: "4Fe + 3O₂ → 2Fe₂O₃", restores: "Fe + O2 -> Fe2O3")
         save("ideal_gas_calculator_title", ["1", "2", "100\n"], row: "16.411", restores: "1")

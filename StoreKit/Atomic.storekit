@@ -1,0 +1,87 @@
+{
+  "identifier": "A70C1000",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "A70C1001",
+      "localizations": [
+        {
+          "description": "More data, tables, saved results and sync",
+          "displayName": "PRO",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "pro_version",
+      "referenceName": "PRO",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "7.99",
+      "familyShareable": false,
+      "internalID": "A70C1002",
+      "localizations": [
+        {
+          "description": "Everything in PRO, and no limits",
+          "displayName": "PRO+",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "pro_version_plus",
+      "referenceName": "PRO+",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "A70C1003",
+      "localizations": [
+        {
+          "description": "For owners of PRO",
+          "displayName": "Upgrade to PRO+",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "pro_version_plus_upgrade",
+      "referenceName": "Upgrade PRO to PRO+",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "12.99",
+      "familyShareable": false,
+      "internalID": "A70C1004",
+      "localizations": [
+        {
+          "description": "PRO+ in every version of Atomic",
+          "displayName": "PRO+ Ultimate",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "pro_plus_ultimate",
+      "referenceName": "PRO+ Ultimate",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "5.99",
+      "familyShareable": false,
+      "internalID": "A70C1005",
+      "localizations": [
+        {
+          "description": "For owners of PRO+",
+          "displayName": "Upgrade to Ultimate",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "pro_plus_ultimate_upgrade",
+      "referenceName": "Upgrade PRO+ to Ultimate",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {},
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

@@ -59,10 +59,14 @@ final class WideScreenTests: ScreenTestCase {
     func testHomeAndElement() {
         start(keepsDisplayMode: true)
         XCTAssertTrue(button(startingWith: "Oganesson").waitForExistence(timeout: 20))
-        // The whole table is on screen, and one element is in its gap.
+        // The whole table is on screen, and on the Mac one element is in its gap.
         XCTAssertTrue(button(startingWith: "Hydrogen").isHittable)
         XCTAssertTrue(button(startingWith: "Lawrencium").isHittable)
+        #if os(macOS)
         XCTAssertTrue(app.descendants(matching: .any)["spotlight"].firstMatch.exists)
+        #else
+        XCTAssertFalse(app.descendants(matching: .any)["spotlight"].firstMatch.exists)
+        #endif
         keep("home")
         tap(app.buttons["Display Mode"].firstMatch)
         expect("Random Element")
@@ -157,7 +161,7 @@ final class WideScreenTests: ScreenTestCase {
     func testOtherPages() {
         start()
         open("Get PRO", "pro")
-        expect("PRO cannot be bought")
+        expect("More data for every element")
         keep("pro")
         open("Home", "home")
         tap(app.buttons["Account"].firstMatch)
@@ -178,9 +182,18 @@ final class WideScreenTests: ScreenTestCase {
     func testIntroduction() {
         start(["introduction_shown": "0"])
         expect("Welcome to Atomic")
-        keep("introduction-1")
-        press(app.buttons["Next"].firstMatch)
-        keep("introduction-2")
+        for page in 1...3 {
+            keep("introduction-\(page)")
+            press(app.buttons["Next"].firstMatch)
+        }
+        XCTAssertTrue(app.buttons["Get Started"].firstMatch.waitForExistence(timeout: 5))
+        keep("introduction-4")
+        #if os(iOS)
+        // Upright, where the picture has less room.
+        press(app.buttons["Back"].firstMatch)
+        XCUIDevice.shared.orientation = .portrait
+        keep("introduction-upright")
+        #endif
     }
 
     /// Beside the app, which stays in use.

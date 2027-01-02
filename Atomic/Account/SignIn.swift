@@ -2,16 +2,24 @@ import AtomicCore
 import AuthenticationServices
 import SwiftUI
 
-/// Google's and Apple's own windows, which ask the user who they are.
+/// Google's, Microsoft's and Apple's own windows, which ask the user who they are.
 @MainActor
 struct SignInWindows {
     let web: WebAuthenticationSession
     let apple: AuthorizationController
 
     func google(_ request: GoogleSignInRequest) async throws -> SignInProof {
-        guard let url = request.url else { throw AccountError.refused("no address") }
+        .google(request, callback: try await answer(at: request.url, request.callbackScheme))
+    }
+
+    func microsoft(_ request: MicrosoftSignInRequest) async throws -> SignInProof {
+        .microsoft(request, callback: try await answer(at: request.url, request.callbackScheme))
+    }
+
+    private func answer(at url: URL?, _ scheme: String) async throws -> URL {
+        guard let url else { throw AccountError.refused("no address") }
         do {
-            return .google(request, callback: try await web.authenticate(using: url, callbackURLScheme: request.callbackScheme))
+            return try await web.authenticate(using: url, callbackURLScheme: scheme)
         } catch let error as ASWebAuthenticationSessionError where error.code == .canceledLogin {
             throw AccountError.cancelled
         }
@@ -46,7 +54,7 @@ struct SignInWindows {
     }
 }
 
-/// The two ways to sign in, one as easy to choose as the other.
+/// The three ways to sign in, one as easy to choose as the other.
 struct SignInButtons: View {
     @Environment(AccountStore.self) private var account
     @Environment(\.webAuthenticationSession) private var web
@@ -70,21 +78,31 @@ struct SignInButtons: View {
             // The button keeps the colours it was made with.
             .id(isDark)
             .frame(height: 44)
-            Button {
+            button(L("ios_sign_in_google")) {
                 guard let request = account.googleRequest() else { return }
                 let windows = SignInWindows(web: web, apple: authorization)
                 Task { await account.signIn { try await windows.google(request) } }
-            } label: {
-                Text(L("ios_sign_in_google"))
-                    .font(.system(size: 17, weight: .medium))
-                    .foregroundStyle(isDark ? Color.black : Color.white)
-                    .frame(maxWidth: .infinity, minHeight: 44)
-                    .background(isDark ? Color.white : Color.black, in: .rect(cornerRadius: 6))
-                    .contentShape(.rect)
             }
-            .buttonStyle(.plain)
+            button(L("ios_sign_in_microsoft")) {
+                guard let request = account.microsoftRequest() else { return }
+                let windows = SignInWindows(web: web, apple: authorization)
+                Task { await account.signIn { try await windows.microsoft(request) } }
+            }
         }
         .frame(maxWidth: 340)
         .disabled(account.work != nil)
+    }
+
+    /// Looks like Apple's.
+    private func button(_ title: String, _ action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Text(title)
+                .font(.system(size: 17, weight: .medium))
+                .foregroundStyle(isDark ? Color.black : Color.white)
+                .frame(maxWidth: .infinity, minHeight: 44)
+                .background(isDark ? Color.white : Color.black, in: .rect(cornerRadius: 6))
+                .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
     }
 }

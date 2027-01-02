@@ -68,7 +68,7 @@ private struct ChatView: View {
             Group {
                 if isShowingHistory { ChatHistory { isShowingHistory = false } } else { Conversation() }
             }
-            .background(Color(platform: .systemGroupedBackground))
+            .background(Color(platform: .pageBackground))
         }
         .labelStyle(.iconOnly)
         // Not when this appears: a Mac makes the column before it is shown.
@@ -246,7 +246,7 @@ private extension View {
         #if os(iOS)
         glassSurface(cornerRadius: 26)
         #else
-        background(Color(platform: .secondarySystemGroupedBackground), in: .rect(cornerRadius: 20))
+        background(Color(platform: .cardBackground), in: .rect(cornerRadius: 20))
             .overlay { RoundedRectangle(cornerRadius: 20).strokeBorder(Color.primary.opacity(0.12)) }
         #endif
     }
@@ -307,6 +307,7 @@ private struct ChatHistory: View {
                         .swipeActions { deleteButton(session) }
                     }
                 }
+                .cardRows()
             }
             .scrollContentBackground(.hidden)
         }

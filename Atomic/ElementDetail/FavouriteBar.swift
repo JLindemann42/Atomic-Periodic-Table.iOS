@@ -132,7 +132,7 @@ struct FavouriteBarSettingsView: View {
     @Environment(AccountStore.self) private var account
 
     var body: some View {
-        Form {
+        CardForm {
             ForEach(FavouriteField.groups, id: \.titleKey) { group in
                 Section(label(group.titleKey)) { ForEach(group.fields) { row($0) } }
             }

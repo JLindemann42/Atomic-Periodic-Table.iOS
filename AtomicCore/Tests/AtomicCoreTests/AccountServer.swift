@@ -11,7 +11,7 @@ final class AccountServer: @unchecked Sendable {
     private var interruptions: [(matches: (URLRequest) -> Bool, act: () throws -> (Data, Int)?)] = []
 
     /// The Firebase account of each provider's proof.
-    var accounts = ["google-proof": "user1", "apple-proof": "user2"]
+    var accounts = ["google-proof": "user1", "apple-proof": "user2", "microsoft-proof": "user3"]
 
     static let config = FirebaseConfig(
         plist: try? PropertyListSerialization.data(
@@ -150,6 +150,7 @@ final class Device {
     var bar: FavouriteBarChoice?
     var history: [ChatSession] = []
     var tier = Tier.pro
+    var isUltimate = false
     var memory = SyncMemory()
     let keys = MemoryKeys(AccountKey(uid: "user1", refreshToken: "refresh-user1"))
     let client: AccountClient
@@ -165,6 +166,7 @@ final class Device {
         data.favouriteBar = bar
         data.chats = history.compactMap(ChatRecord.init)
         data.licences.tiers["ios"] = tier.rawValue
+        data.licences.isUltimate = isUltimate
         return data
     }
 

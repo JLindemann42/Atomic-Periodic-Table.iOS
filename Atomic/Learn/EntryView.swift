@@ -1,5 +1,4 @@
 import AtomicCore
-import ImageIO
 import SwiftUI
 
 /// Where the reader is on the page. Apart from the page, so that scrolling redraws only what shows it.
@@ -14,14 +13,27 @@ private final class ReadingPlace {
     @ObservationIgnored var isLongerThanScreen = false
     /// The section to open at, until the page has settled there.
     @ObservationIgnored var resuming: Int?
+    /// Whether the reader has scrolled since the page settled.
+    private(set) var hasMoved = false
+    /// Whether the place is the reader's own by now, and written down. Opening the page does not make it so: an old
+    /// place on this device would count as the latest and win over a newer one that the sync has not brought yet.
+    @ObservationIgnored var isOwn = false
+    @ObservationIgnored private var scrolled: CGFloat = 0
+    @ObservationIgnored private var settledAt: CGFloat?
 
     /// How far below the top of the screen a section's start counts as being read.
     private static let readingLine: CGFloat = 96
+    /// How far the page has to go for it to be the reader who moved it.
+    private static let ownMove: CGFloat = 24
+
+    /// The page stands where it was opened. What moves it from here is the reader.
+    func settle() { settledAt = scrolled }
 
     func pageMoved(to page: CGRect) {
         let range = page.height - visible.height
         isLongerThanScreen = visible.height > 0 && range > 1
-        let scrolled = visible.minY - page.minY
+        scrolled = visible.minY - page.minY
+        if !hasMoved, resuming == nil, let settledAt, abs(scrolled - settledAt) > Self.ownMove { hasMoved = true }
         let share = isLongerThanScreen ? min(max(scrolled / range, 0), 1) : 0
         if share != progress { progress = share }
         let read = resuming ?? starts.filter { $0.value <= scrolled + Self.readingLine }.keys.max() ?? 0
@@ -46,6 +58,7 @@ struct EntryView: View {
 private struct EntryPage: View {
     let entry: LearnEntry
     @Environment(LearnStore.self) private var store
+    @Environment(AccountStore.self) private var account
     @Environment(\.dismiss) private var dismiss
     @State private var place = ReadingPlace()
     @State private var isShowingContents = false
@@ -56,6 +69,12 @@ private struct EntryPage: View {
     private var hasContents: Bool { entry.isGuide && entry.sections.count > 1 }
 
     private var hasContentsBeside: Bool { hasContents && width.hasSide }
+
+    /// Where the reader left off, here or on another device. What is finished, and an article, open at the top.
+    private var start: Int {
+        guard entry.isGuide, !store.reading.isFinished(entry.id) else { return 0 }
+        return max(0, min(store.reading.section(entry.id), entry.sections.count - 1))
+    }
 
     var body: some View {
         ScrollViewReader { scroll in
@@ -72,7 +91,7 @@ private struct EntryPage: View {
                             }
                     }
                     Button {
-                        store.finish(entry)
+                        finish()
                         dismiss()
                     } label: {
                         Text(L("learn_finish")).font(.headline).frame(maxWidth: .infinity)
@@ -100,19 +119,27 @@ private struct EntryPage: View {
                 }
             }
             .background(Color(platform: .systemBackground))
-            .task { await open(scroll) }
+            // Again when a sync brings another place, unless the reader has begun to read here.
+            .task(id: start) {
+                if !place.isOwn { await open(at: start, scroll) }
+            }
+            // For a place further on, on another device. Does nothing when a sync just ran.
+            .onAppear { Task { await account.sync() } }
             .sheet(isPresented: $isShowingContents) {
                 ContentsPanel(entry: entry, current: place.section) { index in
                     withAnimation { scroll.scrollTo(index, anchor: .top) }
                 }
             }
         }
-        .onChange(of: place.section) { _, section in
-            if place.resuming == nil, !store.reading.isFinished(entry.id) { store.open(entry, section: section) }
+        .onChange(of: place.section) {
+            if place.resuming == nil, !store.reading.isFinished(entry.id) { keepPlace() }
+        }
+        .onChange(of: place.hasMoved) {
+            if !place.isOwn { keepPlace() }
         }
         .onChange(of: place.progress) { _, progress in
             if progress >= 0.999, place.resuming == nil, place.isLongerThanScreen, !store.reading.isFinished(entry.id) {
-                store.finish(entry)
+                finish()
             }
         }
         .navigationTitle(entry.topic.map { L("learn_reader_title", $0, entry.kindTitle) } ?? entry.kindTitle)
@@ -126,20 +153,37 @@ private struct EntryPage: View {
         }
     }
 
-    /// Opens a guide where the reader left off. One that is finished, and an article, open at the top.
-    private func open(_ scroll: ScrollViewProxy) async {
-        let isFinished = store.reading.isFinished(entry.id)
-        let start = entry.isGuide && !isFinished ? min(store.reading.section(entry.id), entry.sections.count - 1) : 0
-        store.open(entry, section: start)
-        guard start > 0 else { return }
-        place.resuming = start
-        place.section = start
+    /// Writes down where the reader is, here and soon on their other devices.
+    private func keepPlace() {
+        place.isOwn = true
+        store.open(entry, section: store.reading.isFinished(entry.id) ? 0 : place.section)
+        account.changed()
+    }
+
+    private func finish() {
+        place.isOwn = true
+        store.finish(entry)
+        account.changed()
+    }
+
+    private func open(at start: Int, _ scroll: ScrollViewProxy) async {
+        if start > 0 {
+            place.resuming = start
+            place.section = start
+        } else {
+            place.resuming = nil
+            // Finished on another device just now.
+            if place.section > 0 { scroll.scrollTo(0, anchor: .top) }
+        }
         // Pictures arrive late and move what is under them, so the place is taken again until they have.
         for _ in 0..<4 {
-            scroll.scrollTo(start, anchor: .top)
+            if start > 0 { scroll.scrollTo(start, anchor: .top) }
             try? await Task.sleep(for: .milliseconds(200))
+            // Another place has come in, which is opened instead.
+            if Task.isCancelled { return }
         }
         place.resuming = nil
+        place.settle()
     }
 
     private func section(_ index: Int) -> some View {
@@ -195,7 +239,9 @@ private struct ContentsPanel: View {
                 ContentsRow(number: index + 1, title: entry.sections[index].title, isCurrent: isCurrent)
             }
             .accessibilityAddTraits(isCurrent ? .isSelected : [])
+            .cardRows()
         }
+        .pageSurface()
         .panel(title: L("learn_contents"))
     }
 }
@@ -227,7 +273,7 @@ private struct ContentsColumn: View {
             .padding(16)
         }
         .frame(width: 280)
-        .background(Color(platform: .systemGroupedBackground).ignoresSafeArea())
+        .background(Color(platform: .sideBackground).ignoresSafeArea())
     }
 }
 
@@ -297,14 +343,7 @@ private struct EntryHero: View {
     }
 
     private nonisolated static func load(_ url: URL, isCover: Bool) async -> CGImage? {
-        // A thumbnail, because those are turned the way the photo was taken.
-        let options = [
-            kCGImageSourceCreateThumbnailFromImageAlways: true, kCGImageSourceCreateThumbnailWithTransform: true,
-            kCGImageSourceThumbnailMaxPixelSize: 1600,
-        ] as [CFString: Any] as CFDictionary
-        guard let (data, _) = try? await URLSession.shared.data(from: url),
-              let source = CGImageSourceCreateWithData(data as CFData, nil),
-              let image = CGImageSourceCreateThumbnailAtIndex(source, 0, options) else { return nil }
+        guard let image = await OfflineMode.picture(at: url, largest: 1600) else { return nil }
         return isCover ? panel(of: image) ?? image : image
     }
 

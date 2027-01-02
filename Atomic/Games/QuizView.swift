@@ -49,7 +49,7 @@ struct QuizView: View {
                         if let game { question(game) } else { ProgressView(L("quiz_loading")) }
                     }
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    .background(Color(platform: .systemGroupedBackground))
+                    .background(Color(platform: .pageBackground))
                 }
                 .overlay {
                     if let game, let outcome, isCelebrating {
@@ -138,7 +138,7 @@ struct QuizView: View {
                 .frame(maxWidth: .infinity, minHeight: 96)
                 .foregroundStyle(isRight || isWrong ? Color.white : .primary)
                 .background(
-                    isRight ? Color.green : isWrong ? .red : Color(platform: .secondarySystemGroupedBackground),
+                    isRight ? Color.green : isWrong ? .red : Color(platform: .cardBackground),
                     in: .rect(cornerRadius: 18)
                 )
         }
@@ -158,7 +158,7 @@ struct QuizView: View {
         }
         .padding(32)
         .frame(maxWidth: 420)
-        .background(Color(platform: .secondarySystemGroupedBackground), in: .rect(cornerRadius: 28))
+        .background(Color(platform: .cardBackground), in: .rect(cornerRadius: 28))
         .shadow(color: .black.opacity(0.2), radius: 16, y: 6)
         .padding(24)
         .accessibilityElement(children: .combine)

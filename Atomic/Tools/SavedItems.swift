@@ -53,7 +53,6 @@ struct SaveButton: View {
             } label: {
                 Image(systemName: isSaved ? "star.fill" : "star")
             }
-            .buttonStyle(.borderless)
             .disabled(current == nil)
             .accessibilityLabel(label("unit_add_favorite"))
             .accessibilityAddTraits(isSaved ? .isSelected : [])
@@ -61,39 +60,115 @@ struct SaveButton: View {
     }
 }
 
-struct SavedSection: View {
-    let title: (SavedResult) -> String
+/// How a saved result is shown, and what copying it gives.
+struct SavedText {
+    let title: String
+    var detail: String?
+    let copy: String
+}
+
+/// What is saved in a tool, for the tool to show where it belongs: short ones as `chips` under the result with a `note`
+/// at the end of the page when there are none, longer ones as `rows`.
+@MainActor struct SavedItems {
+    let tool: Tool
+    let text: (SavedResult) -> SavedText
     let restore: (SavedResult) -> Void
+
+    var chips: some View { SavedList(look: .chips, items: self) }
+    var rows: some View { SavedList(look: .rows, items: self) }
+    var note: some View { SavedList(look: .note, items: self) }
+}
+
+private struct SavedList: View {
+    enum Look { case chips, rows, note }
+
+    let look: Look
+    let items: SavedItems
     @AppStorage private var data: Data
     @Environment(Entitlements.self) private var entitlements
     @Environment(AccountStore.self) private var account
     @Environment(\.push) private var push
 
-    init(tool: Tool, title: @escaping (SavedResult) -> String, restore: @escaping (SavedResult) -> Void) {
-        self.title = title
-        self.restore = restore
-        _data = AppStorage(wrappedValue: Data(), SavedResults.key(for: tool))
+    init(look: Look, items: SavedItems) {
+        self.look = look
+        self.items = items
+        _data = AppStorage(wrappedValue: Data(), SavedResults.key(for: items.tool))
     }
 
     var body: some View {
-        let results = SavedResult.shown(SavedResults.decode(data))
-        Section(label("calc_favorites")) {
-            if !entitlements.hasPro {
-                Text(L("calc_no_pro_text")).foregroundStyle(.secondary)
-                Button(L("get_pro_title")) { push(.pro) }.frame(maxWidth: .infinity)
-            } else if results.isEmpty {
-                Text(L("calc_no_favorites")).foregroundStyle(.secondary)
-            } else {
-                ForEach(results) { result in
-                    Button(title(result)) { restore(result) }
+        // The newest first.
+        let results: [SavedResult] = entitlements.hasPro ? SavedResult.shown(SavedResults.decode(data)).reversed() : []
+        if look == .chips {
+            if !results.isEmpty {
+                GlassGroup { FlowLayout { ForEach(results, content: chip) } }
+            }
+        } else if look == .rows || results.isEmpty {
+            VStack(alignment: .leading, spacing: 12) {
+                ToolHeading(label("calc_favorites"))
+                VStack(alignment: .leading, spacing: 0) {
+                    if !entitlements.hasPro {
+                        Text(L("calc_no_pro_text")).foregroundStyle(.secondary).padding(.vertical, 8)
+                        Button(L("get_pro_title")) { push(.pro) }.glassButton(isProminent: true).padding(.vertical, 8)
+                    } else if results.isEmpty {
+                        Text(L("calc_no_favorites")).foregroundStyle(.secondary).padding(.vertical, 8)
+                    } else {
+                        ForEach(results) { result in
+                            if result.id != results.first?.id { Divider() }
+                            row(result)
+                        }
+                    }
                 }
-                .onDelete { places in
-                    data = SavedResults.encode(places.reduce(SavedResults.decode(data)) {
-                        SavedResult.removing(results[$1].key, from: $0)
-                    })
-                    account.changed()
-                }
+                .toolCard()
             }
         }
+    }
+
+    private func chip(_ result: SavedResult) -> some View {
+        Button { items.restore(result) } label: { Text(items.text(result).title).toolCapsule() }
+            .buttonStyle(.plain)
+            .contextMenu { actions(result) }
+    }
+
+    private func row(_ result: SavedResult) -> some View {
+        let text = items.text(result)
+        return HStack {
+            Button { items.restore(result) } label: {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(text.title)
+                    if let detail = text.detail { Text(detail).font(.subheadline).foregroundStyle(.secondary) }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .contentShape(.rect)
+            }
+            .buttonStyle(.plain)
+            .contextMenu { actions(result) }
+            Menu { actions(result) } label: {
+                Image(systemName: "ellipsis").foregroundStyle(.secondary).frame(width: 44, height: 44).contentShape(.rect)
+            }
+            .menuStyle(.button)
+            .buttonStyle(.plain)
+            .menuIndicator(.hidden)
+            .fixedSize()
+            .accessibilityLabel("\(L("label_copy")), \(L("label_remove"))")
+        }
+        .padding(.vertical, 4)
+        .frame(minHeight: 52)
+    }
+
+    @ViewBuilder private func actions(_ result: SavedResult) -> some View {
+        Button { copy(items.text(result).copy) } label: { Label(L("label_copy"), systemImage: "doc.on.doc") }
+        Button(role: .destructive) {
+            data = SavedResults.encode(SavedResult.removing(result.key, from: SavedResults.decode(data)))
+            account.changed()
+        } label: { Label(L("label_remove"), systemImage: "trash") }
+    }
+
+    private func copy(_ text: String) {
+        #if os(macOS)
+        NSPasteboard.general.clearContents()
+        NSPasteboard.general.setString(text, forType: .string)
+        #else
+        UIPasteboard.general.string = text
+        #endif
     }
 }

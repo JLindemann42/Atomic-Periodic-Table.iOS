@@ -92,18 +92,33 @@ account syncs, and give the same answers under App Privacy in App Store Connect.
 | Done | Not yet |
 | --- | --- |
 | Periodic table: zoom, search, display modes, random element | Crystal structure in 3D on the element page |
-| Element pages: isotopes, notes, hazards, favourite bar, order of the sections, comparing two elements | Purchases |
+| Element pages: isotopes, notes, hazards, favourite bar, order of the sections, comparing two elements | |
 | Every table | Reminders |
 | Tools: molar mass, unit converter, equation balancer, ideal gas, dictionary, favourites | |
 | Learn: guides, articles, progress, flashcards, exams | |
 | Ask Atomic: answers with charts, quizzes, the study coach, history | |
-| Account: signing in with Google or Apple, sync with the other platforms, statistics, achievements | |
+| Account: signing in with Google, Microsoft or Apple, sync with the other platforms, statistics, achievements | |
 | Settings, and the introduction | |
 | Widgets: element of the day, daily fact, the streak, flashcards to play, Ask Atomic, shortcuts | |
 | Android's texts in 14 languages | |
 
-What needs PRO on Android is locked here too, but there is no store yet. A debug build can change the tier in
-Settings.
+What needs PRO on Android is locked here too. A debug build can change the tier in Settings.
+
+## Purchases
+
+The app sells five things, each bought once and kept, through StoreKit 2. App Store Connect needs a non-consumable in-app
+purchase for each, with exactly these product IDs, which are Android's too:
+
+| Product ID | What it is | Shown to |
+|---|---|---|
+| `pro_version` | PRO | those without PRO |
+| `pro_version_plus` | PRO+ | those without PRO |
+| `pro_version_plus_upgrade` | from PRO to PRO+ | owners of PRO |
+| `pro_plus_ultimate` | PRO+ on every platform | those without PRO+ |
+| `pro_plus_ultimate_upgrade` | from PRO+ to that | owners of PRO+ |
+
+A product that App Store Connect does not have is shown without a price and cannot be bought. When the app is run from
+Xcode, `StoreKit/Atomic.storekit` stands in for the App Store. Its prices are examples.
 
 ## Signing in
 
@@ -115,6 +130,11 @@ project's file for this app everything else works, and the account page says tha
 2. Put the `GoogleService-Info.plist` that it gives in `Atomic/`, and run `xcodegen generate` again.
 3. For Sign in with Apple, turn it on for the app ID in Apple's developer account and as a provider in Firebase, there
    with the service ID, team ID and key. The key is what lets Firebase end the connection when an account is deleted.
+   Android, Windows and the website sign in with Apple through the service ID, whose return URL is
+   `https://<project ID>.firebaseapp.com/__/auth/handler`.
+4. For Microsoft, register an app in Microsoft Entra that takes both work and personal accounts, with that same address
+   as its web redirect URI, and give Firebase's Microsoft provider its application ID and a client secret. The secret
+   runs out, after two years at most, and signing in with Microsoft then stops until Firebase has a new one.
 
 ## The app group
 

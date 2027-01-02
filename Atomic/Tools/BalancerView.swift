@@ -6,8 +6,7 @@ struct BalancerView: View {
     @Environment(AppModel.self) private var model
 
     private static let examples = [
-        "Fe + O2 -> Fe2O3", "C3H8 + O2 -> CO2 + H2O", "Al + HCl -> AlCl3 + H2",
-        "KMnO4 + HCl -> KCl + MnCl2 + H2O + Cl2",
+        "Fe + O2 -> Fe2O3", "C3H8 + O2 -> CO2 + H2O", "KMnO4 + HCl -> KCl + MnCl2 + H2O + Cl2",
     ]
 
     private enum Outcome {
@@ -17,32 +16,49 @@ struct BalancerView: View {
 
     var body: some View {
         WithElements { table in
-            Form {
-                Section(label("balancer_tool_card_title")) {
-                    HStack {
-                        TextField(L("balancer_tool_hint"), text: $equation).formulaField()
-                        SaveButton(tool: .balancer, current: current(table))
+            let found = outcome(table)
+            let saved = SavedItems(tool: .balancer) {
+                SavedText(title: ElementFormat.subscripted(formula: $0.value), detail: printed($0.key), copy: $0.value)
+            } restore: { equation = $0.key }
+            ToolPage(tool: .balancer, current: current(found)) {
+                VStack(alignment: .leading, spacing: 8) {
+                    FormulaInput(title: label("balancer_tool_card_title"), prompt: L("balancer_tool_hint"), text: $equation)
+                    Text(label("balancer_tool_result")).font(.subheadline.bold()).padding(.horizontal, 4).padding(.top, 8)
+                    Group {
+                        switch found {
+                        case .balanced(let balanced):
+                            Text(ElementFormat.subscripted(formula: written(balanced))).font(.title.bold()).textSelection(.enabled)
+                        case .message(let message): Text(message)
+                        }
+                    }
+                    .padding(.horizontal, 4)
+                    .padding(.bottom, 4)
+                }
+                .toolHero()
+                ToolHeading(label("balancer_tool_examples")).padding(.top, 8)
+                FlowLayout {
+                    ForEach(Self.examples, id: \.self) { example in
+                        Button { equation = example } label: { Text(printed(example)).toolCapsule() }.buttonStyle(.plain)
                     }
                 }
-                switch outcome(table) {
-                case .balanced(let balanced):
-                    Section(label("balancer_tool_result")) {
-                        Text(text(of: balanced)).font(.title3.bold()).textSelection(.enabled)
+                Text(L("balancer_tool_note")).font(.footnote).foregroundStyle(.secondary).padding(.horizontal, 8)
+            } side: {
+                if case .balanced(let balanced) = found {
+                    VStack(alignment: .leading, spacing: 12) {
+                        ToolHeading(label("ai_equation_check_header"))
+                        VStack(spacing: 0) {
+                            ForEach(Array(balanced.tally.enumerated()), id: \.element.id) { index, atoms in
+                                if index > 0 { Divider() }
+                                ToolRow(
+                                    tile: (atoms.symbol, index), name: table.element(symbol: atoms.symbol)?.name ?? atoms.symbol,
+                                    value: "\(atoms.left) = \(atoms.right)"
+                                )
+                            }
+                        }
+                        .toolCard()
                     }
-                    Section(label("ai_equation_check_header")) {
-                        ForEach(balanced.tally) { Text(text(of: $0)) }
-                    }
-                case .message(let message):
-                    Section { Text(message).foregroundStyle(.secondary) }
                 }
-                SavedSection(tool: .balancer) { ElementFormat.subscripted(formula: $0.value) } restore: { equation = $0.key }
-                Section {
-                    ForEach(Self.examples, id: \.self) { example in Button(example) { equation = example } }
-                } header: {
-                    Text(label("balancer_tool_examples"))
-                } footer: {
-                    Text(L("balancer_tool_note"))
-                }
+                saved.rows
             }
         }
         // What the chat has just balanced, also when this screen is the one it is over.
@@ -53,13 +69,21 @@ struct BalancerView: View {
         }
     }
 
-    private func current(_ table: ElementTable) -> SavedResult? {
-        guard case .balanced(let balanced) = outcome(table) else { return nil }
-        // "4Fe + 3O2 → 2Fe2O3", as the other platforms write it.
+    private func current(_ outcome: Outcome) -> SavedResult? {
+        guard case .balanced(let balanced) = outcome else { return nil }
+        return SavedResult(key: equation, value: written(balanced))
+    }
+
+    /// "4Fe + 3O2 → 2Fe2O3", as the other platforms write it.
+    private func written(_ balanced: EquationBalancer.Balanced) -> String {
         func side(_ terms: [EquationBalancer.Term]) -> String {
             terms.map { $0.coefficient == 1 ? $0.formula : "\($0.coefficient)\($0.formula)" }.joined(separator: " + ")
         }
-        return SavedResult(key: equation, value: "\(side(balanced.reactants)) → \(side(balanced.products))")
+        return "\(side(balanced.reactants)) → \(side(balanced.products))"
+    }
+
+    private func printed(_ equation: String) -> String {
+        ElementFormat.formula(equation.replacingOccurrences(of: "->", with: "→"))
     }
 
     private func outcome(_ table: ElementTable) -> Outcome {
@@ -77,20 +101,6 @@ struct BalancerView: View {
             case .failure(.tooLarge): .message(L("ai_equation_too_large"))
             }
         }
-    }
-
-    private func text(of balanced: EquationBalancer.Balanced) -> String {
-        func side(_ terms: [EquationBalancer.Term]) -> String {
-            terms.map { term in
-                let formula = ElementFormat.subscripted(formula: term.formula)
-                return term.coefficient == 1 ? formula : "\(term.coefficient) \(formula)"
-            }.joined(separator: " + ")
-        }
-        return "\(side(balanced.reactants)) → \(side(balanced.products))"
-    }
-
-    private func text(of tally: EquationBalancer.Tally) -> String {
-        plain(String(format: L("ai_equation_tally_row"), tally.symbol, tally.left, tally.right))
     }
 
     /// These texts are written for Android's chat, with its bold marks.

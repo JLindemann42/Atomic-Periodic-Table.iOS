@@ -30,10 +30,10 @@ enum Tool: String, DirectoryItem {
     @MainActor @ViewBuilder var screen: some View {
         Group {
             switch self {
-            case .calculator: MolarMassView().textPage()
-            case .units: UnitConverterView().textPage()
-            case .balancer: BalancerView().textPage()
-            case .idealGas: IdealGasView().textPage()
+            case .calculator: MolarMassView()
+            case .units: UnitConverterView()
+            case .balancer: BalancerView()
+            case .idealGas: IdealGasView()
             case .dictionary: DictionaryView()
             }
         }

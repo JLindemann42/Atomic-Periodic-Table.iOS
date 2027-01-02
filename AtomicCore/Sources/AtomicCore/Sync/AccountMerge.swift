@@ -71,6 +71,7 @@ extension AccountData {
         let own = Licences.Platform.ios.rawValue
         merged.licences = cloud.licences
         merged.licences.tiers[own] = licences.tiers[own] ?? cloud.licences.tiers[own]
+        merged.licences.isUltimate = licences.isUltimate || cloud.licences.isUltimate
         return merged
     }
 

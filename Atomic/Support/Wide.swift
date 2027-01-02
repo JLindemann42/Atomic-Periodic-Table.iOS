@@ -77,16 +77,19 @@ enum RowTarget {
 struct RowList<Item, ID: Hashable, Row: View>: View {
     let items: [Item]
     let id: KeyPath<Item, ID>
+    /// On a phone, rows straight on the page and not on a card.
+    let isPlain: Bool
     let target: (Item) -> RowTarget
     @ViewBuilder let row: (Item) -> Row
     @Environment(\.pageWidth) private var width
 
     init(
-        _ items: [Item], id: KeyPath<Item, ID>, target: @escaping (Item) -> RowTarget = { _ in .none },
+        _ items: [Item], id: KeyPath<Item, ID>, isPlain: Bool = false, target: @escaping (Item) -> RowTarget = { _ in .none },
         @ViewBuilder row: @escaping (Item) -> Row
     ) {
         self.items = items
         self.id = id
+        self.isPlain = isPlain
         self.target = target
         self.row = row
     }
@@ -117,16 +120,20 @@ struct RowList<Item, ID: Hashable, Row: View>: View {
                 .padding(.horizontal, 20)
                 .padding(.vertical, 12)
             }
-            .background(Color(platform: .systemGroupedBackground))
+            .background(Color(platform: .pageBackground))
+        } else if isPlain {
+            List(items, id: id) { listRow($0) }.listStyle(.plain)
         } else {
-            List(items, id: id) { item in
-                switch target(item) {
-                case .none: row(item)
-                case .route(let route): NavigationLink(value: route) { row(item) }
-                case .action(let action):
-                    Button(action: action) { row(item).contentShape(.rect) }.buttonStyle(.plain)
-                }
-            }
+            List(items, id: id) { listRow($0).cardRows() }.pageSurface()
+        }
+    }
+
+    @ViewBuilder private func listRow(_ item: Item) -> some View {
+        switch target(item) {
+        case .none: row(item)
+        case .route(let route): NavigationLink(value: route) { row(item) }
+        case .action(let action):
+            Button(action: action) { row(item).contentShape(.rect) }.buttonStyle(.plain)
         }
     }
 
@@ -151,7 +158,7 @@ private struct PointerCard: ViewModifier {
 
     func body(content: Content) -> some View {
         content
-            .background(Color(platform: .secondarySystemGroupedBackground), in: .rect(cornerRadius: cornerRadius))
+            .background(Color(platform: .cardBackground), in: .rect(cornerRadius: cornerRadius))
             .overlay {
                 RoundedRectangle(cornerRadius: cornerRadius)
                     .strokeBorder(isPointedAt ? AnyShapeStyle(Color.accentColor.opacity(0.6)) : AnyShapeStyle(Color.primary.opacity(0.06)))
