@@ -71,6 +71,11 @@ public struct Element: Identifiable, Sendable {
         return (value?["low_temperature_limit"]?.text ?? value?.text, value?["room_temperature"]?.text)
     }
 
+    /// "China (2025)": the country, with the year its figure is from.
+    public var topProducer: String? {
+        self[.topProducer].map { producer in self[.topProducerYear].map { "\(producer) (\($0))" } ?? producer }
+    }
+
     private static func capitalised(_ name: String) -> String { name.prefix(1).uppercased() + name.dropFirst() }
 }
 
@@ -137,6 +142,13 @@ public enum ElementProperty: String, Sendable {
     case crystalStructure = "crystal_structure"
     case spaceGroupName = "space_group_name"
     case spaceGroupNumber = "space_group_number"
+
+    case mainUses = "main_uses"
+    case mainSource = "main_source"
+    case productionMethod = "production_method"
+    case topProducer = "top_producer"
+    case topProducerYear = "top_producer_year"
+    case biologicalRole = "biological_role"
 
     case casNumber = "cas_number"
     case egNumber = "eg_number"

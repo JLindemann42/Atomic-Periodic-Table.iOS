@@ -4,7 +4,7 @@
    "key": "hydrogen",
    "symbol": "H",
    "name": "Idroheno",
-   "group": "Ibang di-metal",
+   "group": "Iba pang nonmetal",
    "description": "Ang hydrogen ay isang elementong kemikal na may simbolong H at atomic number na 1. Ito ay ang pinakagaan at pinaka-karaniwang elemento sa uniberso. Ang hydrogen ay unang na-identify bilang hiwalay na elemento noong 1766 ng English chemist na si Henry Cavendish. Ang pangalan ay nanggaling sa Greek na mga salita para sa tubig-anyo. Ang hydrogen ay walang kulay, walang amoy, at lubhang masusunog. Ito ay makikita sa tubig at sa lahat ng organic compound. Ang hydrogen ay ginamit bilang rocket fuel, sa produksyon ng ammonia, at bilang potensyal na malinis na mapagkukunan ng enerhiya.",
    "fact": "Ang Idroheno ang may pinakamababang densidad sa 99 elementong may naitalang halaga: 0.0000899 (g/cm^3)."
   },
@@ -12,7 +12,7 @@
    "key": "helium",
    "symbol": "He",
    "name": "Helyo",
-   "group": "Marangal na gas",
+   "group": "Mga noble gas",
    "description": "Ang helium ay isang elementong kemikal na may simbolong He at atomic number na 2. Ito ay isang walang kulay, walang amoy, walang lasa, non-toxic at inert noble gas. Ang helium ay unang natuklasan sa solar spectrum noong 1868 ng French astronomer na si Jules Janssen sa panahon ng solar eclipse. Ang pangalan ay nanggaling sa Greek na salita para sa araw, helios. Ang helium ay ang pangalawang pinaka-karaniwang elemento sa uniberso pagkatapos ng hydrogen. Ito ay ginagamit sa cryogenics, bilang shielding gas sa welding, upang puno ang mga lobo at dirigible, at sa deep-sea diving.",
    "fact": "Ang Helyo ang may pinakamababang punto ng pagkatunaw sa 98 elementong may naitalang halaga: 0.95 (K)."
   },
@@ -20,7 +20,7 @@
    "key": "lithium",
    "symbol": "Li",
    "name": "Lityo",
-   "group": "Alkaline metal",
+   "group": "Mga alkali metal",
    "description": "Ang lityo (mula sa Griyegong λίθος, lithos, \"bato\") ay isang elementong kemikal na may simbolong Li at atomic number na 3. Ito ay isang malambot, kulay-pilak na puting alkali metal. Sa karaniwang kondisyon, ito ang pinakamagaang metal at ang pinakamagaang solidong elemento. Tulad ng lahat ng alkali metal, ang lityo ay napakareaktibo at madaling magliyab, at kailangang itago sa mineral oil. Kapag hiniwa, makikita ang metalikong kinang nito, ngunit mabilis itong kinakalawang ng mamasa-masang hangin hanggang maging mapurol na kulay-pilak na abo, at saka itim. Hindi ito kailanman matatagpuang malaya sa kalikasan, kundi sa mga compound lamang (karaniwang ionic), gaya ng mga pegmatite na mineral, na dati ang pangunahing pinagkukunan ng lityo. Dahil natutunaw ito bilang ion, naroroon ito sa tubig-dagat at karaniwang kinukuha mula sa brine. Inihihiwalay ang metal na lityo sa pamamagitan ng electrolysis ng halo ng lithium chloride at potassium chloride.",
    "fact": "Ang Lityo ay pang-3 sa 89 elemento sa pinakamataas na tiyak na kapasidad ng init: 3.582 J/(g·K)."
   },
@@ -28,21 +28,21 @@
    "key": "beryllium",
    "symbol": "Be",
    "name": "Berilyo",
-   "group": "Alkaline earth metal",
+   "group": "Mga alkaline earth metal",
    "description": "Ang berilyo ay isang elementong kemikal na may simbolong Be at atomic number na 4. Ito ay isang medyo bihirang elemento sa uniberso, na kadalasang nabubuo kapag nahahati ang mas malalaking atomic nucleus na bumangga sa cosmic ray (spallation). Sa loob ng mga bituin, nauubos ang berilyo habang pinagsasanib ito upang maging mas mabibigat na elemento. Ito ay isang divalent na elemento na likas na matatagpuan lamang na nakakombina sa iba pang elemento sa mga mineral. Kabilang sa mga kilalang hiyas na may berilyo ang beryl (aquamarine, esmeralda) at chrysoberyl. Bilang malayang elemento, ito ay isang kulay-bakal na abo, matibay, magaan at marupok na alkaline earth metal."
   },
   {
    "key": "boron",
    "symbol": "B",
    "name": "Boro",
-   "group": "Metaloyide",
+   "group": "Mga metalloid",
    "description": "Ang boro ay isang elementong kemikal na may simbolong B at atomic number na 5. Dahil nabubuo lamang ito sa pamamagitan ng spallation ng cosmic ray at sa mga supernova, at hindi sa nucleosynthesis sa mga bituin, kakaunti ang boro sa Solar System at sa crust ng Daigdig. Bumubuo ito ng humigit-kumulang 0.001 porsiyento ng timbang ng crust ng Daigdig. Naiipon ang boro sa Daigdig dahil natutunaw sa tubig ang mga mas karaniwan nitong likas na compound, ang mga borate na mineral. Mina-mina ang mga ito sa industriya bilang evaporite, gaya ng borax at kernite. Ang pinakamalalaking kilalang deposito ng boro ay nasa Turkey, ang pinakamalaking prodyuser ng mga borate na mineral."
   },
   {
    "key": "carbon",
    "symbol": "C",
    "name": "Karbon",
-   "group": "Ibang di-metal",
+   "group": "Iba pang nonmetal",
    "description": "Ang karbon (mula sa Latin na carbo, \"uling\") ay isang elementong kemikal na may simbolong C at atomic number na 6. Ito ay hindi metal at tetravalent—may apat na electron na magagamit upang bumuo ng mga covalent na kemikal na bond. Kabilang ito sa grupo 14 ng periodic table. Ang karbon ay bumubuo lamang ng humigit-kumulang 0.025 porsiyento ng crust ng Daigdig. Tatlong isotope ang likas na matatagpuan: matatag ang C-12 at C-13, samantalang ang C-14 ay isang radionuclide na nabubulok na may half-life na humigit-kumulang 5,730 taon. Ang karbon ay isa sa iilang elementong kilala na mula pa noong sinaunang panahon.",
    "fact": "Ang Karbon ang may pinakamataas na init ng pagsasanib sa 95 elementong may naitalang halaga: 117 (kJ/mol)."
   },
@@ -50,14 +50,14 @@
    "key": "nitrogen",
    "symbol": "N",
    "name": "Nitroheno",
-   "group": "Ibang di-metal",
+   "group": "Iba pang nonmetal",
    "description": "Ang Nitrogen ay ang elementong kemikal na may simbolong N at atomic number 7. Unang natuklasan at inihiwalay ito ng Scottish physician na si Daniel Rutherford noong 1772. Bagaman sina Carl Wilhelm Scheele at Henry Cavendish ay malayang gumawa nito sa parehong oras, si Rutherford ay karaniwang binibigyan ng kredito para sa pagtuklas. Ang nitrogen ay isang walang kulay at walang amoy na gas na bumubuo ng humigit-kumulang 78% ng atmosphere ng Earth sa pamamagitan ng dami. Ang nitrogen ay bumubuo ng mga protina at DNA at samakatuwid ay naroroon sa lahat ng nabubuhay na organismo."
   },
   {
    "key": "oxygen",
    "symbol": "O",
    "name": "Oksiheno",
-   "group": "Ibang di-metal",
+   "group": "Iba pang nonmetal",
    "description": "Ang oxygen ay isang elementong kemikal na may simbolong O at atomic number na 8. Ito ay isang walang kulay, walang amoy na gas na bumubuo ng humigit-kumulang 21% ng Earth's atmosphere. Ang oxygen ay natuklasan nang independiyente ng dalawang chemist, sina Carl Wilhelm Scheele noong 1772 at Joseph Priestley noong 1774. Ang pangalan ay nanggaling sa Greek na mga salita para sa acid-former. Ang oxygen ay essential para sa karamihan ng mga anyo ng buhay sa pamamagitan ng cellular respiration. Ito ay ginagamit sa industriya para sa steel production, chemical processing, at medikal na mga layunin.",
    "fact": "Ang Oksiheno ay pang-2 sa 96 elemento sa pinakamataas na elektronegatibidad: 3.44."
   },
@@ -65,7 +65,7 @@
    "key": "fluorine",
    "symbol": "F",
    "name": "Plurin",
-   "group": "Haloheno",
+   "group": "Mga halogen",
    "description": "Ang plurin ay isang elementong kemikal na may simbolong F at atomic number na 9. Ito ang pinakamagaang halogen at sa karaniwang kondisyon ay isang lubhang nakalalason, maputlang dilaw na diatomic na gas. Bilang elementong may pinakamataas na electronegativity, napakareaktibo nito, dahil tumutugon ito sa lahat ng iba pang elemento maliban sa argon, neon at helium.",
    "fact": "Ang Plurin ang may pinakamataas na elektronegatibidad sa 96 elementong may naitalang halaga: 3.98."
   },
@@ -73,7 +73,7 @@
    "key": "neon",
    "symbol": "Ne",
    "name": "Neon",
-   "group": "Marangal na gas",
+   "group": "Mga noble gas",
    "description": "Ang neon ay isang elementong kemikal na may simbolong Ne at atomic number na 10. Ito ay isang noble gas. Sa karaniwang kondisyon, ang neon ay isang walang kulay, walang amoy, inert at monatomic na gas, na may humigit-kumulang dalawang-katlo ng densidad ng hangin. Natuklasan ito (kasama ng kripton at xenon) noong 1898 bilang isa sa tatlong bihirang inert na elementong natira sa tuyong hangin matapos alisin ang nitroheno, oksiheno, argon at carbon dioxide. Ang neon ang ikalawa sa tatlong bihirang gas na ito na natuklasan, at agad itong nakilala bilang bagong elemento dahil sa matingkad na pulang emission spectrum nito. Ang pangalang neon ay nagmula sa Griyegong νέον, ang neuter na isahang anyo ng νέος (neos), na nangangahulugang bago. Ang neon ay inert sa kemikal, at walang kilalang compound ng neon na walang karga. Kabilang sa mga kasalukuyang kilalang compound ng neon ang mga ionic na molecule, mga molecule na pinagdudugtong ng van der Waals forces, at mga clathrate.",
    "fact": "Ang Neon ay pang-2 sa 86 elemento sa pinakamababang atomic radius (calculated): 38 (pm)."
   },
@@ -81,49 +81,49 @@
    "key": "sodium",
    "symbol": "Na",
    "name": "Sodyo",
-   "group": "Alkaline metal",
+   "group": "Mga alkali metal",
    "description": "Ang sodyo ay isang elementong kemikal na may simbolong Na (mula sa Latin na \"natrium\") at atomic number na 11. Ito ay isang malambot, kulay-pilak na puti at napakareaktibong metal. Ang sodyo ay isang alkali metal, na nasa grupo 1 ng periodic table. Ang tanging matatag nitong isotope ay ang Na-23. Hindi matatagpuan sa kalikasan ang malayang metal, at kailangan itong gawin mula sa mga compound. Ang sodyo ang ikaanim na pinakamaraming elemento sa crust ng Daigdig at naroroon sa maraming mineral gaya ng feldspar, sodalite at rock salt (NaCl). Maraming asin ng sodyo ang madaling matunaw sa tubig: sa loob ng napakahabang panahon, ang mga sodium ion ay inanod ng tubig mula sa mga mineral ng Daigdig, kaya ang sodyo at chlorine ang pinakakaraniwang natunaw na elemento sa mga karagatan ayon sa timbang."
   },
   {
    "key": "magnesium",
    "symbol": "Mg",
    "name": "Magnesyo",
-   "group": "Alkaline earth metal",
+   "group": "Mga alkaline earth metal",
    "description": "Ang magnesyo ay isang elementong kemikal na may simbolong Mg at atomic number na 12. Ito ay isang makintab na kulay-abong solido na malapit na kahawig sa pisikal ng limang iba pang elemento sa ikalawang hanay (grupo 2, o mga alkaline earth metal) ng periodic table: lahat ng elemento sa grupo 2 ay may parehong electron configuration sa pinakalabas na electron shell at magkahawig na crystal structure."
   },
   {
    "key": "aluminium",
    "symbol": "Al",
    "name": "Aluminyo",
-   "group": "Post-transition metal",
+   "group": "Mga post-transition metal",
    "description": "Ang aluminyo (aluminum sa Amerikano at Canadian na Ingles) ay isang elementong kemikal na may simbolong Al at atomic number na 13. Ito ay isang kulay-pilak na puti, malambot, hindi magnetiko at malleable na metal sa grupo ng boron. Ayon sa masa, ang aluminyo ay bumubuo ng humigit-kumulang 8% ng crust ng Daigdig, kung saan ito ang ikatlong pinakamaraming elemento (kasunod ng oksiheno at silikon) at ang pinakamaraming metal. Gayunman, mas kaunti ang aluminyo sa mantle ng Daigdig sa ilalim nito. Ang pangunahing ore ng aluminyo ay bauxite. Napakareaktibo ng metal na aluminyo, kaya bihira ang likas na purong aluminyo at matatagpuan lamang sa mga lugar na lubhang reducing. Sa halip, ito ay matatagpuang nakakombina sa mahigit 270 iba't ibang mineral."
   },
   {
    "key": "silicon",
    "symbol": "Si",
    "name": "Silikon",
-   "group": "Metaloyide",
+   "group": "Mga metalloid",
    "description": "Ang silicon ay isang elementong kemikal na may simbolong Si at atomic number na 14. Ito ay isang matigas, marupok crystalline solid na may asul-abong metallic luster. Ang silicon ay unang na-isolate noong 1824 ng Swedish chemist na si Jöns Jacob Berzelius. Ang pangalan ay nanggaling sa Latin na salitang silex na nangangahulugang flint. Ang silicon ay ang pangalawang pinaka-karaniwang elemento sa earth's crust pagkatapos ng oxygen. Ito ay pundasyon ng electronics at semiconductor technology at ginagamit sa paggawa ng glass, cement, at ceramics."
   },
   {
    "key": "phosphorus",
    "symbol": "P",
    "name": "Posporo",
-   "group": "Ibang di-metal",
+   "group": "Iba pang nonmetal",
    "description": "Ang posporo ay isang elementong kemikal na may simbolong P at atomic number na 15. Ang purong posporo ay umiiral sa dalawang pangunahing anyo, ang puting posporo at pulang posporo, ngunit dahil napakareaktibo nito, hindi kailanman matatagpuan ang posporo bilang malayang elemento sa Daigdig. Ang konsentrasyon nito sa crust ng Daigdig ay humigit-kumulang isang gramo bawat kilo (ihambing sa tanso na humigit-kumulang 0.06 gramo). Sa mga mineral, karaniwang matatagpuan ang posporo bilang phosphate."
   },
   {
    "key": "sulfur",
    "symbol": "S",
    "name": "Asupre",
-   "group": "Ibang di-metal",
+   "group": "Iba pang nonmetal",
    "description": "Ang asupre (sulphur sa Britanikong Ingles) ay isang elementong kemikal na may simbolong S at atomic number na 16. Ito ay sagana, multivalent at hindi metal. Sa karaniwang kondisyon, ang mga atom ng asupre ay bumubuo ng paikot na molecule na may walong atom, na may kemikal na pormulang S8. Ang purong asupre ay isang matingkad na dilaw na kristalinang solido sa temperatura ng silid."
   },
   {
    "key": "chlorine",
    "symbol": "Cl",
    "name": "Kloro",
-   "group": "Haloheno",
+   "group": "Mga halogen",
    "description": "Ang chlorine ay isang elementong kemikal na may simbolong Cl at atomic number na 17. Ito ay isang dilaw-berdeng gas sa temperatura ng kuwarto at ito ang pangalawang pinakamabigat sa mga halogen. Ang chlorine ay natuklasan noong 1774 ng Swedish chemist na si Carl Wilhelm Scheele. Ito ay napakareactive at bumubuo ng mga compound sa halos lahat ng iba pang elemento. Ang chlorine ay pangunahing ginagamit para sa water purification, pam papaputi, at sa produksyon ng plastics at iba pang kemikal. Ang chlorine ay mahalaga sa mga biological system kung saan ito ay nangyayari bilang chloride ion.",
    "fact": "Ang Kloro ay pang-3 sa 96 elemento sa pinakamataas na elektronegatibidad: 3.16."
   },
@@ -131,84 +131,84 @@
    "key": "argon",
    "symbol": "Ar",
    "name": "Argon",
-   "group": "Marangal na gas",
+   "group": "Mga noble gas",
    "description": "Ang argon ay isang elementong kemikal na may simbolong Ar at atomic number na 18. Ito ay nasa grupo 18 ng periodic table at isang noble gas. Ang argon ang ikatlong pinakamaraming gas sa atmospera ng Daigdig, sa 0.934% (9340 ppmv). Mahigit dalawang beses itong mas marami kaysa sa singaw ng tubig (na may karaniwang humigit-kumulang 4000 ppmv, ngunit malaki ang pagbabago), 23 beses na mas marami kaysa sa carbon dioxide (400 ppmv), at mahigit 500 beses na mas marami kaysa sa neon (18 ppmv). Ang argon ang pinakamaraming noble gas sa crust ng Daigdig, na bumubuo ng 0.00015% ng crust."
   },
   {
    "key": "potassium",
    "symbol": "K",
    "name": "Potasyo",
-   "group": "Alkaline metal",
+   "group": "Mga alkali metal",
    "description": "Ang Potassium ay isang elementong kemikal na may simbolong K (mula sa Neo-Latin na kalium) at atomic number 19. Ang Potassium ay isang pilak-puting metal na sapat na malambot upang putulin ng kutsilyo na may kaunting lakas. Ang potassium metal ay mabilis na tumutugon sa atmospheric oxygen upang makabuo ng flaky white potassium peroxide sa loob lamang ng ilang segundo ng pagkakalantad. Ito ay unang inihiwalay mula sa potash, ang abo ng mga halaman, kung saan ang pangalan nito ay nagmula. Sa periodic table, ang potassium ay isa sa alkali metals, lahat ng mga ito ay may isang electron sa kanilang pinakalapit na electron shell."
   },
   {
    "key": "calcium",
    "symbol": "Ca",
    "name": "Kalsyo",
-   "group": "Alkaline earth metal",
+   "group": "Mga alkaline earth metal",
    "description": "Ang kalsyo ay isang elementong kemikal na may simbolong Ca at atomic number na 20. Bilang alkaline earth metal, ang kalsyo ay isang reaktibong metal na bumubuo ng madilim na suson ng oxide at nitride kapag nalantad sa hangin. Ang mga katangiang pisikal at kemikal nito ay pinakakahawig ng mas mabibigat nitong kapamilya, ang strontium at baryo. Ito ang ikalimang pinakamaraming elemento sa crust ng Daigdig at ang ikatlong pinakamaraming metal, kasunod ng bakal at aluminyo. Ang pinakakaraniwang compound ng kalsyo sa Daigdig ay calcium carbonate, na matatagpuan sa limestone at sa mga fossil ng sinaunang buhay sa dagat; pinagkukunan din ng kalsyo ang gypsum, anhydrite, fluorite at apatite. Ang pangalan ay nagmula sa Latin na calx, \"apog\", na nakukuha sa pag-init ng limestone."
   },
   {
    "key": "scandium",
    "symbol": "Sc",
    "name": "Eskandyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang eskandyo ay isang elementong kemikal na may simbolong Sc at atomic number na 21. Isang kulay-pilak na puting metalikong elemento ng d-block, ito ay makasaysayang ibinilang sa mga rare-earth na elemento, kasama ng yttrium at ng mga lanthanide. Natuklasan ito noong 1879 sa pamamagitan ng spectral analysis ng mga mineral na euxenite at gadolinite mula sa Scandinavia."
   },
   {
    "key": "titanium",
    "symbol": "Ti",
    "name": "Titanyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang titanyo ay isang elementong kemikal na may simbolong Ti at atomic number na 22. Ito ay isang makintab na transition metal na kulay-pilak, mababa ang densidad at mataas ang tibay. Matibay ang titanyo laban sa kaagnasan sa tubig-dagat, aqua regia at chlorine."
   },
   {
    "key": "vanadium",
    "symbol": "V",
    "name": "Banadyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang vanadium ay isang elementong kemikal na may simbolong V at atomic number na 23. Ito ay isang matigas, pilak-puting transition metal. Ang vanadium ay unang natuklasan noong 1801 ng Mexican chemist na si Andrés Manuel del Río, ngunit ang kanyang discovery ay tinanggihan. Ito ay na-rediscover noong 1830 ng Swedish chemist na si Nils Gabriel Sefström, na nagbigay ng pangalan dito mula sa Norse goddess na Vanadis. Ang vanadium ay pangunahing ginagamit sa mga steel alloy upang dagdagan ang lakas at toughness. Ito rin ay essential para sa ilang mga organismo."
   },
   {
    "key": "chromium",
    "symbol": "Cr",
    "name": "Kromyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang chromium ay isang elementong kemikal na may simbolong Cr at atomic number na 24. Ito ay isang matigas, pilak na metal na may mataas na melting point. Ang chromium ay natuklasan noong 1797 ng French chemist na si Louis Nicolas Vauquelin. Ang pangalan ay nanggaling sa Greek na salita para sa kulay dahil maraming chromium compound ay may malakas na kulay. Ang chromium ay pangunahing ginagamit upang gumawa ng stainless steel at iba pang alloy, pati na rin para sa electroplating at bilang pigment sa mga pintura. Ito ay isang essential trace element para sa mga tao at hayop."
   },
   {
    "key": "manganese",
    "symbol": "Mn",
    "name": "Mangganesa",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang mangganesa ay isang elementong kemikal na may simbolong Mn at atomic number na 25. Madalas itong matagpuan sa mga mineral kasama ng bakal. Ang mangganesa ay isang transition metal na maraming gamit sa mga haluang metal sa industriya, lalo na sa stainless steel."
   },
   {
    "key": "iron",
    "symbol": "Fe",
    "name": "Bakal",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang bakal ay isang elementong kemikal na may simbolong Fe (mula sa Latin na ferrum) at atomic number na 26. Ito ay isang metal na kabilang sa unang transition series at sa grupo 8 ng periodic table. Ayon sa masa, ito ang pinakakaraniwang elemento sa Daigdig, at bumubuo ng malaking bahagi ng panlabas at panloob na core ng Daigdig. Ito ang ikaapat na pinakakaraniwang elemento sa crust ng Daigdig."
   },
   {
    "key": "cobalt",
    "symbol": "Co",
    "name": "Kobalto",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang kobalto ay isang elementong kemikal na may simbolong Co at atomic number na 27. Tulad ng nikel, ang kobalto ay matatagpuan sa crust ng Daigdig lamang sa anyong nakakombina sa kemikal, maliban sa maliliit na deposito sa mga haluang metal ng likas na bakal mula sa meteorite. Ang malayang elemento, na ginagawa sa pamamagitan ng reductive smelting, ay isang matigas, makintab, kulay-pilak na abong metal."
   },
   {
    "key": "nickel",
    "symbol": "Ni",
    "name": "Nikel",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang nikel ay isang elementong kemikal na may simbolong Ni at atomic number na 28. Ito ay isang kulay-pilak na puti at makintab na metal na may bahagyang ginintuang kulay. Kabilang ang nikel sa mga transition metal at ito ay matigas at ductile. Ang purong nikel na dinurog upang mapalaki ang reaktibong ibabaw nito ay may malaking aktibidad sa kemikal, ngunit ang mas malalaking piraso ay mabagal tumugon sa hangin sa karaniwang kondisyon dahil bumubuo ng suson ng oxide sa ibabaw na pumipigil sa karagdagang kaagnasan (passivation). Gayunman, ang likas na purong nikel ay matatagpuan sa crust ng Daigdig sa napakaliit na dami lamang, karaniwan sa mga ultramafic na bato, at sa loob ng mas malalaking meteorite na nikel-bakal na hindi nalantad sa oksiheno habang nasa labas ng atmospera ng Daigdig."
   },
   {
    "key": "copper",
    "symbol": "Cu",
    "name": "Tanso",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang tanso ay isang elementong kemikal na may simbolong Cu (mula sa Latin na cuprum) at atomic number na 29. Ito ay isang malambot, malleable at ductile na metal na napakataas ang thermal at electrical conductivity. Ang bagong-lantad na ibabaw ng purong tanso ay kulay-rosas na kahel. Ginagamit ang tanso bilang konduktor ng init at kuryente, bilang materyales sa konstruksiyon, at bilang sangkap ng iba't ibang haluang metal, gaya ng sterling silver na ginagamit sa alahas, cupronickel na ginagamit sa kagamitang pandagat at sa barya, at constantan na ginagamit sa strain gauge at thermocouple para sa pagsukat ng temperatura.",
    "fact": "Ang Tanso ay pang-2 sa 94 elemento sa pinakamataas na thermal conductivity: 401 W/(m·K)."
   },
@@ -216,56 +216,56 @@
    "key": "zinc",
    "symbol": "Zn",
    "name": "Sink",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang sink ay isang elementong kemikal na may simbolong Zn at atomic number na 30. Ang sink ay bahagyang marupok na metal sa temperatura ng silid at may asul-pilak na hitsura kapag inalis ang oksidasyon. Ito ang unang elemento sa grupo 12 ng periodic table. Sa ilang aspeto, kahawig ng sink sa kemikal ang magnesyo: kapwa may iisang karaniwang oxidation state (+2) ang dalawang elemento, at magkasinlaki ang mga ion na Zn2+ at Mg2+. Ang sink ang ika-24 na pinakamaraming elemento sa crust ng Daigdig at may limang matatag na isotope. Ang pinakakaraniwang ore ng sink ay sphalerite (zinc blende), isang zinc sulfide na mineral. Ang pinakamalalaking minahang deposito ay nasa Australia, Asya at Estados Unidos. Dinadalisay ang sink sa pamamagitan ng froth flotation ng ore, pag-ihaw, at panghuling pagkuha gamit ang kuryente (electrowinning)."
   },
   {
    "key": "gallium",
    "symbol": "Ga",
    "name": "Galyo",
-   "group": "Post-transition metal",
+   "group": "Mga post-transition metal",
    "description": "Ang galyo ay isang elementong kemikal na may simbolong Ga at atomic number na 31. Sa karaniwang temperatura at presyon, ang galyo ay isang malambot at kulay-pilak na metal; kapag likido, nagiging kulay-pilak na puti ito. Kapag sobrang lakas ang ipinataw, maaaring mabasag ang galyo nang paikot na parang kabibe (conchoidal). Ito ay nasa grupo 13 ng periodic table, kaya kahawig nito ang iba pang metal sa grupo, ang aluminyo, indium at thallium. Hindi matatagpuan ang galyo bilang malayang elemento sa kalikasan, kundi bilang mga compound ng gallium(III) sa kakaunting dami sa mga ore ng sink at sa bauxite. Ang purong galyo ay likido sa temperaturang mas mataas sa 29.76 °C (85.57 °F), at matutunaw sa kamay ng tao sa normal na temperatura ng katawan na 37 °C (99 °F)."
   },
   {
    "key": "germanium",
    "symbol": "Ge",
    "name": "Hermanyo",
-   "group": "Metaloyide",
+   "group": "Mga metalloid",
    "description": "Ang hermanyo ay isang elementong kemikal na may simbolong Ge at atomic number na 32. Ito ay isang makintab, matigas ngunit marupok, abuhing puting metalloid sa grupo ng karbon, na kahawig sa kemikal ng mga kapitbahay nito sa grupo, ang silikon at lata. Ang purong hermanyo ay isang semiconductor na kahawig ng purong silikon ang hitsura. Tulad ng silikon, likas na tumutugon ang hermanyo sa oksiheno at bumubuo ng mga complex sa kalikasan."
   },
   {
    "key": "arsenic",
    "symbol": "As",
-   "name": "Arsen arseniko",
-   "group": "Metaloyide",
+   "name": "Arseniko",
+   "group": "Mga metalloid",
    "description": "Ang arseniko ay isang elementong kemikal na may simbolong As at atomic number na 33. Matatagpuan ang arseniko sa maraming mineral, karaniwang kasama ng asupre at mga metal, ngunit pati na rin bilang purong kristal ng elemento. Ang arseniko ay isang metalloid. Mayroon itong iba't ibang allotrope, ngunit ang kulay-abong anyo lamang, na may metalikong hitsura, ang mahalaga sa industriya."
   },
   {
    "key": "selenium",
    "symbol": "Se",
    "name": "Selenyo",
-   "group": "Ibang di-metal",
+   "group": "Iba pang nonmetal",
    "description": "Ang selenium ay isang elementong kemikal na may simbolong Se at atomic number na 34. Ito ay isang non-metal na may mga properties na intermediate sa pagitan ng sulfur at tellurium. Ang selenium ay natuklasan noong 1817 ng Swedish chemist na si Jöns Jacob Berzelius. Ang pangalan ay nanggaling sa Greek na salita para sa buwan, selene. Ang selenium ay essential para sa maraming organismo sa maliliit na dami ngunit nakakalason sa mas malalaking dosis. Ito ay ginagamit sa photocells, photocopier, solar cells, at bilang additive sa salamin upang magbigay ng pula na kulay."
   },
   {
    "key": "bromine",
    "symbol": "Br",
    "name": "Bromo",
-   "group": "Haloheno",
+   "group": "Mga halogen",
    "description": "Ang bromo ay isang elementong kemikal na may simbolong Br at atomic number na 35. Ito ang ikatlong pinakamagaang halogen, at sa temperatura ng silid ay isang umuusok na pulang-kayumangging likido na madaling sumingaw at nagiging gas na may kahalintulad na kulay. Kaya ang mga katangian nito ay nasa pagitan ng sa chlorine at iodine. Hiwalay itong inihiwalay ng dalawang chemist, sina Carl Jacob Löwig (noong 1825) at Antoine Jérôme Balard (noong 1826), at ang pangalan nito ay nagmula sa Sinaunang Griyegong βρῶμος (\"baho\"), dahil sa matapang at hindi kaaya-ayang amoy nito."
   },
   {
    "key": "krypton",
    "symbol": "Kr",
    "name": "Kripton",
-   "group": "Marangal na gas",
+   "group": "Mga noble gas",
    "description": "Ang kripton (mula sa Sinaunang Griyegong κρυπτός, kryptos, \"ang nakatago\") ay isang elementong kemikal na may simbolong Kr at atomic number na 36. Ito ay isang walang kulay, walang amoy at walang lasang noble gas na matatagpuan sa kakaunting dami sa atmospera, at madalas gamitin kasama ng iba pang bihirang gas sa mga fluorescent lamp. Maliban sa ilang bihirang kaso, ang kripton ay inert sa kemikal."
   },
   {
    "key": "rubidium",
    "symbol": "Rb",
    "name": "Rubidyo",
-   "group": "Alkaline metal",
+   "group": "Mga alkali metal",
    "description": "Ang rubidium ay isang elementong kemikal na may simbolong Rb at atomic number na 37. Ito ay isang malambot, pilak-puting alkali metal na lubhang reactive. Ang rubidium ay natuklasan noong 1861 nina German chemist na sina Robert Bunsen at Gustav Kirchhoff. Ang pangalan ay nanggaling sa Latin na salita para sa deep red dahil sa mga red spectral lines nito. Ang rubidium ay madaling nag-ignite spontaneously sa hangin at reacts nang marahas sa tubig. Ito ay ginagamit sa atomic clocks, photocells, at sa electronic vacuum tubes.",
    "fact": "Ang Rubidyo ay pang-2 sa 86 elemento sa pinakamataas na atomic radius (calculated): 265 (pm)."
   },
@@ -273,70 +273,70 @@
    "key": "strontium",
    "symbol": "Sr",
    "name": "Estronsiyo",
-   "group": "Alkaline earth metal",
+   "group": "Mga alkaline earth metal",
    "description": "Ang strontium ay isang elementong kemikal na may simbolong Sr at atomic number na 38. Ito ay isang malambot, pilak-puting alkaline earth metal na reactive. Ang strontium ay natuklasan noong 1790 ng Scottish chemist na sina Adair Crawford at William Cruickshank. Ito ay pinangalanan mula sa lungsod ng Strontian sa Scotland kung saan ito unang natagpuan. Ang strontium ay mayroon natural na nangyayaring isotopes at maraming radioactive isotopes. Ang strontium-90 ay isang radioactive isotope na ginagamit sa cancer treatment. Ang strontium salts ay ginagamit sa paggawa ng fireworks at flares na nagbibigay ng pula na kulay."
   },
   {
    "key": "yttrium",
    "symbol": "Y",
    "name": "Itryo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang itryo ay isang elementong kemikal na may simbolong Y at atomic number na 39. Ito ay isang kulay-pilak na metalikong transition metal na kahawig sa kemikal ng mga lanthanide at madalas ibilang na \"rare-earth na elemento\". Halos laging matatagpuan ang itryo na kasama ng mga lanthanide sa mga rare-earth na mineral, at hindi kailanman matatagpuan sa kalikasan bilang malayang elemento. Ang Y-89 ang tanging matatag na isotope, at ang tanging isotope na matatagpuan sa crust ng Daigdig."
   },
   {
    "key": "zirconium",
    "symbol": "Zr",
    "name": "Sirkonyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang sirkonyo ay isang elementong kemikal na may simbolong Zr at atomic number na 40. Ang pangalang zirconium ay hango sa pangalan ng mineral na zircon (ang salita ay kaugnay ng Persian na zargun, \"parang ginto\"), ang pinakamahalagang pinagkukunan ng sirkonyo. Ito ay isang makintab, abuhing puti at matibay na transition metal na malapit na kahawig ng hafnyo at, sa mas maliit na antas, ng titanyo. Pangunahing ginagamit ang sirkonyo bilang refractory at opacifier, bagaman maliliit na dami ang ginagamit bilang alloying agent dahil sa matibay nitong paglaban sa kaagnasan. Bumubuo ang sirkonyo ng iba't ibang inorganiko at organometallic na compound gaya ng zirconium dioxide at zirconocene dichloride. Limang isotope ang likas na matatagpuan, at tatlo rito ang matatag. Walang kilalang biyolohikal na papel ang mga compound ng sirkonyo."
   },
   {
    "key": "niobium",
    "symbol": "Nb",
    "name": "Nyobyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang nyobyo, kilala rin bilang columbium, ay isang elementong kemikal na may simbolong Nb (dating Cb) at atomic number na 41. Ang nyobyo ay isang mapusyaw na abo, kristalina at ductile na transition metal. Napakabagal mag-oxidize ng nyobyo sa atmospera ng Daigdig, kaya ginagamit ito sa alahas bilang hypoallergenic na alternatibo sa nikel. Madalas matagpuan ang nyobyo sa mga mineral na pyrochlore at columbite, kaya ang dating pangalang \"columbium\". Ang pangalan nito ay nagmula sa mitolohiyang Griyego, partikular kay Niobe, na anak ni Tantalus, na pinagmulan ng pangalan ng tantalum. Ipinakikita ng pangalan ang malaking pagkakahawig ng dalawang elemento sa kanilang mga katangiang pisikal at kemikal, kaya mahirap silang paghiwalayin."
   },
   {
    "key": "molybdenum",
    "symbol": "Mo",
    "name": "Molibdeno",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang Molybdenum ay isang elementong kemikal na may simbolong Mo at atomic number 42. Ang pangalan ay mula sa Neo-Latin na molybdaenum, mula sa Sinaunang Griyego na Μόλυβδος molybdos, na nangangahulugang tingga, dahil ang mga ore nito ay nalilito sa mga tinggang ore. Ang mga mineral ng molybdenum ay kilala sa buong kasaysayan, ngunit ang elemento ay natuklasan (sa kahulugan ng pagkakaiba nito bilang bagong entity mula sa mineral salts ng ibang mga metal) noong 1778 ni Carl Wilhelm Scheele. Ang metal ay unang inihiwalay noong 1781 ni Peter Jacob Hjelm."
   },
   {
    "key": "technetium",
    "symbol": "Tc",
    "name": "Teknesyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang teknesyo ay isang elementong kemikal na may simbolong Tc at atomic number na 43. Ito ang pinakamagaang elemento na lahat ng isotope ay radyoaktibo; wala ni isa ang matatag maliban sa ganap na ionized na estado ng Tc-97. Halos lahat ng teknesyong makukuha ay ginagawa bilang sintetikong elemento, at tinatayang humigit-kumulang 18,000 tonelada lamang ang umiiral sa crust ng Daigdig sa anumang panahon. Ang likas na teknesyo ay produkto ng kusang fission sa mga ore ng uranyo at toryo, ang pinakakaraniwang pinagmulan, o ng neutron capture sa mga ore ng molybdenum. Ang kulay-pilak na abo at kristalinang transition metal na ito ay nasa pagitan ng mangganesa at renyo sa grupo 7 ng periodic table, at ang mga katangiang kemikal nito ay nasa pagitan ng dalawang katabing elemento. Ang pinakakaraniwang likas na isotope ay ang Tc-99."
   },
   {
    "key": "ruthenium",
    "symbol": "Ru",
    "name": "Rutenyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang ruthenium ay isang elementong kemikal na may simbolong Ru at atomic number na 44. Ito ay isang bihirang transition metal na kabilang sa platinum group. Ang ruthenium ay natuklasan noong 1844 ng Russian chemist na si Karl Ernst Claus. Ang pangalan ay nanggaling sa Ruthenia, ang Latin na anyo para sa Russia. Ang ruthenium ay napakatigas at resistant sa corrosion. Ito ay pangunahing ginagamit bilang alloying agent upang magpatigas ng platinum at palladium, pati na rin sa mga electrical contacts at thick film resistors."
   },
   {
    "key": "rhodium",
    "symbol": "Rh",
    "name": "Rodyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang rodyo ay isang elementong kemikal na may simbolong Rh at atomic number na 45. Ito ay isang bihira, kulay-pilak na puti, matigas, matibay laban sa kaagnasan at inert sa kemikal na transition metal. Ito ay isang noble metal at kasapi ng grupo ng platino. Iisa lamang ang likas nitong isotope, ang Rh-103. Ang likas na rodyo ay karaniwang matatagpuan bilang malayang metal, bilang haluang metal kasama ng mga kahawig na metal, at bihira bilang compound sa mga mineral gaya ng bowieite at rhodplumsite. Isa ito sa pinakabihira at pinakamahalagang mahalagang metal."
   },
   {
    "key": "palladium",
    "symbol": "Pd",
    "name": "Paladyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang paladyo ay isang elementong kemikal na may simbolong Pd at atomic number na 46. Ito ay isang bihira at makintab na kulay-pilak na puting metal na natuklasan noong 1803 ng Ingles na chemist na si William Hyde Wollaston. Ipinangalan niya ito sa asteroid na Pallas, na ipinangalan naman sa isang taguri ng Griyegong diyosang si Athena, na nakuha niya nang patayin niya si Pallas. Ang paladyo, platino, rhodium, ruthenium, iridyo at osmium ay bumubuo ng grupo ng mga elementong tinatawag na platinum group metals (PGM). Magkakahawig ang kanilang mga katangiang kemikal, ngunit ang paladyo ang may pinakamababang melting point at pinakamababang densidad sa kanila."
   },
   {
    "key": "silver",
    "symbol": "Ag",
    "name": "Pilak",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang pilak ay isang elementong kemikal na may simbolong Ag (mula sa Latin na argentum, na nagmula sa Proto-Indo-European na h₂erǵ: \"makinang\" o \"puti\") at atomic number na 47. Isang malambot, puti at makintab na transition metal, ito ang may pinakamataas na electrical conductivity, thermal conductivity at reflectivity sa lahat ng metal. Matatagpuan ang metal sa crust ng Daigdig sa purong anyo (\"likas na pilak\"), bilang haluang metal kasama ng ginto at iba pang metal, at sa mga mineral gaya ng argentite at chlorargyrite. Karamihan ng pilak ay nakukuha bilang by-product ng pagdalisay ng tanso, ginto, tingga at sink.",
    "fact": "Ang Pilak ang may pinakamataas na thermal conductivity sa 94 elementong may naitalang halaga: 429 W/(m·K)."
   },
@@ -344,49 +344,49 @@
    "key": "cadmium",
    "symbol": "Cd",
    "name": "Kadmyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang cadmium ay isang elementong kemikal na may simbolong Cd at atomic number na 48. Ito ay isang malambot, pilak-puting metal na kemikal na katulad ng zinc. Ang cadmium ay natuklasan nang independiyente ng dalawang chemist, sina Friedrich Stromeyer at Karl Samuel Leberecht Hermann, kapwa noong 1817. Ang elemento at ang mga compound nito ay lubhang nakakalason. Ang cadmium ay ginagamit sa nickel-cadmium batteries, bilang anti-corrosion coating, at bilang stabilizer sa plastics. Dahil sa kanyang toxicity, ang paggamit ng cadmium ay limitado na sa maraming aplikasyon."
   },
   {
    "key": "indium",
    "symbol": "In",
    "name": "Indyo",
-   "group": "Post-transition metal",
+   "group": "Mga post-transition metal",
    "description": "Ang indyo ay isang elementong kemikal na may simbolong In at atomic number na 49. Ang indyo ang pinakamalambot na metal na hindi alkali metal. Ito ay isang kulay-pilak na puting metal na kahawig ng lata ang hitsura. Ito ay isang post-transition metal na bumubuo ng 0.21 bahagi bawat milyon ng crust ng Daigdig. Mas mataas ang melting point ng indyo kaysa sa sodyo at galyo, ngunit mas mababa kaysa sa lityo at lata. Sa kemikal, kahawig ng indyo ang galyo at thallium, at ang mga katangian nito ay halos nasa pagitan ng dalawa. Natuklasan ang indyo noong 1863 nina Ferdinand Reich at Hieronymous Theodor Richter sa pamamagitan ng spectroscopy. Ipinangalan nila ito sa linyang kulay-indigo sa spectrum nito. Inihiwalay ang indyo nang sumunod na taon."
   },
   {
    "key": "tin",
    "symbol": "Sn",
    "name": "Lata",
-   "group": "Post-transition metal",
+   "group": "Mga post-transition metal",
    "description": "Ang lata ay isang elementong kemikal na may simbolong Sn (mula sa Latin na stannum) at atomic number na 50. Ang lata ay isang kulay-pilak na metal na may katangiang bahagyang dilaw na kulay. Tulad ng indyo, sapat ang lambot ng lata upang hiwain nang walang gaanong puwersa. Kapag binaluktot ang isang baras ng lata, maririnig ang tinatawag na \"tin cry\" dahil sa pagdausdos at muling pagbuo ng mga kristal ng lata; taglay din ng indyo, kadmyo at nagyelong asoge ang katangiang ito."
   },
   {
    "key": "antimony",
    "symbol": "Sb",
    "name": "Antimonyo",
-   "group": "Metaloyide",
+   "group": "Mga metalloid",
    "description": "Ang antimonyo ay isang elementong kemikal na may simbolong Sb (mula sa Latin na stibium) at atomic number na 51. Isang makintab na kulay-abong metalloid, ito ay pangunahing matatagpuan sa kalikasan bilang sulfide na mineral na stibnite (Sb2S3). Kilala na ang mga compound ng antimonyo mula pa noong sinaunang panahon at dinudurog upang gamiting gamot at kosmetiko, na kadalasang tinatawag sa Arabeng pangalang kohl. Kilala rin ang metal na antimonyo, ngunit napagkamalan itong tingga nang ito ay matuklasan. Ang pinakaunang kilalang paglalarawan ng metal sa Kanluran ay isinulat noong 1540 ni Vannoccio Biringuccio."
   },
   {
    "key": "tellurium",
    "symbol": "Te",
    "name": "Teluryo",
-   "group": "Metaloyide",
+   "group": "Mga metalloid",
    "description": "Ang teluryo ay isang elementong kemikal na may simbolong Te at atomic number na 52. Ito ay isang marupok, bahagyang nakalalason, bihira at kulay-pilak na puting metalloid. Kamag-anak ng teluryo sa kemikal ang selenium at asupre, at silang tatlo ay mga chalcogen. Paminsan-minsan itong matatagpuan sa purong anyo bilang mga kristal ng elemento. Mas karaniwan ang teluryo sa buong uniberso kaysa sa Daigdig. Ang labis na pagkabihira nito sa crust ng Daigdig, na maihahambing sa platino, ay bahagyang dahil bumubuo ito ng pabagu-bagong hydride na nagdulot upang mawala ang teluryo sa kalawakan bilang gas habang nabubuo ang Daigdig mula sa mainit na nebula, at bahagyang dahil mahina ang affinity ng teluryo sa oksiheno, kaya mas kumakapit ito sa iba pang chalcophile sa mga siksik na mineral na lumulubog patungo sa core."
   },
   {
    "key": "iodine",
    "symbol": "I",
    "name": "Yodo",
-   "group": "Haloheno",
+   "group": "Mga halogen",
    "description": "Ang iodine ay isang elementong kemikal na may simbolong I at atomic number na 53. Ito ay isang makintab na itim-abong solid halogen na bumubuo ng violet gas kapag pinainit. Ang iodine ay natuklasan noong 1811 ng French chemist na si Bernard Courtois. Ang pangalan ay nanggaling sa Greek na salita para sa violet. Ang iodine ay essential para sa thyroid function sa mga mammal. Ang kakulangan ng iodine ay humahantong sa goiter at iba pang mga problema sa kalusugan. Ang iodine ay ginagamit sa medisina bilang antiseptic at sa iodized salt upang maiwasan ang iodine deficiency."
   },
   {
    "key": "xenon",
    "symbol": "Xe",
    "name": "Xenon",
-   "group": "Marangal na gas",
+   "group": "Mga noble gas",
    "description": "Ang xenon ay isang elementong kemikal na may simbolong Xe at atomic number na 54. Ito ay isang walang kulay, siksik at walang amoy na noble gas na matatagpuan sa atmospera ng Daigdig sa kakaunting dami. Bagaman karaniwang hindi reaktibo, maaaring dumaan ang xenon sa ilang kemikal na reaksiyon, gaya ng pagbuo ng xenon hexafluoroplatinate, ang unang compound ng noble gas na nagawa.",
    "fact": "Ang Xenon ay pang-2 sa 94 elemento sa pinakamababang thermal conductivity: 0.00565 W/(m·K)."
   },
@@ -394,7 +394,7 @@
    "key": "caesium",
    "symbol": "Cs",
    "name": "Sesyo",
-   "group": "Alkaline metal",
+   "group": "Mga alkali metal",
    "description": "Ang sesyo (cesium sa Amerikanong Ingles) ay isang elementong kemikal na may simbolong Cs at atomic number na 55. Ito ay isang malambot, kulay-pilak na ginintuang alkali metal na may melting point na 28.5 °C (83.3 °F), kaya isa ito sa limang metal lamang na likido sa o malapit sa temperatura ng silid. Ang sesyo ay may mga katangiang pisikal at kemikal na kahawig ng sa rubidium at potasyo. Bilang pinakareaktibo sa lahat ng metal, ito ay pyrophoric at tumutugon sa tubig kahit sa −116 °C (−177 °F). Ito ang elementong may pinakamababang electronegativity, na may halagang 0.79 sa Pauling scale. Iisa lamang ang matatag nitong isotope, ang caesium-133. Ang sesyo ay pangunahing minimina mula sa pollucite, samantalang ang mga radioisotope nito, lalo na ang caesium-137 na produkto ng fission, ay kinukuha mula sa basurang gawa ng mga nuclear reactor.",
    "fact": "Ang Sesyo ang may pinakamataas na atomic radius (calculated) sa 86 elementong may naitalang halaga: 298 (pm)."
   },
@@ -402,7 +402,7 @@
    "key": "barium",
    "symbol": "Ba",
    "name": "Baryo",
-   "group": "Alkaline earth metal",
+   "group": "Mga alkaline earth metal",
    "description": "Ang baryo ay isang elementong kemikal na may simbolong Ba at atomic number na 56. Ito ang ikalimang elemento sa grupo 2 at isang malambot at kulay-pilak na alkaline earth metal. Dahil sa mataas nitong reaktibidad sa kemikal, hindi kailanman matatagpuan ang baryo sa kalikasan bilang malayang elemento. Ang hydroxide nito, na tinawag na baryta bago ang makabagong panahon, ay hindi matatagpuan bilang mineral, ngunit maaaring gawin sa pamamagitan ng pag-init ng barium carbonate.",
    "fact": "Ang Baryo ay pang-3 sa 86 elemento sa pinakamataas na atomic radius (calculated): 253 (pm)."
   },
@@ -410,119 +410,119 @@
    "key": "lanthanum",
    "symbol": "La",
    "name": "Lantano",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang lanthanum ay isang elementong kemikal na may simbolong La at atomic number na 57. Ito ay isang malambot, pilak-puting metal na kabilang sa serye ng lanthanide ng rare earth metals. Ang lanthanum ay natuklasan noong 1839 ng Swedish chemist na si Carl Gustaf Mosander. Ang pangalan ay nanggaling sa Greek na salita para sa nakatago. Ang lanthanum ay madaling nag-oxidize sa hangin at mabagal na reacts sa tubig. Ito ay ginagamit sa mga catalyst para sa oil refining, sa special optical glass, at sa mga electrode para sa carbon arc lamps."
   },
   {
    "key": "cerium",
    "symbol": "Ce",
    "name": "Seryo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang seryo ay isang elementong kemikal na may simbolong Ce at atomic number na 58. Ang seryo ay isang malambot, malleable at kulay-pilak na puting metal na kumukupas kapag nalantad sa hangin, at sapat ang lambot upang hiwain ng kutsilyo. Ang seryo ang ikalawang elemento sa serye ng lanthanide, at bagaman madalas itong nagpapakita ng +3 na oxidation state na karaniwan sa serye, mayroon din itong matatag na +4 na state na hindi nag-o-oxidize ng tubig. Itinuturing din itong isa sa mga rare-earth na elemento. Walang biyolohikal na papel ang seryo sa tao at hindi ito gaanong nakalalason."
   },
   {
    "key": "praseodymium",
    "symbol": "Pr",
    "name": "Praseodimyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang praseodimyo ay isang elementong kemikal na may simbolong Pr at atomic number na 59. Ito ang ikatlong kasapi ng serye ng lanthanide at tradisyonal na itinuturing na isa sa mga rare-earth na metal. Ang praseodimyo ay isang malambot, kulay-pilak, malleable at ductile na metal, na pinahahalagahan dahil sa mga katangiang magnetiko, elektrikal, kemikal at optikal nito. Masyado itong reaktibo upang matagpuang puro sa kalikasan, at ang purong metal na praseodimyo ay dahan-dahang nagkakaroon ng berdeng patong ng oxide kapag nalantad sa hangin."
   },
   {
    "key": "neodymium",
    "symbol": "Nd",
    "name": "Neodimyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang neodimyo ay isang elementong kemikal na may simbolong Nd at atomic number na 60. Ang neodimyo ay kabilang sa serye ng lanthanide at isang rare-earth na elemento. Ito ay isang matigas, bahagyang malleable, kulay-pilak na metal na mabilis kumupas sa hangin at halumigmig. Kapag na-oxidize, mabilis na tumutugon ang neodimyo at bumubuo ng kulay-rosas, lila/asul at dilaw na mga compound sa +2, +3 at +4 na oxidation state. Natuklasan ang neodimyo noong 1885 ng Austrian na chemist na si Carl Auer von Welsbach. Naroroon ito sa malaking dami sa mga ore na mineral na monazite at bastnäsite. Hindi likas na matatagpuan ang neodimyo sa anyong metal o nang hindi nakahalo sa iba pang lanthanide, at karaniwan itong dinadalisay para sa pangkalahatang gamit. Bagaman ibinibilang ang neodimyo sa mga rare-earth na elemento, medyo karaniwan ito, hindi mas bihira kaysa sa kobalto, nikel o tanso, at laganap sa crust ng Daigdig. Karamihan ng komersyal na neodimyo sa mundo ay minimina sa Tsina."
   },
   {
    "key": "promethium",
    "symbol": "Pm",
    "name": "Prometyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang promethium ay isang elementong kemikal na may simbolong Pm at atomic number na 61. Ito ay isang bihirang radioactive lanthanide metal. Ang promethium ay unang na-isolate noong 1945 nina Jacob A. Marinsky, Lawrence E. Glendenin, at Charles D. Coryell sa Oak Ridge National Laboratory. Ito ay pinangalanan mula kay Prometheus ng Greek mythology. Ang promethium ay hindi natural na nangyayari sa Earth sa makabuluhang dami. Ito ay ginagamit sa luminous paint, atomic-powered pacemakers, at bilang radiation source sa thickness gauges."
   },
   {
    "key": "samarium",
    "symbol": "Sm",
    "name": "Samaryo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang samaryo ay isang elementong kemikal na may simbolong Sm at atomic number na 62. Ito ay isang katamtamang tigas na kulay-pilak na metal na dahan-dahang nag-o-oxidize sa hangin. Bilang karaniwang kasapi ng serye ng lanthanide, karaniwang nasa +3 na oxidation state ang samaryo. Kilala rin ang mga compound ng samarium(II), lalo na ang monoxide na SmO, ang mga monochalcogenide na SmS, SmSe at SmTe, at ang samarium(II) iodide. Ang huli ay karaniwang reducing agent sa kemikal na sintesis. Walang mahalagang biyolohikal na papel ang samaryo at bahagya lamang itong nakalalason."
   },
   {
    "key": "europium",
    "symbol": "Eu",
    "name": "Yuropyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang yuropyo ay isang elementong kemikal na may simbolong Eu at atomic number na 63. Ang yuropyo ang pinakareaktibong lanthanide, kaya kailangan itong itago sa ilalim ng inert na likido upang maprotektahan mula sa oksiheno o halumigmig ng hangin. Ang yuropyo rin ang pinakamalambot na lanthanide, dahil mababakas ito ng kuko at madaling hiwain ng kutsilyo. Kapag inalis ang oksidasyon, makikita ang isang makinang na puting metal. Inihiwalay ang yuropyo noong 1901 at ipinangalan sa kontinente ng Europa. Bilang karaniwang kasapi ng serye ng lanthanide, karaniwang nasa +3 na oxidation state ang yuropyo, ngunit karaniwan din ang +2. Lahat ng compound ng yuropyo na may +2 na oxidation state ay bahagyang reducing. Walang mahalagang biyolohikal na papel ang yuropyo at medyo hindi nakalalason kumpara sa iba pang mabibigat na metal. Karamihan ng gamit ng yuropyo ay batay sa phosphorescence ng mga compound nito. Ang yuropyo ay isa sa pinakabihirang rare-earth na elemento sa Daigdig."
   },
   {
    "key": "gadolinium",
    "symbol": "Gd",
    "name": "Gadolinyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang gadolinyo ay isang elementong kemikal na may simbolong Gd at atomic number na 64. Kapag inalis ang oksidasyon, ang gadolinyo ay isang kulay-pilak na puting metal. Bahagya lamang itong malleable at isang ductile na rare-earth na elemento. Dahan-dahang tumutugon ang gadolinyo sa oksiheno o halumigmig ng hangin at bumubuo ng itim na patong. Sa ibaba ng Curie point nito na 20 °C (68 °F), ang gadolinyo ay ferromagnetic, at mas malakas ang hila nito sa magnetic field kaysa sa nikel. Sa itaas ng temperaturang ito, ito ang pinaka-paramagnetic na elemento. Sa kalikasan, matatagpuan lamang ito sa anyong oxidized. Kapag inihiwalay, karaniwan itong may halong ibang rare-earth dahil magkakahawig ang kanilang mga katangiang kemikal."
   },
   {
    "key": "terbium",
    "symbol": "Tb",
    "name": "Terbyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang terbyo ay isang elementong kemikal na may simbolong Tb at atomic number na 65. Ito ay isang kulay-pilak na puting rare-earth na metal na malleable, ductile at sapat ang lambot upang hiwain ng kutsilyo. Ang ikasiyam na kasapi ng serye ng lanthanide, ang terbyo ay isang medyo electropositive na metal na tumutugon sa tubig at naglalabas ng hydrogen gas. Hindi kailanman matatagpuan ang terbyo sa kalikasan bilang malayang elemento, ngunit naroroon ito sa maraming mineral, kabilang ang cerite, gadolinite, monazite, xenotime at euxenite."
   },
   {
    "key": "dysprosium",
    "symbol": "Dy",
    "name": "Disprosyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang disprosyo ay isang elementong kemikal na may simbolong Dy at atomic number na 66. Ito ay isang rare-earth na elemento na may metalikong kinang na kulay-pilak. Hindi kailanman matatagpuan ang disprosyo sa kalikasan bilang malayang elemento, bagaman matatagpuan ito sa iba't ibang mineral, gaya ng xenotime. Ang likas na disprosyo ay binubuo ng pitong isotope, at ang pinakamarami sa mga ito ay ang Dy-164."
   },
   {
    "key": "holmium",
    "symbol": "Ho",
    "name": "Holmyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang Holmium ay isang elementong kemikal na may simbolong Ho at atomic number 67. Bahagi ng serye ng lanthanide, ang holmium ay isang rare-earth element.\n\nNatuklasan ang Holmium sa pamamagitan ng paghihiwalay ni Swedish chemist na si Per Theodor Cleve at malayang ginawa rin nina Jacques-Louis Soret at Marc Delafontaine na nag-obserba nito sa pamamagitan ng spectroscopy noong 1878. Ang oxide nito ay unang inihiwalay mula sa rare-earth ores ni Cleve noong 1878. Ang pangalan ng elemento ay nagmula sa Holmia, ang Latin na pangalan para sa lungsod ng Stockholm."
   },
   {
    "key": "erbium",
    "symbol": "Er",
    "name": "Erbyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang erbyo ay isang elementong kemikal na may simbolong Er at atomic number na 68. Isang kulay-pilak na puting solidong metal kapag artipisyal na inihiwalay, ang likas na erbyo ay laging matatagpuang nakakombina sa iba pang elemento. Ito ay isang lanthanide, isang rare-earth na elemento, na unang natagpuan sa minahan ng gadolinite sa Ytterby, Sweden, na pinagmulan ng pangalan nito."
   },
   {
    "key": "thulium",
    "symbol": "Tm",
    "name": "Tulyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang tulyo ay isang elementong kemikal na may simbolong Tm at atomic number na 69. Ito ang ikalabintatlo at ikatlo mula sa huling elemento sa serye ng lanthanide. Tulad ng iba pang lanthanide, ang pinakakaraniwang oxidation state nito ay +3, gaya sa oxide, mga halide at iba pang compound nito; gayunman, dahil napakahuli nito sa serye, napatatatag din ang +2 na oxidation state ng halos punong 4f shell. Sa aqueous solution, tulad ng mga compound ng iba pang huling lanthanide, ang mga natutunaw na compound ng tulyo ay bumubuo ng mga coordination complex na may siyam na molecule ng tubig."
   },
   {
    "key": "ytterbium",
    "symbol": "Yb",
    "name": "Iterbyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang iterbyo ay isang elementong kemikal na may simbolong Yb at atomic number na 70. Ito ang ikalabing-apat at ikalawa mula sa huling elemento sa serye ng lanthanide, na siyang dahilan ng relatibong katatagan ng +2 na oxidation state nito. Gayunman, tulad ng iba pang lanthanide, ang pinakakaraniwang oxidation state nito ay +3, gaya sa oxide, mga halide at iba pang compound nito. Sa aqueous solution, tulad ng mga compound ng iba pang huling lanthanide, ang mga natutunaw na compound ng iterbyo ay bumubuo ng mga complex na may siyam na molecule ng tubig. Dahil sa closed-shell na electron configuration nito, malaki ang pagkakaiba ng densidad, melting point at boiling point nito sa karamihan ng iba pang lanthanide."
   },
   {
    "key": "lutetium",
    "symbol": "Lu",
    "name": "Lutesyo",
-   "group": "Lantanido",
+   "group": "Mga lanthanide",
    "description": "Ang lutesyo ay isang elementong kemikal na may simbolong Lu at atomic number na 71. Ito ay isang kulay-pilak na puting metal na hindi kinakalawang sa tuyong hangin, ngunit kinakalawang sa mamasa-masang hangin. Ang lutesyo ang huling elemento sa serye ng lanthanide, at tradisyonal na ibinibilang sa mga rare earth. Minsan itinuturing ang lutesyo na unang elemento ng mga transition metal sa period 6, bagaman mas madalas na lanthanum ang itinuturing na ganoon."
   },
   {
    "key": "hafnium",
    "symbol": "Hf",
    "name": "Hafnyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang hafnyo ay isang elementong kemikal na may simbolong Hf at atomic number na 72. Isang makintab, kulay-pilak na abo at tetravalent na transition metal, ang hafnyo ay kahawig sa kemikal ng zirconium at matatagpuan sa maraming mineral ng zirconium. Ang pag-iral nito ay hinulaan ni Dmitri Mendeleev noong 1869, ngunit nakilala lamang noong 1923, nina Coster at Hevesy, kaya ito ang huling matatag na elementong natuklasan. Ipinangalan ang hafnyo sa Hafnia, ang Latin na pangalan ng Copenhagen, kung saan ito natuklasan."
   },
   {
    "key": "tantalum",
    "symbol": "Ta",
    "name": "Tantalo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang tantalo ay isang elementong kemikal na may simbolong Ta at atomic number na 73. Dating kilala bilang tantalium, ipinangalan ito kay Tantalus, isang kontrabida sa mitolohiyang Griyego. Ang tantalo ay isang bihira, matigas, asul-abo at makintab na transition metal na lubhang matibay laban sa kaagnasan. Kabilang ito sa grupo ng mga refractory metal, na malawakang ginagamit bilang maliliit na sangkap ng mga haluang metal. Dahil inert sa kemikal ang tantalo, mahalaga itong materyales para sa kagamitan sa laboratoryo at bilang pamalit sa platino. Ang pangunahing gamit nito sa kasalukuyan ay sa mga tantalum capacitor sa mga elektronikong kagamitan gaya ng mobile phone, DVD player, video game system at kompyuter. Ang tantalo, na laging kasama ng kahawig nito sa kemikal na nyobyo, ay matatagpuan sa mga grupo ng mineral na tantalite, columbite at coltan (halo ng columbite at tantalite, bagaman hindi kinikilala bilang hiwalay na uri ng mineral). Itinuturing ang tantalo na isang technology-critical na elemento.",
    "fact": "Ang Tantalo ay pang-2 sa 93 elemento sa pinakamataas na init ng pag-singaw: 732.8 (kJ/mol)."
   },
@@ -530,7 +530,7 @@
    "key": "tungsten",
    "symbol": "W",
    "name": "Tungsteno",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang tungsteno, o wolfram, ay isang elementong kemikal na may simbolong W at atomic number na 74. Ang pangalang tungsten ay nagmula sa dating Swedish na pangalan ng tungstate na mineral na scheelite, ang tungsten, na nangangahulugang \"mabigat na bato\". Ang tungsteno ay isang bihirang metal na likas na matatagpuan sa Daigdig na halos laging nakakombina sa iba pang elemento sa mga compound sa halip na mag-isa. Kinilala ito bilang bagong elemento noong 1781 at unang inihiwalay bilang metal noong 1783. Kabilang sa mahahalagang ore nito ang wolframite at scheelite.",
    "fact": "Ang Tungsteno ang may pinakamataas na punto ng pagkatunaw sa 98 elementong may naitalang halaga: 3695 (K)."
   },
@@ -538,7 +538,7 @@
    "key": "rhenium",
    "symbol": "Re",
    "name": "Renyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang renyo ay isang elementong kemikal na may simbolong Re at atomic number na 75. Ito ay isang kulay-pilak na abo, mabigat na transition metal ng ikatlong hanay, sa grupo 7 ng periodic table. Sa tinatayang karaniwang konsentrasyon na 1 bahagi bawat bilyon (ppb), ang renyo ay isa sa pinakabihirang elemento sa crust ng Daigdig. Ang renyo ang may ikatlong pinakamataas na melting point at ikalawang pinakamataas na boiling point sa lahat ng matatag na elemento, sa 5903 K. Kahawig ng renyo sa kemikal ang mangganesa at technetium, at pangunahin itong nakukuha bilang by-product ng pagkuha at pagdalisay ng mga ore ng molybdenum at tanso. Sa mga compound nito, nagpapakita ang renyo ng malawak na hanay ng oxidation state, mula −1 hanggang +7.",
    "fact": "Ang Renyo ay pang-2 sa 98 elemento sa pinakamataas na punto ng pagkatunaw: 3459 (K)."
   },
@@ -546,7 +546,7 @@
    "key": "osmium",
    "symbol": "Os",
    "name": "Osmyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang osmium ay isang elementong kemikal na may simbolong Os at atomic number na 76. Ito ay isang matigas, marupok, asul-puting transition metal sa platinum group. Ang osmium ay natuklasan noong 1803 ng English chemist na si Smithson Tennant. Ang pangalan ay nanggaling sa Greek na salita para sa amoy dahil sa malakas na amoy ng oxide nito. Ang osmium ay may pinakamataas na density sa lahat ng natural na nangyayaring elemento. Ito ay ginagamit sa mga alloy na may platinum at iridium para sa matibay na fountain pen nibs, electrical contacts, at iba pang mga aplikasyon na nangangailangan ng matinding tigas.",
    "fact": "Ang Osmyo ang may pinakamataas na densidad sa 99 elementong may naitalang halaga: 22.59 (g/cm^3)."
   },
@@ -554,7 +554,7 @@
    "key": "iridium",
    "symbol": "Ir",
    "name": "Iridyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang iridyo ay isang elementong kemikal na may simbolong Ir at atomic number na 77. Isang napakatigas, marupok, kulay-pilak na puting transition metal ng grupo ng platino, ang iridyo ay itinuturing na ikalawang pinakasiksik na metal (kasunod ng osmium) na may densidad na 22.56 g/cm3 ayon sa eksperimental na X-ray crystallography. Gayunman, sa temperatura ng silid at karaniwang presyon ng atmospera, kinalkula na ang densidad ng iridyo ay 22.65 g/cm3, 0.04 g/cm3 na mas mataas kaysa sa osmium na sinukat sa parehong paraan. Gayunpaman, ang eksperimental na halaga mula sa X-ray crystallography ang itinuturing na pinakatumpak, kaya ang iridyo ay itinuturing na ikalawang pinakasiksik na elemento. Ito ang metal na pinakamatibay laban sa kaagnasan, kahit sa temperaturang kasintaas ng 2000 °C. Bagaman ilang tunaw na asin at halogen lamang ang nakaaagnas sa solidong iridyo, ang pinong alikabok ng iridyo ay mas reaktibo at maaaring magliyab.",
    "fact": "Ang Iridyo ay pang-2 sa 99 elemento sa pinakamataas na densidad: 22.56 (g/cm^3)."
   },
@@ -562,7 +562,7 @@
    "key": "platinum",
    "symbol": "Pt",
    "name": "Platino",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang platino ay isang elementong kemikal na may simbolong Pt at atomic number na 78. Ito ay isang siksik, malleable, ductile, lubhang hindi reaktibo, mahalaga at kulay-pilak na puting transition metal. Ang pangalan nito ay nagmula sa Kastilang platino, na nangangahulugang \"maliit na pilak\".",
    "fact": "Ang Platino ay pang-3 sa 99 elemento sa pinakamataas na densidad: 21.45 (g/cm^3)."
   },
@@ -570,7 +570,7 @@
    "key": "gold",
    "symbol": "Au",
    "name": "Ginto",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang ginto ay isang elementong kemikal na may simbolong Au (mula sa Latin na aurum) at atomic number na 79, kaya isa ito sa mga likas na elementong may mataas na atomic number. Sa purong anyo, ito ay isang maliwanag, bahagyang mamula-mulang dilaw, siksik, malambot, malleable at ductile na metal. Sa kemikal, ang ginto ay isang transition metal at elemento ng grupo 11. Isa ito sa pinakahindi reaktibong elementong kemikal at solido sa karaniwang kondisyon. Madalas matagpuan ang ginto sa malaya at purong anyo, bilang mga tipak o butil, sa mga bato, sa mga ugat ng mineral, at sa mga alluvial na deposito. Bumubuo ito ng solid solution kasama ng likas na pilak (bilang electrum) at likas ding nakahalo sa tanso at palladium. Mas bihira, matatagpuan ito sa mga mineral bilang mga compound ng ginto, kadalasang kasama ng tellurium (mga gold telluride).",
    "fact": "Ang Ginto ay pang-3 sa 94 elemento sa pinakamataas na thermal conductivity: 318 W/(m·K)."
   },
@@ -578,35 +578,35 @@
    "key": "mercury",
    "symbol": "Hg",
    "name": "Asoge",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang asoge ay isang elementong kemikal na may simbolong Hg at atomic number na 80. Karaniwan itong tinatawag na quicksilver at dati ay pinangalanang hydrargyrum. Isang mabigat at kulay-pilak na elemento ng d-block, ang asoge ang tanging metalikong elemento na likido sa karaniwang temperatura at presyon; ang tanging ibang elementong likido sa ganitong kondisyon ay ang halogen na bromo, bagaman ang mga metal gaya ng sesyo, galyo at rubidium ay natutunaw nang bahagya lamang sa itaas ng temperatura ng silid."
   },
   {
    "key": "thallium",
    "symbol": "Tl",
    "name": "Talyo",
-   "group": "Post-transition metal",
+   "group": "Mga post-transition metal",
    "description": "Ang talyo ay isang elementong kemikal na may simbolong Tl at atomic number na 81. Ito ay isang kulay-abong post-transition metal na hindi matatagpuang malaya sa kalikasan. Kapag inihiwalay, kahawig ng talyo ang lata, ngunit nagbabago ang kulay nito kapag nalantad sa hangin. Hiwalay na natuklasan ng mga chemist na sina William Crookes at Claude-Auguste Lamy ang talyo noong 1861, sa mga latak ng paggawa ng sulfuric acid. Kapwa nila ginamit ang noo'y bagong paraan ng flame spectroscopy, kung saan naglalabas ang talyo ng kapansin-pansing berdeng spectral line. Ang pangalang thallium, mula sa Griyegong θαλλός, thallós, na nangangahulugang \"berdeng supling o sanga\", ay ibinigay ni Crookes. Inihiwalay ito nina Lamy at Crookes noong 1862; si Lamy sa pamamagitan ng electrolysis, at si Crookes sa pamamagitan ng presipitasyon at pagtunaw ng nabuong pulbos. Ipinakita ni Crookes ang talyo bilang pulbos na pinresipita ng sink sa International Exhibition, na binuksan noong 1 Mayo ng taong iyon."
   },
   {
    "key": "lead",
    "symbol": "Pb",
    "name": "Tingga",
-   "group": "Post-transition metal",
+   "group": "Mga post-transition metal",
    "description": "Ang tingga ay isang elementong kemikal na may simbolong Pb (mula sa Latin na plumbum) at atomic number na 82. Ito ay isang mabigat na metal na mas siksik kaysa sa karamihan ng karaniwang materyales. Malambot at malleable ang tingga, at medyo mababa ang melting point nito. Kapag bagong hiwa, kulay-pilak ang tingga na may bahid ng asul; kumukupas ito sa mapurol na kulay-abo kapag nalantad sa hangin. Ang tingga ang may pinakamataas na atomic number sa lahat ng matatag na elemento, at tatlo sa mga isotope nito ang dulo ng malalaking decay chain ng mas mabibigat na elemento."
   },
   {
    "key": "bismuth",
    "symbol": "Bi",
    "name": "Bismuto",
-   "group": "Post-transition metal",
+   "group": "Mga post-transition metal",
    "description": "Ang bismuto ay isang elementong kemikal na may simbolong Bi at atomic number na 83. Ito ay isang pentavalent na post-transition metal at isa sa mga pnictogen, na may mga katangiang kemikal na kahawig ng mas magagaan nitong kapatid sa grupo 15, ang arseniko at antimonyo. Maaaring likas na matagpuan ang purong bismuto, bagaman ang sulfide at oxide nito ang mahahalagang komersyal na ore. Ang malayang elemento ay 86% na kasing-siksik ng tingga. Ito ay isang marupok na metal na kulay-pilak na puti kapag bagong gawa, ngunit maaaring magkaroon ng makinang na kulay ang ibabaw nito dahil sa oksidasyon. Ang bismuto ang pinaka-diamagnetic na elemento sa kalikasan, at may isa sa pinakamababang thermal conductivity sa mga metal."
   },
   {
    "key": "polonium",
    "symbol": "Po",
    "name": "Polonyo",
-   "group": "Metaloyide",
+   "group": "Mga metalloid",
    "description": "Ang polonium ay isang elementong kemikal na may simbolong Po at atomic number na 84. Ito ay isang bihirang, lubhang radioactive metal. Ang polonium ay natuklasan noong 1898 nina Marie at Pierre Curie at pinangalanan mula sa homeland ni Marie na Poland. Ito ay ang unang elemento na natuklasan sa pamamagitan ng radioactivity nito. Ang polonium ay nag-emit ng alpha radiation at ginagamit bilang heat source sa mga space probe at bilang anti-static device. Dahil sa matinding radioactivity at toxicity nito, ang polonium ay dapat hawakan nang may lubhang pag-iingat.",
    "fact": "Ang Polonyo ay pang-2 sa 89 elemento sa pinakamababang tiyak na kapasidad ng init: 0.094 J/(g·K)."
   },
@@ -614,14 +614,14 @@
    "key": "astatine",
    "symbol": "At",
    "name": "Astatino",
-   "group": "Haloheno",
+   "group": "Mga halogen",
    "description": "Ang astatino ay isang elementong kemikal na may simbolong At at atomic number na 85. Ito ang pinakabihirang likas na elemento sa crust ng Daigdig, at nabubuo lamang bilang produkto ng pagkabulok ng iba't ibang mas mabibigat na elemento. Lahat ng isotope ng astatino ay panandalian; ang pinakamatatag ay ang astatine-210, na may half-life na 8.1 oras. Hindi pa kailanman nakabuo ng sample ng purong elemento, dahil ang anumang nakikitang dami nito ay agad na magiging singaw dahil sa init ng sarili nitong radyoaktibidad."
   },
   {
    "key": "radon",
    "symbol": "Rn",
    "name": "Radon",
-   "group": "Marangal na gas",
+   "group": "Mga noble gas",
    "description": "Ang radon ay isang elementong kemikal na may simbolong Rn at atomic number na 86. Ito ay isang radyoaktibo, walang kulay, walang amoy at walang lasang noble gas. Likas itong matatagpuan sa napakaliit na dami bilang isang yugto sa karaniwang radioactive decay chain kung saan dahan-dahang nabubulok ang toryo at uranyo tungo sa tingga at iba't ibang panandaliang radyoaktibong elemento. Ang radon mismo ang tuwirang produkto ng pagkabulok ng radyo. Ang pinakamatatag nitong isotope, ang Rn-222, ay may half-life na 3.8 araw, kaya ang radon ay isa sa pinakabihirang elemento dahil napakabilis nitong mabulok. Gayunman, dahil ang toryo at uranyo ay dalawa sa pinakakaraniwang radyoaktibong elemento sa Daigdig, at mayroon silang tatlong isotope na napakahaba ng half-life (sa antas ng ilang bilyong taon), mananatili ang radon sa Daigdig hanggang sa malayong hinaharap sa kabila ng maikli nitong half-life, dahil patuloy itong nabubuo. Ang pagkabulok ng radon ay lumilikha ng maraming iba pang panandaliang nuclide na tinatawag na radon daughters, na nagtatapos sa mga matatag na isotope ng tingga.",
    "fact": "Ang Radon ang may pinakamababang thermal conductivity sa 94 elementong may naitalang halaga: 0.00361 W/(m·K)."
   },
@@ -629,7 +629,7 @@
    "key": "francium",
    "symbol": "Fr",
    "name": "Fransyo",
-   "group": "Alkaline metal",
+   "group": "Mga alkali metal",
    "description": "Ang francium ay isang elementong kemikal na may simbolong Fr at atomic number na 87. Ito ay isang lubhang radioactive alkali metal na natuklasan noong 1939 ng French chemist na si Marguerite Perey sa Radium Institute sa Paris. Ito ay pinangalanan mula sa France. Ang francium ay isa sa pinaka-unstable sa natural na nangyayaring mga elemento. Dahil sa kanyang extreme rarity at radioactivity, napakaliit lamang ng pananaliksik ang naisakatuparan sa mga chemical properties ng francium. Tinatantya na mayroon lamang humigit-kumulang 30 grams ng francium sa buong earth's crust sa anumang naibigay na oras.",
    "fact": "Ang Fransyo ang may pinakamababang elektronegatibidad sa 96 elementong may naitalang halaga: 0.79."
   },
@@ -637,56 +637,56 @@
    "key": "radium",
    "symbol": "Ra",
    "name": "Radyo",
-   "group": "Alkaline earth metal",
+   "group": "Mga alkaline earth metal",
    "description": "Ang radyo ay isang elementong kemikal na may simbolong Ra at atomic number na 88. Ito ang ikaanim na elemento sa grupo 2 ng periodic table, na kilala rin bilang mga alkaline earth metal. Kulay-pilak na puti ang purong radyo, ngunit madali itong tumutugon sa nitroheno (sa halip na oksiheno) kapag nalantad sa hangin, at bumubuo ng itim na suson ng radium nitride (Ra3N2) sa ibabaw. Lahat ng isotope ng radyo ay lubhang radyoaktibo, at ang pinakamatatag ay ang radium-226, na may half-life na 1600 taon at nabubulok tungo sa gas na radon (partikular, ang isotope na radon-222). Kapag nabubulok ang radyo, naglalabas ito ng ionizing radiation, na maaaring magpasigla sa mga fluorescent na kemikal at magdulot ng radioluminescence."
   },
   {
    "key": "actinium",
    "symbol": "Ac",
    "name": "Aktinyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang Actinium ay isang elementong kemikal na may simbolong Ac at atomic number 89. Unang inihiwalay ito ng kemikal na Pranses na si André-Louis Debierne noong 1899. Kalaunan, malayang inihiwalay din ito ni Friedrich Oskar Giesel noong 1902 at, hindi alam na ito ay kilang alam na, binigyan ito ng pangalang emanium. Ang Actinium ay nagbigay ng pangalan sa serye ng actinide, isang grupo ng 15 katulad na elemento sa pagitan ng actinium at lawrencium sa periodic table. Ito rin ay kung minsan ay itinuturing na una sa 15 metal na transisyon ng ika-7 panahon, bagaman ang lawrencium ay mas kadalasang binibigyan ng posisyong iyon. Kasama ng polonium, radium, at radon, ang actinium ay isa sa unang mga radioactive element na hindi primordial na nahiwalay."
   },
   {
    "key": "thorium",
    "symbol": "Th",
    "name": "Toryo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang toryo ay isang bahagyang radyoaktibo at metalikong elementong kemikal na may simbolong Th at atomic number na 90. Kulay-pilak ang toryo at nangingitim kapag nalantad sa hangin, kapag bumubuo ng thorium dioxide; ito ay katamtamang tigas, malleable, at may mataas na melting point. Ang toryo ay isang electropositive na actinide na ang kimika ay pinangingibabawan ng +4 na oxidation state; medyo reaktibo ito at maaaring magliyab sa hangin kapag pinong-pino."
   },
   {
    "key": "protactinium",
    "symbol": "Pa",
    "name": "Protaktinyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang protaktinyo (dating protoactinium) ay isang elementong kemikal na may simbolong Pa at atomic number na 91. Ito ay isang siksik, kulay-pilak na abong actinide na metal na madaling tumugon sa oksiheno, singaw ng tubig at mga inorganikong asido. Bumubuo ito ng iba't ibang compound kung saan karaniwang nasa +5 na oxidation state ang protaktinyo, ngunit maaari rin itong nasa +4 at maging +3 o +2. Ang konsentrasyon ng protaktinyo sa crust ng Daigdig ay karaniwang ilang bahagi bawat trilyon, ngunit maaaring umabot sa ilang bahagi bawat milyon sa ilang deposito ng uraninite. Dahil sa pagiging bihira, mataas na radyoaktibidad at mataas na pagkalason nito, wala pang gamit ang protaktinyo sa labas ng siyentipikong pananaliksik, at para rito, karaniwan itong kinukuha mula sa gamit nang nuclear fuel."
   },
   {
    "key": "uranium",
    "symbol": "U",
    "name": "Uranyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang uranyo ay isang elementong kemikal na may simbolong U at atomic number na 92. Ito ay isang kulay-pilak na abong metal sa serye ng actinide ng periodic table. Ang isang atom ng uranyo ay may 92 proton at 92 electron, at 6 dito ang valence electron. Bahagyang radyoaktibo ang uranyo dahil hindi matatag ang lahat ng isotope nito; ang half-life ng mga likas nitong isotope ay mula 159,200 taon hanggang 4.5 bilyong taon. Ang pinakakaraniwang isotope sa likas na uranyo ay ang uranium-238 (na may 146 neutron at bumubuo ng mahigit 99% ng uranyo sa Daigdig) at uranium-235 (na may 143 neutron). Ang uranyo ang may pinakamataas na atomic weight sa mga primordial na elemento. Ang densidad nito ay humigit-kumulang 70% na mas mataas kaysa sa tingga, at bahagyang mas mababa kaysa sa ginto o tungsteno. Likas itong matatagpuan sa mababang konsentrasyon na ilang bahagi bawat milyon sa lupa, bato at tubig, at komersyal na kinukuha mula sa mga mineral na may uranyo gaya ng uraninite."
   },
   {
    "key": "neptunium",
    "symbol": "Np",
    "name": "Neptunyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang neptunium ay isang elementong kemikal na may simbolong Np at atomic number na 93. Ito ay isang radioactive actinide metal at ang unang transuranic element na na-synthesize. Ang neptunium ay natuklasan noong 1940 nina Edwin McMillan at Philip Abelson sa University of California, Berkeley. Ito ay pinangalanan mula sa planetang Neptune, na lampas sa Uranus, sa analogy kung paano ang neptunium ay lampas sa uranium sa periodic table. Ang neptunium ay pangunahing ginagamit sa neutron detection at sa produksyon ng plutonium-238."
   },
   {
    "key": "plutonium",
    "symbol": "Pu",
    "name": "Plutonyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang plutonium ay isang radioactive na elementong kemikal na may simbolong Pu at atomic number na 94. Ito ay isang actinide metal na may pilak na kulay na nag-oxidize papunta sa matte gray. Ang plutonium ay unang na-synthesize noong 1940 nina Glenn T. Seaborg at ng kanyang koponan sa University of California, Berkeley. Ito ay pinangalanan mula sa dwarf planet na Pluto. Ang plutonium ay fissile at ginagamit bilang fuel sa mga nuclear reactor at sa nuclear weapons. Kahit na maliliit na dami ng plutonium ay lubhang nakakalason at radioactive."
   },
   {
    "key": "americium",
    "symbol": "Am",
    "name": "Amerisyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang americium ay isang sintetikong radioactive na elementong kemikal na may simbolong Am at atomic number na 95. Ito ay kabilang sa serye ng actinide at unang natuklasan nina Glenn T. Seaborg at ng kanyang koponan sa University of California, Berkeley noong 1944. Ang elemento ay pinangalanan mula sa America, na katulad ng europium. Ang americium ay ginagawa sa pamamagitan ng neutron bombardment ng plutonium sa mga nuclear reactor. Ito ay pangunahing ginagam it sa ionizing smoke detectors at bilang mapagkukunan ng alpha radiation sa iba't ibang siyentipiko at industriyal na aplikasyon.",
    "fact": "Ang Amerisyo ay pang-3 sa 89 elemento sa pinakamababang tiyak na kapasidad ng init: 0.11 J/(g·K)."
   },
@@ -694,161 +694,161 @@
    "key": "curium",
    "symbol": "Cm",
    "name": "Kuryo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang kuryo ay isang transuranic at radyoaktibong elementong kemikal na may simbolong Cm at atomic number na 96. Ang elementong ito ng serye ng actinide ay ipinangalan kina Marie at Pierre Curie, na kapwa kilala sa kanilang pananaliksik sa radyoaktibidad. Unang sinadyang nagawa at nakilala ang kuryo noong Hulyo 1944 ng grupo ni Glenn T. Seaborg sa University of California, Berkeley. Inilihim ang pagkatuklas at inilabas lamang sa publiko noong Nobyembre 1947. Karamihan ng kuryo ay ginagawa sa pamamagitan ng pagtama ng mga neutron sa uranyo o plutonium sa mga nuclear reactor – ang isang tonelada ng gamit nang nuclear fuel ay may humigit-kumulang 20 gramo ng kuryo."
   },
   {
    "key": "berkelium",
    "symbol": "Bk",
    "name": "Berkelyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang berkelyo ay isang transuranic at radyoaktibong elementong kemikal na may simbolong Bk at atomic number na 97. Ito ay kabilang sa serye ng actinide at ng mga transuranium na elemento. Ipinangalan ito sa lungsod ng Berkeley, California, kung saan naroon ang Lawrence Berkeley National Laboratory (noon ay University of California Radiation Laboratory) na nakatuklas dito noong Disyembre 1949. Ang berkelyo ang ikalimang transuranium na elementong natuklasan, kasunod ng neptunium, plutonium, curium at americium."
   },
   {
    "key": "californium",
    "symbol": "Cf",
    "name": "Kalifornyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang californium ay isang radioactive na elementong kemikal na may simbolong Cf at atomic number na 98. Ito ay isang actinide na unang na-synthesize sa University of California, Berkeley noong 1950. Ang elemento ay pinangalanan mula sa estado ng California at sa unibersidad. Ang californium-252 ay isang malakas na neutron source at ginagamit sa pagbabarena para sa langis at tubig, pati na rin upang simulan ang mga nuclear reactor. Ito ay isa sa mga pinaka-toxic na sangkap na umiiral at dapat hawakan nang may lubhang pag-iingat."
   },
   {
    "key": "einsteinium",
    "symbol": "Es",
    "name": "Aynstaynyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang aynstaynyo ay isang sintetikong elemento na may simbolong Es at atomic number na 99. Bilang kasapi ng serye ng actinide, ito ang ikapitong transuranic na elemento. Natuklasan ang aynstaynyo bilang bahagi ng mga labi ng unang pagsabog ng hydrogen bomb noong 1952, at ipinangalan kay Albert Einstein. Ang pinakakaraniwan nitong isotope, ang einsteinium-253 (half-life na 20.47 araw), ay artipisyal na ginagawa mula sa pagkabulok ng californium-253 sa iilang nakalaang high-power nuclear reactor, na may kabuuang ani na mga isang milligram bawat taon. Kasunod ng paggawa sa reactor ang masalimuot na proseso ng paghihiwalay ng einsteinium-253 mula sa iba pang actinide at sa mga produkto ng kanilang pagkabulok. Ang iba pang isotope ay ginagawa sa iba't ibang laboratoryo, ngunit sa mas maliliit na dami, sa pamamagitan ng pagtama ng magagaang ion sa mabibigat na actinide. Dahil kakaunti ang nagagawang aynstaynyo at maikli ang half-life ng isotope nitong pinakamadaling gawin, halos wala pa itong praktikal na gamit sa labas ng pangunahing siyentipikong pananaliksik. Partikular, ginamit ang aynstaynyo noong 1955 upang gawin sa unang pagkakataon ang 17 atom ng bagong elementong mendelevium."
   },
   {
    "key": "fermium",
    "symbol": "Fm",
    "name": "Fermyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang fermyo ay isang sintetikong elemento na may simbolong Fm at atomic number na 100. Ito ay isang actinide at ang pinakamabigat na elementong mabubuo sa pamamagitan ng pagtama ng neutron sa mas magagaang elemento, kaya ito rin ang huling elementong magagawa sa nakikitang dami, bagaman hindi pa nakagagawa ng purong metal na fermyo. May kabuuang 19 na isotope na kilala, at ang Fm-257 ang pinakamatagal mabuhay, na may half-life na 100.5 araw."
   },
   {
    "key": "mendelevium",
    "symbol": "Md",
    "name": "Mendelebyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang mendelebyo ay isang sintetikong elemento na may simbolong Md (dating Mv) at atomic number na 101. Isang metalikong radyoaktibong transuranic na elemento sa serye ng actinide, ito ang unang elemento ayon sa atomic number na sa kasalukuyan ay hindi magagawa sa nakikitang dami sa pamamagitan ng pagtama ng neutron sa mas magagaang elemento. Ito ang ikatlo mula sa huling actinide at ang ikasiyam na transuranic na elemento. Magagawa lamang ito sa mga particle accelerator sa pamamagitan ng pagtama ng mga charged particle sa mas magagaang elemento. May kabuuang labimpitong isotope ng mendelebyo na kilala, at ang pinakamatatag ay ang Md-258 na may half-life na 51 araw; gayunman, ang mas panandaliang Md-256 (half-life na 1.17 oras) ang pinakakaraniwang ginagamit sa kimika dahil magagawa ito sa mas malaking dami."
   },
   {
    "key": "nobelium",
    "symbol": "No",
    "name": "Nobelyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang nobelyo ay isang sintetikong elementong kemikal na may simbolong No at atomic number na 102. Ipinangalan ito bilang parangal kay Alfred Nobel, ang imbentor ng dinamita at tagapagtaguyod ng agham. Isang radyoaktibong metal, ito ang ikasampung transuranic na elemento at ang ikalawa mula sa huling kasapi ng serye ng actinide. Tulad ng lahat ng elementong may atomic number na higit sa 100, magagawa lamang ang nobelyo sa mga particle accelerator sa pamamagitan ng pagtama ng mga charged particle sa mas magagaang elemento. May kabuuang labindalawang isotope ng nobelyo na kilala; ang pinakamatatag ay ang No-259 na may half-life na 58 minuto, ngunit ang mas panandaliang No-255 (half-life na 3.1 minuto) ang pinakakaraniwang ginagamit sa kimika dahil magagawa ito sa mas malaking dami."
   },
   {
    "key": "lawrencium",
    "symbol": "Lr",
    "name": "Lawrensyo",
-   "group": "Aktinido",
+   "group": "Mga actinide",
    "description": "Ang lawrensyo ay isang sintetikong elementong kemikal na may simbolong Lr (dating Lw) at atomic number na 103. Ipinangalan ito kay Ernest Lawrence, ang imbentor ng cyclotron, isang aparatong ginamit upang matuklasan ang maraming artipisyal na radyoaktibong elemento. Isang radyoaktibong metal, ang lawrensyo ang ikalabing-isang transuranic na elemento at ang huling kasapi ng serye ng actinide. Tulad ng lahat ng elementong may atomic number na higit sa 100, magagawa lamang ang lawrensyo sa mga particle accelerator sa pamamagitan ng pagtama ng mga charged particle sa mas magagaang elemento. Labintatlong isotope ng lawrensyo ang kilala sa kasalukuyan; ang pinakamatatag ay ang Lr-266, na may half-life na 11 oras, ngunit ang mas panandaliang Lr-260 (half-life na 2.7 minuto) ang pinakakaraniwang ginagamit sa kimika dahil magagawa ito sa mas malaking dami."
   },
   {
    "key": "rutherfordium",
    "symbol": "Rf",
    "name": "Ruderpordyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang ruderpordyo ay isang sintetikong elementong kemikal na may simbolong Rf at atomic number na 104, na ipinangalan sa pisikong taga-New Zealand na si Ernest Rutherford. Bilang sintetikong elemento, hindi ito matatagpuan sa kalikasan at magagawa lamang sa laboratoryo. Ito ay radyoaktibo; ang pinakamatatag na kilalang isotope, ang Rf-267, ay may half-life na humigit-kumulang 1.3 oras."
   },
   {
    "key": "dubnium",
    "symbol": "Db",
    "name": "Dubnyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang dubnyo ay isang sintetikong elementong kemikal na may simbolong Db at atomic number na 105. Lubhang radyoaktibo ang dubnyo: ang pinakamatatag na kilalang isotope, ang dubnium-268, ay may half-life na humigit-kumulang 28 oras. Lubha nitong nililimitahan kung gaano kalawak mapag-aaralan ang dubnyo."
   },
   {
    "key": "seaborgium",
    "symbol": "Sg",
    "name": "Siborgyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang siborgyo ay isang sintetikong elementong kemikal na may simbolong Sg at atomic number na 106. Ipinangalan ito sa Amerikanong nuclear chemist na si Glenn T. Seaborg. Bilang sintetikong elemento, magagawa ito sa laboratoryo ngunit hindi matatagpuan sa kalikasan. Ito rin ay radyoaktibo; ang pinakamatatag na kilalang isotope, ang Sg-269, ay may half-life na humigit-kumulang 14 minuto."
   },
   {
    "key": "bohrium",
    "symbol": "Bh",
    "name": "Bohryo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang bohryo ay isang sintetikong elementong kemikal na may simbolong Bh at atomic number na 107. Ipinangalan ito sa Danish na pisikong si Niels Bohr. Bilang sintetikong elemento, maaari itong gawin sa laboratoryo ngunit hindi matatagpuan sa kalikasan. Lahat ng kilalang isotope ng bohryo ay lubhang radyoaktibo; ang pinakamatatag na kilalang isotope ay ang Bh-270, na may half-life na humigit-kumulang 61 segundo, bagaman ang hindi pa kumpirmadong Bh-278 ay maaaring may mas mahabang half-life na humigit-kumulang 690 segundo."
   },
   {
    "key": "hassium",
    "symbol": "Hs",
    "name": "Hasyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang hassium ay isang sintetikong elementong kemikal na may simbolong Hs at atomic number na 108. Ito ay kabilang sa mga transition metal at unang na-synthesize noong 1984 sa Gesellschaft für Schwerionenforschung sa Darmstadt, Germany. Ang elemento ay pinangalanan mula sa Latin na anyo ng pangalan ng German state ng Hesse. Dahil sa sobrang maikling half-life nito, napakaliit lamang ng pananaliksik ang naisakatuparan sa mga properties ng hassium. Inaasahang ito ay solid metal sa room temperature kung sapat na magagawa."
   },
   {
    "key": "meitnerium",
    "symbol": "Mt",
    "name": "Maytneryum",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang maytneryum ay isang sintetikong elementong kemikal na may simbolong Mt at atomic number na 109. Ito ay isang lubhang radyoaktibong sintetikong elemento (isang elementong hindi matatagpuan sa kalikasan ngunit magagawa sa laboratoryo). Ang pinakamatatag na kilalang isotope, ang meitnerium-278, ay may half-life na 4.5 segundo, bagaman ang hindi pa kumpirmadong meitnerium-282 ay maaaring may mas mahabang half-life na 67 segundo. Unang nagawa ng GSI Helmholtz Centre for Heavy Ion Research malapit sa Darmstadt, Alemanya, ang elementong ito noong 1982. Ipinangalan ito kay Lise Meitner."
   },
   {
    "key": "darmstadtium",
    "symbol": "Ds",
    "name": "Darmstadtyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang darmstadtyo ay isang elementong kemikal na may simbolong Ds at atomic number na 110. Ito ay isang lubhang radyoaktibong sintetikong elemento. Ang pinakamatatag na kilalang isotope, ang darmstadtium-281, ay may half-life na humigit-kumulang 12.7 segundo. Unang nagawa ang darmstadtyo noong 1994 ng GSI Helmholtz Centre for Heavy Ion Research malapit sa lungsod ng Darmstadt, Alemanya, na pinagmulan ng pangalan nito."
   },
   {
    "key": "roentgenium",
    "symbol": "Rg",
    "name": "Roentgenyo",
-   "group": "Transition metal",
+   "group": "Mga transition metal",
    "description": "Ang roentgenyo ay isang elementong kemikal na may simbolong Rg at atomic number na 111. Ito ay isang lubhang radyoaktibong sintetikong elemento na magagawa sa laboratoryo ngunit hindi matatagpuan sa kalikasan. Ang pinakamatatag na kilalang isotope, ang roentgenium-282, ay may half-life na 100 segundo, bagaman ang hindi pa kumpirmadong roentgenium-286 ay maaaring may mas mahabang half-life na humigit-kumulang 10.7 minuto. Unang nagawa ang roentgenyo noong 1994 ng GSI Helmholtz Centre for Heavy Ion Research malapit sa Darmstadt, Alemanya. Ipinangalan ito sa pisikong si Wilhelm Röntgen (binabaybay ding Roentgen), na nakatuklas ng X-ray."
   },
   {
    "key": "copernicium",
    "symbol": "Cn",
-   "name": "Kopernik opernisyo",
-   "group": "Transition metal",
+   "name": "Kopernisyo",
+   "group": "Mga transition metal",
    "description": "Ang kopernisyo ay isang sintetikong elementong kemikal na may simbolong Cn at atomic number na 112. Lubhang radyoaktibo ang mga kilala nitong isotope, at nagawa lamang sa laboratoryo. Ang pinakamatatag na kilalang isotope, ang copernicium-285, ay may half-life na humigit-kumulang 28 segundo. Unang nagawa ang kopernisyo noong 1996 ng GSI Helmholtz Centre for Heavy Ion Research malapit sa Darmstadt, Alemanya. Ipinangalan ito sa astronomong si Nicolaus Copernicus."
   },
   {
    "key": "nihonium",
    "symbol": "Nh",
    "name": "Nihonyo",
-   "group": "Transition metal",
+   "group": "Mga post-transition metal",
    "description": "Ang nihonium ay isang sintetikong elementong kemikal na may simbolong Nh at atomic number na 113. Ito ay isang lubhang radioactive transactinide. Ang elemento ay unang na-synthesize noong 2003 ng isang koponan ng research sa RIKEN sa Japan. Ito ay pinangalanan mula sa Japan, kung saan ang Nihon ay isang Japanese na pangalan para sa bansa. Dahil sa sobrang maikling half-life nito at sa kahirapan ng paggawa nito, napakaliit lamang ng pananaliksik ang naisakatuparan sa mga chemical properties ng nihonium. Ito ay isa sa mga pinakabagong na-confirm na elemento."
   },
   {
    "key": "flerovium",
    "symbol": "Fl",
    "name": "Flerovyo",
-   "group": "Transition metal",
+   "group": "Mga post-transition metal",
    "description": "Ang flerovium ay isang sintetikong elementong kemikal na may simbolong Fl at atomic number na 114. Ito ay isang lubhang radioactive transuranic metal. Ang elemento ay unang na-synthesize noong 1998 sa Joint Institute for Nuclear Research ng Russia. Ito ay pinangalanan mula sa Russian physicist na si Georgii Flerov. Dahil sa maikling half-life nito at sa kahirapan ng paggawa nito, napakaliit lamang ng pananaliksik ang naisakatuparan sa mga chemical properties ng flerovium. Ito ay isa sa mga pinakamabigat na elemento na ginawa."
   },
   {
    "key": "moscovium",
    "symbol": "Mc",
    "name": "Moskovyo",
-   "group": "Transition metal",
+   "group": "Mga post-transition metal",
    "description": "Ang Moscovium ay isang synthetic chemical element na may simbolong Mc at atomic number 115. Ito ay unang na-synthesize noong 2003 ng isang joint team ng mga Russian at American scientists sa Joint Institute for Nuclear Research (JINR) sa Dubna, Russia. Noong Disyembre 2015, kinikilala ito bilang isa sa apat na bagong elemento ng Working Group ng International Union of Pure and Applied Chemistry (IUPAC). Noong Nobyembre 28, 2016, opisyal na pinangalanan ito bilang moscovium pagkatapos ng Moscow region, na naglalarawan sa Moscow, Dubna, at JINR. Ito ay extremely radioactive; ang pinakamahaba ang buhay na kilalang isotope, moscovium-290, ay may half-life na humigit-kumulang 0.65 segundo."
   },
   {
    "key": "livermorium",
    "symbol": "Lv",
    "name": "Livermoryo",
-   "group": "Transition metal",
+   "group": "Mga post-transition metal",
    "description": "Ang livermorium ay isang sintetikong elementong kemikal na may simbolong Lv at atomic number na 116. Ito ay isang lubhang radioactive transactinide. Ang elemento ay unang na-synthesize noong 2000 sa Joint Institute for Nuclear Research ng Russia na nakikipagtulungan sa Lawrence Livermore National Laboratory. Ito ay pinangalanan mula sa Lawrence Livermore National Laboratory at sa lungsod ng Livermore. Dahil sa sobrang maikling half-life nito, napakaliit lamang ng pananaliksik ang naisakatuparan sa mga properties ng livermorium. Inaasahang ito ay solid metal sa room temperature."
   },
   {
    "key": "tennessine",
    "symbol": "Ts",
    "name": "Teneso",
-   "group": "Haloheno",
+   "group": "Mga halogen",
    "description": "Ang tennessine ay isang sintetikong elementong kemikal na may simbolong Ts at atomic number na 117. Ito ay isang lubhang radioactive transactinide at isa sa mga pinakabagong natuklasang elemento. Ang tennessine ay unang na-synthesize noong 2009 sa pamamagitan ng collaboration sa pagitan ng mga researcher sa Russia at sa USA. Ito ay pinangalanan mula sa estado ng Tennessee at sa rehiyon ng Tennessee na kinabibilangan ng Oak Ridge National Laboratory. Dahil sa sobrang maikling half-life nito, napakaliit lamang ng pananaliksik ang naisakatuparan sa mga chemical properties ng tennessine."
   },
   {
    "key": "oganesson",
    "symbol": "Og",
    "name": "Oganeson",
-   "group": "Marangal na gas",
+   "group": "Mga noble gas",
    "description": "Ang oganesson ay isang sintetikong elementong kemikal na may simbolong Og at atomic number na 118. Ito ay ang pinakamabigat na kilalang elemento at kumpleto ang period 7 ng periodic table. Ang oganesson ay unang na-synthesize noong 2002 sa Joint Institute for Nuclear Research ng Russia. Ito ay pinangalanan mula sa Russian nuclear physicist na si Yuri Oganessian. Dahil sa sobrang maikling half-life nito, walang macroscopic na dami ng oganesson ang ginawa at napakaliit lamang ang alam tungkol sa mga properties nito. Ito ay preliminaryong na-classify bilang noble gas, ngunit inaasahang magkakaroon ng deviant na mga properties."
   }
  ],

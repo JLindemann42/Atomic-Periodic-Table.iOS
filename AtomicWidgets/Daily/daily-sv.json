@@ -4,7 +4,7 @@
    "key": "hydrogen",
    "symbol": "H",
    "name": "Väte",
-   "group": "Andra icke-metaller",
+   "group": "Övriga icke-metaller",
    "description": "Väte är det kemiska grundämnet med symbolen H och atomnummer 1. Med en standardatommassa på 1,008 är väte det lättaste grundämnet i periodiska systemet. Väte är det mest förekommande kemiska ämnet i universum och utgör ungefär 75% av all baryonisk massa. Icke-kvarlevande stjärnor består huvudsakligen av väte i plasmatillstånd. Det vanligaste isotopet av väte (symbolen 1H) består av en proton, en elektron och ingen neutron. I atomär form på jorden är väte extremt sällsynt, medan den molekylära formen H2 eller diväte främst produceras industriellt från kolväten eller genom elektrolys av vatten. Väte används oftast industriellt för att hydrering av omättade fetter och oljor samt för produktion av ammoniak.",
    "fact": "Väte har lägst densitet av de 99 grundämnen som har ett uppmätt värde: 0.0000899 (g/cm^3)."
   },
@@ -28,7 +28,7 @@
    "key": "beryllium",
    "symbol": "Be",
    "name": "Beryllium",
-   "group": "Alkalisk jordmetall",
+   "group": "Alkaliska jordartsmetaller",
    "description": "Beryllium är ett kemiskt grundämne med symbolen Be och atomnummer 4. Det är ett relativt sällsynt grundämne i universum och bildas oftast när större atomkärnor som kolliderat med kosmisk strålning splittras (spallation). I stjärnornas inre förbrukas beryllium när det fusioneras till tyngre grundämnen. Det är ett tvåvärt grundämne som i naturen bara förekommer bundet till andra grundämnen i mineral. Kända ädelstenar som innehåller beryllium är beryll (akvamarin, smaragd) och krysoberyll. Som fritt grundämne är det en stålgrå, stark, lätt och spröd alkalisk jordartsmetall."
   },
   {
@@ -42,7 +42,7 @@
    "key": "carbon",
    "symbol": "C",
    "name": "Kol",
-   "group": "Annan icke-metall",
+   "group": "Övriga icke-metaller",
    "description": "Kol (latin carbo, \"kol\") är ett kemiskt grundämne med symbolen C och atomnummer 6. Det är en icke-metall och fyrvärt, vilket innebär att fyra elektroner är tillgängliga för kovalenta kemiska bindningar. Det tillhör grupp 14 i periodiska systemet. Kol utgör bara omkring 0,025 procent av jordskorpan. Tre isotoper förekommer naturligt: C-12 och C-13 är stabila, medan C-14 är en radionuklid med en halveringstid på omkring 5 730 år. Kol är ett av de få grundämnen som varit kända sedan antiken.",
    "fact": "Kol har högst smältvärme av de 95 grundämnen som har ett uppmätt värde: 117 (kJ/mol)."
   },
@@ -50,14 +50,14 @@
    "key": "nitrogen",
    "symbol": "N",
    "name": "Kväve",
-   "group": "Annan icke-metall",
+   "group": "Övriga icke-metaller",
    "description": "Kväve är det kemiska grundämnet med symbolen N och atomnummer 7. Det upptäcktes och isolerades först av den skotske läkaren Daniel Rutherford 1772. Även om Carl Wilhelm Scheele och Henry Cavendish hade oberoende utfört samma experiment vid ungefär samma tid observerade Rutherford att det var en konstituent av luft och publicerade sina upptäckter först. Namnet kväve härrör från grekiskans nitron och -gen som betyder \"saltpeter-bildande\". Antoine Lavoisier föreslog istället namnet azote, från grekiskans άζωτος som betyder \"livlös\", eftersom det inte stöder andning eller förbränning. Kväve är ett färglöst och luktfritt diatomiskt gas vid standardförhållanden och utgör cirka 78% av jordens atmosfär, vilket gör det till det vanligaste grundämnet i atmosfären."
   },
   {
    "key": "oxygen",
    "symbol": "O",
    "name": "Syre",
-   "group": "Annan icke-metall",
+   "group": "Övriga icke-metaller",
    "description": "Syre är det kemiska grundämnet med symbolen O och atomnummer 8. Det är en medlem av kalcogengruppen i det periodiska systemet, en mycket reaktiv icke-metall och ett oxideringsmedel som lätt bildar oxider med de flesta grundämnen samt med andra föreningar. Efter väte och helium är syre det tredje vanligaste grundämnet i universum, mätt i massa. Vid standardtemperatur och tryck bildar två syreatomer diatomisk disyregas, en färglös och luktfri gas med formeln O2. Diatomisk syre utgör 20,95% av jordens atmosfär, även om denna del förändrades mycket under långa tidsperioder på jorden. Syre utgör nästan hälften av jordens skorpa i form av oxidmineral.",
    "fact": "Syre ligger på plats 2 av 96 grundämnen för högst elektronegativitet: 3.44."
   },
@@ -88,14 +88,14 @@
    "key": "magnesium",
    "symbol": "Mg",
    "name": "Magnesium",
-   "group": "Alkaliska jordmetaller",
+   "group": "Alkaliska jordartsmetaller",
    "description": "Magnesium är ett kemiskt grundämne med symbolen Mg och atomnummer 12. Det är ett blankt, grått fast ämne som fysiskt liknar de fem övriga grundämnena i den andra kolumnen i periodiska systemet (grupp 2, de alkaliska jordartsmetallerna): alla grundämnen i grupp 2 har samma elektronkonfiguration i det yttersta elektronskalet och liknande kristallstruktur."
   },
   {
    "key": "aluminium",
    "symbol": "Al",
    "name": "Aluminium",
-   "group": "Post-övergångsmetaller",
+   "group": "Övriga metaller",
    "description": "Aluminium är ett kemiskt grundämne med symbolen Al och atomnummer 13. Det är en silvervit, mjuk, omagnetisk och duktil metall i borgruppen. Räknat i massa utgör aluminium omkring 8 % av jordskorpan, där det är det tredje vanligaste grundämnet (efter syre och kisel) och den vanligaste metallen. I jordmanteln därunder är aluminium däremot mindre vanligt. Den viktigaste aluminiummalmen är bauxit. Metalliskt aluminium är mycket reaktivt, så gediget aluminium är sällsynt och förekommer bara i extremt reducerande miljöer. I stället finns det bundet i över 270 olika mineral."
   },
   {
@@ -109,14 +109,14 @@
    "key": "phosphorus",
    "symbol": "P",
    "name": "Fosfor",
-   "group": "Annan icke-metall",
+   "group": "Övriga icke-metaller",
    "description": "Fosfor är ett kemiskt grundämne med symbolen P och atomnummer 15. Grundämnet fosfor förekommer i två huvudformer, vit fosfor och röd fosfor, men eftersom det är mycket reaktivt finns det aldrig fritt på jorden. Halten i jordskorpan är omkring ett gram per kilogram (jämför koppar med omkring 0,06 gram). I mineral förekommer fosfor i allmänhet som fosfat."
   },
   {
    "key": "sulfur",
    "symbol": "S",
    "name": "Svavel",
-   "group": "Annan icke-metall",
+   "group": "Övriga icke-metaller",
    "description": "Sulfur (in British English, sulphur) är ett kemiskt grundämne med symbolen S och atomnummer 16. Det är abundant, multivalent and nonmetallic. Under normal conditions, sulfur atoms form cyclic octatomic molecules with a chemical formula S8. Elemental sulfur is a bright yellow, crystalline solid at room temperature."
   },
   {
@@ -145,7 +145,7 @@
    "key": "calcium",
    "symbol": "Ca",
    "name": "Kalcium",
-   "group": "Alkaliska jordmetaller",
+   "group": "Alkaliska jordartsmetaller",
    "description": "Kalcium är ett kemiskt grundämne med symbolen Ca och atomnummer 20. Som alkalisk jordartsmetall är kalcium en reaktiv metall som bildar ett mörkt lager av oxid och nitrid i luft. Dess fysikaliska och kemiska egenskaper liknar mest de tyngre släktingarna strontium och barium. Det är det femte vanligaste grundämnet i jordskorpan och den tredje vanligaste metallen, efter järn och aluminium. Den vanligaste kalciumföreningen på jorden är kalciumkarbonat, som finns i kalksten och i fossila rester av tidigt liv i haven; gips, anhydrit, fluorit och apatit är också källor till kalcium. Namnet kommer av latinets calx, \"kalk\", som framställdes genom att bränna kalksten."
   },
   {
@@ -223,7 +223,7 @@
    "key": "gallium",
    "symbol": "Ga",
    "name": "Gallium",
-   "group": "Post-övergångsmetaller",
+   "group": "Övriga metaller",
    "description": "Gallium är ett kemiskt grundämne med symbolen Ga och atomnummer 31. Vid standardtemperatur och standardtryck är gallium en mjuk, silverfärgad metall; i flytande form blir det silvervitt. Om för stor kraft används kan gallium spricka med musselformade brottytor. Det står i grupp 13 i periodiska systemet och liknar därför gruppens övriga metaller, aluminium, indium och tallium. Gallium förekommer inte fritt i naturen, utan som gallium(III)-föreningar i spårmängder i zinkmalmer och i bauxit. Grundämnet är flytande vid temperaturer över 29,76 °C (85,57 °F) och smälter i handen vid människans normala kroppstemperatur, 37 °C (99 °F)."
   },
   {
@@ -244,7 +244,7 @@
    "key": "selenium",
    "symbol": "Se",
    "name": "Selen",
-   "group": "Andra icke-metaller",
+   "group": "Övriga icke-metaller",
    "description": "Selen är ett kemiskt grundämne med symbolen Se och atomnummer 34. Det är en icke-metall med egenskaper som ligger mellan svavel och tellur. Selen upptäcktes år 1817 av den svenske kemisten Jöns Jacob Berzelius. Namnet kommer från det grekiska ordet för måne, selene. Selen är essentiellt för många organismer i små mängder men giftigt i större doser. Det används i fotoceller, kopieringsmaskiner, solceller och som tillsats i glas för att ge det en röd färg."
   },
   {
@@ -273,7 +273,7 @@
    "key": "strontium",
    "symbol": "Sr",
    "name": "Strontium",
-   "group": "Alkaliska jordmetaller",
+   "group": "Alkaliska jordartsmetaller",
    "description": "Strontium är det kemiska grundämnet med symbolen Sr och atomnummer 38. En jordalkalimetall, strontium är ett mjukt silver-vitt gulaktigt metalliskt grundämne som är mycket kemiskt reaktivt. Metallen bildar en mörk oxidfilm när den exponeras för luft. Strontium har fysiska och kemiska egenskaper som liknar dess två vertikala grannar i periodiska systemet, kalcium och barium. Det förekommer naturligt huvudsakligen i mineralerna celestin och strontianit och utvinns främst från det förra. Både strontium och strontianit är uppkallade efter Strontian, en by i Skottland nära vilken mineralet först upptäcktes. Strontium används främst i fyrverkerier för dess karmosinröda färg."
   },
   {
@@ -351,14 +351,14 @@
    "key": "indium",
    "symbol": "In",
    "name": "Indium",
-   "group": "Post-övergångsmetaller",
+   "group": "Övriga metaller",
    "description": "Indium är ett kemiskt grundämne med symbolen In och atomnummer 49. Indium är den mjukaste metallen som inte är en alkalimetall. Det är en silvervit metall som liknar tenn till utseendet. Det är en post-övergångsmetall som utgör 0,21 miljondelar av jordskorpan. Indium har högre smältpunkt än natrium och gallium, men lägre än litium och tenn. Kemiskt liknar indium gallium och tallium, och dess egenskaper ligger i stort sett mellan dessa två. Indium upptäcktes 1863 av Ferdinand Reich och Hieronymous Theodor Richter med spektroskopiska metoder. De gav det namn efter den indigoblå linjen i dess spektrum. Indium isolerades året därpå."
   },
   {
    "key": "tin",
    "symbol": "Sn",
    "name": "Tenn",
-   "group": "Post-övergångsmetaller",
+   "group": "Övriga metaller",
    "description": "Tenn är ett kemiskt grundämne med symbolen Sn (av latinets stannum) och atomnummer 50. Tenn är en silverfärgad metall med en svagt gul ton. Liksom indium är tenn så mjukt att det kan skäras utan större kraft. När en tennstång böjs hörs det så kallade tennskriket, när tennkristallerna glider och omformas; samma egenskap har indium, kadmium och fruset kvicksilver."
   },
   {
@@ -402,7 +402,7 @@
    "key": "barium",
    "symbol": "Ba",
    "name": "Barium",
-   "group": "Alkaliska jordmetaller",
+   "group": "Alkaliska jordartsmetaller",
    "description": "Barium är ett kemiskt grundämne med symbolen Ba och atomnummer 56. Det är det femte grundämnet i grupp 2 och en mjuk, silverfärgad alkalisk jordartsmetall. På grund av sin höga kemiska reaktivitet förekommer barium aldrig fritt i naturen. Dess hydroxid, som före modern tid kallades baryt, förekommer inte som mineral men kan framställas genom upphettning av bariumkarbonat.",
    "fact": "Barium ligger på plats 3 av 86 grundämnen för högst atomradie (beräknad): 253 (pm)."
   },
@@ -585,21 +585,21 @@
    "key": "thallium",
    "symbol": "Tl",
    "name": "Tallium",
-   "group": "Post-övergångsmetaller",
+   "group": "Övriga metaller",
    "description": "Tallium är ett kemiskt grundämne med symbolen Tl och atomnummer 81. Det är en grå post-övergångsmetall som inte förekommer fritt i naturen. Isolerat liknar tallium tenn, men det missfärgas i luft. Kemisterna William Crookes och Claude-Auguste Lamy upptäckte tallium oberoende av varandra 1861, i rester från framställning av svavelsyra. Båda använde den då nya metoden flamspektroskopi, där tallium ger en tydlig grön spektrallinje. Namnet, av grekiskans θαλλός, thallós, \"grönt skott eller kvist\", gavs av Crookes. Tallium isolerades av både Lamy och Crookes 1862, av Lamy genom elektrolys och av Crookes genom fällning och smältning av det erhållna pulvret. Crookes visade upp det som ett pulver fällt med zink på den internationella utställningen, som öppnade den 1 maj samma år."
   },
   {
    "key": "lead",
    "symbol": "Pb",
    "name": "Bly",
-   "group": "Post-övergångsmetaller",
+   "group": "Övriga metaller",
    "description": "Bly är ett kemiskt grundämne med symbolen Pb (av latinets plumbum) och atomnummer 82. Det är en tungmetall med högre densitet än de flesta vanliga material. Bly är mjukt och formbart och har en relativt låg smältpunkt. En nyss skuren blyyta är silverfärgad med en blå ton; i luft mattas den till en dovt grå färg. Bly har det högsta atomnumret av alla stabila grundämnen, och tre av dess isotoper är slutpunkter i tyngre grundämnens stora sönderfallskedjor."
   },
   {
    "key": "bismuth",
    "symbol": "Bi",
    "name": "Vismut",
-   "group": "Post-övergångsmetaller",
+   "group": "Övriga metaller",
    "description": "Vismut är ett kemiskt grundämne med symbolen Bi och atomnummer 83. Det är en femvärd post-övergångsmetall och en av pniktogenerna, med kemiska egenskaper som liknar de lättare grannarna i grupp 15, arsenik och antimon. Vismut kan förekomma gediget i naturen, men dess sulfid och oxid är viktiga kommersiella malmer. Det fria grundämnet har 86 % av blyets densitet. Det är en spröd metall som är silvervit när den är nyframställd, men ytoxidation kan ge den en skimrande ton i många färger. Vismut är det mest diamagnetiska grundämnet i naturen och har en av de lägsta värmeledningsförmågorna bland metallerna."
   },
   {
@@ -637,56 +637,56 @@
    "key": "radium",
    "symbol": "Ra",
    "name": "Radium",
-   "group": "Alkaliska jordmetaller",
+   "group": "Alkaliska jordartsmetaller",
    "description": "Radium är ett kemiskt grundämne med symbolen Ra och atomnummer 88. Det är det sjätte grundämnet i grupp 2 i periodiska systemet, de alkaliska jordartsmetallerna. Rent radium är silvervitt, men reagerar lätt med kväve (snarare än syre) i luft och bildar ett svart ytskikt av radiumnitrid (Ra3N2). Alla radiumisotoper är starkt radioaktiva; den stabilaste är radium-226, som har en halveringstid på 1600 år och sönderfaller till radongas (närmare bestämt isotopen radon-222). När radium sönderfaller bildas joniserande strålning, som kan excitera fluorescerande ämnen och ge radioluminiscens."
   },
   {
    "key": "actinium",
    "symbol": "Ac",
    "name": "Aktinium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Aktinium är ett kemiskt grundämne med symbolen Ac och atomnummer 89. Det isolerades först av den franske kemisten André-Louis Debierne år 1899. Friedrich Oskar Giesel isolerade det senare självständigt år 1902 och gav det namnet emanium, då han inte visste att det redan var känt. Aktinium gav namn åt aktinidserien, en grupp av 15 liknande grundämnen mellan aktinium och lawrencium i det periodiska systemet. Det betraktas ibland även som det första av period 7:s övergångsmetaller, även om lawrencium mer sällan ges den positionen. Tillsammans med polonium, radium och radon var aktinium ett av de första icke-primordiala radioaktiva grundämnen som isolerades."
   },
   {
    "key": "thorium",
    "symbol": "Th",
    "name": "Torium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Torium är ett svagt radioaktivt metalliskt kemiskt grundämne med symbolen Th och atomnummer 90. Torium är silverfärgat och svartnar i luft, när toriumdioxid bildas; det är måttligt hårt, formbart och har hög smältpunkt. Torium är en elektropositiv aktinid vars kemi domineras av oxidationstillståndet +4; det är ganska reaktivt och kan antändas i luft när det är finfördelat."
   },
   {
    "key": "protactinium",
    "symbol": "Pa",
    "name": "Protaktinium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Protaktinium (tidigare protoaktinium) är ett kemiskt grundämne med symbolen Pa och atomnummer 91. Det är en tät, silvergrå aktinidmetall som lätt reagerar med syre, vattenånga och oorganiska syror. Det bildar olika kemiska föreningar där protaktinium oftast har oxidationstillståndet +5, men det kan också anta +4 och till och med +3 eller +2. Halten protaktinium i jordskorpan är vanligen några biljondelar, men kan nå upp till några miljondelar i vissa uraninitfyndigheter. På grund av sin sällsynthet, höga radioaktivitet och höga giftighet används protaktinium i dag inte utanför forskningen, och för den utvinns det främst ur använt kärnbränsle."
   },
   {
    "key": "uranium",
    "symbol": "U",
    "name": "Uran",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Uran är ett kemiskt grundämne med symbolen U och atomnummer 92. Det är en silvergrå metall i aktinidserien i periodiska systemet. En uranatom har 92 protoner och 92 elektroner, varav 6 är valenselektroner. Uran är svagt radioaktivt eftersom alla uranisotoper är instabila; halveringstiderna för de naturligt förekommande isotoperna ligger mellan 159 200 år och 4,5 miljarder år. De vanligaste isotoperna i naturligt uran är uran-238 (som har 146 neutroner och utgör över 99 % av uranet på jorden) och uran-235 (som har 143 neutroner). Uran har den högsta atomvikten av de grundämnen som funnits sedan jordens bildning. Dess densitet är omkring 70 % högre än blyets och något lägre än guldets eller volframets. Det förekommer naturligt i låga halter, några miljondelar, i jord, berg och vatten, och utvinns kommersiellt ur uranhaltiga mineral som uraninit."
   },
   {
    "key": "neptunium",
    "symbol": "Np",
    "name": "Neptunium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Neptunium är ett kemiskt grundämne med symbolen Np och atomnummer 93. Det är en radioaktiv aktinidmetall och var det första transurangrundämnet som syntetiserades. Neptunium upptäcktes år 1940 av Edwin McMillan och Philip Abelson vid University of California, Berkeley. Det namngavs efter planeten Neptunus, som ligger bortom Uranus, i analogi med hur neptunium ligger bortom uran i det periodiska systemet. Neptunium används främst i neutrondetektion och i produktionen av plutonium-238."
   },
   {
    "key": "plutonium",
    "symbol": "Pu",
    "name": "Plutonium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Plutonium är ett radioaktivt kemiskt grundämne med symbolen Pu och atomnummer 94. Det är en aktinidmetall med silvrig färg som oxiderar till matt grå. Plutonium syntetiserades först år 1940 av Glenn T. Seaborg och hans team vid University of California, Berkeley. Det namngavs efter dvärgplaneten Pluto. Plutonium är klyvbart och används som bränsle i kärnreaktorer och kärnvapen. Även små mängder plutonium är extremt giftiga och radioaktiva."
   },
   {
    "key": "americium",
    "symbol": "Am",
    "name": "Americium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Americium är ett syntetiskt radioaktivt kemiskt grundämne med symbolen Am och atomnummer 95. Det tillhör aktinidserien och upptäcktes först av Glenn T. Seaborg och hans team vid University of California, Berkeley år 1944. Grundämnet namngavs efter Amerika, i analogi med europium. Americium produceras genom neutronbombning av plutonium i kärnreaktorer. Det används främst i joniserande rökdetektorer och som källa för alfastrålning i olika vetenskapliga och industriella tillämpningar.",
    "fact": "Americium ligger på plats 3 av 89 grundämnen för lägst specifik värmekapacitet: 0.11 J/(g·K)."
   },
@@ -694,56 +694,56 @@
    "key": "curium",
    "symbol": "Cm",
    "name": "Curium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Curium är ett transuraniskt, radioaktivt kemiskt grundämne med symbolen Cm och atomnummer 96. Grundämnet tillhör aktinidserien och är uppkallat efter Marie och Pierre Curie, som båda var kända för sin forskning om radioaktivitet. Curium framställdes och identifierades avsiktligt första gången i juli 1944 av Glenn T. Seaborgs grupp vid University of California, Berkeley. Upptäckten hölls hemlig och offentliggjordes först i november 1947. Det mesta curium framställs genom att uran eller plutonium bestrålas med neutroner i kärnreaktorer – ett ton använt kärnbränsle innehåller omkring 20 gram curium."
   },
   {
    "key": "berkelium",
    "symbol": "Bk",
    "name": "Berkelium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Berkelium är ett transuraniskt, radioaktivt kemiskt grundämne med symbolen Bk och atomnummer 97. Det tillhör aktiniderna och transuranerna. Det är uppkallat efter staden Berkeley i Kalifornien, där Lawrence Berkeley National Laboratory (då University of California Radiation Laboratory) ligger och där grundämnet upptäcktes i december 1949. Berkelium var den femte transuranen som upptäcktes, efter neptunium, plutonium, curium och americium."
   },
   {
    "key": "californium",
    "symbol": "Cf",
    "name": "Californium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Californium är ett radioaktivt kemiskt grundämne med symbolen Cf och atomnummer 98. Det är en aktinid som först syntetiserades vid University of California, Berkeley år 1950. Grundämnet namngavs efter delstaten Kalifornien och universitetet. Californium-252 är en stark neutronkälla och används i borrning efter olja och vatten, samt för att starta upp kärnreaktorer. Det är ett av de mest toxiska ämnena som finns och måste hanteras med extrema försiktighetsåtgärder."
   },
   {
    "key": "einsteinium",
    "symbol": "Es",
    "name": "Einsteinium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Einsteinium är ett syntetiskt grundämne med symbolen Es och atomnummer 99. Som medlem av aktinidserien är det den sjunde transuranen. Einsteinium upptäcktes i resterna efter den första vätebombsexplosionen 1952 och uppkallades efter Albert Einstein. Den vanligaste isotopen, einsteinium-253 (halveringstid 20,47 dagar), framställs artificiellt genom sönderfall av californium-253 i några få särskilda högeffektreaktorer, med ett sammanlagt utbyte i storleksordningen ett milligram per år. Reaktorframställningen följs av en komplicerad process där einsteinium-253 skiljs från andra aktinider och deras sönderfallsprodukter. Andra isotoper framställs i olika laboratorier, men i mycket mindre mängder, genom att tunga aktinider beskjuts med lätta joner. Eftersom så lite einsteinium framställs och den lättast framställda isotopen har kort halveringstid finns det i dag nästan inga praktiska användningar utanför grundforskningen. Bland annat användes einsteinium 1955 för att för första gången framställa 17 atomer av det nya grundämnet mendelevium."
   },
   {
    "key": "fermium",
    "symbol": "Fm",
    "name": "Fermium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Fermium är ett syntetiskt grundämne med symbolen Fm och atomnummer 100. Det är en aktinid och det tyngsta grundämne som kan bildas genom neutronbestrålning av lättare grundämnen, och därmed det sista som kan framställas i synliga mängder, även om ren fermiummetall ännu inte har framställts. Sammanlagt 19 isotoper är kända, och Fm-257 är den mest långlivade, med en halveringstid på 100,5 dagar."
   },
   {
    "key": "mendelevium",
    "symbol": "Md",
    "name": "Mendelevium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Mendelevium är ett syntetiskt grundämne med symbolen Md (tidigare Mv) och atomnummer 101. Det är ett metalliskt, radioaktivt transuraniskt grundämne i aktinidserien och, räknat efter atomnummer, det första som i dag inte kan framställas i synliga mängder genom neutronbestrålning av lättare grundämnen. Det är den tredje sista aktiniden och den nionde transuranen. Det kan bara framställas i partikelacceleratorer, genom att lättare grundämnen beskjuts med laddade partiklar. Sammanlagt sjutton mendeleviumisotoper är kända; den stabilaste är Md-258, med en halveringstid på 51 dagar, men den kortlivade Md-256 (halveringstid 1,17 timmar) används oftast i kemin eftersom den kan framställas i större skala."
   },
   {
    "key": "nobelium",
    "symbol": "No",
    "name": "Nobelium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Nobelium är ett syntetiskt kemiskt grundämne med symbolen No och atomnummer 102. Det är uppkallat efter Alfred Nobel, uppfinnaren av dynamiten och vetenskapens välgörare. Nobelium är en radioaktiv metall, den tionde transuranen och den näst sista medlemmen av aktinidserien. Liksom alla grundämnen med atomnummer över 100 kan nobelium bara framställas i partikelacceleratorer, genom att lättare grundämnen beskjuts med laddade partiklar. Sammanlagt tolv nobeliumisotoper är kända; den stabilaste är No-259, med en halveringstid på 58 minuter, men den kortlivade No-255 (halveringstid 3,1 minuter) används oftast i kemin eftersom den kan framställas i större skala."
   },
   {
    "key": "lawrencium",
    "symbol": "Lr",
    "name": "Lawrencium",
-   "group": "Aktinid",
+   "group": "Aktinider",
    "description": "Lawrencium är ett syntetiskt kemiskt grundämne med symbolen Lr (tidigare Lw) och atomnummer 103. Det är uppkallat efter Ernest Lawrence, uppfinnaren av cyklotronen, en apparat som användes för att upptäcka många konstgjorda radioaktiva grundämnen. Lawrencium är en radioaktiv metall, den elfte transuranen och den sista medlemmen av aktinidserien. Liksom alla grundämnen med atomnummer över 100 kan lawrencium bara framställas i partikelacceleratorer, genom att lättare grundämnen beskjuts med laddade partiklar. Tretton lawrenciumisotoper är kända i dag; den stabilaste är Lr-266, med en halveringstid på 11 timmar, men den kortlivade Lr-260 (halveringstid 2,7 minuter) används oftast i kemin eftersom den kan framställas i större skala."
   },
   {
@@ -813,28 +813,28 @@
    "key": "nihonium",
    "symbol": "Nh",
    "name": "Nihonium",
-   "group": "Övergångsmetaller",
+   "group": "Övriga metaller",
    "description": "Nihonium är ett syntetiskt kemiskt grundämne med symbolen Nh och atomnummer 113. Det är en mycket radioaktiv transaktinid. Grundämnet syntetiserades först år 2003 av ett forskningsteam vid RIKEN i Japan. Det namngavs efter Japan, där Nihon är ett japanskt namn för landet. På grund av dess extremt korta halveringstid och svårigheten att producera det har mycket lite forskning utförts på nihoniums kemiska egenskaper. Det är ett av de senast bekräftade grundämnena."
   },
   {
    "key": "flerovium",
    "symbol": "Fl",
    "name": "Flerovium",
-   "group": "Övergångsmetaller",
+   "group": "Övriga metaller",
    "description": "Flerovium är ett syntetiskt kemiskt grundämne med symbolen Fl och atomnummer 114. Det är en mycket radioaktiv transuranmetall. Grundämnet syntetiserades först år 1998 vid Rysslands Sammansatta institutet för kärnforskning. Det namngavs efter den ryske fysikern Georgij Flerov. På grund av dess korta halveringstid och svårigheten att producera det, har mycket lite forskning utförts på fleroviums kemiska egenskaper. Det är ett av de tungaste grundämnen som producerats."
   },
   {
    "key": "moscovium",
    "symbol": "Mc",
    "name": "Moscovium",
-   "group": "Övergångsmetaller",
+   "group": "Övriga metaller",
    "description": "Moskovium är ett syntetiskt kemiskt grundämne med symbolen Mc och atomnummer 115. Det framställdes första gången 2003 av en gemensam grupp ryska och amerikanska forskare vid Förenade institutet för kärnforskning (JINR) i Dubna i Ryssland. I december 2015 erkändes det som ett av fyra nya grundämnen av den gemensamma arbetsgruppen för de internationella vetenskapliga organisationerna IUPAC och IUPAP. Den 28 november 2016 fick det officiellt sitt namn efter Moskva oblast, där JINR ligger."
   },
   {
    "key": "livermorium",
    "symbol": "Lv",
    "name": "Livermorium",
-   "group": "Övergångsmetaller",
+   "group": "Övriga metaller",
    "description": "Livermorium är ett syntetiskt kemiskt grundämne med symbolen Lv och atomnummer 116. Det är en mycket radioaktiv transaktinid. Grundämnet syntetiserades först år 2000 vid Rysslands Sammansatta institutet för kärnforskning i samarbete med Lawrence Livermore National Laboratory. Det namngavs efter Lawrence Livermore National Laboratory och Livermore-staden. På grund av dess extremt korta halveringstid har mycket lite forskning utförts på livermoriums egenskaper. Det förväntas vara en fast metall vid rumstemperatur."
   },
   {

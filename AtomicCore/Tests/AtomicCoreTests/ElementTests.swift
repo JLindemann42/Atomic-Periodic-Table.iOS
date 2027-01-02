@@ -66,6 +66,23 @@ final class ElementTests: XCTestCase {
         }
     }
 
+    func testUsesAndSources() throws {
+        let aluminium = try element("aluminium")
+        XCTAssertEqual(aluminium[.mainSource], "Bauxite")
+        XCTAssertEqual(aluminium.topProducer, "China (2025)")
+        let oganesson = try element("oganesson")
+        XCTAssertNil(oganesson[.mainUses])
+        XCTAssertNil(oganesson.topProducer, "a year alone says nothing")
+        for language in SharedData.languages {
+            for element in try SharedData.table(language).elements {
+                for property in [ElementProperty.mainUses, .mainSource, .productionMethod, .topProducer, .topProducerYear, .biologicalRole] {
+                    XCTAssertNotNil(element.fields[property.rawValue], "\(language) \(element.key) \(property)")
+                }
+                XCTAssertNotNil(element[.biologicalRole], "\(language) \(element.key)")
+            }
+        }
+    }
+
     func testFormat() {
         XCTAssertEqual(ElementFormat.superscripted("3d^10 4s^2"), "3d¹⁰ 4s²")
         XCTAssertEqual(ElementFormat.superscripted("Fe^2+, Fe^3+"), "Fe²⁺, Fe³⁺")

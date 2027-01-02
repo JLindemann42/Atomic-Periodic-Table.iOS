@@ -199,6 +199,7 @@ private struct ElementPage: View {
         case .hardness: hardness
         case .additional: additional
         case .abundance: abundance
+        case .uses: uses
         case .grid: grid
         case .hazard: HazardSection(hazards: elements.map { Hazard($0) })
         case .others:
@@ -373,6 +374,16 @@ private struct ElementPage: View {
             ForEach(Abundance.allCases) { place in
                 ValueRow(titleKey: place.titleKey, values: elements.map { place.text(for: $0) })
             }
+        }
+    }
+
+    private var uses: some View {
+        Section(label("uses_title")) {
+            row("main_uses", .mainUses)
+            row("main_source", .mainSource)
+            row("production_method", .productionMethod)
+            row("top_producer") { $0.topProducer }
+            row("biological_role", .biologicalRole)
         }
     }
 

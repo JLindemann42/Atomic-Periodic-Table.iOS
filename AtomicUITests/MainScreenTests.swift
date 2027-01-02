@@ -126,6 +126,49 @@ final class MainScreenTests: ScreenTestCase {
         XCTAssertTrue(app.navigationBars["Cobalt"].waitForExistence(timeout: 10))
     }
 
+    /// The card comes first here, so that it is on the first page or the one after it.
+    private func openUses(
+        of key: String, named name: String, language: String = "en", theme: String = "light", search: String = "Search Elements",
+        showing texts: [String]
+    ) {
+        launch(language: language, settings: ["card_order": "uses", "theme": theme, "debug_tier": "pro+"])
+        tap(app.buttons[search].firstMatch)
+        let field = app.searchFields.firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 20))
+        field.typeText(key)
+        tap(button(startingWith: name))
+        XCTAssertTrue(app.navigationBars[name].waitForExistence(timeout: 10))
+        scroll(to: element(containing: texts.last ?? name))
+        texts.forEach { expect($0) }
+        keepScreenshot("uses-\(key)-\(language)-\(theme)")
+    }
+
+    func testUsesAndSources() {
+        openUses(of: "aluminium", named: "Aluminium", showing: ["Aircraft parts", "Bauxite", "China (2025)", "No known biological role"])
+        tap(app.buttons["Select Element to Compare"])
+        tap(button(startingWith: "Hydrogen"))
+        XCTAssertTrue(app.navigationBars["Aluminium – Hydrogen"].waitForExistence(timeout: 10))
+        scroll(to: element(containing: "Part of water"))
+        expect("Ammonia production")
+        keepScreenshot("uses-compare")
+        app.terminate()
+        openUses(of: "oganesson", named: "Oganesson", theme: "dark", showing: ["Bombarding californium", "No known biological role"])
+    }
+
+    func testUsesAndSourcesInOtherLanguages() {
+        openUses(
+            of: "nitrogen", named: "Kväve", language: "sv", theme: "dark", search: "Sök element",
+            showing: ["Gödselmedel", "Kina, som ammoniak (2025)", "Biologisk roll"])
+        app.terminate()
+        // The longest text there is.
+        openUses(
+            of: "tungsten", named: "Tungsteno", language: "fil", search: "Maghanap ng Elemento",
+            showing: ["mga piyesa ng pugon", "Tsina (2025)", "Papel sa biyolohiya"])
+        app.terminate()
+        openUses(
+            of: "aluminium", named: "ایلومینیم", language: "ur", showing: ["ہوائی جہاز", "حیاتیاتی کردار"])
+    }
+
     func testPanelsOfTheElementPage() {
         launch()
         tap(app.buttons["Hydrogen"])

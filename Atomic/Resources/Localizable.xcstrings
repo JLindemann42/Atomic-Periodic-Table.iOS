@@ -642,7 +642,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "In human body"
+            "value": "Im menschlichen Körper"
           }
         },
         "es": {
@@ -696,7 +696,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "In human body"
+            "value": "I människokroppen"
           }
         },
         "ur": {
@@ -731,7 +731,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "In meteorites"
+            "value": "In Meteoriten"
           }
         },
         "es": {
@@ -785,7 +785,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "In meteorites"
+            "value": "I meteoriter"
           }
         },
         "ur": {
@@ -1093,7 +1093,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abundance"
+            "value": "Abundancia"
           }
         },
         "es-AR": {
@@ -1147,7 +1147,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abundance"
+            "value": "کثرت"
           }
         },
         "zh-Hans": {
@@ -1265,7 +1265,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Account"
+            "value": "Konto"
           }
         },
         "es": {
@@ -1319,7 +1319,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Account"
+            "value": "Konto"
           }
         },
         "ur": {
@@ -2357,7 +2357,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Methyl-orange"
+            "value": "Methyl orange"
           }
         },
         "fr": {
@@ -3692,7 +3692,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Group"
+            "value": "Grupo"
           }
         },
         "fr": {
@@ -5116,7 +5116,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stable"
+            "value": "Matatag"
           }
         },
         "fr": {
@@ -7964,7 +7964,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stable"
+            "value": "Matatag"
           }
         },
         "fr": {
@@ -9388,7 +9388,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atomic Number:"
+            "value": "Atomic na Numero:"
           }
         },
         "fr": {
@@ -9809,7 +9809,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Back"
+            "value": "Zurück"
           }
         },
         "es": {
@@ -9863,7 +9863,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Back"
+            "value": "Tillbaka"
           }
         },
         "ur": {
@@ -10634,7 +10634,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Equation Balancer"
+            "value": "Pang-balanse ng equation"
           }
         },
         "fr": {
@@ -10766,6 +10766,95 @@
           "stringUnit": {
             "state": "translated",
             "value": "基体金属："
+          }
+        }
+      }
+    },
+    "biological_role": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biological role"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biologiese rol"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biologische Rolle"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Papel biológico"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Papel biológico"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Papel biológico"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Papel sa biyolohiya"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rôle biologique"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "जैविक भूमिका"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruolo biologico"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Papel biológico"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biologisk roll"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حیاتیاتی کردار"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生物学作用"
           }
         }
       }
@@ -12723,7 +12812,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Celsius"
+            "value": "摄氏度"
           }
         }
       }
@@ -13838,7 +13927,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Constants Table:"
+            "value": "Talahanayan ng Mga Konstante:"
           }
         },
         "fr": {
@@ -14259,7 +14348,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Covalent Radius:"
+            "value": "Kovalenter Radius:"
           }
         },
         "es": {
@@ -15060,7 +15149,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Curie Point:"
+            "value": "Curie-Temperatur:"
           }
         },
         "es": {
@@ -15114,7 +15203,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Curie Point:"
+            "value": "Curiepunkt:"
           }
         },
         "ur": {
@@ -15149,7 +15238,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Version"
+            "value": "Aktuelle Version"
           }
         },
         "es": {
@@ -15203,7 +15292,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Version"
+            "value": "Nuvarande version"
           }
         },
         "ur": {
@@ -16419,7 +16508,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spontaneous fission"
+            "value": "Kusang fission"
           }
         },
         "fr": {
@@ -16597,7 +16686,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Density:"
+            "value": "Densidad:"
           }
         },
         "fr": {
@@ -16840,7 +16929,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dictionary"
+            "value": "Wörterbuch"
           }
         },
         "es": {
@@ -16894,7 +16983,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dictionary"
+            "value": "Ordbok"
           }
         },
         "ur": {
@@ -17107,7 +17196,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "A comprehensive dictionary of chemical and physical terms"
+            "value": "Ein umfassendes Wörterbuch chemischer und physikalischer Begriffe"
           }
         },
         "es": {
@@ -17161,7 +17250,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A comprehensive dictionary of chemical and physical terms"
+            "value": "En omfattande ordbok med kemiska och fysikaliska begrepp"
           }
         },
         "ur": {
@@ -18270,7 +18359,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Electron Shell:"
+            "value": "Capa electrónica:"
           }
         },
         "es-AR": {
@@ -18324,7 +18413,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Electron Shell:"
+            "value": "الیکٹران شیل:"
           }
         },
         "zh-Hans": {
@@ -18442,7 +18531,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Electronegativity (Allen):"
+            "value": "Elektronegativität (Allen):"
           }
         },
         "es": {
@@ -18496,7 +18585,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Electronegativity (Allen):"
+            "value": "Elektronegativitet (Allen):"
           }
         },
         "ur": {
@@ -19154,7 +19243,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Element of the Day"
+            "value": "Element des Tages"
           }
         },
         "es": {
@@ -19208,7 +19297,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Element of the Day"
+            "value": "Dagens grundämne"
           }
         },
         "ur": {
@@ -19243,7 +19332,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Displays a different element each day with its symbol, name, and description"
+            "value": "Zeigt jeden Tag ein anderes Element mit Symbol, Name und Beschreibung"
           }
         },
         "es": {
@@ -19297,7 +19386,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Displays a different element each day with its symbol, name, and description"
+            "value": "Visar ett nytt grundämne varje dag med symbol, namn och beskrivning"
           }
         },
         "ur": {
@@ -19872,7 +19961,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emission Spectrum:"
+            "value": "Espectro de emisión:"
           }
         },
         "es-AR": {
@@ -19926,7 +20015,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emission Spectrum:"
+            "value": "اخراج سپیکٹرم:"
           }
         },
         "zh-Hans": {
@@ -21290,7 +21379,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exit Comparison"
+            "value": "Vergleich schließen"
           }
         },
         "es": {
@@ -21344,7 +21433,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exit Comparison"
+            "value": "Stäng jämförelsen"
           }
         },
         "ur": {
@@ -21445,7 +21534,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fahrenheit"
+            "value": "华氏度"
           }
         }
       }
@@ -22008,7 +22097,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fire hazard:"
+            "value": "Peligro de incendio:"
           }
         },
         "es-AR": {
@@ -22062,7 +22151,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fire hazard:"
+            "value": "آگ کا خطرہ:"
           }
         },
         "zh-Hans": {
@@ -22293,7 +22382,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Flashcards"
+            "value": "Mga Flashcard"
           }
         },
         "fr": {
@@ -23984,7 +24073,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Valence Electrons"
+            "value": "Mga valence electron"
           }
         },
         "fr": {
@@ -24049,7 +24138,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ideal Gas Calculator"
+            "value": "Rechner für ideale Gase"
           }
         },
         "es": {
@@ -24073,7 +24162,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ideal Gas Calculator"
+            "value": "Calculator ng ideal gas"
           }
         },
         "fr": {
@@ -24103,7 +24192,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ideal Gas Calculator"
+            "value": "Idealgaskalkylator"
           }
         },
         "ur": {
@@ -26280,7 +26369,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Health hazard:"
+            "value": "Peligro para la salud:"
           }
         },
         "es-AR": {
@@ -26334,7 +26423,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Health hazard:"
+            "value": "صحت کا خطرہ:"
           }
         },
         "zh-Hans": {
@@ -26363,7 +26452,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Calculate:"
+            "value": "Berechnen:"
           }
         },
         "es": {
@@ -26417,7 +26506,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Calculate:"
+            "value": "Beräkna:"
           }
         },
         "ur": {
@@ -26452,7 +26541,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ideal Gas Calculator"
+            "value": "Rechner für ideale Gase"
           }
         },
         "es": {
@@ -26476,7 +26565,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ideal Gas Calculator"
+            "value": "Calculator ng ideal gas"
           }
         },
         "fr": {
@@ -26506,7 +26595,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ideal Gas Calculator"
+            "value": "Idealgaskalkylator"
           }
         },
         "ur": {
@@ -26541,7 +26630,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moles (n):"
+            "value": "Stoffmenge (n):"
           }
         },
         "es": {
@@ -26589,13 +26678,13 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moles (n):"
+            "value": "Mols (n):"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moles (n):"
+            "value": "Substansmängd (n):"
           }
         },
         "ur": {
@@ -26630,7 +26719,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pressure (P):"
+            "value": "Druck (P):"
           }
         },
         "es": {
@@ -26654,7 +26743,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pressure (P):"
+            "value": "Presyon (P):"
           }
         },
         "fr": {
@@ -26684,7 +26773,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pressure (P):"
+            "value": "Tryck (P):"
           }
         },
         "ur": {
@@ -26719,7 +26808,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temperature (T):"
+            "value": "Temperatur (T):"
           }
         },
         "es": {
@@ -26743,7 +26832,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temperature (T):"
+            "value": "Temperatura (T):"
           }
         },
         "fr": {
@@ -26773,7 +26862,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temperature (T):"
+            "value": "Temperatur (T):"
           }
         },
         "ur": {
@@ -26808,7 +26897,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Calculate ideal gas properties using the ideal gas law equation PV=nRT. Choose which variable to calculate and enter the other three values."
+            "value": "Berechne Eigenschaften idealer Gase mit dem Gasgesetz PV=nRT. Wähle die gesuchte Größe und gib die anderen drei Werte ein."
           }
         },
         "es": {
@@ -26862,7 +26951,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Calculate ideal gas properties using the ideal gas law equation PV=nRT. Choose which variable to calculate and enter the other three values."
+            "value": "Beräkna egenskaper för en ideal gas med gaslagen PV=nRT. Välj vilken variabel som ska beräknas och fyll i de tre andra värdena."
           }
         },
         "ur": {
@@ -26897,7 +26986,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume (V):"
+            "value": "Volumen (V):"
           }
         },
         "es": {
@@ -26951,7 +27040,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume (V):"
+            "value": "Volym (V):"
           }
         },
         "ur": {
@@ -28167,7 +28256,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ionization Energies:"
+            "value": "Energies ng Ionization:"
           }
         },
         "fr": {
@@ -31104,7 +31193,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Half-life:"
+            "value": "Kalahating buhay:"
           }
         },
         "fr": {
@@ -31442,7 +31531,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Isotopes"
+            "value": "Isótopos"
           }
         },
         "es-AR": {
@@ -31496,7 +31585,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Isotopes"
+            "value": "آئسوٹوپس"
           }
         },
         "zh-Hans": {
@@ -31591,7 +31680,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kelvin"
+            "value": "开尔文"
           }
         }
       }
@@ -41989,6 +42078,184 @@
         }
       }
     },
+    "main_source": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Main source"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoofbron"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hauptquelle"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuente principal"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuente principal"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuente principal"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pangunahing pinagmulan"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source principale"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मुख्य स्रोत"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonte principale"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fonte principal"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Huvudsaklig källa"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اہم ذریعہ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主要来源"
+          }
+        }
+      }
+    },
+    "main_uses": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Main uses"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoofgebruike"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hauptverwendungen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usos principales"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usos principales"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usos principales"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pangunahing gamit"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Principales utilisations"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मुख्य उपयोग"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usi principali"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Principais usos"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Huvudsaklig användning"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اہم استعمالات"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主要用途"
+          }
+        }
+      }
+    },
     "medium": {
       "extractionState": "manual",
       "localizations": {
@@ -42630,7 +42897,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molar Heat Capacity:"
+            "value": "Molare Wärmekapazität:"
           }
         },
         "es": {
@@ -42684,7 +42951,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molar Heat Capacity:"
+            "value": "Molär värmekapacitet:"
           }
         },
         "ur": {
@@ -42808,7 +43075,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molar Volume:"
+            "value": "Molares Volumen:"
           }
         },
         "es": {
@@ -42862,7 +43129,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molar Volume:"
+            "value": "Molvolym:"
           }
         },
         "ur": {
@@ -42986,7 +43253,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Néel Point:"
+            "value": "Néel-Temperatur:"
           }
         },
         "es": {
@@ -43040,7 +43307,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Néel Point:"
+            "value": "Néelpunkt:"
           }
         },
         "ur": {
@@ -43099,7 +43366,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Neutron Cross Sectional"
+            "value": "Neutron cross section"
           }
         },
         "fr": {
@@ -44080,7 +44347,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Offline Mode"
+            "value": "Modo sin conexión"
           }
         },
         "es-AR": {
@@ -44134,7 +44401,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Offline Mode"
+            "value": "آف لائن موڈ"
           }
         },
         "zh-Hans": {
@@ -44614,7 +44881,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Others"
+            "value": "Otros"
           }
         },
         "es-AR": {
@@ -44668,7 +44935,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Others"
+            "value": "دیگر"
           }
         },
         "zh-Hans": {
@@ -45860,7 +46127,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poisson's Ratio"
+            "value": "Relación de Poisson"
           }
         },
         "es-AR": {
@@ -45914,7 +46181,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poisson's Ratio"
+            "value": "پوساں کا تناسب"
           }
         },
         "zh-Hans": {
@@ -45943,7 +46210,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Price not available"
+            "value": "Preis nicht verfügbar"
           }
         },
         "es": {
@@ -45997,7 +46264,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Price not available"
+            "value": "Priset är inte tillgängligt"
           }
         },
         "ur": {
@@ -47035,7 +47302,7 @@
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "PRO Version"
+            "value": "PRO Bersyon"
           }
         },
         "fr": {
@@ -47078,6 +47345,95 @@
           "stringUnit": {
             "state": "translated",
             "value": "PRO版本"
+          }
+        }
+      }
+    },
+    "production_method": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Production method"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Produksiemetode"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herstellungsverfahren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Método de producción"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Método de producción"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Método de producción"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paraan ng produksyon"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Méthode de production"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उत्पादन विधि"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metodo di produzione"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Método de produção"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Framställningsmetod"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تیاری کا طریقہ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生产方法"
           }
         }
       }
@@ -54849,7 +55205,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reactivity:"
+            "value": "Reactividad:"
           }
         },
         "es-AR": {
@@ -54903,7 +55259,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reactivity:"
+            "value": "ردعمل:"
           }
         },
         "zh-Hans": {
@@ -55021,7 +55377,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refractive Index:"
+            "value": "Brechungsindex:"
           }
         },
         "es": {
@@ -55075,7 +55431,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refractive Index:"
+            "value": "Brytningsindex:"
           }
         },
         "ur": {
@@ -55088,6 +55444,95 @@
           "stringUnit": {
             "state": "translated",
             "value": "折射率："
+          }
+        }
+      }
+    },
+    "reset": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herstel"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zurücksetzen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I-reset"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réinitialiser"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रीसेट करें"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ripristina"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redefinir"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Återställ"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ری سیٹ کریں"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置"
           }
         }
       }
@@ -55549,79 +55994,79 @@
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "Daaglikse wetenskapfeit"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "Wissenschaftsfakt des Tages"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "Dato científico del día"
           }
         },
         "es-AR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "Dato científico del día"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "Dato científico del día"
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "Pang-araw-araw na kaalaman sa agham"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "Fait scientifique du jour"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "आज का विज्ञान तथ्य"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "Curiosità scientifica del giorno"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "Fato científico do dia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "Dagens vetenskapsfakta"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "آج کی سائنسی حقیقت"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Science Daily Fact"
+            "value": "每日科学知识"
           }
         }
       }
@@ -56089,7 +56534,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Element to Compare"
+            "value": "Element zum Vergleichen auswählen"
           }
         },
         "es": {
@@ -56143,7 +56588,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Element to Compare"
+            "value": "Välj grundämne att jämföra"
           }
         },
         "ur": {
@@ -56967,85 +57412,85 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: Soluble\nSs: Slightly Soluble\nI: Insoluble"
+            "value": "S: Soluble\nSs: Slightly Soluble\nI: Insoluble\n-: Decomposed by water"
           }
         },
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: Oplosbaar\nSs: Effens Oplosbaar\nI: Onoplosbaar"
+            "value": "S: Oplosbaar\nSs: Effens Oplosbaar\nI: Onoplosbaar\n-: Ontbind deur water"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: Löslich\nSs: Schwer löslich\nI: Unlöslich"
+            "value": "S: Löslich\nSs: Schwer löslich\nI: Unlöslich\n-: Zersetzt sich in Wasser"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: Soluble\nSs: Slightly Soluble\nI: Insoluble"
+            "value": "S: Soluble\nSs: Slightly Soluble\nI: Insoluble\n-: Decomposed by water"
           }
         },
         "es-AR": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: Soluble\nSs: Ligeramente soluble\nI: Insoluble"
+            "value": "S: Soluble\nSs: Ligeramente soluble\nI: Insoluble\n-: Descompuesto por el agua"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: Soluble\nSs: Ligeramente soluble\nI: Insoluble"
+            "value": "S: Soluble\nSs: Ligeramente soluble\nI: Insoluble\n-: Descompuesto por el agua"
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: Malulusaw\nSs: Bahagyang Malulusaw\nI: Hindi Malulusaw"
+            "value": "S: Malulusaw\nSs: Bahagyang Malulusaw\nI: Hindi Malulusaw\n-: Nabubulok sa tubig"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "S : Soluble\nSs : Légèrement soluble\nI : Insoluble"
+            "value": "S : Soluble\nSs : Légèrement soluble\nI : Insoluble\n- : Décomposé par l'eau"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: घुलनशील\nSs: थोड़ा घुलनशील\nI: अघुलनशील"
+            "value": "S: घुलनशील\nSs: थोड़ा घुलनशील\nI: अघुलनशील\n-: पानी से अपघटित"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: Solubile\nSs: Leggermente solubile\nI: Insolubile"
+            "value": "S: Solubile\nSs: Leggermente solubile\nI: Insolubile\n-: Decomposto dall'acqua"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: Solúvel\nSs: Ligeiramente solúvel\nI: Insolúvel"
+            "value": "S: Solúvel\nSs: Ligeiramente solúvel\nI: Insolúvel\n-: Decomposto pela água"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: Löslig\nSs: Svagt löslig\nI: Olöslig"
+            "value": "S: Löslig\nSs: Svagt löslig\nI: Olöslig\n-: Sönderdelas av vatten"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "S: Soluble\nSs: Slightly Soluble\nI: Insoluble"
+            "value": "S: Soluble\nSs: Slightly Soluble\nI: Insoluble\n-: Decomposed by water"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "S：可溶\nSs：微溶\nI：不溶"
+            "value": "S：可溶\nSs：微溶\nI：不溶\n-：遇水分解"
           }
         }
       }
@@ -57157,7 +57602,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Space Group Name:"
+            "value": "Name der Raumgruppe:"
           }
         },
         "es": {
@@ -57211,7 +57656,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Space Group Name:"
+            "value": "Rymdgruppens namn:"
           }
         },
         "ur": {
@@ -57246,7 +57691,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Space Group Number:"
+            "value": "Nummer der Raumgruppe:"
           }
         },
         "es": {
@@ -57300,7 +57745,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Space Group Number:"
+            "value": "Rymdgruppens nummer:"
           }
         },
         "ur": {
@@ -57341,7 +57786,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Specific hazard:"
+            "value": "Peligro específico:"
           }
         },
         "es-AR": {
@@ -57395,7 +57840,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Specific hazard:"
+            "value": "خصوصی خطرہ:"
           }
         },
         "zh-Hans": {
@@ -59833,7 +60278,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ionization Energies"
+            "value": "Energías de ionización"
           }
         },
         "es-AR": {
@@ -59887,7 +60332,7 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ionization Energies"
+            "value": "آئنائزیشن انرجیز"
           }
         },
         "zh-Hans": {
@@ -61073,7 +61518,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thermal Conductivity:"
+            "value": "Wärmeleitfähigkeit:"
           }
         },
         "es": {
@@ -61127,7 +61572,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thermal Conductivity:"
+            "value": "Värmeledningsförmåga:"
           }
         },
         "ur": {
@@ -61162,7 +61607,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thermal Expansion:"
+            "value": "Wärmeausdehnung:"
           }
         },
         "es": {
@@ -61216,7 +61661,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thermal Expansion:"
+            "value": "Värmeutvidgning:"
           }
         },
         "ur": {
@@ -61496,6 +61941,95 @@
           "stringUnit": {
             "state": "translated",
             "value": "工具"
+          }
+        }
+      }
+    },
+    "top_producer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top producer"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grootste produsent"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größter Produzent"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Principal productor"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Principal productor"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Principal productor"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nangungunang prodyuser"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Premier producteur"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "शीर्ष उत्पादक"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Principale produttore"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maior produtor"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Största producent"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سب سے بڑا پیداکار"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大生产国"
           }
         }
       }
@@ -70756,6 +71290,95 @@
         }
       }
     },
+    "uses_title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uses & Sources"
+          }
+        },
+        "af": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gebruike en bronne"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwendung und Vorkommen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usos y fuentes"
+          }
+        },
+        "es-AR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usos y fuentes"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usos y fuentes"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mga Gamit at Pinagmulan"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisations et sources"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपयोग और स्रोत"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usi e fonti"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usos e fontes"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Användning och källor"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعمالات اور ذرائع"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用途与来源"
+          }
+        }
+      }
+    },
     "van_der_waals_radius_colon": {
       "extractionState": "manual",
       "localizations": {
@@ -70774,7 +71397,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Van Der Waals Radius:"
+            "value": "Van-der-Waals-Radius:"
           }
         },
         "es": {
@@ -71041,7 +71664,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "View all"
+            "value": "Alle anzeigen"
           }
         },
         "es": {
@@ -71095,7 +71718,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "View all"
+            "value": "Visa alla"
           }
         },
         "ur": {
@@ -71480,79 +72103,79 @@
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "Vra die wetenskap-KI"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "Wissenschafts-KI fragen"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "Pregunta a la IA científica"
           }
         },
         "es-AR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "Pregunta a la IA científica"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "Pregunta a la IA científica"
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "Magtanong sa Science AI"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "Demander à l’IA scientifique"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "विज्ञान AI से पूछें"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "Chiedi all’IA scientifica"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "Pergunte à IA de ciência"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "Fråga vetenskaps-AI:n"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "سائنس AI سے پوچھیں"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask Science AI"
+            "value": "询问科学 AI"
           }
         }
       }
@@ -71747,31 +72370,31 @@
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "AI"
+            "value": "KI"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "AI"
+            "value": "KI"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "AI"
+            "value": "IA"
           }
         },
         "es-AR": {
           "stringUnit": {
             "state": "translated",
-            "value": "AI"
+            "value": "IA"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "AI"
+            "value": "IA"
           }
         },
         "fil": {
@@ -71783,7 +72406,7 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "AI"
+            "value": "IA"
           }
         },
         "hi": {
@@ -71795,13 +72418,13 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "AI"
+            "value": "IA"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "AI"
+            "value": "IA"
           }
         },
         "sv": {
@@ -71836,7 +72459,7 @@
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molar"
+            "value": "Molêr"
           }
         },
         "de": {
@@ -71872,19 +72495,19 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molar"
+            "value": "Molaire"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molar"
+            "value": "मोलर"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molar"
+            "value": "Molare"
           }
         },
         "pt-BR": {
@@ -71896,19 +72519,19 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molar"
+            "value": "Molmassa"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molar"
+            "value": "مولر"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Molar"
+            "value": "摩尔"
           }
         }
       }
@@ -71925,7 +72548,7 @@
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quiz"
+            "value": "Vasvra"
           }
         },
         "de": {
@@ -71967,7 +72590,7 @@
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quiz"
+            "value": "क्विज़"
           }
         },
         "it": {
@@ -71991,13 +72614,13 @@
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quiz"
+            "value": "کوئز"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quiz"
+            "value": "测验"
           }
         }
       }
@@ -72014,79 +72637,79 @@
         "af": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "Tabel"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "Tabelle"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "Tabla"
           }
         },
         "es-AR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "Tabla"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "Tabla"
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "Talahanayan"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "Tableau"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "सारणी"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "Tavola"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "Tabela"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "Tabell"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "جدول"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table"
+            "value": "周期表"
           }
         }
       }
@@ -73780,7 +74403,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Work Function:"
+            "value": "Austrittsarbeit:"
           }
         },
         "es": {
@@ -73834,7 +74457,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Work Function:"
+            "value": "Utträdesarbete:"
           }
         },
         "ur": {

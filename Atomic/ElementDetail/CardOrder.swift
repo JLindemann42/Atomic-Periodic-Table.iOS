@@ -4,7 +4,7 @@ import SwiftUI
 /// the same on every platform.
 enum ElementCard: String, CaseIterable, Identifiable {
     case properties, temperatures, atomic, electromagnetic, thermodynamic, nuclear, hardness, additional, abundance
-    case grid, hazard, others
+    case uses, grid, hazard, others
 
     var id: String { rawValue }
 
@@ -19,6 +19,7 @@ enum ElementCard: String, CaseIterable, Identifiable {
         case .hardness: "hardness_properties"
         case .additional: "element_more_title"
         case .abundance: "abundance_title"
+        case .uses: "uses_title"
         case .grid: "grid_title"
         case .hazard: "hazard_title"
         case .others: "other_title"

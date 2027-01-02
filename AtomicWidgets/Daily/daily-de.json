@@ -28,21 +28,21 @@
    "key": "beryllium",
    "symbol": "Be",
    "name": "Beryllium",
-   "group": "Erdalkalimetall",
+   "group": "Erdalkalimetalle",
    "description": "Beryllium ist ein chemisches Element mit dem Symbol Be und der Ordnungszahl 4. Es ist ein stahlgraues, starkes, leichtes und sprödes Erdalkalimetall. Beryllium ist ein zweiwertiges Element, das natürlich nur in Verbindung mit anderen Elementen in Mineralien vorkommt. Bemerkenswerte Edelsteine, die Beryllium enthalten, sind Beryll (Aquamarin, Smaragd) und Chrysoberyll. Es ist ein relativ seltenes Element im Universum, wird normalerweise als Produkt der Spallation größerer Atomkerne erzeugt, die mit kosmischer Strahlung kollidiert sind. Beryllium wurde 1798 von Louis Nicolas Vauquelin entdeckt."
   },
   {
    "key": "boron",
    "symbol": "B",
    "name": "Bor",
-   "group": "Metalloide",
+   "group": "Halbmetalle",
    "description": "Bor ist ein chemisches Element mit dem Symbol B und der Ordnungszahl 5. In seiner kristallinen Form ist es ein sprödes, dunkles, glänzendes Halbmetall; in seiner amorphen Form ist es ein braunes Pulver. Als das leichteste Element der Borgruppe hat es drei Valenzelektronen zur Bildung kovalenter Bindungen, was zu vielen Verbindungen wie Borsäure, dem Mineral Natriumborat und dem ultraharten Kristall Bornitrid führt. Bor ist auf der Erde und im Sonnensystem selten, da es nicht durch Nukleosynthese von Supernovae oder im Big Bang erzeugt wird. Es wird durch kosmische Strahlenspallation gebildet."
   },
   {
    "key": "carbon",
    "symbol": "C",
    "name": "Kohlenstoff",
-   "group": "Andere Nichtmetall",
+   "group": "Andere Nichtmetalle",
    "description": "Kohlenstoff ist ein chemisches Element mit dem Symbol C und der Ordnungszahl 6. Es ist ein Nichtmetall und tetravalent - es stellt vier Elektronen zur Verfügung, um kovalente chemische Bindungen zu bilden. Es gehört zur Gruppe 14 des Periodensystems. Kohlenstoff macht nur 0,025% der Erdkruste aus, ist aber für das Leben entscheidend. Drei Isotope kommen natürlich vor, wobei 12C und 13C stabil sind, während 14C ein Radionuklid ist, das mit einer Halbwertszeit von etwa 5730 Jahren zerfällt.",
    "fact": "Kohlenstoff hat den höchsten Wert für Schmelzwärme unter den 95 Elementen mit einem erfassten Wert: 117 (kJ/mol)."
   },
@@ -50,14 +50,14 @@
    "key": "nitrogen",
    "symbol": "N",
    "name": "Stickstoff",
-   "group": "Andere Nichtmetall",
+   "group": "Andere Nichtmetalle",
    "description": "Stickstoff ist das chemische Element mit dem Symbol N und der Ordnungszahl 7. Es wurde erstmals 1772 vom schottischen Arzt Daniel Rutherford entdeckt und isoliert. Obwohl Carl Wilhelm Scheele und Henry Cavendish ungefähr zur gleichen Zeit unabhängig voneinander das gleiche Experiment durchgeführt hatten, beobachtete Rutherford, dass es ein Bestandteil der Luft war, und veröffentlichte seine Erkenntnisse zuerst. Stickstoff ist unter Standardbedingungen ein farbloses und geruchloses zweiatomiges Gas."
   },
   {
    "key": "oxygen",
    "symbol": "O",
    "name": "Sauerstoff",
-   "group": "Andere Nichtmetall",
+   "group": "Andere Nichtmetalle",
    "description": "Sauerstoff ist das chemische Element mit dem Symbol O und der Ordnungszahl 8. Es ist ein Mitglied der Chalkogengruppe im Periodensystem, ein hochreaktives Nichtmetall und ein Oxidationsmittel, das leicht Oxide mit den meisten Elementen sowie mit anderen Verbindungen bildet. Nach Wasserstoff und Helium ist Sauerstoff das dritthäufigste Element im Universum, gemessen an der Masse. Bei Standardtemperatur und -druck bilden zwei Sauerstoffatome zweiatomiges Disauerstoffgas, ein farbloses und geruchloses Gas mit der Formel O2.",
    "fact": "Sauerstoff liegt beim höchsten Wert für Elektronegativität auf Platz 2 von 96 Elementen: 3.44."
   },
@@ -95,28 +95,28 @@
    "key": "aluminium",
    "symbol": "Al",
    "name": "Aluminium",
-   "group": "Nachübergangsmetalle",
+   "group": "Post-Übergangsmetalle",
    "description": "Aluminium (aluminum im amerikanischen und kanadischen Englisch) ist ein chemisches Element mit dem Symbol Al und der Ordnungszahl 13. Es ist ein silbrig-weißes, weiches, nicht magnetisches und duktiles Metall in der Borgruppe. Nach Masse macht Aluminium etwa 8% der Erdkruste aus, wo es das dritthäufigste Element (nach Sauerstoff und Silizium) und auch das häufigste Metall ist. Das Vorkommen von Aluminium nimmt im Erdmantel darunter jedoch ab. Das Haupterz von Aluminium ist Bauxit."
   },
   {
    "key": "silicon",
    "symbol": "Si",
    "name": "Silicium",
-   "group": "Metalloide",
+   "group": "Halbmetalle",
    "description": "Silizium ist ein chemisches Element mit dem Symbol Si und der Ordnungszahl 14. Es ist ein hartes, glänzendes grau-blaues Halbmetall. Es ist ein Mitglied der Gruppe 14 im Periodensystem: Kohlenstoff steht darüber und Germanium, Zinn, Blei und Flerovium darunter. Es ist relativ unreaktiv. Aufgrund seiner hohen chemischen Ionisierungsenergien, seiner Elektronenaffinitäten und der Bildungsenergien von Verbindungen ist es in seiner Chemie fast ausschließlich vierwertig. Reines kristallines Silizium ist zu reaktiv, um in der Natur zu existieren."
   },
   {
    "key": "phosphorus",
    "symbol": "P",
    "name": "Phosphor",
-   "group": "Andere Nichtmetall",
+   "group": "Andere Nichtmetalle",
    "description": "Phosphor ist ein chemisches Element mit dem Symbol P und der Ordnungszahl 15. Elementarer Phosphor existiert in zwei Hauptformen, weißer Phosphor und roter Phosphor, aber wegen seiner hohen Reaktivität wird Phosphor auf der Erde niemals als freies Element gefunden. Er ist multivalent (hat mehr als eine mögliche Ladung) und wird reichlich in vielen Mineralien gefunden, normalerweise in Kombination mit Sauerstoff als Phosphat. Die erste Form von elementarem Phosphor, die hergestellt wurde (weißer Phosphor, 1669), emittiert bei Kontakt mit Sauerstoff ein schwaches Leuchten, daher wurde es nach dem griechischen Wort phosphoros benannt, das „Lichtträger\" bedeutet."
   },
   {
    "key": "sulfur",
    "symbol": "S",
    "name": "Schwefel",
-   "group": "Andere Nichtmetall",
+   "group": "Andere Nichtmetalle",
    "description": "Schwefel ist ein chemisches Element mit dem Symbol S und der Ordnungszahl 16. Es ist reichlich vorhanden, multivalent und nicht metallisch. Unter normalen Bedingungen bilden Schwefelatome zyklische Octaschwefel-Moleküle mit der Formel S8. Elementarer Schwefel ist ein hellgelber kristalliner Feststoff bei Raumtemperatur. Schwefel ist das zehnthäufigste Element nach Masse im Universum und das fünfthäufigste auf der Erde. Obwohl es manchmal in reiner, nativer Form gefunden wird, kommt Schwefel auf der Erde normalerweise als Sulfid- und Sulfat-Minerale vor."
   },
   {
@@ -223,21 +223,21 @@
    "key": "gallium",
    "symbol": "Ga",
    "name": "Gallium",
-   "group": "Metalle",
+   "group": "Post-Übergangsmetalle",
    "description": "Gallium ist ein chemisches Element mit dem Symbol Ga und der Ordnungszahl 31. Elementares Gallium existiert nicht in der freien Form in der Natur, aber es wird leicht durch Schmelzen gewonnen. Es ist ein weiches, silbriges Metall und ein sprödes Feststoff bei niedrigen Temperaturen. Gallium ist ein Nebenprodukt der Aluminiumproduktion und wird hauptsächlich in der Mikroelektronik-Industrie verwendet. Gallium-Verbindungen, einige von ihnen Halbleiter, sind nützlich in Elektronik, Lasertechnologie, Lichtemittierenden Dioden und Legierungen, die bei niedrigen Temperaturen schmelzen. Gallium wurde 1875 von Paul-Émile Lecoq de Boisbaudran entdeckt."
   },
   {
    "key": "germanium",
    "symbol": "Ge",
    "name": "Germanium",
-   "group": "Metalloide",
+   "group": "Halbmetalle",
    "description": "Germanium ist ein chemisches Element mit dem Symbol Ge und der Ordnungszahl 32. Es ist ein glänzendes, hartes, grau-weißes Halbmetall in der Kohlenstoffgruppe, chemisch ähnlich wie seine Gruppennachbarn Zinn und Silizium. Germanium ist zu spröde, um durch konventionelle Techniken verarbeitet zu werden, wird aber häufig als Halbleiter in Transistoren und verschiedenen elektronischen Geräten verwendet. Im Gegensatz zu den meisten Halbleitern nimmt der Widerstand von Germanium mit steigender Temperatur ab, was es für Hochtemperaturelektronik nützlich macht. Germanium wurde 1886 von Clemens Winkler entdeckt."
   },
   {
    "key": "arsenic",
    "symbol": "As",
    "name": "Arsen",
-   "group": "Metalloide",
+   "group": "Halbmetalle",
    "description": "Arsen ist ein chemisches Element mit dem Symbol As und der Ordnungszahl 33. Arsen kommt in vielen Mineralien vor, normalerweise in Verbindung mit Schwefel und Metallen, aber auch als reiner elementarer Kristall. Arsen ist ein Halbmetall. Es hat verschiedene allotrope Erscheinungen, aber nur die graue Form, die eine metallische Kristallstruktur hat, ist industriell wichtig. Das Haupterzmineral von Arsen ist Arsenopyrit. Arsen wird in Dioden, Lasern und Halbleitern verwendet."
   },
   {
@@ -351,28 +351,28 @@
    "key": "indium",
    "symbol": "In",
    "name": "Indium",
-   "group": "Metalle",
+   "group": "Post-Übergangsmetalle",
    "description": "Indium ist ein chemisches Element mit dem Symbol In und der Ordnungszahl 49. Indium ist das weichste Metall, das kein Alkalimetall ist. Es ist ein silbrig-weißes Metall, das Eigenschaften aufweist, die denen von Gallium und Thallium ähneln, und es ist weitgehend intermediär zwischen den beiden in Bezug auf seine Eigenschaften. Indium wurde 1863 von Ferdinand Reich und Hieronymus Theodor Richter durch spektroskopische Methoden entdeckt. Sie benannten es nach der indigoblauen Linie in seinem Spektrum. Indium ist ein Nachprodukt der Zinkerzverarbeitung und wird hauptsächlich in der Herstellung von transparenten leitfähigen Beschichtungen und in Halbleitern verwendet."
   },
   {
    "key": "tin",
    "symbol": "Sn",
    "name": "Zinn",
-   "group": "Metalle",
+   "group": "Post-Übergangsmetalle",
    "description": "Zinn ist ein chemisches Element mit dem Symbol Sn (vom lateinischen stannum) und der Ordnungszahl 50. Zinn ist ein silbriges, formbares Metall, das leicht zu Biegen ist und nicht leicht oxidiert in der Luft. Zinn ist das 49. häufigste Element und hat mit zehn stabilen Isotopen die größte Anzahl stabiler Isotope im Periodensystem. Zinn wird durch Reduktion seines Erzes, Cassiterit, mit Kohle in einem Ofen gewonnen. Der Großteil des Zinns wird für Lote, werden in Metall- und Elektronikindustrie verwendet. Es ist auch in verschiedenen Legierungen verwendet, vor allem Bronze."
   },
   {
    "key": "antimony",
    "symbol": "Sb",
    "name": "Antimon",
-   "group": "Metalloide",
+   "group": "Halbmetalle",
    "description": "Antimon ist ein chemisches Element mit dem Symbol Sb (vom lateinischen: stibium) und der Ordnungszahl 51. Ein glänzendes graues Halbmetall, es kommt in der Natur hauptsächlich als Sulfidmineral Stibnit (Sb2S3) vor. Antimonverbindungen sind seit der Antike bekannt und wurden zu Pulver gemahlen, um als Medizin und Kosmetik verwendet zu werden, oft unter ihrem arabischen Namen Kohl bekannt. Metallisches Antimon war ebenfalls bekannt, wurde aber fälschlicherweise als Blei identifiziert, als es entdeckt wurde."
   },
   {
    "key": "tellurium",
    "symbol": "Te",
    "name": "Tellur",
-   "group": "Metalloide",
+   "group": "Halbmetalle",
    "description": "Tellur ist ein chemisches Element mit dem Symbol Te und der Ordnungszahl 52. Es ist ein sprödes, leicht glänzendes, silbrig-weißes Halbmetall, das gelegentlich in nativer Form als elementare Kristalle gefunden wird. Tellur ist chemisch mit Selen und Schwefel verwandt. Es wird gelegentlich in nativer Form als elementare Kristalle gefunden. Tellur ist im Universum als Ganzes viel häufiger als auf der Erde. Seine extreme Seltenheit in der Erdkruste, vergleichbar mit Platin, ist teilweise auf seine Bildung eines flüchtigen Hydrids zurückzuführen."
   },
   {
@@ -585,28 +585,28 @@
    "key": "thallium",
    "symbol": "Tl",
    "name": "Thallium",
-   "group": "Metalle",
+   "group": "Post-Übergangsmetalle",
    "description": "Thallium ist ein chemisches Element mit dem Symbol Tl und der Ordnungszahl 81. Es ist ein graues Post-Übergangsmetall, das in der Natur nicht frei gefunden wird. Wenn es isoliert ist, ähnelt Thallium Zinn, aber verfärbt sich, wenn es der Luft ausgesetzt wird. Chemiker William Crookes und Claude-Auguste Lamy entdeckten Thallium unabhängig im Jahr 1861 in Schwefelsäure-Residuen aus der Produktion von Schwefelsäure. Beide verwendeten die neu entwickelte Methode der Flammenspektroskopie, in der Thallium eine bemerkenswerte grüne Spektrallinie erzeugt. Es wurde nach dem griechischen thallos, was „grüner Trieb\" oder „Zweig\" bedeutet, benannt."
   },
   {
    "key": "lead",
    "symbol": "Pb",
    "name": "Blei",
-   "group": "Metalle",
+   "group": "Post-Übergangsmetalle",
    "description": "Blei ist ein chemisches Element mit dem Symbol Pb (vom lateinischen plumbum) und der Ordnungszahl 82. Es ist ein schweres Metall, das dichter ist als die meisten gängigen Materialien. Blei ist weich und formbar und hat auch einen relativ niedrigen Schmelzpunkt. Wenn es frisch geschnitten wird, ist Blei silbrig mit einem Hauch von Blau; es läuft bei Luftkontakt zu einem matten Grau an. Blei hat die höchste Atomnummer unter allen stabilen Elementen und drei seiner Isotope sind Endpunkte wichtiger Kernzerfallsketten schwererer Elemente. Blei ist giftig, besonders für Kinder."
   },
   {
    "key": "bismuth",
    "symbol": "Bi",
    "name": "Bismut",
-   "group": "Metalle",
+   "group": "Post-Übergangsmetalle",
    "description": "Wismut ist ein chemisches Element mit dem Symbol Bi und der Ordnungszahl 83. Es ist ein pentavalentes Post-Übergangsmetall und eines der Pniktogene mit chemischen Eigenschaften, die denen von Arsen und Antimon ähneln. Elementares Wismut kann natürlich vorkommen, obwohl seine Sulfide und Oxide wichtige kommerzielle Erze sind. Das freie Element ist zu 86% so dicht wie Blei. Es ist ein sprödes Metall mit einem silbrig-weißen Farbton, wenn es frisch hergestellt wird, aber die Oberflächenoxidation kann ihm eine rosa Tönung verleihen. Wismut ist das am stärksten diamagnetische Element und hat nach Quecksilber die zweitniedrigste Wärmeleitfähigkeit aller Metalle."
   },
   {
    "key": "polonium",
    "symbol": "Po",
    "name": "Polonium",
-   "group": "Metalloide",
+   "group": "Halbmetalle",
    "description": "Polonium ist ein chemisches Element mit dem Symbol Po und der Ordnungszahl 84. Polonium ist ein seltenes und hochradioaktives Metall (obwohl manchmal als Halbmetall klassifiziert) ohne stabilen Isotope, kommt in Uranerzen vor und ist eine Zerfallsprodukt von Radium. Es wurde 1898 von Marie und Pierre Curie entdeckt, die es aus Pechblende isolierten. Polonium wurde nach Maries Heimatland Polen benannt. Polonium wurde in den 1960er Jahren für orbitale künstliche Satelliten verwendet. Polonium-210 ist ein hochgiftiges und radioaktives Material.",
    "fact": "Polonium liegt beim niedrigsten Wert für Spezifische Wärmekapazität auf Platz 2 von 89 Elementen: 0.094 J/(g·K)."
   },
@@ -644,49 +644,49 @@
    "key": "actinium",
    "symbol": "Ac",
    "name": "Actinium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Actinium ist ein chemisches Element mit dem Symbol Ac und der Ordnungszahl 89. Es wurde erstmals 1899 vom französischen Chemiker André-Louis Debierne isoliert. Friedrich Oskar Giesel isolierte es später 1902 unabhängig und gab ihm, ohne zu wissen, dass es bereits bekannt war, den Namen Emanium. Actinium gab der Actinidenreihe ihren Namen, einer Gruppe von 15 ähnlichen Elementen zwischen Actinium und Lawrencium im Periodensystem. Es wird manchmal auch als das erste Übergangsmetall der 7. Periode betrachtet, obwohl Lawrencium seltener diese Position erhält. Zusammen mit Polonium, Radium und Radon war Actinium eines der ersten nicht-primordialen radioaktiven Elemente, die isoliert wurden."
   },
   {
    "key": "thorium",
    "symbol": "Th",
    "name": "Thorium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Thorium ist ein schwach radioaktives metallisches chemisches Element mit dem Symbol Th und der Ordnungszahl 90. Thorium ist silbrig und läuft an der Luft zu einer schwarzen Farbe an, wenn es Sauerstoff bildet; es ist mäßig weich, formbar und hat einen hohen Schmelzpunkt. Thorium ist ein elektropositiver Actinid, dessen Chemie durch eine +4-Oxidationszustand dominiert wird; es ist sehr reaktiv und kann sich entzünden. Im Periodensystem befindet es sich rechts von Actinium, links von Protactinium und unterhalb von Cer. Thorium kommt natürlich in kleinen Mengen in den meisten Felsen und Böden vor. Thorium wurde 1828 vom norwegischen Mineralogen Morten Thrane Esmark entdeckt und nach Thor, dem nordischen Gott des Donners, benannt."
   },
   {
    "key": "protactinium",
    "symbol": "Pa",
    "name": "Protactinium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Protactinium ist ein chemisches Element mit dem Symbol Pa und der Ordnungszahl 91. Es ist ein dichtes, silbrig-graues radioaktives Actinidmetall, das sich bei Kontakt mit Luft schnell entzündet. Das häufigste Isotop ist Pa-231, das eine Halbwertszeit von 32.760 Jahren hat. Es kommt selten in der Natur vor, da es durch den radioaktiven Zerfall von Uran-235 gebildet wird. Protactinium wurde erstmals 1913 von Kasimir Fajans und Oswald Helmuth Göhring identifiziert und nach dem griechischen Protos (Bedeutung vor) und Actinium benannt, da es ein Elternnuklid dieses Elements in der natürlichen Zerfallskette von Uran-235 ist."
   },
   {
    "key": "uranium",
    "symbol": "U",
    "name": "Uran",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Uran ist ein chemisches Element mit dem Symbol U und der Ordnungszahl 92. Es ist ein silbrig-graues Metall der Actinidenreihe der Periodentabelle. Ein Uranatom hat 92 Protonen und 92 Elektronen, von denen 6 Valenzelektronen sind. Uran ist schwach radioaktiv, weil alle Isotope von Uran instabil sind; die Halbwertszeiten seiner natürlich vorkommenden Isotope reichen zwischen 159.200 Jahren und 4,5 Milliarden Jahren. Die häufigste Isotope in natürlichem Uran sind Uran-238 (das 99,274% der natürlichen Probe ausmacht) und Uran-235 (0,711%). Uran hat den höchsten Atomgewicht der primordial vorkommenden Elemente."
   },
   {
    "key": "neptunium",
    "symbol": "Np",
    "name": "Neptunium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Neptunium ist ein chemisches Element mit dem Symbol Np und der Ordnungszahl 93. Ein radioaktives Actinid-Metall, ist Neptunium das erste Transuran-Element. Seine Position im Periodensystem liegt direkt nach Uran, benannt nach dem Planeten Uranus, so wurde Neptunium nach Neptun benannt, dem nächsten Planeten jenseits von Uranus. Ein Neptunium-Atom hat 93 Protonen und 93 Elektronen, von denen sieben Valenzelektronen sind. Neptunium-Metall ist silbrig und läuft an, wenn es Luft ausgesetzt wird. Das Element kommt in der Natur in Spuren aufgrund von Transmutationsreaktionen in Uranerzen vor."
   },
   {
    "key": "plutonium",
    "symbol": "Pu",
    "name": "Plutonium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Plutonium ist ein radioaktives chemisches Element mit dem Symbol Pu und der Ordnungszahl 94. Es ist ein Actinidmetall von silbrig-grauer Erscheinung, das beim Kontakt mit Luft anläuft und vier allotrope Zustände bildet. Es ist radioaktiv und kann sich in kritischen Massen ansammeln. Plutonium wurde 1940 von einem Team unter der Leitung von Glenn T. Seaborg und Edwin McMillan an der University of California, Berkeley hergestellt. Sie erzeugten es durch Bombardierung von Uran-238 mit Deuteronen. Plutonium war das zweite synthetische Transuran-Element der Actinidenreihe, das entdeckt wurde. Es wurde nach dem Planeten Pluto benannt."
   },
   {
    "key": "americium",
    "symbol": "Am",
    "name": "Americium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Americium ist ein synthetisches radioaktives chemisches Element mit dem Symbol Am und der Ordnungszahl 95. Es ist ein transuranisches Mitglied der Actinidenreihe, im Periodensystem unter dem Lanthanoiden Europium gelegen, und wurde daher analog nach Amerika benannt.",
    "fact": "Americium liegt beim niedrigsten Wert für Spezifische Wärmekapazität auf Platz 3 von 89 Elementen: 0.11 J/(g·K)."
   },
@@ -694,56 +694,56 @@
    "key": "curium",
    "symbol": "Cm",
    "name": "Curium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Curium ist ein synthetisches radioaktives chemisches Element mit dem Symbol Cm und der Ordnungszahl 96. Dieses Transuran-Element der Actinidenreihe wurde durch Beschuss von Plutonium mit Alpha-Teilchen (Helium-Ionen) erstellt; es wurde erstmals 1944 von der Gruppe von Glenn T. Seaborg an der University of California, Berkeley identifiziert. Es wurde nach Marie Skłodowska-Curie und ihrem Ehemann Pierre Curie benannt, die beide für ihre Forschungen zur Radioaktivität bekannt sind. Curium wurde im Zusammenhang mit dem Manhattan-Projekt im Metallurgical Laboratory (jetzt Argonne National Laboratory) der University of Chicago hergestellt."
   },
   {
    "key": "berkelium",
    "symbol": "Bk",
    "name": "Berkelium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Berkelium ist ein synthetisches chemisches Element mit dem Symbol Bk und der Ordnungszahl 97. Ein Mitglied der Actinidenreihe und der Transuranelemente, wurde Berkelium erstmals im Dezember 1949 von Glenn T. Seaborg, Albert Ghiorso, Stanley G. Thompson und Kenneth Street Jr. am Lawrence Berkeley National Laboratory synthetisiert. Es wurde benannt nach der Stadt Berkeley, Kalifornien, dem Standort der University of California Radiation Laboratory (heute Lawrence Berkeley National Laboratory), wo es entdeckt wurde. Berkelium ist ein silbrig radioaktives Metall, das langsam an der Luft anläuft."
   },
   {
    "key": "californium",
    "symbol": "Cf",
    "name": "Californium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Californium ist ein radioaktives chemisches Element mit dem Symbol Cf und der Ordnungszahl 98. Das Element wurde erstmals 1950 durch Beschuss von Curium mit Alphateilchen (Helium-4-Ionen) an der University of California, Berkeley synthetisiert. Es ist ein Actiniden-Element, das sechste synthetisierte Transuran-Element, und hat den zweithöchsten Atomgewicht aller auf der Erde produzierten Elemente. Das Element wurde nach dem US-Bundesstaat und der University of California benannt. Zwei kristalline Formen existieren für Californium unter Normaldruck: eine über 900 °C und eine unter 900 °C."
   },
   {
    "key": "einsteinium",
    "symbol": "Es",
    "name": "Einsteinium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Einsteinium ist ein synthetisches Element mit dem Symbol Es und der Ordnungszahl 99. Einsteinium ist ein Mitglied der Actinidenreihe und es ist das siebte Transuran-Element. Es wurde als Bestandteil des Fallouts der ersten Wasserstoffbombentests im November 1952 entdeckt. Es wurde nach Albert Einstein benannt. Seine charakteristischste Eigenschaft ist sein Glühen, das von seinem intensiven radioaktiven Zerfall herrührt. Da so wenig Einsteinium produziert wurde und es eine so kurze Halbwertszeit hat (das am längsten lebende Isotop, Einsteinium-252, hat eine Halbwertszeit von 471,7 Tagen), gibt es derzeit keine Verwendung außerhalb der grundlegenden wissenschaftlichen Forschung."
   },
   {
    "key": "fermium",
    "symbol": "Fm",
    "name": "Fermium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Fermium ist ein synthetisches Element mit dem Symbol Fm und der Ordnungszahl 100. Es ist ein Actinid und das schwerste Element, das durch Neutronenbombardement leichterer Elemente erzeugt werden kann, und daher das letzte Element, das in makroskopischen Mengen produziert werden kann, obwohl reine Fermium-Metall noch nicht hergestellt wurde. Insgesamt wurden neunzehn Isotope identifiziert, von denen das langlebigste Isotop, Fermium-257, eine Halbwertszeit von 100,5 Tagen hat. Fermium wurde im Fallout des ersten Wasserstoffbombentests im November 1952 entdeckt und nach Enrico Fermi benannt."
   },
   {
    "key": "mendelevium",
    "symbol": "Md",
    "name": "Mendelevium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Mendelevium ist ein synthetisches Element mit dem Symbol Md (früher Mv) und der Ordnungszahl 101. Ein metallisches radioaktives Transuran-Element der Actinidenreihe, ist Mendelevium üblicherweise auf synthetische Weise produziert und wurde erstmals 1955 durch Bombardierung von Einsteinium mit Alpha-Teilchen synthetisiert. Mendelevium wurde nach Dmitri Mendeleev benannt, dem Vater des Periodensystems der chemischen Elemente. Mendelevium hat keine Anwendung außerhalb der wissenschaftlichen Forschung. Es wurde das erste Element durch Ionenbombardement produziert, das ein Atom nach dem anderen produzierte."
   },
   {
    "key": "nobelium",
    "symbol": "No",
    "name": "Nobelium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Nobelium ist ein synthetisches chemisches Element mit dem Symbol No und der Ordnungszahl 102. Es ist nach Alfred Nobel benannt, dem Erfinder des Dynamits und dem Gründer der Nobelpreise. Ein radioaktives Metall, ist Nobelium das zehnte Transuran-Element und ist das vorletzte Mitglied der Actinidenreihe. Wie alle Elemente mit einer Atomnummer über 100, kann Nobelium nur in Teilchenbeschleunigern durch Beschuss leichterer Elemente mit geladenen Teilchen erzeugt werden. Insgesamt wurden zwölf Nobelium-Isotope charakterisiert, das stabilste ist Nobelium-259 mit einer Halbwertszeit von 58 Minuten."
   },
   {
    "key": "lawrencium",
    "symbol": "Lr",
    "name": "Lawrencium",
-   "group": "Actiniden",
+   "group": "Actinoide",
    "description": "Lawrencium ist ein synthetisches chemisches Element mit dem Symbol Lr (früher Lw) und der Ordnungszahl 103. Es ist nach Ernest Lawrence benannt, dem Erfinder des Zyklotrons, einem Gerät, das zur Beschleunigung geladener Teilchen zu hohen Energien verwendet wird. Ein radioaktives Metall, wird Lawrencium das elfte Transuran-Element und ist auch das letzte Mitglied der Actinidenreihe. Wie alle Elemente mit Atomnummer über 100, kann Lawrencium nur in Teilchenbeschleunigern durch Beschuss leichterer Elemente mit geladenen Teilchen erzeugt werden. Aufgrund der radioaktiven Natur und der extremen Seltenheit von Lawrencium werden nur sehr wenige seiner Eigenschaften mit Sicherheit bekannt."
   },
   {
@@ -813,28 +813,28 @@
    "key": "nihonium",
    "symbol": "Nh",
    "name": "Nihonium",
-   "group": "Übergangsmetalle",
+   "group": "Post-Übergangsmetalle",
    "description": "Nihonium ist ein synthetisches chemisches Element mit dem Symbol Nh und der Ordnungszahl 113. Es ist äußerst radioaktiv; sein am längsten lebende bekannte Isotop, Nihonium-286, hat eine Halbwertszeit von etwa 10 Sekunden. Im Periodensystem ist Nihonium ein transuran-Element der 7. Periode und ein Mitglied von Gruppe 13. Es wurde erstmals 2003 von einem japanischen Team von Wissenschaftlern am Riken-Institut berichtet und 2015 offiziell anerkannt. Es ist nach Japan benannt (auf Japanisch als Nihon bekannt). Wenig ist über Nihonium bekannt, da es nur in sehr kleinen Mengen hergestellt wurde, die schnell zerfallen."
   },
   {
    "key": "flerovium",
    "symbol": "Fl",
    "name": "Flerovium",
-   "group": "Übergangsmetalle",
+   "group": "Post-Übergangsmetalle",
    "description": "Flerovium ist ein superheavy künstliches chemisches Element mit dem Symbol Fl und der Ordnungszahl 114. Es ist ein äußerst radioaktives synthetisches Element. Das Element ist nach dem Flerov Laboratory of Nuclear Reactions des Joint Institute for Nuclear Research in Dubna, Russland, benannt, wo das Element erstmals entdeckt wurde. Seiner Position im Periodensystem nach wird vorhergesagt, dass es ein Mitglied der Kohlenstoffgruppe ist, aber relativ begrenzte experimentelle Beweise zeigen, dass es eher den Edelgasen in seiner Reaktivität ähneln könnte. Das stabilste bekannte Isotop ist Flerovium-289 mit einer Halbwertszeit von etwa 2,6 Sekunden."
   },
   {
    "key": "moscovium",
    "symbol": "Mc",
    "name": "Moscovium",
-   "group": "Übergangsmetalle",
+   "group": "Post-Übergangsmetalle",
    "description": "Moscovium ist ein synthetisches chemisches Element mit dem Symbol Mc und der Ordnungszahl 115. Es wurde erstmals 2003 von einem gemeinsamen Team russischer und amerikanischer Wissenschaftler am Joint Institute for Nuclear Research (JINR) in Dubna, Russland, synthetisiert. Im Dezember 2015 wurde es als eines von vier neuen Elementen von der Arbeitsgruppe der International Union of Pure and Applied Chemistry (IUPAC) anerkannt. Am 28. November 2016 wurde es offiziell nach der Region Moskau benannt, die Moskau, Dubna und JINR beschreibt. Es ist äußerst radioaktiv; das langlebigste bekannte Isotop, Moscovium-290, hat eine Halbwertszeit von etwa 0,65 Sekunden."
   },
   {
    "key": "livermorium",
    "symbol": "Lv",
    "name": "Livermorium",
-   "group": "Übergangsmetalle",
+   "group": "Post-Übergangsmetalle",
    "description": "Livermorium ist ein synthetisches chemisches Element mit dem Symbol Lv und der Ordnungszahl 116. Es ist ein äußerst radioaktives Element, das nicht natürlich gefunden wurde und nur in Laboratorien hergestellt werden kann. Das stabilste bekannte Isotop, Livermorium-293, hat eine Halbwertszeit von etwa 60 Millisekunden. Das Element wurde erstmals im Juli 2000 durch ein Team russischer und amerikanischer Wissenschaftler am Joint Institute for Nuclear Research (JINR) in Dubna, Russland, synthetisiert. Der Name wurde nach dem Lawrence Livermore National Laboratory in Livermore, Kalifornien, gewählt, das zusammen mit JINR an seiner Synthese gearbeitet hat."
   },
   {

@@ -28,7 +28,7 @@
    "key": "beryllium",
    "symbol": "Be",
    "name": "Berílio",
-   "group": "Metal alcalino-terroso",
+   "group": "Metais alcalinoterrosos",
    "description": "O berílio é um elemento químico com o símbolo Be e número atômico 4. É um metal alcalino-terroso de cor cinza-aço, forte, leve e quebradiço. O berílio é um elemento divalente que ocorre naturalmente apenas em combinação com outros elementos em minerais. Gemas notáveis que contêm berílio incluem o berilo (água-marinha, esmeralda) e o crisoberilo. É um elemento relativamente raro no universo, geralmente produzido como resultado da espalação de núcleos atômicos maiores que colidiram com raios cósmicos. O berílio foi descoberto em 1798 por Louis Nicolas Vauquelin."
   },
   {
@@ -42,7 +42,7 @@
    "key": "carbon",
    "symbol": "C",
    "name": "Carbono",
-   "group": "Outro não metal",
+   "group": "Outros não metais",
    "description": "O carbono é um elemento químico com o símbolo C e número atômico 6. É não metálico e tetravalente - disponibiliza quatro elétrons para formar ligações químicas covalentes. Pertence ao grupo 14 da tabela periódica. O carbono constitui apenas 0,025% da crosta terrestre, mas é crucial para a vida. Três isótopos ocorrem naturalmente, sendo 12C e 13C estáveis, enquanto 14C é um radionuclídeo, decaindo com uma meia-vida de aproximadamente 5730 anos.",
    "fact": "Carbono tem o maior valor de calor de fusão entre os 95 elementos com um valor registrado: 117 (kJ/mol)."
   },
@@ -50,14 +50,14 @@
    "key": "nitrogen",
    "symbol": "N",
    "name": "Nitrogênio",
-   "group": "Outro não metal",
+   "group": "Outros não metais",
    "description": "O nitrogênio é o elemento químico com o símbolo N e número atômico 7. Foi descoberto e isolado pela primeira vez pelo médico escocês Daniel Rutherford em 1772. Embora Carl Wilhelm Scheele e Henry Cavendish tivessem realizado independentemente o mesmo experimento aproximadamente ao mesmo tempo, Rutherford observou que era um constituinte do ar e publicou suas descobertas primeiro. O nitrogênio é um gás diatômico incolor e inodoro em condições padrão."
   },
   {
    "key": "oxygen",
    "symbol": "O",
    "name": "Oxigênio",
-   "group": "Outro não metal",
+   "group": "Outros não metais",
    "description": "O oxigênio é o elemento químico com o símbolo O e número atômico 8. É membro do grupo dos calcogênios na tabela periódica, um não-metal altamente reativo e um agente oxidante que forma facilmente óxidos com a maioria dos elementos assim como com outros compostos. Após o hidrogênio e o hélio, o oxigênio é o terceiro elemento mais abundante no universo, medido em massa. A temperatura e pressão padrão, dois átomos de oxigênio formam gás dioxigênio diatômico, um gás incolor e inodoro com a fórmula O2.",
    "fact": "Oxigênio está em 2º de 96 elementos no maior valor de eletronegatividade: 3.44."
   },
@@ -88,7 +88,7 @@
    "key": "magnesium",
    "symbol": "Mg",
    "name": "Magnésio",
-   "group": "Metais alcalino-terrosos",
+   "group": "Metais alcalinoterrosos",
    "description": "O magnésio é um elemento químico com o símbolo Mg e número atômico 12. É um sólido cinza brilhante que tem uma estreita semelhança física com os outros cinco elementos da segunda coluna (grupo 2, ou metais alcalino-terrosos) da tabela periódica: todos os elementos do grupo 2 têm a mesma configuração eletrônica na camada eletrônica mais externa e uma estrutura cristalina semelhante."
   },
   {
@@ -109,14 +109,14 @@
    "key": "phosphorus",
    "symbol": "P",
    "name": "Fósforo",
-   "group": "Outro não metal",
+   "group": "Outros não metais",
    "description": "O fósforo é um elemento químico com o símbolo P e número atômico 15. O fósforo elementar existe em duas formas principais, fósforo branco e fósforo vermelho, mas como é altamente reativo, o fósforo nunca é encontrado como elemento livre na Terra. Tem uma concentração na crosta terrestre de aproximadamente um grama por quilograma. O fósforo foi descoberto em 1669 por Hennig Brand em Hamburgo, Alemanha. O fósforo é um elemento multivalente da família do nitrogênio."
   },
   {
    "key": "sulfur",
    "symbol": "S",
    "name": "Enxofre",
-   "group": "Outro não metal",
+   "group": "Outros não metais",
    "description": "O enxofre é um elemento químico com o símbolo S e número atômico 16. É abundante, multivalente e não metálico. Sob condições normais, os átomos de enxofre formam moléculas de octaenxofre cíclico com fórmula S8. O enxofre elementar é um sólido cristalino amarelo brilhante à temperatura ambiente. O enxofre é o décimo elemento mais comum por massa no universo e o quinto mais comum na Terra. Embora às vezes seja encontrado em forma pura e nativa, o enxofre na Terra geralmente ocorre como minerais de sulfeto e sulfato."
   },
   {
@@ -145,7 +145,7 @@
    "key": "calcium",
    "symbol": "Ca",
    "name": "Cálcio",
-   "group": "Metais alcalino-terrosos",
+   "group": "Metais alcalinoterrosos",
    "description": "O cálcio é um elemento químico com o símbolo Ca e número atômico 20. Como um metal alcalino-terroso, o cálcio é um metal cinza reativo macio que forma uma camada de óxido escuro quando exposto ao ar. Suas propriedades físicas e químicas são muito semelhantes às de seus homólogos mais pesados, estrôncio e bário. É o quinto elemento mais abundante na crosta terrestre e o terceiro metal mais abundante, depois do ferro e do alumínio."
   },
   {
@@ -223,7 +223,7 @@
    "key": "gallium",
    "symbol": "Ga",
    "name": "Gálio",
-   "group": "Metais representativos",
+   "group": "Metais pós-transição",
    "description": "O gálio é um elemento químico com o símbolo Ga e número atômico 31. O gálio elementar é um metal macio, prateado à temperatura e pressão padrão; no entanto, é quebradiço no frio, e derrete a uma temperatura ligeiramente acima da temperatura ambiente a 29,76 °C (85,57 °F), e portanto derreterá na mão de uma pessoa. O ponto de fusão do gálio é usado como ponto de referência de temperatura. O gálio é encontrado naturalmente em traços na bauxita e minérios de zinco."
   },
   {
@@ -273,7 +273,7 @@
    "key": "strontium",
    "symbol": "Sr",
    "name": "Estrôncio",
-   "group": "Metais alcalino-terrosos",
+   "group": "Metais alcalinoterrosos",
    "description": "O estrôncio é o elemento químico com o símbolo Sr e número atômico 38. Um metal alcalino-terroso, o estrôncio é um metal macio branco-prateado amarelado que é altamente reativo e se comporta quimicamente de maneira semelhante ao cálcio. É encontrado naturalmente principalmente nos minerais celestina e estroncianita, e é extraído principalmente deste último. Enquanto o estrôncio natural é estável, o isótopo sintético estrôncio-90 é radioativo e é um dos componentes mais perigosos da precipitação nuclear. O estrôncio foi identificado pela primeira vez em 1790 por Adair Crawford e William Cruickshank na Escócia."
   },
   {
@@ -351,14 +351,14 @@
    "key": "indium",
    "symbol": "In",
    "name": "Índio",
-   "group": "Metais representativos",
+   "group": "Metais pós-transição",
    "description": "O índio é um elemento químico com o símbolo In e número atômico 49. O índio é o metal mais macio que não é um metal alcalino. É um metal pós-transição branco prateado brilhante. O espectro do índio é dominado por uma linha índigo, daí seu nome. O índio tem um ponto de fusão mais alto que o sódio e o gálio, mas mais baixo que o lítio e o estanho. Quimicamente, o índio é semelhante ao gálio e ao tálio, e está em grande parte intermediário entre os dois em termos de propriedades."
   },
   {
    "key": "tin",
    "symbol": "Sn",
    "name": "Estanho",
-   "group": "Metais representativos",
+   "group": "Metais pós-transição",
    "description": "O estanho é um elemento químico com o símbolo Sn (do latim stannum) e número atômico 50. O estanho é um metal maleável prateado que não oxida facilmente no ar. O estanho é o 49º elemento mais abundante e tem, com dez isótopos estáveis, o maior número de isótopos estáveis na tabela periódica. O estanho é obtido por redução de seu minério, cassiterita, com carbono em um forno. A maior parte do estanho é usada para soldas, usadas em indústrias metalúrgicas e eletrônicas. Também é usado em várias ligas, principalmente bronze."
   },
   {
@@ -402,7 +402,7 @@
    "key": "barium",
    "symbol": "Ba",
    "name": "Bário",
-   "group": "Metais alcalino-terrosos",
+   "group": "Metais alcalinoterrosos",
    "description": "O bário é um elemento químico com o símbolo Ba e número atômico 56. É o quinto elemento do Grupo 2 e é um metal alcalino-terroso macio e prateado. Devido à sua alta reatividade química, o bário nunca é encontrado na natureza como um elemento puro. O mineral mais comum do bário é a barita (também chamada de baritina, sulfato de bário, BaSO₄), e a witherita (carbonato de bário, BaCO₃) também é um mineral comercialmente importante. Compostos de bário são usados na indústria do petróleo, em tintas, na fabricação de borracha, para cerâmica e vidro. O bário foi isolado pela primeira vez em 1808 por Sir Humphry Davy.",
    "fact": "Bário está em 3º de 86 elementos no maior valor de raio atômico (calculado): 253 (pm)."
   },
@@ -585,21 +585,21 @@
    "key": "thallium",
    "symbol": "Tl",
    "name": "Tálio",
-   "group": "Metais representativos",
+   "group": "Metais pós-transição",
    "description": "O tálio é um elemento químico com o símbolo Tl e número atômico 81. É um metal pós-transição cinza que não é encontrado livre na natureza. Quando isolado, o tálio se assemelha ao estanho, mas descolore quando exposto ao ar. Os químicos William Crookes e Claude-Auguste Lamy descobriram o tálio independentemente em 1861 em resíduos de ácido sulfúrico da produção de ácido sulfúrico. Ambos usaram o método recém-desenvolvido de espectroscopia de chama, no qual o tálio produz uma notável linha espectral verde. Foi nomeado em homenagem ao grego thallos, que significa \"broto verde\" ou \"galho\"."
   },
   {
    "key": "lead",
    "symbol": "Pb",
    "name": "Chumbo",
-   "group": "Metais representativos",
+   "group": "Metais pós-transição",
    "description": "O chumbo é um elemento químico com o símbolo Pb (do latim plumbum) e número atômico 82. É um metal pesado que é mais denso que a maioria dos materiais comuns. O chumbo é macio e maleável, e também tem um ponto de fusão relativamente baixo. Quando recém-cortado, o chumbo é prateado com um tom azulado; embaça para uma cor cinza fosca quando exposto ao ar. O chumbo tem o número atômico mais alto entre todos os elementos estáveis e três de seus isótopos são pontos finais de importantes cadeias de decaimento nuclear de elementos mais pesados. O chumbo é tóxico, especialmente para crianças."
   },
   {
    "key": "bismuth",
    "symbol": "Bi",
    "name": "Bismuto",
-   "group": "Metais representativos",
+   "group": "Metais pós-transição",
    "description": "O bismuto é um elemento químico com o símbolo Bi e número atômico 83. É um metal pós-transição pentavalente e um dos pnictogênios com propriedades químicas semelhantes às do arsênio e antimônio. O bismuto elementar pode ocorrer naturalmente, embora seus sulfetos e óxidos sejam importantes minérios comerciais. O elemento livre é 86% tão denso quanto o chumbo. É um metal quebradiço com uma tonalidade branco-prateada quando recém-produzido, mas a oxidação da superfície pode dar-lhe uma tonalidade rosa. O bismuto é o elemento mais diamagnético e tem a segunda condutividade térmica mais baixa de todos os metais, depois do mercúrio."
   },
   {
@@ -637,56 +637,56 @@
    "key": "radium",
    "symbol": "Ra",
    "name": "Rádio",
-   "group": "Metais alcalino-terrosos",
+   "group": "Metais alcalinoterrosos",
    "description": "O rádio é um elemento químico com o símbolo Ra e número atômico 88. É o sexto elemento do Grupo 2 da tabela periódica, também conhecido como os metais alcalino-terrosos. O rádio puro é branco-prateado, mas se combina facilmente com nitrogênio (em vez de oxigênio) ao entrar em contato com o ar, formando uma superfície negra de nitreto de rádio. Todos os isótopos do rádio são altamente radioativos, sendo o isótopo mais estável rádio-226, que tem uma meia-vida de 1600 anos. O rádio foi descoberto pela primeira vez em 1898 por Marie e Pierre Curie a partir de um minério de pechblenda. Foi nomeado em homenagem à palavra latina \"radius\" (que significa \"raio\")."
   },
   {
    "key": "actinium",
    "symbol": "Ac",
    "name": "Actínio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "Actínio é um elemento químico com o símbolo Ac e número atômico 89. Foi isolado pela primeira vez pelo químico francês André-Louis Debierne em 1899. Friedrich Oskar Giesel posteriormente o isolou de forma independente em 1902 e, sem saber que já era conhecido, deu-lhe o nome emânio. O actínio deu nome à série dos actinídeos, um grupo de 15 elementos semelhantes entre actínio e laurêncio na tabela periódica. Às vezes também é considerado o primeiro dos metais de transição do 7º período, embora o laurêncio seja menos comumente colocado nessa posição. Juntamente com polônio, rádio e radônio, o actínio foi um dos primeiros elementos radioativos não primordiais a ser isolado."
   },
   {
    "key": "thorium",
    "symbol": "Th",
    "name": "Tório",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O tório é um elemento químico metálico fracamente radioativo com o símbolo Th e número atômico 90. O tório é prateado e embaça para uma cor negra no ar quando forma óxido; é moderadamente macio, maleável e tem um alto ponto de fusão. O tório é um actinídeo eletropositivo cuja química é dominada por um estado de oxidação +4; é muito reativo e pode se inflamar. Na tabela periódica, está à direita do actínio, à esquerda do protactínio e abaixo do cério. O tório ocorre naturalmente em pequenas quantidades na maioria das rochas e solos. O tório foi descoberto em 1828 pelo mineralogista norueguês Morten Thrane Esmark e é nomeado em homenagem a Thor, o deus nórdico do trovão."
   },
   {
    "key": "protactinium",
    "symbol": "Pa",
    "name": "Protactínio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O protactínio é um elemento químico com o símbolo Pa e número atômico 91. É um metal actinídeo radioativo denso, cinza-prateado que se inflama rapidamente ao entrar em contato com o ar. O isótopo mais comum é Pa-231, que tem uma meia-vida de 32.760 anos. Ocorre raramente na natureza, pois é formado por decaimento radioativo do urânio-235. O protactínio foi identificado pela primeira vez em 1913 por Kasimir Fajans e Oswald Helmuth Göhring e é nomeado do grego protos (que significa antes) e actínio, pois é um nuclídeo pai deste elemento na cadeia de decaimento natural do urânio-235."
   },
   {
    "key": "uranium",
    "symbol": "U",
    "name": "Urânio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O urânio é um elemento químico com o símbolo U e número atômico 92. É um metal cinza-prateado da série dos actinídeos da tabela periódica. Um átomo de urânio tem 92 prótons e 92 elétrons, dos quais 6 são elétrons de valência. O urânio é fracamente radioativo porque todos os isótopos de urânio são instáveis; as meias-vidas de seus isótopos naturais variam entre 159.200 anos e 4,5 bilhões de anos. Os isótopos mais comuns no urânio natural são urânio-238 (que constitui 99,274% da amostra natural) e urânio-235 (0,711%). O urânio tem o peso atômico mais alto dos elementos primordiais."
   },
   {
    "key": "neptunium",
    "symbol": "Np",
    "name": "Neptúnio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O neptúnio é um elemento químico com o símbolo Np e número atômico 93. Um metal actinídeo radioativo, o neptúnio é o primeiro elemento transurânico. Sua posição na tabela periódica está logo após o urânio, nomeado em homenagem ao planeta Urano, então o neptúnio foi nomeado em homenagem a Netuno, o próximo planeta além de Urano. Um átomo de neptúnio tem 93 prótons e 93 elétrons, dos quais sete são elétrons de valência. O metal neptúnio é prateado e embaça quando exposto ao ar. O elemento ocorre na natureza em traços devido a reações de transmutação em minérios de urânio."
   },
   {
    "key": "plutonium",
    "symbol": "Pu",
    "name": "Plutônio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O plutônio é um elemento químico radioativo com o símbolo Pu e número atômico 94. É um metal actinídeo de aparência cinza-prateada que embaça ao entrar em contato com o ar e forma quatro estados alotrópicos. É radioativo e pode se acumular em massas críticas. O plutônio foi produzido em 1940 por uma equipe liderada por Glenn T. Seaborg e Edwin McMillan na Universidade da Califórnia, Berkeley. Eles o produziram bombardeando urânio-238 com deuterons. O plutônio foi o segundo elemento sintético transurânico da série dos actinídeos a ser descoberto. Foi nomeado em homenagem ao planeta Plutão."
   },
   {
    "key": "americium",
    "symbol": "Am",
    "name": "Amerício",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O amerício é um elemento químico sintético com o símbolo Am e número atômico 95. Um elemento metálico radioativo da série dos actinídeos, o amerício foi o quarto elemento transurânico a ser descoberto. Foi nomeado em homenagem às Américas, por analogia com o európio. O amerício é amplamente utilizado em detectores de fumaça domésticos comerciais, bem como em aplicações médicas e industriais de medidores de nível e de espessura. O amerício foi produzido pela primeira vez em 1944 por Glenn T. Seaborg, Ralph A. James, Leon O. Morgan e Albert Ghiorso no Laboratório Metalúrgico (agora Laboratório Nacional de Argonne) da Universidade de Chicago.",
    "fact": "Amerício está em 3º de 89 elementos no menor valor de capacidade de calor específico: 0.11 J/(g·K)."
   },
@@ -694,56 +694,56 @@
    "key": "curium",
    "symbol": "Cm",
    "name": "Cúrio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O cúrio é um elemento químico radioativo sintético com o símbolo Cm e número atômico 96. Este elemento transurânico da série dos actinídeos foi criado bombardeando plutônio com partículas alfa (íons de hélio); foi identificado pela primeira vez em 1944 pelo grupo de Glenn T. Seaborg na Universidade da Califórnia, Berkeley. Foi nomeado em homenagem a Marie Skłodowska-Curie e seu marido Pierre Curie, ambos conhecidos por sua pesquisa sobre radioatividade. O cúrio foi produzido em conexão com o Projeto Manhattan no Laboratório Metalúrgico (agora Laboratório Nacional de Argonne) da Universidade de Chicago."
   },
   {
    "key": "berkelium",
    "symbol": "Bk",
    "name": "Berquélio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O berquélio é um elemento químico sintético com o símbolo Bk e número atômico 97. Membro da série dos actinídeos e dos elementos transurânicos, o berquélio foi sintetizado pela primeira vez em dezembro de 1949 por Glenn T. Seaborg, Albert Ghiorso, Stanley G. Thompson e Kenneth Street Jr. no Laboratório Nacional Lawrence Berkeley. Foi nomeado em homenagem à cidade de Berkeley, Califórnia, localização do Laboratório de Radiação da Universidade da Califórnia (agora Laboratório Nacional Lawrence Berkeley), onde foi descoberto. O berquélio é um metal radioativo prateado que empalidece lentamente no ar."
   },
   {
    "key": "californium",
    "symbol": "Cf",
    "name": "Califórnio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O califórnio é um elemento químico radioativo com o símbolo Cf e número atômico 98. O elemento foi sintetizado pela primeira vez em 1950 bombardeando cúrio com partículas alfa (íons de hélio-4) na Universidade da Califórnia, Berkeley. É um elemento actinídeo, o sexto elemento transurânico sintético, e tem o segundo maior peso atômico dos elementos produzidos na Terra. O elemento foi nomeado em homenagem ao estado americano e à Universidade da Califórnia. Duas formas cristalinas existem para o califórnio sob pressão normal: uma acima de 900 °C e outra abaixo de 900 °C."
   },
   {
    "key": "einsteinium",
    "symbol": "Es",
    "name": "Einstênio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O einstênio é um elemento sintético com o símbolo Es e número atômico 99. O einstênio é membro da série dos actinídeos e é o sétimo elemento transurânico. Foi descoberto como componente da precipitação radioativa do primeiro teste de bomba de hidrogênio em novembro de 1952. Foi nomeado em homenagem a Albert Einstein. Sua característica mais distintiva é seu brilho, que vem de sua intensa decomposição radioativa. Como tão pouco einstênio foi produzido e tem uma meia-vida tão curta (o isótopo de vida mais longa, einstênio-252, tem uma meia-vida de 471,7 dias), atualmente não tem uso fora da pesquisa científica básica."
   },
   {
    "key": "fermium",
    "symbol": "Fm",
    "name": "Férmio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O férmio é um elemento sintético com o símbolo Fm e número atômico 100. É um actinídeo e o elemento mais pesado que pode ser produzido pelo bombardeio de nêutrons de elementos mais leves, e portanto o último elemento que pode ser produzido em quantidades macroscópicas, embora o metal férmio puro ainda não tenha sido produzido. No total, dezenove isótopos foram identificados, dos quais o isótopo de vida mais longa, férmio-257, tem uma meia-vida de 100,5 dias. O férmio foi descoberto na precipitação radioativa do primeiro teste de bomba de hidrogênio em novembro de 1952 e foi nomeado em homenagem a Enrico Fermi."
   },
   {
    "key": "mendelevium",
    "symbol": "Md",
    "name": "Mendelévio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O mendelévio é um elemento sintético com o símbolo Md (anteriormente Mv) e número atômico 101. Um elemento transurânico metálico radioativo da série dos actinídeos, o mendelévio é comumente produzido de forma sintética e foi sintetizado pela primeira vez em 1955 bombardeando einstênio com partículas alfa. O mendelévio é nomeado em homenagem a Dmitri Mendeleev, o pai da tabela periódica dos elementos químicos. O mendelévio não tem aplicações fora da pesquisa científica. Foi o primeiro elemento produzido por bombardeio de íons, produzindo um átomo por vez."
   },
   {
    "key": "nobelium",
    "symbol": "No",
    "name": "Nobélio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O nobélio é um elemento químico sintético com o símbolo No e número atômico 102. É nomeado em homenagem a Alfred Nobel, o inventor da dinamite e fundador dos Prêmios Nobel. Um metal radioativo, o nobélio é o décimo elemento transurânico e é o penúltimo membro da série dos actinídeos. Como todos os elementos com número atômico acima de 100, o nobélio só pode ser produzido em aceleradores de partículas bombardeando elementos mais leves com partículas carregadas. No total, doze isótopos de nobélio foram caracterizados, o mais estável é o nobélio-259 com uma meia-vida de 58 minutos."
   },
   {
    "key": "lawrencium",
    "symbol": "Lr",
    "name": "Laurêncio",
-   "group": "Actinídeo",
+   "group": "Actinídeos",
    "description": "O laurêncio é um elemento químico sintético com o símbolo Lr (anteriormente Lw) e número atômico 103. É nomeado em homenagem a Ernest Lawrence, o inventor do ciclotron, um dispositivo usado para acelerar partículas carregadas a altas energias. Um metal radioativo, o laurêncio é o décimo primeiro elemento transurânico e também é o último membro da série dos actinídeos. Como todos os elementos com número atômico acima de 100, o laurêncio só pode ser produzido em aceleradores de partículas bombardeando elementos mais leves com partículas carregadas. Devido à natureza radioativa e à extrema raridade do laurêncio, muito poucas de suas propriedades são conhecidas com certeza."
   },
   {
@@ -813,28 +813,28 @@
    "key": "nihonium",
    "symbol": "Nh",
    "name": "Nihônio",
-   "group": "Metais de transição",
+   "group": "Metais pós-transição",
    "description": "O nihônio é um elemento químico sintético com o símbolo Nh e número atômico 113. É extremamente radioativo; seu isótopo de vida mais longa conhecido, nihônio-286, tem uma meia-vida de aproximadamente 10 segundos. Na tabela periódica, o nihônio é um elemento transurânico do período 7 e membro do grupo 13. Foi relatado pela primeira vez em 2003 por uma equipe japonesa de cientistas no Instituto Riken e oficialmente reconhecido em 2015. É nomeado em homenagem ao Japão (conhecido como Nihon em japonês). Pouco se sabe sobre o nihônio, pois foi produzido apenas em quantidades muito pequenas que decaem rapidamente."
   },
   {
    "key": "flerovium",
    "symbol": "Fl",
    "name": "Fleróvio",
-   "group": "Metais de transição",
+   "group": "Metais pós-transição",
    "description": "O fleróvio é um elemento químico artificial superpesado com o símbolo Fl e número atômico 114. É um elemento sintético extremamente radioativo. O elemento é nomeado em homenagem ao Laboratório Flerov de Reações Nucleares do Instituto Conjunto de Pesquisa Nuclear em Dubna, Rússia, onde o elemento foi descoberto pela primeira vez. De acordo com sua posição na tabela periódica, prevê-se que seja membro do grupo do carbono, mas evidências experimentais relativamente limitadas mostram que pode se parecer mais com os gases nobres em sua reatividade. O isótopo mais estável conhecido é o fleróvio-289 com uma meia-vida de aproximadamente 2,6 segundos."
   },
   {
    "key": "moscovium",
    "symbol": "Mc",
    "name": "Moscóvio",
-   "group": "Metais de transição",
+   "group": "Metais pós-transição",
    "description": "O moscóvio é um elemento químico sintético com o símbolo Mc e número atômico 115. Foi sintetizado pela primeira vez em 2003 por uma equipe conjunta de cientistas russos e americanos no Instituto Conjunto de Pesquisa Nuclear (JINR) em Dubna, Rússia. Em dezembro de 2015, foi reconhecido como um dos quatro novos elementos pelo Grupo de Trabalho da União Internacional de Química Pura e Aplicada (IUPAC). Em 28 de novembro de 2016, foi oficialmente nomeado moscóvio em homenagem à região de Moscou, que descreve Moscou, Dubna e JINR. É extremamente radioativo; o isótopo de vida mais longa conhecido, moscóvio-290, tem uma meia-vida de aproximadamente 0,65 segundos."
   },
   {
    "key": "livermorium",
    "symbol": "Lv",
    "name": "Livermório",
-   "group": "Metais de transição",
+   "group": "Metais pós-transição",
    "description": "O livermório é um elemento químico sintético com o símbolo Lv e número atômico 116. É um elemento extremamente radioativo que não é encontrado naturalmente e só foi produzido em laboratórios. O isótopo mais estável conhecido, livermório-293, tem uma meia-vida de aproximadamente 60 milissegundos. O elemento foi sintetizado pela primeira vez em julho de 2000 por uma equipe de cientistas russos e americanos no Instituto Conjunto de Pesquisa Nuclear (JINR) em Dubna, Rússia. O nome foi escolhido em homenagem ao Laboratório Nacional Lawrence Livermore em Livermore, Califórnia, que trabalhou com o JINR em sua síntese."
   },
   {

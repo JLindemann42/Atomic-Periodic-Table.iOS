@@ -4,7 +4,7 @@
    "key": "hydrogen",
    "symbol": "H",
    "name": "Waterstof",
-   "group": "Ander nie-metale",
+   "group": "Ander niemetale",
    "description": "Waterstof is 'n chemiese element met die simbool H en atoomgetal 1. Met 'n standaard atomiese gewig van 1.008 is waterstof die ligste element in die periodieke tabel. Waterstof is die mees algemene chemiese stof in die heelal en maak ongeveer 75% van alle barioniese massa uit. Nie-oorblyfsels sterre bestaan hoofsaaklik uit waterstof in die plasma-toestand. Die mees algemene waterstof-isotoop (simbool 1H) bestaan uit een proton, een elektron en geen neutrone nie.",
    "fact": "Waterstof het die laagste digtheid van die 99 elemente met 'n aangetekende waarde: 0.0000899 (g/cm^3)."
   },
@@ -28,7 +28,7 @@
    "key": "beryllium",
    "symbol": "Be",
    "name": "Berillium",
-   "group": "Alkali-aardmetaal",
+   "group": "Aardalkalimetale",
    "description": "Berillium is 'n chemiese element met die simbool Be en atoomgetal 4. Dit is 'n staalgrys, harde, liggewig en bros aardalkaliemetaal. Dit is 'n divalente element wat natuurlik slegs in kombinasie met ander elemente in minerale voorkom. Merkwaardige edelstene wat berillium bevat, sluit beril (akwamaryn, smaragd) en chrisoberil in. As 'n vry element is dit 'n staalgrys, sterk, ligte en bros alkaliese aardmetaal."
   },
   {
@@ -42,7 +42,7 @@
    "key": "carbon",
    "symbol": "C",
    "name": "Koolstof",
-   "group": "Ander nie-metaal",
+   "group": "Ander niemetale",
    "description": "Koolstof is 'n chemiese element met die simbool C en atoomgetal 6. Dit is nie-metaal en viervaardig—maak vier elektrone beskikbaar om kovalente chemiese bindings te vorm. Dit is lid van groep 14 van die periodieke tabel. Koolstof bevat slegs 0.025 persent van die Aarde se kors, maar dit vorm die hoof bestanddeel van alle bekende lewensvorme.",
    "fact": "Koolstof het die hoogste fusiemassa van die 95 elemente met 'n aangetekende waarde: 117 (kJ/mol)."
   },
@@ -50,14 +50,14 @@
    "key": "nitrogen",
    "symbol": "N",
    "name": "Stikstof",
-   "group": "Ander nie-metaal",
+   "group": "Ander niemetale",
    "description": "Stikstof is 'n chemiese element met die simbool N en atoomgetal 7. Dit is eers in 1772 deur die Skotse geneesheer Daniel Rutherford ontdek en geïsoleer. Alhoewel Carl Wilhelm Scheele en Henry Cavendish onafhanklik dieselfde eksperiment ongeveer dieselfde tyd uitgevoer het, het Rutherford waargeneem dat dit 'n bestanddeel van lug was en sy bevindinge eerste gepubliseer. Stikstof is 'n kleurlose en reuklose diatomies gas onder standaard toestande, en maak ongeveer 78% van die aarde se atmosfeer uit."
   },
   {
    "key": "oxygen",
    "symbol": "O",
    "name": "Suurstof",
-   "group": "Ander nie-metaal",
+   "group": "Ander niemetale",
    "description": "Suurstof is die chemiese element met die simbool O en atoomnommer 8. Dit is 'n lid van die chalkogeengroep in die periodieke tabel, 'n hoogs reaktiewe niemetaal en 'n oksideermiddel wat maklik oksiede vorm met die meeste elemente sowel as met ander verbindings. Ná waterstof en helium is suurstof volgens massa die derde volopste element in die heelal. By standaardtemperatuur en -druk bind twee atome van die element saam tot disuurstof, 'n kleurlose en reuklose diatomiese gas met die formule O2. Diatomiese suurstofgas maak 20,95% van die aarde se atmosfeer uit. Suurstof maak byna die helfte van die aardkors uit, in die vorm van oksiede.",
    "fact": "Suurstof is nommer 2 uit 96 elemente vir die hoogste elektronegatiwiteit: 3.44."
   },
@@ -88,7 +88,7 @@
    "key": "magnesium",
    "symbol": "Mg",
    "name": "Magnesium",
-   "group": "Alkali-aardmetale",
+   "group": "Aardalkalimetale",
    "description": "Magnesium is 'n chemiese element met die simbool Mg en atoomnommer 12. Dit is 'n blink grys vaste stof wat fisies baie ooreenstem met die ander vyf elemente in die tweede kolom (groep 2, die aardalkalimetale) van die periodieke tabel: alle elemente van groep 2 het dieselfde elektronkonfigurasie in die buitenste elektronskil en 'n soortgelyke kristalstruktuur."
   },
   {
@@ -109,14 +109,14 @@
    "key": "phosphorus",
    "symbol": "P",
    "name": "Fosfor",
-   "group": "Ander nie-metaal",
+   "group": "Ander niemetale",
    "description": "Fosfor is 'n chemiese element met die simbool P en atoomnommer 15. Elementêre fosfor bestaan in twee hoofvorme, wit fosfor en rooi fosfor, maar omdat dit hoogs reaktief is, word fosfor nooit as vrye element op aarde gevind nie. Die konsentrasie in die aardkors is ongeveer een gram per kilogram (vergelyk koper met ongeveer 0,06 gram). In minerale kom fosfor gewoonlik as fosfaat voor."
   },
   {
    "key": "sulfur",
    "symbol": "S",
    "name": "Swael",
-   "group": "Ander nie-metaal",
+   "group": "Ander niemetale",
    "description": "Swael (in Britse Engels sulphur) is 'n chemiese element met die simbool S en atoomnommer 16. Dit is volop, meerwaardig en niemetaalagtig. Onder normale toestande vorm swaelatome sikliese molekules van agt atome met die chemiese formule S8. Elementêre swael is by kamertemperatuur 'n helder geel, kristallyne vaste stof."
   },
   {
@@ -145,7 +145,7 @@
    "key": "calcium",
    "symbol": "Ca",
    "name": "Kalsium",
-   "group": "Alkali-aardmetale",
+   "group": "Aardalkalimetale",
    "description": "Kalsium is 'n chemiese element met die simbool Ca en atoomgetal 20. As 'n alkaliese aardmetaal is kalsium 'n reaktiewe metaal wat 'n donkergrys oksied-nitriedlaag vorm wanneer dit aan lug blootgestel word. Sy fisiese en chemiese eienskappe is die meeste soortgelyk aan sy swaarder homologe strontium en barium. Dit is die vyfde mees volop element in die Aarde se kors."
   },
   {
@@ -244,7 +244,7 @@
    "key": "selenium",
    "symbol": "Se",
    "name": "Seleen",
-   "group": "Ander nie-metale",
+   "group": "Ander niemetale",
    "description": "Seleen is 'n chemiese element met die simbool Se en atoomnommer 34. Dit is 'n niemetaal (minder dikwels as 'n metalloïed beskou) met eienskappe wat lê tussen dié van die elemente bo en onder dit in die periodieke tabel, swael en telluur, en dit toon ook ooreenkomste met arseen. Dit kom selde in elementêre vorm of as suiwer ertsverbindings in die aardkors voor. Seleen, van Oudgrieks σελήνη (selḗnē), \"maan\", is in 1817 ontdek deur Jöns Jacob Berzelius, wat die ooreenkoms opgemerk het tussen die nuwe element en die reeds ontdekte telluur (na die aarde vernoem)."
   },
   {
@@ -273,7 +273,7 @@
    "key": "strontium",
    "symbol": "Sr",
    "name": "Strontium",
-   "group": "Alkali-aardmetale",
+   "group": "Aardalkalimetale",
    "description": "Strontium is die chemiese element met die simbool Sr en atoomnommer 38. Strontium is 'n aardalkalimetaal, 'n sagte silwerwit tot gelerige metaalelement wat chemies hoogs reaktief is. Die metaal vorm 'n donker oksiedlaag wanneer dit aan lug blootgestel word. Strontium het fisiese en chemiese eienskappe soortgelyk aan dié van sy twee vertikale bure in die periodieke tabel, kalsium en barium. Dit kom natuurlik hoofsaaklik voor in die minerale selestien en strontianiet, en word meestal daaruit ontgin."
   },
   {
@@ -402,7 +402,7 @@
    "key": "barium",
    "symbol": "Ba",
    "name": "Barium",
-   "group": "Alkali-aardmetale",
+   "group": "Aardalkalimetale",
    "description": "Barium is 'n chemiese element met die simbool Ba en atoomgetal 56. Dit is die vyfde element in groep 2 en is 'n sagte, silweragtige aardalkaliemetaal. As gevolg van sy hoë reaktiwiteit kom barium nooit as 'n vrye element in die natuur voor nie. Die mees algemene minerale is bariet (bariumsulfaat, BaSO₄) en witherite (bariumkarbonaat, BaCO₃), wat beide onoplosbaar in water is. Barium se naam kom van die Griekse βαρύς (barys), wat 'swaar' beteken, wat verwys na bariet se hoë digtheid.",
    "fact": "Barium is nommer 3 uit 86 elemente vir die hoogste atoomradius (bereken): 253 (pm)."
   },
@@ -637,56 +637,56 @@
    "key": "radium",
    "symbol": "Ra",
    "name": "Radium",
-   "group": "Alkali-aardmetale",
+   "group": "Aardalkalimetale",
    "description": "Radium is 'n chemiese element met die simbool Ra en atoomnommer 88. Dit is die sesde element in groep 2 van die periodieke tabel, ook bekend as die aardalkalimetale. Suiwer radium is silwerwit, maar reageer maklik met stikstof (eerder as suurstof) in die lug en vorm 'n swart oppervlaklaag van radiumnitried (Ra3N2). Alle isotope van radium is hoogs radioaktief; die stabielste is radium-226, wat 'n halfleeftyd van 1600 jaar het en tot radongas verval (spesifiek die isotoop radon-222). Wanneer radium verval, ontstaan ioniserende straling, wat fluoresserende chemikalieë kan opwek en radioluminessensie kan veroorsaak."
   },
   {
    "key": "actinium",
    "symbol": "Ac",
    "name": "Aktinium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Aktinium is 'n chemiese element met die simbool Ac en atoomnommer 89. Dit is die eerste keer geïsoleer deur die Franse chemikus André-Louis Debierne in 1899. Friedrich Oskar Giesel het dit later onafhanklik geïsoleer in 1902 en, onbewus dat dit reeds bekend was, het dit die naam emanium gegee. Aktinium het die naam aan die aktiniedreeks gegee, 'n groep van 15 soortgelyke elemente tussen aktinium en lawrensium in die periodieke tabel. Dit word soms ook beskou as die eerste van die 7de-periode oorgangsmetale, alhoewel lawrensium minder algemeen daardie posisie kry. Saam met polonium, radium en radon was aktinium een van die eerste nie-primaire radioaktiewe elemente wat geïsoleer is."
   },
   {
    "key": "thorium",
    "symbol": "Th",
    "name": "Torium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Torium is 'n swak radioaktiewe metaalagtige chemiese element met die simbool Th en atoomnommer 90. Torium is silwerig en word swart in die lug, waar toriumdioksied vorm; dit is matig hard, smeebaar en het 'n hoë smeltpunt. Torium is 'n elektropositiewe aktinied waarvan die chemie deur die oksidasietoestand +4 oorheers word; dit is redelik reaktief en kan in die lug ontbrand wanneer dit fyn verdeel is."
   },
   {
    "key": "protactinium",
    "symbol": "Pa",
    "name": "Protaktinium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Protaktinium (voorheen protoaktinium) is 'n chemiese element met die simbool Pa en atoomnommer 91. Dit is 'n digte, silwergrys aktinidemetaal wat maklik met suurstof, waterdamp en anorganiese sure reageer. Dit vorm verskeie chemiese verbindings waarin protaktinium gewoonlik in die oksidasietoestand +5 voorkom, maar dit kan ook +4 en selfs +3 of +2 aanneem. Die konsentrasie protaktinium in die aardkors is gewoonlik 'n paar dele per triljoen, maar kan in sommige uraniniet-afsettings tot 'n paar dele per miljoen styg. Weens sy skaarsheid, hoë radioaktiwiteit en hoë giftigheid word protaktinium tans nie buite wetenskaplike navorsing gebruik nie, en vir dié doel word dit meestal uit gebruikte kernbrandstof onttrek."
   },
   {
    "key": "uranium",
    "symbol": "U",
    "name": "Uranium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Uraan is 'n chemiese element met die simbool U en atoomnommer 92. Dit is 'n silwergrys metaal in die aktinidereeks van die periodieke tabel. 'n Uraanatoom het 92 protone en 92 elektrone, waarvan 6 valenselektrone is. Uraan is swak radioaktief omdat alle isotope van uraan onstabiel is; die halfleeftye van sy natuurlike isotope wissel tussen 159 200 jaar en 4,5 miljard jaar. Die algemeenste isotope in natuurlike uraan is uraan-238 (wat 146 neutrone het en meer as 99% van die uraan op aarde uitmaak) en uraan-235 (wat 143 neutrone het). Uraan het die hoogste atoomgewig van die oerelemente. Sy digtheid is ongeveer 70% hoër as dié van lood, en effens laer as dié van goud of wolfram. Dit kom natuurlik voor in lae konsentrasies van 'n paar dele per miljoen in grond, rots en water, en word kommersieel ontgin uit uraanhoudende minerale soos uraniniet."
   },
   {
    "key": "neptunium",
    "symbol": "Np",
    "name": "Neptunium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Neptunium is 'n chemiese element met die simbool Np en atoomnommer 93. Neptunium is 'n radioaktiewe aktinidemetaal en die eerste transuraanelement. Sy plek in die periodieke tabel direk ná uraan, wat na die planeet Uranus vernoem is, het daartoe gelei dat dit na Neptunus, die volgende planeet ná Uranus, vernoem is. 'n Neptuniumatoom het 93 protone en 93 elektrone, waarvan sewe valenselektrone is. Neptuniummetaal is silwerig en word dof in die lug. Die element kom in drie allotropiese vorme voor en toon gewoonlik vyf oksidasietoestande, van +3 tot +7. Dit is radioaktief, giftig en pirofories en kan in bene ophoop, wat die hantering van neptunium gevaarlik maak."
   },
   {
    "key": "plutonium",
    "symbol": "Pu",
    "name": "Plutonium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Plutonium is 'n radioaktiewe chemiese element met die simbool Pu en atoomnommer 94. Dit is 'n aktinidemetaal met 'n silwergrys voorkoms wat dof word in die lug en 'n dowwe laag vorm wanneer dit oksideer. Die element het gewoonlik ses allotrope en vier oksidasietoestande. Dit reageer met koolstof, halogene, stikstof, silikon en waterstof. In vogtige lug vorm dit oksiede en hidriede wat die monster tot 70% in volume kan laat uitsit, en wat dan as 'n pirofore poeier afskilfer. Dit is radioaktief en kan in bene ophoop, wat die hantering van plutonium gevaarlik maak."
   },
   {
    "key": "americium",
    "symbol": "Am",
    "name": "Amerikium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Amerisium is 'n sintetiese radioaktiewe chemiese element met die simbool Am en atoomnommer 95. Dit is 'n transuraniese lid van die aktiniedreeks, in die periodieke tabel geleë onder die lanthaniedelement europium, en is dus by analogie vernoem na die Amerikas.",
    "fact": "Amerikium is nommer 3 uit 89 elemente vir die laagste spesifieke hittekapasiteit: 0.11 J/(g·K)."
   },
@@ -694,56 +694,56 @@
    "key": "curium",
    "symbol": "Cm",
    "name": "Kurium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Curium is 'n kunsmatige transuranium radioaktiewe element met die simbool Cm en atoomgetal 96. Die element is vernoem na Marie en Pierre Curie, wat bekend is vir hul werk op die gebied van radioaktiwiteit. Curium is in 1944 gesintetiseer deur Glenn T. Seaborg, Ralph A. James en Albert Ghiorso by die Universiteit van Kalifornië, Berkeley."
   },
   {
    "key": "berkelium",
    "symbol": "Bk",
    "name": "Berkelium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Berkelium is 'n kunsmatig radioaktiewe transuranielement met die simbool Bk en atoomgetal 97. Dit is vernoem na die stad Berkeley, Kalifornië, die plek van die Universiteit van Kalifornië Stralingslaboratorium waar dit ontdek is in Desember 1949. Berkelium is in Desember 1949 deur Glenn T. Seaborg, Albert Ghiorso, Stanley G. Thompson en Kenneth Street Jr. gesinteseer deur americium-241 met alfa-deeltjies te bombardeer."
   },
   {
    "key": "californium",
    "symbol": "Cf",
    "name": "Kalifornium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Kalifornium is 'n radioaktiewe chemiese element met die simbool Cf en atoomgetal 98. Die element is eerste gesintetiseer in 1950 by die Universiteit van Kalifornië, Berkeley deur alfa-deeltjies op curium te bombardeer. Dit is vernoem na Kalifornië en die Universiteit van Kalifornië. Kalifornium is die swaarste element om nog in makroskopiese hoeveelhede versamel te word."
   },
   {
    "key": "einsteinium",
    "symbol": "Es",
    "name": "Einsteinium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Einsteinium is 'n kunsmatige element met die simbool Es en atoomgetal 99. Einsteinium is die sewende transuraniumelement, en 'n actinied. Einsteinium is vernoem na Albert Einstein. Einsteinium is in Desember 1952 die eerste keer geïdentifiseer in die rommel van die eerste waterstofbom-toets wat in November 1952 afgesteek is."
   },
   {
    "key": "fermium",
    "symbol": "Fm",
    "name": "Fermium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Fermium is 'n kunsmatige element met die simbool Fm en atoomgetal 100. Dit is 'n actinied en die swaarste element wat deur bombardering van ligter elemente met neutrone geproduseer kan word. Daarom is dit die laaste element wat in makroskopiese hoeveelhede geproduseer kan word. Die element is vernoem na Enrico Fermi en is in Desember 1952 in die rommel van 'n koraalrif ontdek na die eerste waterstofbom-toets in die Stille Oseaan."
   },
   {
    "key": "mendelevium",
    "symbol": "Md",
    "name": "Mendelevium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Mendelevium is 'n sintetiese element met die simbool Md (voorheen Mv) en atoomnommer 101. Dit is 'n metaalagtige radioaktiewe transuraanelement in die aktinidereeks en, volgens atoomnommer, die eerste element wat tans nie in sigbare hoeveelhede deur neutronbestraling van ligter elemente vervaardig kan word nie. Dit is die derde laaste aktinied en die negende transuraanelement. Dit kan slegs in deeltjieversnellers vervaardig word, deur ligter elemente met gelaaide deeltjies te bombardeer. Altesaam sewentien isotope van mendelevium is bekend; die stabielste is Md-258 met 'n halfleeftyd van 51 dae, maar die korterlewende Md-256 (halfleeftyd 1,17 uur) word die meeste in die chemie gebruik omdat dit op groter skaal vervaardig kan word."
   },
   {
    "key": "nobelium",
    "symbol": "No",
    "name": "Nobelium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Nobelium is 'n sintetiese chemiese element met die simbool No en atoomnommer 102. Dit is vernoem ter ere van Alfred Nobel, die uitvinder van dinamiet en weldoener van die wetenskap. Nobelium is 'n radioaktiewe metaal, die tiende transuraanelement en die voorlaaste lid van die aktinidereeks. Soos alle elemente met 'n atoomnommer bo 100, kan nobelium slegs in deeltjieversnellers vervaardig word, deur ligter elemente met gelaaide deeltjies te bombardeer. Altesaam twaalf isotope van nobelium is bekend; die stabielste is No-259 met 'n halfleeftyd van 58 minute, maar die korterlewende No-255 (halfleeftyd 3,1 minute) word die meeste in die chemie gebruik omdat dit op groter skaal vervaardig kan word."
   },
   {
    "key": "lawrencium",
    "symbol": "Lr",
    "name": "Lawrensium",
-   "group": "Aktinied",
+   "group": "Aktiniede",
    "description": "Lawrensium is 'n sintetiese chemiese element met die simbool Lr (voorheen Lw) en atoomnommer 103. Dit is vernoem ter ere van Ernest Lawrence, die uitvinder van die siklotron, 'n toestel wat gebruik is om baie kunsmatige radioaktiewe elemente te ontdek. Lawrensium is 'n radioaktiewe metaal, die elfde transuraanelement en die laaste lid van die aktinidereeks. Soos alle elemente met 'n atoomnommer bo 100, kan lawrensium slegs in deeltjieversnellers vervaardig word, deur ligter elemente met gelaaide deeltjies te bombardeer. Dertien isotope van lawrensium is tans bekend; die stabielste is Lr-266 met 'n halfleeftyd van 11 uur, maar die korterlewende Lr-260 (halfleeftyd 2,7 minute) word die meeste in die chemie gebruik omdat dit op groter skaal vervaardig kan word."
   },
   {
@@ -813,28 +813,28 @@
    "key": "nihonium",
    "symbol": "Nh",
    "name": "Nihonium",
-   "group": "Oorgangsmetale",
+   "group": "Na-oorgangsmetale",
    "description": "Nihonium is 'n sintetiese chemiese element met die simbool Nh en atoomnommer 113. Dit is uiters radioaktief; die stabielste bekende isotoop, nihonium-286, het 'n halfleeftyd van ongeveer 10 sekondes. In die periodieke tabel is nihonium 'n transaktinied-element in die p-blok. Dit is 'n lid van periode 7 en groep 13 (die boorgroep)."
   },
   {
    "key": "flerovium",
    "symbol": "Fl",
    "name": "Flerovium",
-   "group": "Oorgangsmetale",
+   "group": "Na-oorgangsmetale",
    "description": "Flerovium is 'n superswaar kunsmatige chemiese element met die simbool Fl en atoomnommer 114. Dit is 'n uiters radioaktiewe sintetiese element. Die element is vernoem na die Flerov-laboratorium vir Kernreaksies van die Gesamentlike Instituut vir Kernnavorsing in Dubna, Rusland, waar dit in 1998 ontdek is. Die naam van die laboratorium eer op sy beurt die Russiese fisikus Georgi Fljorov (Флёров in Cyrillies, vandaar die transliterasie van \"jo\" as \"e\"). Die naam is op 30 Mei 2012 deur IUPAC aanvaar."
   },
   {
    "key": "moscovium",
    "symbol": "Mc",
    "name": "Moskovium",
-   "group": "Oorgangsmetale",
+   "group": "Na-oorgangsmetale",
    "description": "Moskovium is 'n sintetiese chemiese element met die simbool Mc en atoomnommer 115. Dit is in 2003 vir die eerste keer gesintetiseer deur 'n gesamentlike span Russiese en Amerikaanse wetenskaplikes by die Gesamentlike Instituut vir Kernnavorsing (JINR) in Dubna, Rusland. In Desember 2015 is dit deur die gesamentlike werkgroep van die internasionale wetenskaplike liggame IUPAC en IUPAP as een van vier nuwe elemente erken. Op 28 November 2016 is dit amptelik vernoem na die Moskou-oblast, waarin die JINR geleë is."
   },
   {
    "key": "livermorium",
    "symbol": "Lv",
    "name": "Livermorium",
-   "group": "Oorgangsmetale",
+   "group": "Na-oorgangsmetale",
    "description": "Livermorium is 'n sintetiese chemiese element met die simbool Lv en atoomnommer 116. Dit is 'n uiters radioaktiewe element wat nog net in die laboratorium gemaak is en nie in die natuur waargeneem is nie. Die element is vernoem na die Lawrence Livermore National Laboratory in die Verenigde State, wat saam met die Gesamentlike Instituut vir Kernnavorsing (JINR) in Dubna, Rusland, livermorium ontdek het tydens eksperimente tussen 2000 en 2006. Die naam van die laboratorium verwys na die stad Livermore in Kalifornië, waar dit geleë is, wat op sy beurt vernoem is na die veeboer en grondeienaar Robert Livermore. Die naam is op 30 Mei 2012 deur IUPAC aanvaar. Vier isotope van livermorium is bekend, met massagetalle van 290 tot en met 293; die langslewende is livermorium-293 met 'n halfleeftyd van ongeveer 60 millisekondes. 'n Vyfde moontlike isotoop met massagetal 294 is gerapporteer, maar nog nie bevestig nie."
   },
   {

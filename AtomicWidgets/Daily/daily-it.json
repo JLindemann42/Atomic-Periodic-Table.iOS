@@ -28,7 +28,7 @@
    "key": "beryllium",
    "symbol": "Be",
    "name": "Berillio",
-   "group": "Metallo alcalino-terroso",
+   "group": "Metalli alcalino-terrosi",
    "description": "Il berillio è un elemento chimico con simbolo Be e numero atomico 4. È un metallo alcalino-terroso relativamente raro che si trova naturalmente nei minerali di berillo e crisoberillo. Come elemento libero è un metallo grigio-acciaio, forte, leggero e fragile. Il berillio è usato principalmente come indurante nelle leghe, in particolare nelle leghe di rame-berillio. Commercialmente, il metallo più importante contenente berillio è la lega di rame-berillio. Il berillio fu scoperto da Louis-Nicolas Vauquelin nel 1798."
   },
   {
@@ -42,7 +42,7 @@
    "key": "carbon",
    "symbol": "C",
    "name": "Carbonio",
-   "group": "Altro non metallo",
+   "group": "Altri non metalli",
    "description": "Il carbonio è un elemento chimico con simbolo C e numero atomico 6. È non metallico e tetravalente - rende disponibili quattro elettroni per formare legami chimici covalenti. Appartiene al gruppo 14 della tavola periodica. Il carbonio costituisce solo lo 0,025% della crosta terrestre, ma è cruciale per la vita. Tre isotopi si verificano naturalmente, con 12C e 13C stabili, mentre 14C è un radionuclide, decadendo con un'emivita di circa 5730 anni.",
    "fact": "Carbonio ha il valore più alto di calore di fusione tra i 95 elementi con un valore registrato: 117 (kJ/mol)."
   },
@@ -50,14 +50,14 @@
    "key": "nitrogen",
    "symbol": "N",
    "name": "Azoto",
-   "group": "Altro non metallo",
+   "group": "Altri non metalli",
    "description": "L'azoto è l'elemento chimico con simbolo N e numero atomico 7. Fu scoperto e isolato per la prima volta dal medico scozzese Daniel Rutherford nel 1772. Sebbene Carl Wilhelm Scheele e Henry Cavendish avessero condotto indipendentemente lo stesso esperimento all'incirca nello stesso periodo, Rutherford osservò che era un costituente dell'aria e pubblicò per primo le sue scoperte. L'azoto è un gas diatomico incolore e inodore in condizioni standard."
   },
   {
    "key": "oxygen",
    "symbol": "O",
    "name": "Ossigeno",
-   "group": "Altro non metallo",
+   "group": "Altri non metalli",
    "description": "L'ossigeno è l'elemento chimico con simbolo O e numero atomico 8. È membro del gruppo dei calcogeni nella tavola periodica, un non-metallo altamente reattivo e un agente ossidante che forma facilmente ossidi con la maggior parte degli elementi così come con altri composti. Dopo l'idrogeno e l'elio, l'ossigeno è il terzo elemento più abbondante nell'universo, misurato in massa. A temperatura e pressione standard, due atomi di ossigeno formano gas diossigeno diatomico, un gas incolore e inodore con la formula O2.",
    "fact": "Ossigeno è al 2° posto su 96 elementi per il valore più alto di elettronegatività: 3.44."
   },
@@ -109,14 +109,14 @@
    "key": "phosphorus",
    "symbol": "P",
    "name": "Fosforo",
-   "group": "Altro non metallo",
+   "group": "Altri non metalli",
    "description": "Il fosforo è un elemento chimico con simbolo P e numero atomico 15. Esiste in due forme allotrope principali, fosforo bianco e fosforo rosso, ma poiché è altamente reattivo, il fosforo non viene mai trovato come elemento libero sulla Terra. Fu scoperto per la prima volta da Hennig Brand nel 1669. Il fosforo è un minerale essenziale per tutte le forme di vita conosciute. Il fosforo inorganico nella forma di fosfato (PO4³⁻) è necessario per tutti gli organismi viventi noti. Il corpo umano contiene circa 0,65 kg di fosforo, di cui circa l'85-90% è presente nelle ossa e nei denti."
   },
   {
    "key": "sulfur",
    "symbol": "S",
    "name": "Zolfo",
-   "group": "Altro non metallo",
+   "group": "Altri non metalli",
    "description": "Lo zolfo è un elemento chimico con simbolo S e numero atomico 16. È abbondante, multivalente e non metallico. In condizioni normali, gli atomi di zolfo formano molecole di ottazolfo ciclico con formula S8. Lo zolfo elementare è un solido cristallino giallo brillante a temperatura ambiente. Lo zolfo è il decimo elemento più comune per massa nell'universo e il quinto più comune sulla Terra. Sebbene a volte si trovi in forma pura e nativa, lo zolfo sulla Terra di solito si presenta come minerali di solfuro e solfato."
   },
   {
@@ -410,105 +410,105 @@
    "key": "lanthanum",
    "symbol": "La",
    "name": "Lantanio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "Il lantanio è un elemento chimico con simbolo La e numero atomico 57. È un metallo morbido, duttile, argenteo bianco che emacisce rapidamente quando esposto all'aria ed è abbastanza morbido da essere tagliato con un coltello. Dà il nome alla serie dei lantanidi, un gruppo di 15 elementi simili tra i numeri atomici 57 e 71 nella tavola periodica, di cui il lantanio è il prototipo. Il lantanio di solito si presenta in combinazione con elementi delle terre rare. Fu scoperto da Carl Gustaf Mosander nel 1839."
   },
   {
    "key": "cerium",
    "symbol": "Ce",
    "name": "Cerio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "Il cerio è un elemento chimico con simbolo Ce e numero atomico 58. Il cerio è un metallo grigio-argenteo lucido, morbido, duttile, malleabile e reattivo. Embaciato facilmente quando esposto all'aria e abbastanza morbido da essere tagliato con un coltello. Il cerio è il secondo elemento nella serie dei lantanidi ed è anche tradizionalmente considerato uno dei metalli delle terre rare. Il cerio non ha ruolo biologico ed è leggermente tossico. Fu scoperto nel 1803 da Jöns Jakob Berzelius e Wilhelm Hisinger in Svezia e indipendentemente da Martin Heinrich Klaproth in Germania."
   },
   {
    "key": "praseodymium",
    "symbol": "Pr",
    "name": "Praseodimio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "Il praseodimio è un elemento chimico con simbolo Pr e numero atomico 59. Il praseodimio è il terzo membro della serie dei lantanidi ed è tradizionalmente considerato una delle terre rare. Il praseodimio è un metallo morbido, argenteo, malleabile e duttile, valorizzato sia per i suoi colori fluorescenti giallo brillante che verde. Fu isolato nel 1885 dal chimico austriaco Carl Auer von Welsbach dal didymium, che era stato estratto dal minerale cerite. Il praseodimio appartiene ai lantanidi ed è un elemento delle terre rare."
   },
   {
    "key": "neodymium",
    "symbol": "Nd",
    "name": "Neodimio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "Il neodimio è un elemento chimico con simbolo Nd e numero atomico 60. Il neodimio appartiene alla serie dei lantanidi ed è un metallo delle terre rare. È un metallo argenteo duro, leggermente malleabile che embaciasi nell'aria e si ossida rapidamente. Il neodimio fu scoperto nel 1885 dal chimico austriaco Carl Auer von Welsbach. È approssimativamente abbondante nella crosta terrestre quanto il cobalto, nichel o rame ed è trovato in vari minerali inclusi monazite e bastnäsite. La maggior parte delle applicazioni del neodimio coinvolge magneti basati sul neodimio."
   },
   {
    "key": "promethium",
    "symbol": "Pm",
    "name": "Promezio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "Il promezio è un elemento chimico con simbolo Pm e numero atomico 61. Tutti i suoi isotopi sono radioattivi; è estremamente raro, con solo circa 500–600 grammi naturalmente presenti nella crosta terrestre in qualsiasi momento. Il promezio è uno dei soli due elementi di questo tipo che sono seguiti da elementi naturali; l'altro è il tecnezio. Chimicamente, il promezio è simile ad altri lantanidi delle terre rare. Il promezio fu scoperto nel 1945 da ricercatori del Oak Ridge National Laboratory durante l'investigazione dei prodotti di fissione dell'uranio. Fu l'ultima terra rara scoperta e fu nominato in onore di Prometeo, il titano della mitologia greca che portò il fuoco all'umanità."
   },
   {
    "key": "samarium",
    "symbol": "Sm",
    "name": "Samario",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "Il samario è un elemento chimico con simbolo Sm e numero atomico 62. È un metallo moderatamente duro argenteo che si ossida facilmente nell'aria. Come tipico membro della serie dei lantanidi, il samario di solito assume lo stato di ossidazione +3. Il samario ha tre modificazioni cristalline, di cui la forma alfa è presente a temperatura ambiente. I composti di samario esistono principalmente nello stato di ossidazione. Il minerale samarskite, dal quale l'elemento fu isolato per la prima volta, fu nominato in onore del funzionario minerario russo Vassili Samarsky-Bykhovets. Sebbene classificato come elemento delle terre rare, il samario è relativamente abbondante nella crosta terrestre (circa 7,05 ppm)."
   },
   {
    "key": "europium",
    "symbol": "Eu",
    "name": "Europio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "L'europio è un elemento chimico con simbolo Eu e numero atomico 63. L'europio è un metallo duttile con una durezza simile a quella del piombo. È il più reattivo della serie dei lantanidi, ossidandosi rapidamente nell'aria secca. L'europio è circa duro come il piombo ed è abbastanza duttile. È il membro più reattivo della serie delle terre rare, accendendosi rapidamente nell'aria. L'europio ignifica in aria a circa 150 a 180 °C. L'europio fu isolato per la prima volta da Eugène-Anatole Demarçay nel 1901."
   },
   {
    "key": "gadolinium",
    "symbol": "Gd",
    "name": "Gadolinio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "Il gadolinio è un elemento chimico con simbolo Gd e numero atomico 64. Il gadolinio è un metallo argenteo bianco quando la film di ossidazione viene rimosso. È solo leggermente malleabile e è un elemento duttile delle terre rare. Il gadolinio reagisce lentamente con l'ossigeno atmosferico o l'umidità formando un rivestimento nero. Il gadolinio al di sotto della sua temperatura di Curie di 20 °C (68 °F) è ferromagnetico. Fu separato nel 1880 da Jean Charles de Marignac, che rilevò i suoi linea di ossido utilizzando la spettroscopia. Prende il nome dal minerale gadolinite."
   },
   {
    "key": "terbium",
    "symbol": "Tb",
    "name": "Terbio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "Il terbio è un elemento chimico con simbolo Tb e numero atomico 65. È un metallo delle terre rare bianco-argenteo che appartiene alla serie dei lantanidi. È un metallo morbido, malleabile, duttile, bianco-argenteo che è stabile nell'aria quando in forma pura. Il terbio non si trova mai in natura come elemento libero, ma è contenuto in minerali cerite. Fu scoperto nel 1843 dal chimico svedese Carl Gustaf Mosander, che lo rilevò nel minerale ytterbia dalla cava a Ytterby, Svezia. Il terbio è usato in laser allo stato solido, tubi televisivi a colori, fosfori in lampade fluorescenti e come stabilizzatore per celle a combustibile."
   },
   {
    "key": "dysprosium",
    "symbol": "Dy",
    "name": "Disprosio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "Il disprosio è un elemento chimico con simbolo Dy e numero atomico 66. È un elemento delle terre rare con una lucentezza argentea metallica. Il disprosio non si trova mai come elemento libero in natura, ma si trova in vari minerali, come la xenotime. Il disprosio è usato per i suoi elevati momenti magnetici termico-neutronici in barre di controllo dei reattori nucleari, per le sue alte punta di luminescenza nei sistemi di illuminazione, come componente di materiali che richiedono alta suscettibilità magnetica e in leghe di terfenolo. Fu identificato per la prima volta nel 1886 da Paul Émile Lecoq de Boisbaudran."
   },
   {
    "key": "holmium",
    "symbol": "Ho",
    "name": "Olmio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "L'olmio è un elemento chimico con simbolo Ho e numero atomico 67. Parte della serie dei lantanidi, l'olmio è un elemento delle terre rare. L'olmio fu scoperto da chimici svedesi Per Teodor Cleve e da Jacques-Louis Soret e Marc Delafontaine indipendentemente nel 1878. L'elemento prende il nome da Stoccolma, la città natale di uno dei suoi scopritori. Il metallo elementare è raro in natura; si trova solo in combinazione chimica con altri elementi e minerali. Le sue proprietà fisiche e chimiche sono simili a quelle dell'erbio."
   },
   {
    "key": "erbium",
    "symbol": "Er",
    "name": "Erbio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "L'erbio è un elemento chimico con simbolo Er e numero atomico 68. Un raro metallo argenteo delle terre rare, l'erbio è solido a temperatura ambiente. È relativamente stabile nell'aria, reagendo lentamente con acqua e acidi. Il nome dell'elemento deriva da Ytterby, un villaggio in Svezia. L'erbio si presenta naturalmente come una miscela di sei isotopi stabili. Il primo uso significativo dell'erbio è stato in un amplificatore a fibra ottica nel 1990. L'erbio è usato anche come colorante per vetro rosa. L'erbio fu scoperto nel 1843 da Carl Gustaf Mosander."
   },
   {
    "key": "thulium",
    "symbol": "Tm",
    "name": "Tulio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "Il tulio è un elemento chimico con simbolo Tm e numero atomico 69. È il tredicesimo e terz'ultimo elemento della serie dei lantanidi. Come gli altri lantanidi, lo stato di ossidazione più comune è +3. Il tulio è un metallo relativamente morbido, facilmente lavorabile, grigio-argenteo. Ossida lentamente nell'aria. Le due principali applicazioni del tulio sono dispositivi laser a stato solido e fonti portatili di raggi X. Il tulio si verifica naturalmente solo in combinazione chimica con altri elementi in vari minerali. Fu scoperto nel 1879 da Per Teodor Cleve in Svezia. È nominato in onore di Thule, un'antica città della Scandinavia."
   },
   {
    "key": "ytterbium",
    "symbol": "Yb",
    "name": "Itterbio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "L'itterbio è un elemento chimico con simbolo Yb e numero atomico 70. È il quattordicesimo e penultimo elemento della serie dei lantanidi, che tradizionalmente è contato tra le terre rare. L'itterbio è un elemento del blocco f della tavola periodica. È un metallo morbido, malleabile e abbastanza duttile che si ossida facilmente e si dissolve lentamente nell'acqua. L'itterbio si trova nei minerali gadolinite, monazite e xenotime. L'elemento è nominato in onore del villaggio di Ytterby in Svezia. A volte è associato all'ittrio, ma il nome itterbio deriva anche da Ytterby."
   },
   {
    "key": "lutetium",
    "symbol": "Lu",
    "name": "Lutezio",
-   "group": "Lantanoidi",
+   "group": "Lantanidi",
    "description": "Il lutezio è un elemento chimico con simbolo Lu e numero atomico 71. È un metallo argenteo bianco, che resiste alla corrosione nell'aria secca. Il lutezio è l'ultimo elemento della serie dei lantanidi e tradizionalmente è contato tra gli elementi delle terre rare. È il più pesante e il più duro elemento delle terre rare. Il lutezio fu scoperto indipendentemente nel 1907 da scienziati francesi Georges Urbain, barone Carl Auer von Welsbach austriaco e americano Charles James. Tutti questi ricercatori hanno trovato il lutezio come impurezza nell'ytterbia minerale."
   },
   {
@@ -644,49 +644,49 @@
    "key": "actinium",
    "symbol": "Ac",
    "name": "Attinio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "L'attinio è un elemento chimico con simbolo Ac e numero atomico 89. È un metallo radioattivo argenteo che brilla nel buio con una luce blu pallido. L'attinio ha proprietà simili agli altri lantanidi e fu scoperto nel 1899. È circa 150 volte più radioattivo del radio. Il nome deriva dalla parola greca aktis, aktinos, che significa raggio o fascio. È l'elemento che dà il nome alla serie degli attinidi. È uno degli elementi più rari presenti in natura."
   },
   {
    "key": "thorium",
    "symbol": "Th",
    "name": "Torio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "Il torio è un elemento chimico metallico debolmente radioattivo con simbolo Th e numero atomico 90. Il torio è argenteo e si appanna in un colore nero nell'aria quando forma ossido; è moderatamente morbido, malleabile e ha un punto di fusione elevato. Il torio è un attinide elettropositivo la cui chimica è dominata dallo stato di ossidazione +4; è molto reattivo e può infiammarsi. Nella tavola periodica, si trova a destra dell'attinio, a sinistra del protattinio e sotto il cerio. Il torio si verifica naturalmente in piccole quantità nella maggior parte delle rocce e dei terreni. Il torio fu scoperto nel 1828 dal mineralogista norvegese Morten Thrane Esmark ed è nominato in onore di Thor, il dio norvegese del tuono."
   },
   {
    "key": "protactinium",
    "symbol": "Pa",
    "name": "Protoattinio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "Il protattinio è un elemento chimico con simbolo Pa e numero atomico 91. È un metallo attinideo radioattivo denso, grigio-argenteo che si infiamma rapidamente a contatto con l'aria. L'isotopo più comune è Pa-231, che ha un'emivita di 32.760 anni. Si verifica raramente in natura, poiché è formato dal decadimento radioattivo dell'uranio-235. Il protattinio fu identificato per la prima volta nel 1913 da Kasimir Fajans e Oswald Helmuth Göhring ed è nominato dal greco protos (che significa prima) e attinio, essendo un nuclide genitore di questo elemento nella catena di decadimento naturale dell'uranio-235."
   },
   {
    "key": "uranium",
    "symbol": "U",
    "name": "Uranio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "L'uranio è un elemento chimico con simbolo U e numero atomico 92. È un metallo grigio-argenteo della serie degli attinidi della tavola periodica. Un atomo di uranio ha 92 protoni e 92 elettroni, di cui 6 sono elettroni di valenza. L'uranio è debolmente radioattivo perché tutti gli isotopi di uranio sono instabili; le emivite dei suoi isotopi naturali variano tra 159.200 anni e 4,5 miliardi di anni. Gli isotopi più comuni nell'uranio naturale sono l'uranio-238 (che costituisce il 99,274% del campione naturale) e l'uranio-235 (0,711%). L'uranio ha il peso atomico più alto degli elementi primordiali."
   },
   {
    "key": "neptunium",
    "symbol": "Np",
    "name": "Nettunio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "Il nettunio è un elemento chimico con simbolo Np e numero atomico 93. Un elemento metallico radioattivo, il nettunio è il primo elemento transuranico. Il suo isotopo più stabile, il nettunio-237, è un sottoprodotto della produzione di plutonio in reattori nucleari e può essere usato come componente in armi nucleari e come precursore in reattori veloci. Il nettunio fu il primo elemento sintetico transuranio della tavola periodica. Si presenta in natura solo in quantità trace. Il nettunio fu scoperto da Edwin McMillan e Philip H. Abelson nel 1940."
   },
   {
    "key": "plutonium",
    "symbol": "Pu",
    "name": "Plutonio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "Il plutonio è un elemento chimico radioattivo con simbolo Pu e numero atomico 94. È un elemento transuranico attinide. Il plutonio ha 15 isotopi, tutti radioattivi. È un metallo attinide di apparenza grigio-argentea che embaciasi quando esposto all'aria e forma uno strato opaco quando ossidato. L'elemento normalmente presenta sei allotropi e quattro stati di ossidazione. Il plutonio fu sintetizzato per la prima volta nel 1940 da una squadra guidata da Glenn T. Seaborg e Edwin McMillan all'Università della California, Berkeley. Fu nominato in onore del pianeta nano Plutone."
   },
   {
    "key": "americium",
    "symbol": "Am",
    "name": "Americio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "L'americio è un elemento chimico transuranico sintetico con simbolo Am e numero atomico 95. È un elemento metallico radioattivo appartenente alla serie degli attinidi. L'americio fu prodotto per la prima volta nel 1944 bombardando il plutonio con neutroni ed è stato così chiamato per analogia con l'europeo. L'americio è ampiamente usato nei rilevatori di fumo ionico. È anche usato come fonte di radiazioni sia nella radiografia industriale che nella medicina nucleare. Tutti gli isotopi dell'americio sono radioattivi.",
    "fact": "Americio è al 3° posto su 89 elementi per il valore più basso di capacità termica specifica: 0.11 J/(g·K)."
   },
@@ -694,56 +694,56 @@
    "key": "curium",
    "symbol": "Cm",
    "name": "Curio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "Il curio è un elemento chimico transuranico con simbolo Cm e numero atomico 96. Questo elemento della serie degli attinidi fu nominato in onore di Marie e Pierre Curie, entrambi noti per la loro ricerca sulla radioattività. Il curio fu prodotto per la prima volta dalla squadra di Glenn T. Seaborg presso l'Università della California, Berkeley nel 1944, bombardando il plutonio con particelle alfa (ioni di elio-4). Il curio visibile è argenteo. Questo elemento radioattivo molto raro si forma naturalmente nei minerali di uranio."
   },
   {
    "key": "berkelium",
    "symbol": "Bk",
    "name": "Berkelio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "Il berkelio è un elemento chimico transuranico con simbolo Bk e numero atomico 97. È un membro della serie degli attinidi e della famiglia dei transurani. Il berkelio fu scoperto per la prima volta nel dicembre 1949 presso l'Università della California, Berkeley, ed è per questo che prende il nome dalla città. È il quinto elemento transuranico scoperto dopo nettunio, plutonio, curio e americio. Il berkelio visibile è di colore argentato. Un isotopo, il berkelio-247, l'isotopo più lungo, ha un'emivita di circa 1.380 anni."
   },
   {
    "key": "californium",
    "symbol": "Cf",
    "name": "Californio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "Il californio è un elemento chimico radioattivo con simbolo Cf e numero atomico 98. L'elemento fu sintetizzato per la prima volta nel 1950 presso il Lawrence Berkeley National Laboratory bombardando il curio con particelle alfa (ioni di elio). È un attinide e quindi altamente radioattivo. Il californio è usato come sorgente di neutroni portatile per rilevare l'oro e l'argento nei minerali, umidità nei suoli e oli nei pozzi petroliferi. È anche usato nell'avvio di alcuni reattori nucleari. Il californio prende il nome dalla California e dall'Università della California."
   },
   {
    "key": "einsteinium",
    "symbol": "Es",
    "name": "Einsteinio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "L'einsteinio è un elemento chimico sintetico con simbolo Es e numero atomico 99. È un membro della serie degli attinidi ed è il settimo elemento transuranico. Fu scoperto come componente dei detriti del primo test termonucleare nel novembre 1952. Fu nominato in onore di Albert Einstein. Il suo isotopo più comune, l'einsteinio-253, ha un'emivita di 20,47 giorni. Una quantità significativa di einsteinio fu prodotta nel 1961, e l'elemento divenne disponibile per uso scientifico. L'einsteinio è un elemento altamente radioattivo."
   },
   {
    "key": "fermium",
    "symbol": "Fm",
    "name": "Fermio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "Il fermio è un elemento chimico sintetico con simbolo Fm e numero atomico 100, nominato in onore di Enrico Fermi. È un elemento attinide e il metallo pesante più pesante che può essere prodotto in quantità macro, sebbene il puro fermio metallico non sia stato ancora preparato. Un totale di 19 isotopi sono conosciuti, con ²⁵⁷Fm che è il più longevo con un'emivita di 100,5 giorni. Fu scoperto nei detriti del primo test della bomba a idrogeno nel 1952. Il fermio è un metallo sintetico altamente radioattivo."
   },
   {
    "key": "mendelevium",
    "symbol": "Md",
    "name": "Mendelevio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "Il mendelevio è un elemento chimico sintetico con simbolo Md (precedentemente Mv) e numero atomico 101. Un elemento metallico radioattivo, il mendelevio di solito viene sintetizzato bombardando l'einsteinio con particelle alfa (ioni di elio). Fu scoperto da una squadra guidata da Albert Ghiorso nel 1955 presso l'Università della California, Berkeley. Fu nominato in onore di Dmitri Mendeleev, padre della tavola periodica degli elementi chimici. Il mendelevio è il primo elemento che non può essere prodotto in quantità macroscopiche mediante bombardamento con neutroni."
   },
   {
    "key": "nobelium",
    "symbol": "No",
    "name": "Nobelio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "Il nobelio è un elemento chimico sintetico con simbolo No e numero atomico 102. È nominato in onore di Alfred Nobel, l'inventore della dinamite e benefattore della scienza. Un elemento metallico radioattivo, è il decimo elemento transuranico ed è anche l'ultimo membro penultimo della serie degli attinidi. Come tutti gli elementi con numero atomico superiore a 100, il nobelio può essere prodotto solo in acceleratori di particelle bombardando elementi più leggeri con particelle cariche. L'isotopo più stabile conosciuto, il nobelio-259, ha un'emivita di circa 58 minuti."
   },
   {
    "key": "lawrencium",
    "symbol": "Lr",
    "name": "Laurenzio",
-   "group": "Attinoide",
+   "group": "Attinidi",
    "description": "Il lawrencio è un elemento chimico sintetico con simbolo Lr (precedentemente Lw) e numero atomico 103. È nominato in onore di Ernest Lawrence, inventore del ciclotrone, un dispositivo usato per accelerare particelle atomiche. Un elemento radioattivo, sintetico, è il più pesante undicesimo elemento transuranico e anche l'ultimo membro della serie degli attinidi. Come tutti gli elementi con numero atomico superiore a 100, il lawrencio può essere prodotto solo in acceleratori di particelle bombardando elementi più leggeri con particelle cariche. L'isotopo più stabile conosciuto, il lawrencio-262, ha un'emivita di circa 3,6 ore."
   },
   {
@@ -813,28 +813,28 @@
    "key": "nihonium",
    "symbol": "Nh",
    "name": "Nihonio",
-   "group": "Metalli di transizione",
+   "group": "Metalli del blocco p",
    "description": "Il nihonio è un elemento chimico sintetico con simbolo Nh e numero atomico 113. È estremamente radioattivo; il suo isotopo più stabile conosciuto, il nihonio-286, ha un'emivita di circa 10 secondi. Nel sistema periodico, è un elemento transattinico nel blocco p. È un membro del periodo 7 e del gruppo 13. Il nihonio fu sintetizzato per la prima volta nel 2003 da una squadra congiunta russo-americana al Joint Institute for Nuclear Research a Dubna, Russia, e nel 2004 da una squadra di scienziati giapponesi al Riken a Wako, Giappone. Fu ufficialmente nominato il 28 novembre 2016."
   },
   {
    "key": "flerovium",
    "symbol": "Fl",
    "name": "Flerovio",
-   "group": "Metalli di transizione",
+   "group": "Metalli del blocco p",
    "description": "Il flerovio è un elemento chimico super pesante con simbolo Fl e numero atomico 114. È un elemento estremamente radioattivo sintetico. L'elemento è nominato in onore del laboratorio di Flerov del Joint Institute for Nuclear Research a Dubna, Russia, dove l'elemento fu scoperto nel 1998. Il nome dell'istituto stesso riconosceva il fisico sovietico Georgy Flyorov. L'isotopo più stabile conosciuto, il flerovio-289, ha un'emivita di circa 2,6 secondi. Nel sistema periodico degli elementi, è un elemento transattinico previsto essere un metallo post-transizione."
   },
   {
    "key": "moscovium",
    "symbol": "Mc",
    "name": "Moscovio",
-   "group": "Metalli di transizione",
+   "group": "Metalli del blocco p",
    "description": "Il moscovio è un elemento chimico sintetico con simbolo Mc e numero atomico 115. Fu sintetizzato per la prima volta nel 2003 da una squadra congiunta di scienziati russi e americani al Joint Institute for Nuclear Research (JINR) a Dubna, Russia. Nel dicembre 2015, è stato riconosciuto come uno dei quattro nuovi elementi dal Gruppo di Lavoro della International Union of Pure and Applied Chemistry (IUPAC). Il 28 novembre 2016, fu ufficialmente nominato moscovio in onore della regione di Mosca, che descrive Mosca, Dubna e JINR. È estremamente radioattivo; l'isotopo più longevo conosciuto, il moscovio-290, ha un'emivita di circa 0,65 secondi."
   },
   {
    "key": "livermorium",
    "symbol": "Lv",
    "name": "Livermorio",
-   "group": "Metalli di transizione",
+   "group": "Metalli del blocco p",
    "description": "Il livermorio è un elemento chimico sintetico con simbolo Lv e numero atomico 116. È un elemento estremamente radioattivo: l'isotopo più stabile conosciuto, il livermorio-293, ha un'emivita di circa 60 millisecondi. Fu sintetizzato per la prima volta nel 2000 da una squadra congiunta di scienziati russi e americani al Joint Institute for Nuclear Research a Dubna, Russia. Il nome dell'elemento celebra il Lawrence Livermore National Laboratory e la città di Livermore, California, USA. Solo pochi atomi di livermorio sono stati prodotti."
   },
   {
